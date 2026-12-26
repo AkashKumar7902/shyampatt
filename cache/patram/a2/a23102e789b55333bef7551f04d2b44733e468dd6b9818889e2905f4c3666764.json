@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.26,
+ "usage": {
+  "prompt_tokens": 2026,
+  "total_tokens": 2031,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: RC switch wala numerical 6 V source 5 microfarad, kaafi der closed switch open hua\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "2e1e04a0072b33ae21be7ff51b9071d81dbcc61d08893895f54c686491d0492d"
+ ],
+ "at": "2026-12-25T23:27:57+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0434,
+   "top": [
+    [
+     "NOT",
+     -0.0434
+    ],
+    [
+     "L",
+     -3.4648
+    ],
+    [
+     "LC",
+     -5.8515
+    ],
+    [
+     "RC",
+     -6.8476
+    ],
+    [
+     "Not",
+     -7.5546
+    ],
+    [
+     "1",
+     -7.6093
+    ],
+    [
+     "6",
+     -7.6405
+    ],
+    [
+     "NT",
+     -7.6562
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.6631
+    ],
+    [
+     " OR",
+     -11.8585
+    ],
+    [
+     " on",
+     -11.8975
+    ],
+    [
+     " AT",
+     -12.6397
+    ],
+    [
+     " AN",
+     -13.1006
+    ],
+    [
+     " UP",
+     -13.2725
+    ],
+    [
+     " ONE",
+     -13.3194
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -10.9766
+    ],
+    [
+     " This",
+     -12.25
+    ],
+    [
+     " this",
+     -12.3282
+    ],
+    [
+     " THE",
+     -13.0625
+    ],
+    [
+     "This",
+     -13.6485
+    ],
+    [
+     " THESE",
+     -13.9453
+    ],
+    [
+     "_this",
+     -14.1328
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.4171
+    ],
+    [
+     " BO",
+     -11.3702
+    ],
+    [
+     " Board",
+     -12.2921
+    ],
+    [
+     "_BOARD",
+     -12.3077
+    ],
+    [
+     "_board",
+     -12.9249
+    ],
+    [
+     " board",
+     -13.0421
+    ],
+    [
+     " BOOK",
+     -13.8156
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n\n",
+     -8.7176
+    ],
+    [
+     ".",
+     -10.9285
+    ],
+    [
+     "\n",
+     -12.0301
+    ],
+    [
+     " —",
+     -12.4676
+    ],
+    [
+     " (",
+     -13.0614
+    ],
+    [
+     "  \n",
+     -13.702
+    ],
+    [
+     " -",
+     -13.9285
+    ]
+   ]
+  }
+ ]
+}

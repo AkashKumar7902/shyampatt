@@ -1,0 +1,20 @@
+{
+ "text": "ending <math>I_1</math> <math>I_2</math> · · <math>I_3</math> · <math>I_{12}</math>.\n\nBeg <math>X_1</math> <math>I_1 + X_2</math> <math>I_2 + X_3</math> <math>I_{11} + X_{12}</math>\n\n<math display=\"block\">\\frac{X_1 + I_1}{2} \\quad \\frac{I_1 + X_2 + I_2}{2} \\quad \\frac{I_2 + X_3 + I_3}{2} \\quad \\frac{I_{11} + X_{12} + I_{12}}{2}</math>\n\n<math display=\"block\">I_1 + I_2 + \\dots + I_{11} + I_{12} + \\frac{(X_1 + X_2 + \\dots + X_{12})}{2}</math>\n\n<math display=\"block\">I_{12} = X_1 + X_2 + \\dots + X_{12} - (D_1 + D_2 + \\dots + D_{12})</math>\n\n<math display=\"block\">\\frac{I_{12}}{2} = \\frac{\\sum X}{2} - \\frac{\\sum D}{2}</math>\n\n<math display=\"block\">\\text{AvgInv} = I_1 + I_2 + \\dots + I_{11}</math>\n\n1233 33\n\n<img alt=\"NPTEL logo\"/>The logo for NPTEL (National Programme on Technology Enhanced Learning) is located at the bottom left. It features a circular emblem with a red and green design, possibly representing a gear or a stylized 'N' and 'P'. Below the emblem, the text 'NPTEL' is written in a bold, sans-serif font.\n\nNPTEL",
+ "finish": "stop",
+ "seconds": 44.14,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 1173,
+  "completion_tokens": 405,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a6d3da2103ae9af992385967d073e5b0ebdab55ca222befb1197ddb6a20abdb5"
+ ],
+ "at": "2026-12-25T19:32:30+0000"
+}

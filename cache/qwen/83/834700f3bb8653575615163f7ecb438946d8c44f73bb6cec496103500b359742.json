@@ -1,0 +1,20 @@
+{
+ "text": "Minimize.\n∑ (m_t R_t + α_t O_t + λ_t I_t + δ_t S_t\n   t-1\n   + h_t H_t + λ_t L_t + out OUT_t + u_t U_t)\n\nI_{t-1} - S_{t-1} + R_t + O_t + OUT_t - D_t = I_t - S_t\n\nR_t + U_t = k_t W_t RT days_t\nO_t ≤ k_t W_t OT days_t\nx W_{t-1} + H_t - L_t = W_t\n\nall var ≥ 0",
+ "finish": "stop",
+ "seconds": 13.33,
+ "usage": {
+  "prompt_tokens": 402,
+  "total_tokens": 533,
+  "completion_tokens": 131,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ba5e2dd8515928bf3e2c90be8cb09e94875a6c008dc7c5b1cc7913fe30604e51"
+ ],
+ "at": "2026-12-25T19:43:20+0000"
+}

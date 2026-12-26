@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\ntime dependence <math>\\propto e^{j\\omega t}</math> <math>j = \\sqrt{-1}</math>\n\nexample <math>\\bar{E}^*(\\bar{r})</math>, <math>\\bar{E}(\\bar{r}, t) = \\text{Re}[\\bar{E}^*(\\bar{r})e^{j\\omega t}]</math>\n\nTake <math>E</math>\n\n<math display=\"block\">\\nabla \\cdot \\bar{D} = \\rho_f \\quad \\longrightarrow \\quad \\nabla \\cdot \\bar{D}^* = \\rho_f</math>\n\n<math display=\"block\">\\nabla \\cdot \\bar{B} = 0 \\quad \\longrightarrow \\quad \\nabla \\cdot \\bar{B}^* = 0</math>\n\n<math display=\"block\">\\nabla \\times \\bar{E} = -\\frac{\\partial \\bar{B}}{\\partial t} \\quad \\longrightarrow \\quad \\nabla \\times \\bar{E}^* = -j\\omega \\bar{B}^*</math>\n\n<math display=\"block\">\\nabla \\times \\bar{H} = \\mathbf{J} + \\frac{\\partial \\bar{D}}{\\partial t} \\quad \\longrightarrow \\quad \\nabla \\times \\bar{H}^* = \\mathbf{J}^* + j\\omega \\bar{D}^*</math>\n\n<math display=\"block\">\\begin{aligned} \\bar{B}^* &= \\mu' \\bar{H}^* \\quad [\\mu = \\mu' \\text{ real}] \\\\ \\bar{D}^* &= \\varepsilon_0 (k' - j\\omega) \\bar{E}^* \\\\ &= \\varepsilon_0 k^* \\bar{E}^* \\\\ \\mathbf{J}^* &= \\sigma \\bar{E}^* \\end{aligned}</math>\n\n6 / 15",
+ "finish": "stop",
+ "seconds": 56.14,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1452,
+  "completion_tokens": 454,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "65ef86ef022b9a87ac20d46c7b9d0369d45c807139bde3f02226d25024de14c6"
+ ],
+ "at": "2026-12-25T20:29:02+0000"
+}

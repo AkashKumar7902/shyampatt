@@ -1,0 +1,20 @@
+{
+ "text": "<u>First Attempt:</u>\n\n<img alt=\"Diagram showing a graph G' with an arrow pointing to a box labeled HP, which has two arrows pointing out of it.\"/>A diagram showing a graph <math>G'</math> with an arrow pointing to a box labeled <math>HP</math>. The box <math>HP</math> has two arrows pointing out of it, one to the left and one to the right.\n\nTake <math>G</math>\n\nFor each edge <math>e</math>\n\nCall <math>HP</math> with <math>G \\setminus e</math>\n\nIf <math>HP</math> says <i>yes</i> for all edges\n\nthen <math>G</math> has no <math>HC</math> <math>\\rightarrow</math> output <i>yes</i>\n\nOtherwise output <u>NO</u>",
+ "finish": "stop",
+ "seconds": 19.75,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 611,
+  "completion_tokens": 185,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ab09801b5c712a5e0faac16d379c779b4afeb1678d6018925b05eb09fc1205da"
+ ],
+ "at": "2026-12-25T20:05:33+0000"
+}

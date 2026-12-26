@@ -1,0 +1,20 @@
+{
+ "text": "<u>Time?</u>\n\nif <math>P(x) = T(y)</math>\n\n<math>x \\leftarrow x+1</math>; <math>y \\leftarrow y+1</math>\n\n<math>f(x)</math>\n\nloop.\n\nelse\n\nif <math>x \\neq 1</math> then <math>x \\leftarrow x+1</math>\n\nif <math>x = 1</math> then <math>y \\leftarrow y+1</math>\n\n# comps:\n\n# successful comps + # mismatches\n<math>\\leq n-1</math>\n\n<math>\\frac{y-x}{n-1}</math>",
+ "finish": "stop",
+ "seconds": 13.77,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 564,
+  "completion_tokens": 138,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b0221a2b8ccad2da0e6b1a835a6cd05c3415ffdb6e762413dfc437be516495c7"
+ ],
+ "at": "2026-12-25T19:58:59+0000"
+}

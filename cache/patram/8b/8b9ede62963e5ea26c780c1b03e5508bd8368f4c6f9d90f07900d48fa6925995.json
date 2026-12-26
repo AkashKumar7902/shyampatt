@@ -1,0 +1,98 @@
+{
+ "text": "L",
+ "finish": "stop",
+ "seconds": 1.01,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2017,
+  "completion_tokens": 2,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: which polynomial to consider to prove uniqueness of polynomial from its values\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "a72cc2ed141ef6229567f184657876cba60fcd5c750b2813cc4f38f1fe561139"
+ ],
+ "at": "2026-12-25T23:42:06+0000",
+ "first_tokens": [
+  {
+   "token": "L",
+   "logprob": -0.7046,
+   "top": [
+    [
+     "L",
+     -0.7046
+    ],
+    [
+     "NOT",
+     -0.8032
+    ],
+    [
+     "The",
+     -4.3423
+    ],
+    [
+     "P",
+     -5.2798
+    ],
+    [
+     "Not",
+     -5.3501
+    ],
+    [
+     "Identity",
+     -5.4146
+    ],
+    [
+     "U",
+     -5.729
+    ],
+    [
+     "4",
+     -6.0845
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0031,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0031
+    ],
+    [
+     " =",
+     -6.7335
+    ],
+    [
+     "\n",
+     -8.5499
+    ],
+    [
+     ".",
+     -8.6867
+    ],
+    [
+     "\n\n",
+     -8.7179
+    ],
+    [
+     " (",
+     -8.921
+    ],
+    [
+     "  \n",
+     -8.9679
+    ],
+    [
+     "<",
+     -9.4327
+    ]
+   ]
+  }
+ ]
+}

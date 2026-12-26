@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"final_answer\": \"54.5\"\n}\n```",
+ "finish": "stop",
+ "seconds": 8.14,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1297,
+  "completion_tokens": 18,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract the final_answer as JSON: {\"final_answer\": \"...\"}. The final answer is the number written by hand as the result of the solution on this page. Copy it exactly as written, with its unit if there is one. If no final result is written by hand on this page, use null.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3b5f38cc7b251f2d67cdb03698dae0f37f981d812d7a05c7e9193ea7fb865e37"
+ ],
+ "at": "2026-12-26T03:32:43+0000"
+}

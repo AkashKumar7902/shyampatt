@@ -1,0 +1,437 @@
+[
+ {
+  "t0": 13.4,
+  "t1": 43.69,
+  "text": "Since we will be using the using the permutation group extensively; it is useful to define something from within permutation group first; which is called cycle structures. So, we are going towards refining Conjugacy Classes maybe we write it down first and then no, but it requires the proving and so on. So, we can do it in either order; let us do the conjugacy"
+ },
+ {
+  "t0": 43.69,
+  "t1": 67.75,
+  "text": "classes first; it is a very general idea and it requires some proving. If you find this discussion to abstract then; we will immediately be seeing examples of this in terms of the permutation group. We can also motivate it in another way; so one"
+ },
+ {
+  "t0": 67.75,
+  "t1": 93.15,
+  "text": "motivation was like the which one did we say not ammonia methane ammonia has similar thing, but it has different structure ok. So methane molecule,"
+ },
+ {
+  "t0": 93.15,
+  "t1": 121.72,
+  "text": "there are 4 equivalent axes joining H and C. The other way of thinking of conjugacy classes is what we call similarity transformation"
+ },
+ {
+  "t0": 121.72,
+  "t1": 144.54,
+  "text": "in linear algebra. Well, I apologize the bit here because, I am talking almost like a mathematicians."
+ },
+ {
+  "t0": 144.54,
+  "t1": 162.87,
+  "text": "For mathematicians examples are more things from within mathematics. Ideally we should have some you know concrete thing to give in terms of, but let me say I am drawing on what you may be already familiar with or what is little more familiar to us already; which"
+ },
+ {
+  "t0": 162.87,
+  "t1": 189.87,
+  "text": "is where a linear transformation X on a vector matrix X on a vector. So action of a matrix on a vector which is a linear transformation on, so, suppose we have M times X equal to"
+ },
+ {
+  "t0": 189.87,
+  "t1": 214.47,
+  "text": "Y and now we if we think of this geometrically then X has the notion of a vector which we can assign a physical meaning as like a position space and M is some kind of a rearrangement of it is components, but if it has to have a independent meaning then we can think in"
+ },
+ {
+  "t0": 214.47,
+  "t1": 237.84,
+  "text": "terms of the basis and a the action is like changing the basis, changing the basis in terms of which we were expressing this. So, to cut long story short let me just tell you what I have in mind; suppose we multiply it on the left by some transformation S which"
+ },
+ {
+  "t0": 237.84,
+  "t1": 254.14,
+  "text": "is also a matrix and we will say non degenerate invertible"
+ },
+ {
+  "t0": 254.14,
+  "t1": 271.21,
+  "text": "matrix; one that has an inverse. Now, what we can do is we can rewrite this"
+ },
+ {
+  "t0": 271.21,
+  "t1": 293.72,
+  "text": "as S M S inverse on S X equal to S Y ok. So, if the vector space is transformed using S into from v to v; I mean it is an it is a internal transformation automorphism sometimes"
+ },
+ {
+  "t0": 293.72,
+  "t1": 326.69,
+  "text": "called; then correspondingly the matrices have to be transformed by S M S inverse ok."
+ },
+ {
+  "t0": 326.69,
+  "t1": 355.07,
+  "text": "So, transforms as S M S inverse that is the statement. Then the geometric meaning is preserved, it just that you went to some other frame which was S times the original, but physically"
+ },
+ {
+  "t0": 355.07,
+  "t1": 377.55,
+  "text": "what is happening is the same. So, this is meant by a conjugacy relation. So, this is exactly what we are going to propose for group elements because group elements although we are writing them as if there an independent algebra; we know that secretly they are always going to be realized as operations on something. So, they are actually in the"
+ },
+ {
+  "t0": 377.55,
+  "t1": 389.33,
+  "text": "class M group elements. So, we proposed for group elements conjugacy relation."
+ },
+ {
+  "t0": 389.33,
+  "t1": 414.61,
+  "text": "We say that x and y belonging to G; I jump to some other symbols are related are conjugate"
+ },
+ {
+  "t0": 414.61,
+  "t1": 443.12,
+  "text": "to each other provided; there exist a g belonging to G such that g x g inverse is equal to y"
+ },
+ {
+  "t0": 443.12,
+  "t1": 471.39,
+  "text": "and we can check that this requirement is a equivalence relation"
+ },
+ {
+  "t0": 471.39,
+  "t1": 486.9,
+  "text": "and I am sure you already started doing it in your head checking why this is true, can you write it down what are the things to be checked? So, we can check that Reflexivity"
+ },
+ {
+  "t0": 486.9,
+  "t1": 547.87,
+  "text": "holds g equal to e. Symmetry, so g inverse is the required element and for Transitivity"
+ },
+ {
+  "t0": 547.87,
+  "t1": 563.26,
+  "text": "suppose g 1 x g 1 inverse equal to y and g 2 y g 2 inverse equal to z; then we can see"
+ },
+ {
+  "t0": 563.26,
+  "t1": 593.15,
+  "text": "immediately that g 2 g 1 x g 1 inverse g 2 inverse is equal to nothing but g 2 y g 2 inverse is equal to z right because I this is nothing but y."
+ },
+ {
+  "t0": 593.15,
+  "t1": 620.6,
+  "text": "But then I rearrange this to write it as g 2 g 1 on x and g 1 inverse g 2 inverse on x g 2 x inverse equal to z; that is to say g 2 g 1 x g 2 g 1 inverse because g 1 inverse"
+ },
+ {
+  "t0": 620.6,
+  "t1": 650.65,
+  "text": "g 2 g 1 inverse will be equal to g 1 inverse g 2 inverse and that is equal to z. So, that is verifies transitivity. The beauty of this proof is that it uses up all the properties of the group G; group G has to have the identity element ok, it has to have inverse. So, that"
+ },
+ {
+  "t0": 650.65,
+  "t1": 678.05,
+  "text": "inverse of inverse is itself and associativity is very crucially used here, if I have g 2 times this then it becomes g 2 g 1. So, all the closure associativity, identity and inverse are all used for proving this equivalence relation. The result therefore,"
+ },
+ {
+  "t0": 678.05,
+  "t1": 703.8,
+  "text": "is what you would have expected; this conjugacy relation is an equivalence relation and therefore, it divides the group G into conjugacy classes."
+ },
+ {
+  "t0": 703.8,
+  "t1": 748.63,
+  "text": "Now note that the conjugacy classes are not of the same size; they are all different,"
+ },
+ {
+  "t0": 748.63,
+  "t1": 776.16,
+  "text": "but of course you can recover the whole of group G as union of the conjugacy classes. The element identity is in it is own equivalence class, is it is own conjugacy class because it is it will never get related to anything else, e will always related to itself; if you put g e g inverse you will get back e regardless of what g you used."
+ },
+ {
+  "t0": 776.16,
+  "t1": 805.54,
+  "text": "So, e can never be converted into anything else by this kind of transformation and so e will always constitutes it is own. So, size of conjugacy classes need not be same; size is what is what I mean. Sizes of the different conjugacy classes need"
+ },
+ {
+  "t0": 805.54,
+  "t1": 817.75,
+  "text": "not be the same, identity element remains in it is own equivalence class a conjugacy"
+ },
+ {
+  "t0": 817.75,
+  "t1": 849.72,
+  "text": "class. More generally if you have an abelian group"
+ },
+ {
+  "t0": 849.72,
+  "t1": 869.22,
+  "text": "then an in an abelian group every element remains it is in it is own conjugacy class, because in an abelian group any operation like this everything commutes. So, x will remain x regardless of what g you use. So, in an abelian group every element is in is"
+ },
+ {
+  "t0": 869.22,
+  "t1": 907.99,
+  "text": "in it is own conjugacy class."
+ },
+ {
+  "t0": 907.99,
+  "t1": 936.49,
+  "text": "But we will see that; for the non abelian groups the conjugacy class proves to be a very powerful idea because you can in fact, think of only the members from each. So, you can think of much fewer elements instead of having to think of all the elements, all the elements belonging to the same conjugacy class you can treat as essentially 1. 1 representative from it will be enough for thinking whatever you are trying to think; also we will see"
+ },
+ {
+  "t0": 936.49,
+  "t1": 963.26,
+  "text": "some very useful technical things which have to do with the representation; when they get represented also there is a uniformity in the representation. So, now we will see an example. Unfortunately as I say a technical example of conjugacy classes in the case of permutation group. So, let us return to the symmetric groups;"
+ },
+ {
+  "t0": 963.26,
+  "t1": 984.27,
+  "text": "for this purpose we first develop the idea of cycles in a permutation group. Quite simply"
+ },
+ {
+  "t0": 984.27,
+  "t1": 1020.19,
+  "text": "put we let us start with an example. Suppose we have S 8 and I pick 3 5 7 1 2 8 4 6. So,"
+ },
+ {
+  "t0": 1020.19,
+  "t1": 1048.23,
+  "text": "this is some element of S 8; it says the original order is permitted into this order. Now, we see what happens here is that 1 goes into 3, but 3 goes into 7 and 7 goes into"
+ },
+ {
+  "t0": 1048.23,
+  "t1": 1072.31,
+  "text": "4 and 4 goes into 1. So, we have this sequence 1 goes to 3 goes to 7 goes to 4 and goes back to 1. So, this is like a sub permutation; permutation on a subset and this thing did"
+ },
+ {
+  "t0": 1072.31,
+  "t1": 1096.93,
+  "text": "not involve any of the other elements. What you can see is that if you square this element, take square of this element multiplied by itself all it will do is it at slided 1 to 3 first, now it will slide 1 to 7 and it will slide 3 to 4 ok, but it will basically slide"
+ },
+ {
+  "t0": 1096.93,
+  "t1": 1126.03,
+  "text": "these among themselves. If you take higher powers of this particular element of S 8 all that will happen to this cycle is that the cycle will continue within itself ok. It did not touch any of the other element so, let us see the fate of the others, so 2 went to 5 and 5 went to 2, I am sorry to color it all up ok."
+ },
+ {
+  "t0": 1126.03,
+  "t1": 1156.41,
+  "text": "So, 2 goes to 5, but 5 goes back to 2. So, that is another cycle and now we have covered 1 2 3 4 5 and only 6 and 8 are remaining and obligingly they are going into each other. So, 6 goes to 8 and 8 goes into 6. So, we have one more cycle which is 6 goes into 8"
+ },
+ {
+  "t0": 1156.41,
+  "t1": 1163.21,
+  "text": "and 8 goes into 6. So, we write the cycle notation then is to"
+ },
+ {
+  "t0": 1163.21,
+  "t1": 1191.12,
+  "text": "identify such cycles and then only write 1 3 7 4 2 5 and 6 8. This is what we write;"
+ },
+ {
+  "t0": 1191.12,
+  "t1": 1221.26,
+  "text": "so the same element if you want to call it let us call this pi 1, we call pi 1 equal to this. So, pi 1 of course, the standard way of writing is this long way, but we can also write it out simply by its cycle structure. It is the element that is going to send 1 into 3, 3 into 7 and other ok. So, this is another way of writing it."
+ },
+ {
+  "t0": 1221.26,
+  "t1": 1252.97,
+  "text": "And you can see that if I square this element what will happen? It will just slide this among themselves again; 2 has gone to 5, 5 will go to 2, again 2 will go to 5, 5 will go to 2. So, higher powers of this will maintain the cycle structure, it will not alter the cycle structure. So in fact, that is the I mean I wrote is an example, but the more formal way of defining cycle structure is to define it like this."
+ },
+ {
+  "t0": 1252.97,
+  "t1": 1277.3,
+  "text": "You say that take an element pi of the permutation group and if you find that a pi to the power some pi and look at one of the objects it is action on one of the objects and then look at the action of higher powers of pi on that same object, because the whole set as is exhaustible"
+ },
+ {
+  "t0": 1277.3,
+  "t1": 1304.68,
+  "text": "it is finite, at some point pi to the power r must return that element to itself; that is called the size of the cycle. This is called cycle of the pi then has a contains 1 cycle of size r and then you take another element which is not in any in your first cycle, again take higher powers of pi in it will find a shorter or longer another cycle."
+ },
+ {
+  "t0": 1304.68,
+  "t1": 1330.82,
+  "text": "So, the more formal way of defining actually relays on the fact that; the same element pi raised to higher power is going to only cycle the elements of 1 cycle among themselves and therefore, bring them back to original order at some at some power r and that power r is actually the size of the cycle. So, if you do pi 1 squared; it is going to"
+ },
+ {
+  "t0": 1330.82,
+  "t1": 1358.97,
+  "text": "bring 2 5 back to 2 5 5 to back to 2 5. So, this is cycle of size 2 because pi 1 raised to power 2 returns this pair or this list of elements to itself. This is cycle of size 2 because, pi square is going to do this is cycle of size 4 because you will have to raise pi to power 4 to restore this set of elements to their original order. So, this is how actually"
+ },
+ {
+  "t0": 1358.97,
+  "t1": 1386.05,
+  "text": "the a cycle is formally defined. So, we already have an intuitive idea what a cycle is, but what we say is that given"
+ },
+ {
+  "t0": 1386.05,
+  "t1": 1416.26,
+  "text": "pi consider its effect on a specific member of the what is the space; the base space not the base space of the; what is it called?"
+ },
+ {
+  "t0": 1416.26,
+  "t1": 1419.69,
+  "text": "Student: Carrier space. Carrier space thank you of the carrier space"
+ },
+ {
+  "t0": 1419.69,
+  "t1": 1452.67,
+  "text": "pi of let us say 1 for example pi of 1. Then if r is the smallest number; such that pi"
+ },
+ {
+  "t0": 1452.67,
+  "t1": 1482.84,
+  "text": "to the power r of 1 is equal to 1 then 1 is said to belong to a cycle of size r. So, in"
+ },
+ {
+  "t0": 1482.84,
+  "t1": 1503.29,
+  "text": "general pi will split up into contain several cycles"
+ },
+ {
+  "t0": 1503.29,
+  "t1": 1525.08,
+  "text": "of sizes r 1, r 2 etc. Starting with distinct members of the carrier"
+ },
+ {
+  "t0": 1525.08,
+  "t1": 1556.04,
+  "text": "space; so the important fact we are moving towards proving is that, once you represent elements of the permutation group as in the cycle notation what you will find is that"
+ },
+ {
+  "t0": 1556.04,
+  "t1": 1573.02,
+  "text": "under conjugate transformation the cycle structure does not change. So, let me write it ok; so we shall see that."
+ },
+ {
+  "t0": 1573.02,
+  "t1": 1594.27,
+  "text": "Conjugacy classes in S n are subsets with same cycle structure"
+ },
+ {
+  "t0": 1594.27,
+  "t1": 1617.72,
+  "text": "for its elements. So, to begin with and just to get a little familiar with this whole thing;"
+ },
+ {
+  "t0": 1617.72,
+  "t1": 1635.31,
+  "text": "let us take an example where we are not actually going to do conjugacy relation, but just multiplication."
+ },
+ {
+  "t0": 1635.31,
+  "t1": 1657.26,
+  "text": "So, the our example is S 8. pi 1 as before maybe I should try to be a little compact"
+ },
+ {
+  "t0": 1657.26,
+  "t1": 1682.27,
+  "text": "so that I can fit over here pi 2; so 1 4 should be reached here so 2 3 4 5 6 7 8 1 and so"
+ },
+ {
+  "t0": 1682.27,
+  "t1": 1711.87,
+  "text": "here what we what I have written on the previous page which is 3 5 7 1 2 8 4 6 and pi 2 has 2 5 6 8 1 7 4 3. So, first what are the cycle structures? So"
+ },
+ {
+  "t0": 1711.87,
+  "t1": 1755.96,
+  "text": "rewrite the elements in cycle notation, sorry 8 (3 6 7 4 8 ) in fact, this is the long cycle"
+ },
+ {
+  "t0": 1755.96,
+  "t1": 1772.04,
+  "text": "and 8 goes back to 3 so that is what. So, it this is a element with 3 cycles and this has only 2 cycles; there is 1 long cycle in that. Now suppose we take pi 1 o pi 2 sorry"
+ },
+ {
+  "t0": 1772.04,
+  "t1": 1791.28,
+  "text": "pi 2 o pi 1 first; how do we do this? We want to be able to cancel"
+ },
+ {
+  "t0": 1791.28,
+  "t1": 1822.35,
+  "text": "this with this. So, pi 1 I write over here; now pi 2 is here what I do is I write out pi 2 in such a way that the top row is exactly in same order as this row and transposing"
+ },
+ {
+  "t0": 1822.35,
+  "t1": 1853.88,
+  "text": "the corresponding bottom element with it. So, I need 3 first 3 has 6 below it, then I need 2; 2 has 5 below it, then I have sorry 3 5 so 5 so 1 let me write it out here 1 2"
+ },
+ {
+  "t0": 1853.88,
+  "t1": 1876.92,
+  "text": "8 4 6 ok. So I so I write this row exactly over here and then here I pick the corresponding columns. So, 3 goes to 6, 5 goes to 1, 7 goes to 4, 1 goes to 2, 2 goes to 5, 8 goes to"
+ },
+ {
+  "t0": 1876.92,
+  "t1": 1890.68,
+  "text": "3, 4 goes to 8 and 6 goes to 7 right. Now we can cancel out the upper row here with"
+ },
+ {
+  "t0": 1890.68,
+  "t1": 1909.99,
+  "text": "the bottom row here and it produces the equivalent permutation which is 1 2 3 4 5 6 7 8 6 1 4"
+ },
+ {
+  "t0": 1909.99,
+  "t1": 1941.56,
+  "text": "2 5 3 8 7. Now what is this in cycle notation? Well it is 1 6, 6 goes to 3, 3 goes to 4, 4 goes to 2 and 2 goes to 1. So, that is 1 cycle and"
+ },
+ {
+  "t0": 1941.56,
+  "t1": 1962.12,
+  "text": "now 1 2 3 4 have been exhausted so 5, 5 remains 5 then 6 is already used up and 7 and 8 get exchanged. Sometimes in cycle notation this 5 is not written, what is not been changed"
+ },
+ {
+  "t0": 1962.12,
+  "t1": 1989.99,
+  "text": "is sometimes not written. So in fact often not written in cycle notation; so they will write only the nontrivial cycles whatever is not in the"
+ },
+ {
+  "t0": 1989.99,
+  "t1": 2017.09,
+  "text": "list of listed cycles is not changing that is all it means I also wanted to make a comment here that I introduce transpositions by just saying you exchange pair wise I have to do lot of things like this. Now, that we have different cycles a little more formally I can tell you that, transposition is essentially cycle of size 2 ok. So, it"
+ },
+ {
+  "t0": 2017.09,
+  "t1": 2045.01,
+  "text": "makes it a little more rigorous what we meant by transposition and we can check that every possible cycle of any size can be written as a product of transposition; say products of 2 cycles. So, those things tie up with what we have been talking about earlier. Now well if we spend a few minutes more then we will see something useful which is do the multiplication in reverse order."
+ },
+ {
+  "t0": 2045.01,
+  "t1": 2069.86,
+  "text": "So, next consider pi 1 o pi 2 so I am I hope you are enjoying this game. So, pi 2 we write"
+ },
+ {
+  "t0": 2069.86,
+  "t1": 2097.48,
+  "text": "out as is now pi 1 has to be written, but before writing it I put this at the top and then from pi"
+ },
+ {
+  "t0": 2097.48,
+  "t1": 2115.04,
+  "text": "1 read off the corresponding columns. So 5, 5 goes to 2, 6 goes to 8, 8 goes to 6, 1 goes"
+ },
+ {
+  "t0": 2115.04,
+  "t1": 2141.71,
+  "text": "to 3, 7 goes 4, 4 goes to 1, 3 goes to 7. Now, we cancel out the commons layout of the permutation and so we get the answer (1 2 3 4 5 6 7 8) actually the 8 is pitch so that"
+ },
+ {
+  "t0": 2141.71,
+  "t1": 2155.49,
+  "text": "it does not if you take smaller I mean you can work with 5 also, but sometimes it looks like accidental and you begin to repeat things. So, it is better to have lot of elements around."
+ },
+ {
+  "t0": 2155.49,
+  "t1": 2178.65,
+  "text": "So it becomes (5 2 8 6 3 4 1 7) and what does that become in cycle notation? (1 5 3 8 7)"
+ },
+ {
+  "t0": 2178.65,
+  "t1": 2206.79,
+  "text": "that is 1 cycle 2 goes to 2 and 3 4, 4 goes to 6 and 6 goes to 4. Now, what we observe is that of course, pi 2 pi 1 is not same as pi 1 pi 2 they are different elements, but the cycle structures are identical. So, the order of multiplication produce the"
+ },
+ {
+  "t0": 2206.79,
+  "t1": 2217.45,
+  "text": "same cycle structure. So, this is going to be useful for proving that conjugacy classes all have exactly same cycle structure ok. So, we will continue next time."
+ }
+]

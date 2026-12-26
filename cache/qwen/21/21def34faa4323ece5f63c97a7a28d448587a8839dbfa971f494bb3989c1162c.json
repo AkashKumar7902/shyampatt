@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": true,\n  \"line\": \"The graph shows the current (i) over time (t). At t = 0.1 seconds, the current reaches approximately 1 Amp.\"\n}\n```",
+ "finish": "stop",
+ "seconds": 4.09,
+ "usage": {
+  "prompt_tokens": 1335,
+  "total_tokens": 1383,
+  "completion_tokens": 48,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: 0.1 सेकंड पर पल्स खत्म होते समय इंडक्टर करंट की वैल्यू कितनी है\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "7c357d1564b67b680ead63f4c122fd639e6b9df220ae237ae05f3b0ab73e8b77"
+ ],
+ "at": "2026-12-25T23:06:11+0000"
+}

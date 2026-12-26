@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Crop may have subsystem - monocrop, mixed/intercrop, multi-tier crops of cereals, legumes (pulses), oilseeds, forage etc.\"}",
+ "finish": "stop",
+ "seconds": 15.67,
+ "usage": {
+  "prompt_tokens": 2509,
+  "total_tokens": 2554,
+  "completion_tokens": 45,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: crop husbandry kya hai aur crop production badhane ki techniques\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "afa9d99273daf0b1cdd96a813236d7cb8660513f6620eef5fb10d80ee5489b1d"
+ ],
+ "at": "2026-12-26T03:10:24+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0641,
+   "top": [
+    [
+     "{\"",
+     -0.0641
+    ],
+    [
+     "```",
+     -3.0778
+    ],
+    [
+     "{\n",
+     -4.402
+    ],
+    [
+     "false",
+     -6.8746
+    ],
+    [
+     "null",
+     -7.2301
+    ],
+    [
+     "true",
+     -7.8824
+    ],
+    [
+     "[\"",
+     -8.4293
+    ],
+    [
+     "\"",
+     -8.7965
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.0107
+    ],
+    [
+     "show",
+     -8.4756
+    ],
+    [
+     " shown",
+     -8.6084
+    ],
+    [
+     "sh",
+     -10.6787
+    ],
+    [
+     "seen",
+     -10.835
+    ],
+    [
+     "answer",
+     -11.6475
+    ],
+    [
+     "shows",
+     -11.6787
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.7648
+    ],
+    [
+     " false",
+     -13.7804
+    ],
+    [
+     "\":\"",
+     -14.9054
+    ],
+    [
+     ")\":",
+     -15.4054
+    ],
+    [
+     "\\\":",
+     -15.671
+    ],
+    [
+     "':",
+     -15.9366
+    ],
+    [
+     "”:",
+     -16.4835
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.4091,
+   "top": [
+    [
+     " true",
+     -0.4091
+    ],
+    [
+     " false",
+     -1.0924
+    ],
+    [
+     " \"",
+     -8.6749
+    ],
+    [
+     " null",
+     -9.5343
+    ],
+    [
+     "true",
+     -10.3077
+    ],
+    [
+     "false",
+     -10.6905
+    ],
+    [
+     " True",
+     -11.9952
+    ],
+    [
+     " False",
+     -12.5108
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0005,
+   "top": [
+    [
+     ",",
+     -0.0005
+    ],
+    [
+     "}",
+     -7.645
+    ],
+    [
+     ",\"",
+     -12.0825
+    ],
+    [
+     "}\n",
+     -14.3169
+    ],
+    [
+     " \"",
+     -14.6685
+    ],
+    [
+     "<|im_end|>",
+     -15.106
+    ],
+    [
+     ".",
+     -15.5981
+    ],
+    [
+     "}\n\n",
+     -15.645
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.9209
+    ],
+    [
+     " \"_",
+     -14.3428
+    ],
+    [
+     " \"(",
+     -14.4053
+    ],
+    [
+     "<|im_end|>",
+     -14.5381
+    ],
+    [
+     " line",
+     -14.9522
+    ],
+    [
+     " \".",
+     -15.46
+    ],
+    [
+     " \"$",
+     -15.4834
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     " line",
+     -13.5137
+    ],
+    [
+     "Line",
+     -13.5684
+    ],
+    [
+     "label",
+     -13.5762
+    ],
+    [
+     "the",
+     -14.4277
+    ],
+    [
+     "lines",
+     -14.7715
+    ],
+    [
+     "page",
+     -15.3809
+    ],
+    [
+     "row",
+     -15.6465
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.2241
+    ],
+    [
+     " null",
+     -14.9272
+    ],
+    [
+     ")\":",
+     -15.5132
+    ],
+    [
+     "”:",
+     -16.1226
+    ],
+    [
+     "**:",
+     -16.1772
+    ],
+    [
+     " \":",
+     -16.7085
+    ],
+    [
+     "\">",
+     -16.7397
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0562,
+   "top": [
+    [
+     " \"",
+     -0.0562
+    ],
+    [
+     " null",
+     -2.9258
+    ],
+    [
+     " [\"",
+     -7.5664
+    ],
+    [
+     " \"(",
+     -9.3633
+    ],
+    [
+     " \"-",
+     -9.4336
+    ],
+    [
+     " \"\\\"",
+     -9.8633
+    ],
+    [
+     " \"\"",
+     -10.0742
+    ],
+    [
+     " {\"",
+     -10.2774
+    ]
+   ]
+  },
+  {
+   "token": "Crop",
+   "logprob": -0.152,
+   "top": [
+    [
+     "Crop",
+     -0.152
+    ],
+    [
+     "Components",
+     -3.1974
+    ],
+    [
+     "Integrated",
+     -4.1525
+    ],
+    [
+     "C",
+     -4.1956
+    ],
+    [
+     "components",
+     -4.7018
+    ],
+    [
+     "Mixed",
+     -4.901
+    ],
+    [
+     "Integration",
+     -4.9733
+    ],
+    [
+     "crop",
+     -5.0514
+    ]
+   ]
+  },
+  {
+   "token": " may",
+   "logprob": -0.0115,
+   "top": [
+    [
+     " may",
+     -0.0115
+    ],
+    [
+     " production",
+     -4.8025
+    ],
+    [
+     " system",
+     -7.3396
+    ],
+    [
+     " subsystem",
+     -8.5193
+    ],
+    [
+     " husband",
+     -8.6365
+    ],
+    [
+     " May",
+     -9.117
+    ],
+    [
+     " management",
+     -9.1287
+    ],
+    [
+     " m",
+     -9.2068
+    ]
+   ]
+  },
+  {
+   "token": " have",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " have",
+     -0.0001
+    ],
+    [
+     " be",
+     -10.4892
+    ],
+    [
+     " has",
+     -11.9892
+    ],
+    [
+     " ",
+     -12.2939
+    ],
+    [
+     " h",
+     -12.9814
+    ],
+    [
+     " may",
+     -13.0439
+    ],
+    [
+     "have",
+     -13.1455
+    ],
+    [
+     " having",
+     -13.5517
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Internet Checksum (2)\n\nSending:\n\n1. Arrange data in 16-bit words\n2. Put zero in checksum position, add\n3. Add any carryover back to get 16 bits\n4. Negate (complement) to get sum\n\n<pre>0001\n£203\n£4£5\n£6£7</pre>\n\nCSE 461 University of Washington\n\n7",
+ "finish": "stop",
+ "seconds": 18.93,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1288,
+  "completion_tokens": 83,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4162f9f8c2de13969ead8c5d0d5b747f60c7faddf4f0a8c1ea5e758adf44d7cb"
+ ],
+ "at": "2026-12-25T20:12:49+0000"
+}

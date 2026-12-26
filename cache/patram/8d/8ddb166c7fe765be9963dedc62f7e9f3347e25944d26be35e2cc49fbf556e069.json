@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\frac{\\partial^2 \\tau}{\\partial y^2} = C_{tw}\n$$\n\n$$\n\\frac{\\partial^2 \\tau}{\\partial y^2} = \\frac{u \\frac{\\partial^2 \\theta}{\\partial x^2} + v \\frac{\\partial \\theta}{\\partial y} + \\frac{u \\theta}{G} \\frac{dG}{dx}}{C_{tw} + \\frac{v}{C_{tw} (C_{tw} - G)} \\left( \\frac{\\partial^2 \\theta}{\\partial y^2} \\right)}\n$$\n\n$$\n\\begin{aligned}\n& \\left[ u \\theta' + \\left[ \\theta' \\frac{\\partial^2 \\theta}{\\partial x^2} \\right] - \\left[ f' n \\frac{\\partial \\eta}{\\partial x} + f \\frac{d\\eta}{dx} \\right] \\theta' \\sqrt{u \\theta} + \\frac{u \\theta f' \\theta}{G} \\frac{dG}{dx} \\right] \\\\\n& = \\alpha \\cdot \\frac{u \\theta}{v x} \\cdot \\theta'' + \\frac{v}{C_{tw} (C_{tw} - G)} \\frac{u \\theta^3}{v x} (f'')^2\n\\end{aligned}\n$$",
+ "finish": "stop",
+ "seconds": 50.24,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2792,
+  "completion_tokens": 311,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5ca22a7dc3267c27070b9675d88352c12d67628639482bc751031861edf39dfb"
+ ],
+ "at": "2026-12-25T19:26:30+0000"
+}

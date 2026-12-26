@@ -1,0 +1,20 @@
+{
+ "text": "Computer Science and Information Technology (CS1)\nSubject: Programming and Data Structure\nTopic: C programming\n\nQ.63\n2 marks\n\nConsider the following C program:\n\n```c\n#include <stdio.h>\nint gate(int n) {\n    int d, t, newnum, turn;\n    newnum = turn = 0; t=1;\n    while (n>=t) t *= 10;\n    t /= 10;\n    while (t>0) {\n        d = n/t;\n        n = n%t;\n        t /= 10;\n        if (turn) newnum = 10*newnum + d;\n        turn = (turn + 1) % 2;\n    }\n    return newnum;\n}\nint main () {\n    printf (\"%d\", gate(14362));\n    return 0;\n}\n```\n\nThe value printed by the given C program is \\_\\_\\_\\_ . (Answer in integer)\n\n$\\frac{d}{x}$ $\\frac{t}{x}$ $\\frac{\\text{newnum}}{x}$ $\\frac{\\text{turn}}{x}$ $\\frac{n}{x}$\n\n$4$ $100000$ $4$ $0$ $4362$\n\n$1000$ $1000$ $362$\n\n$100$\n\n$46$\n\n$40+6$\n\n$46$\n\n[unclear]",
+ "finish": "stop",
+ "seconds": 23.29,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1589,
+  "completion_tokens": 310,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2c151f2471e78fea0378e042a497bb774b00e43238276eb3bcf0eb9c7981c253"
+ ],
+ "at": "2026-12-26T03:42:21+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "In matrix-vector form, equation (3) and (4) may be rewritten as\n\n\\[\n\\vec{w} = \\frac{1}{\\lambda} (\\vec{d} - \\vec{F}_{\\lambda}) \\ldots \\ldots \\ldots (5)\n\\]\n\nand\n\n\\[\n\\vec{F}_{\\lambda} = \\vec{G} \\vec{w} \\ldots \\ldots \\ldots (6)\n\\]\n\nEliminating \\(\\vec{F}_{\\lambda}\\) between (5) and (6),\n\n\\[\n\\left( \\vec{G} + \\lambda \\vec{I} \\right) \\vec{w} = \\vec{d} \\ldots \\ldots \\ldots (7)\n\\]\n\nwhere \\(\\vec{I}\\) is the N-by-N identity matrix.\n\n\\(\\vec{G}\\) : Green's Function.",
+ "finish": "stop",
+ "seconds": 21.0,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 613,
+  "completion_tokens": 194,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "39318ae40ce9d10f89224d65422f4f8c05cd1aa1c7c6cc078ac0ef47ff066431"
+ ],
+ "at": "2026-12-25T21:25:20+0000"
+}

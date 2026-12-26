@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$\\frac{du}{dt} = \\dot{m}_i h_i - \\cancel{\\dot{m}_e h_e}$\n\n$\\left\\{ \\dot{m}_e = \\dot{m}_2 = 0 \\right\\}$\n\n$\\frac{du}{dt} = \\frac{dm}{dt} h_i$\n\n$\\left\\{ \\dot{m} = \\frac{dm}{dt} \\right\\}$\n\n$\\int_1^2 du = \\int_1^2 h_i dm$\n\n$u_2 - u_1 m_i = h_i (m_2 - m_1)$\n\n$u_2 - u_e$\n\n$m_2 u_2 = m_2 h_i$\n\n$\\left\\{ h_i = h_1 \\right\\}$\n```",
+ "finish": "stop",
+ "seconds": 20.66,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1455,
+  "completion_tokens": 176,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f1d07ab49b83b2d0b221f9cc7265d70107d9db8823bc1590c230a7bd3f16c68c"
+ ],
+ "at": "2026-12-26T03:22:46+0000"
+}

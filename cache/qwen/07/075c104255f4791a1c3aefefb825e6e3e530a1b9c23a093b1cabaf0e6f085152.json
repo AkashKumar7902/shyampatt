@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image in LaTeX:\n\n```latex\n\\begin{equation}\n\\frac{\\partial T}{\\partial x} = \\frac{\\partial}{\\partial x} \\left[ T_0 + \\theta (T_W - T_0) \\right]\n= (T_W - T_0) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{d}{dx} T_N\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T}{\\partial y} = \\frac{\\partial}{\\partial y} \\left[ T_0 + \\theta (T_W - T_0) \\right]\n= (T_W - T_0) \\frac{\\partial \\theta}{\\partial y}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial^2 T}{\\partial y^2} = (T_W - T_0) \\frac{\\partial^2 \\theta}{\\partial y^2}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T}{\\partial z} = (T_W - T_0) \\frac{\\partial \\theta}{\\partial z}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial^2 T}{\\partial y \\partial z} = (T_W - T_0) \\left( \\frac{\\partial^2 \\theta}{\\partial y \\partial z} \\right)\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T_W}{\\partial x} = \\frac{d G}{d x}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T_W}{\\partial z} = \\frac{d G}{d z}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T_W}{\\partial y} = \\frac{d G}{d y}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T_W}{\\partial x} = \\frac{u}{G} \\frac{\\partial G}{\\partial x} + \\frac{v}{G} \\frac{\\partial G}{\\partial y} + \\frac{w}{G} \\frac{\\partial G}{\\partial z}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T_W}{\\partial y} = \\frac{u}{G} \\frac{\\partial G}{\\partial x} + \\frac{v}{G} \\frac{\\partial G}{\\partial y} + \\frac{w}{G} \\frac{\\partial G}{\\partial z}\n\\end{equation}\n\n\\begin{equation}\n\\frac{\\partial T_W}{\\partial z} = \\frac{u}{G} \\frac{\\partial G}{\\partial x} + \\frac{v}{G} \\frac{\\partial G}{\\partial y} + \\frac{w}{G} \\frac{\\partial G}{\\partial z}\n\\end{equation}\n```\n\nThis LaTeX code should render the mathematical expressions shown in the image.",
+ "finish": "stop",
+ "seconds": 68.39,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 2195,
+  "completion_tokens": 666,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4fa160af2e6db0c275d7579046e0408bc3accd9258be3316f317cd9fefbd9416"
+ ],
+ "at": "2026-12-25T21:53:40+0000"
+}

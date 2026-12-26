@@ -1,0 +1,136 @@
+{
+ "text": "F1",
+ "finish": "stop",
+ "seconds": 0.89,
+ "usage": {
+  "prompt_tokens": 2019,
+  "total_tokens": 2022,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: triangular truss beech me vertical member, apex aur bottom middle par downward load\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "199976f1d43c2b15aea8ac09bf5e2a9d9a7ca0e6e6d2743fa6712df6cfa75b57"
+ ],
+ "at": "2026-12-25T23:24:21+0000",
+ "first_tokens": [
+  {
+   "token": "F",
+   "logprob": -0.9794,
+   "top": [
+    [
+     "F",
+     -0.9794
+    ],
+    [
+     "NOT",
+     -0.9813
+    ],
+    [
+     "",
+     -2.3675
+    ],
+    [
+     "Method",
+     -3.1479
+    ],
+    [
+     "B",
+     -3.9452
+    ],
+    [
+     "Met",
+     -4.4256
+    ],
+    [
+     "A",
+     -4.4735
+    ],
+    [
+     "C",
+     -4.8417
+    ]
+   ]
+  },
+  {
+   "token": "1",
+   "logprob": -0.6693,
+   "top": [
+    [
+     "1",
+     -0.6693
+    ],
+    [
+     "2",
+     -1.2862
+    ],
+    [
+     "_",
+     -2.5445
+    ],
+    [
+     "₂",
+     -3.4918
+    ],
+    [
+     "₁",
+     -3.65
+    ],
+    [
+     "z",
+     -3.9957
+    ],
+    [
+     "y",
+     -4.816
+    ],
+    [
+     "_B",
+     -5.3453
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.5172,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.5172
+    ],
+    [
+     " B",
+     -1.5046
+    ],
+    [
+     "B",
+     -2.8
+    ],
+    [
+     "\n",
+     -3.9484
+    ],
+    [
+     " ↓",
+     -4.341
+    ],
+    [
+     "↓",
+     -4.5344
+    ],
+    [
+     ",",
+     -4.9406
+    ],
+    [
+     " →",
+     -5.5461
+    ]
+   ]
+  }
+ ]
+}

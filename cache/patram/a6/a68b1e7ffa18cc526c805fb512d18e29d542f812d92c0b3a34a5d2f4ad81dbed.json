@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\nP \\frac{\\int_{-\\infty}^{\\infty} dw' \\operatorname{Im} X(w')}{w'-w} &= P \\left\\{ \\int_{-\\infty}^{\\infty} dw' \\frac{\\operatorname{Im} X(w')}{w'-w} \\right\\} \\\\\n- P \\frac{\\int_{-\\infty}^{\\infty} dw' \\operatorname{Re} X(w')}{w'-w} &= -P \\left\\{ \\int_{-\\infty}^{\\infty} dw' \\frac{\\operatorname{Re} X(w')}{w'-w} \\right\\}\n\\end{aligned}\n$$\n\nNPTEL\n```",
+ "finish": "stop",
+ "seconds": 32.93,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2131,
+  "completion_tokens": 167,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "01c45fe94418adabedb9faa2a569b3247300764f3abcfd940952974aab7bc631"
+ ],
+ "at": "2026-12-25T20:58:03+0000"
+}

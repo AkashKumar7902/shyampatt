@@ -1,0 +1,20 @@
+{
+ "text": "$$\\frac{2x}{\\partial y} = (2w)$$\n$$\\frac{2x}{\\partial y} = \\frac{4w}{\\partial x} + \\frac{4w}{\\partial y} = \\frac{2x}{\\partial x} + \\frac{2}{\\partial x} (2w)$$\n$$[u_{\\alpha} + \\frac{1}{2} \\partial^{\\alpha} \\partial^{\\beta} \\eta] - [f^{\\prime} \\eta^{\\alpha} \\frac{\\partial \\eta}{\\partial x} + f^{\\prime} \\frac{\\partial \\eta}{\\partial x}] \\partial^{\\beta} \\sqrt{u_{\\alpha}} + \\frac{u_{\\alpha} \\partial^{\\beta}}{\\partial x}$$\n$$= \\frac{1}{2} \\frac{u_{\\alpha}}{\\partial x} \\partial^{\\beta} + \\frac{2}{\\partial x} (2w) \\frac{u_{\\alpha}}{\\partial x} (f^{\\prime})^2$$",
+ "finish": "stop",
+ "seconds": 37.72,
+ "usage": {
+  "prompt_tokens": 823,
+  "total_tokens": 1070,
+  "completion_tokens": 247,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6169a9b47d3bfd2202accdbf767bfa242769959e257958854d28b29b3c23cce4"
+ ],
+ "at": "2026-12-25T20:25:12+0000"
+}

@@ -1,0 +1,267 @@
+[
+ {
+  "t0": 7.12,
+  "t1": 35.15,
+  "text": "welcome back to basic Electronics in this lecture we will continue with the RL circuit example from the previous lecture we will then look at an RC circuit with a switch and and learn how to obtain currents and voltages in the circuit before and after"
+ },
+ {
+  "t0": 35.16,
+  "t1": 66.39,
+  "text": "the switch position changes we will then look at an RC circuit in the periodic steady state with a square wave input okay let's get started so this is the solution that we obtain using the conditions that we found for I of T at 0 plus and infinity at 0 plus I is zero and as T tends to Infinity I is 1 aamp all right now this of course is"
+ },
+ {
+  "t0": 66.4,
+  "t1": 94.47,
+  "text": "only part of the story why because in reality The Source voltage VSS changes at tal to T1 so therefore this solution is really valid up to T1 that is up to 0.1 second and we need to work out the rest of the solution that is the solution for T greater than T1 this interval here and how do we go about"
+ },
+ {
+  "t0": 94.48,
+  "t1": 125.87,
+  "text": "that we know that as we go from this interval t 0 to T1 to this next interval T1 to Infinity the inductor current must remain continuous that means the value of the inductor current I at T1 minus that is just before T1 must be the same as the value of I at T1 plus that is just after t 1 for this interval t0 less than T less"
+ },
+ {
+  "t0": 125.88,
+  "t1": 153.99,
+  "text": "than T1 this interval here I of t turns out to be 1 - eus t by to Ampere and this expression describes this part of the solution and you are of course encouraged to derive this expression how do you do that let I of T be K1 eus T by to + K2 where K1 and K2"
+ },
+ {
+  "t0": 154.0,
+  "t1": 183.19,
+  "text": "are constants to be determined and now use the conditions that we derived in the last slide namely I at 0 + equal to 0 and I at Infinity equal to 1 ampere with those conditions you can find K1 and K2 and then you will end up with this expression here and once we have this expression we can find I at T1 minus that means I at"
+ },
+ {
+  "t0": 183.2,
+  "t1": 210.19,
+  "text": ".1 second all we need to do is replace this t with 0.1 second this tow as we saw in the last slide is also 0.1 second so we end up with I of T = 1 - e to -.1 by1 that is eus 1 so that turns out to be 632 amp"
+ },
+ {
+  "t0": 210.2,
+  "t1": 240.27,
+  "text": "and uh I at T1 + as we just argued is the same as I at T1 minus so therefore I at T1 plus is 632 amp so that is one condition that we have for I of T in this last interval here what is the second condition the second condition is I at Infinity so let us see what that should be what is the situation"
+ },
+ {
+  "t0": 240.28,
+  "t1": 269.47,
+  "text": "at tal to Infinity vs is zero and it has been zero for a long time the circuit is in steady state all quantities voltages and currents would have become constant this current would have become constant so therefore this V which is l d i DT would be zero this voltage is therefore zero no current flows through R2 and I is simply"
+ },
+ {
+  "t0": 269.48,
+  "t1": 298.31,
+  "text": "V v s / R1 since VSS is 0 at tal to Infinity the current is 0 amp like that all right so now we have two conditions I at T1 + and I at infinity and now we can get the complete solution for this last interval here let I of T be equal to a e to minus t by t + B in this interval that is T"
+ },
+ {
+  "t0": 298.32,
+  "t1": 328.43,
+  "text": "greater than T1 and now let us find A and B using these two conditions it is convenient to rewrite I of t as a prime eus T minus T1 by t + B we are not really changing this equation all we are doing is Shifting the origin from t = 0 to tal to T1 all right let us now use these two"
+ },
+ {
+  "t0": 328.44,
+  "t1": 360.43,
+  "text": "conditions I at T1 plus is 632 amp and I at Infinity equal to 0 aamp at T1 plus we have I equal to 632 amp so we put 632 here tal to T1 plus here so this argument becomes 0 and E to 0 is equal to 1 so therefore we get 632 = to a prime + B at Infinity"
+ },
+ {
+  "t0": 360.44,
+  "t1": 391.63,
+  "text": "I is z so we put Zer here and E to minus infinity is Zer therefore this first term goes away and we get 0 equal to B and putting these together we get our final expression for I of T in this last interval T greater than T1 and that is I of t equal to 63 eus T minus T1 divided to ampers"
+ },
+ {
+  "t0": 391.64,
+  "t1": 420.67,
+  "text": "and this is what the solution looks like in the final interval T greater than T1 at T1 I is 632 amp and at tal to Infinity it is 0 ampere so now we have different pieces of the solution available to us one piece in this interval and one piece in this interval all we need to do now is to put these together like that so this is our"
+ },
+ {
+  "t0": 420.68,
+  "t1": 447.99,
+  "text": "complete solution for if of the SQL file for this particular simulation is available to you given here and you can play with it for example you can change R2 from 40 ohms to 20 ohms and uh predict first of all what should happen and then run the simulation and check that uh your"
+ },
+ {
+  "t0": 448.0,
+  "t1": 476.99,
+  "text": "prediction is correct here is our next example it is an RC circuit with a switch that opens at t equal to Z so the switch has been closed for a long time and opens at t equal to Z and we are interested in finding this current I as a function of time now this situation is very different than what we have been looking"
+ },
+ {
+  "t0": 477.0,
+  "t1": 506.31,
+  "text": "at so far because because when the switch opens our circuit changes before t equal to Z we have one circuit and after t equal to Z we have another circuit so let us see how to handle that here is the situation for T less than zero that is when the switch is closed when the switch is closed we have a short circuit here assuming the switch"
+ },
+ {
+  "t0": 506.32,
+  "t1": 537.35,
+  "text": "is ideal and therefore this circuit diagram applies after the switch opens that is when T is greater than zero this switch is an open circuit and therefore this entire branch is not in the circuit anymore and the circuit reduces to this circuit shown over here now this situation for T less than Zer has been"
+ },
+ {
+  "t0": 537.36,
+  "t1": 567.95,
+  "text": "there for a long time so therefore this circuit is in steady state we can use that fact to find VC over here and that capacitor voltage value serves as the bridge between these two situations because as we know the capacitor voltage must be continuous so VC at 0+ must be equal to VC at 0 minus to begin with let us look at the"
+ },
+ {
+  "t0": 567.96,
+  "t1": 597.07,
+  "text": "situation at tal to Z 0us that means we looking at this circuit and at 0 minus the switch has been closed for a long time so this circuit is in steady state what is the meaning of steady state that means all currents and voltages have become constant so therefore this voltage wec has also become constant and therefore IC which"
+ },
+ {
+  "t0": 597.08,
+  "t1": 625.75,
+  "text": "is C DV CDT is equal to 0 so this is an open circuit and uh the current path is given by this path here and that tells us what this current I should be it is simply 6 volts divided by the total resistance in the circuit that is 1K + 5K so 6 volts divided by 6K that is 1"
+ },
+ {
+  "t0": 625.76,
+  "t1": 654.15,
+  "text": "milliamp so we have i at 0 minus equal to 1 milliamp what about VC at 0 minus we have seen that this current is zero at 0 minus and therefore there's no voltage drop across this resistance and then this voltage VC is the same as this voltage here that is I multiplied by 5K and I is 1 milliamp so therefore we have"
+ },
+ {
+  "t0": 654.16,
+  "t1": 684.95,
+  "text": "1 milliamp * 5K or 5 Vols so we see at 0 minus is 5 volts and because the capacitor voltage must be continuous we see at 0 Plus in this circuit must also be 5 Vol so therefore we have VC 0 minus = to 5 Vols and V C 0 plus also equal to 5 Vol and that tells us what I at 0 plus"
+ },
+ {
+  "t0": 684.96,
+  "t1": 715.47,
+  "text": "should be let us look at this circuit because now we are talking about t greater than Z this voltage is 5 volt and I therefore is 5 Vol / 5K + 5K that is5 milliamps all right now let us find the current I as a function of time for T greater than zero and let us Begin by assuming that I of T has this form a"
+ },
+ {
+  "t0": 715.48,
+  "t1": 746.15,
+  "text": "eus t by t + B so so we need to determine three things tow the time constant and then these constants A and P what is the time constant for this circuit it is RT * C where rth is the thin resistance as seen by the capacitor and in this case the thin resistance is simply these two resistors"
+ },
+ {
+  "t0": 746.16,
+  "t1": 777.83,
+  "text": "in series so therefore 5K + 5K or 10K so the time constant then is 10K * 5 microfarad that is 50 milliseconds all right what about A and B to find a and b we need two conditions on I we already have one condition here I at 0 plus equal to.5 milliamp let us now find I at infinity and that gives us the second"
+ },
+ {
+  "t0": 777.84,
+  "t1": 805.11,
+  "text": "condition to to find I at Infinity let us look at this circuit what is I here I is VC ided 10K now as this uh current flows the capacitor gets discharged so that will keep happening until the entire charge on the capacitor is exhausted so finally we have no charge on the capacitor VC becomes equal"
+ },
+ {
+  "t0": 805.12,
+  "t1": 836.43,
+  "text": "to Z and therefore I becomes equal to Z another way to find I at Infinity is to use the fact that the circuit would be in steady state as T tends to infinity and all quantities currents and voltages would have become constant at that time so therefore this VC would have become constant and the current IC which is C DV DT would be zero if IC is zero then"
+ },
+ {
+  "t0": 836.44,
+  "t1": 865.51,
+  "text": "of course I is also equal to zero so now we have two conditions I at 0 plus = to.5 milliamp and I at Infinity equal to 0 and using these two conditions we can find a and b and we get this expression finally I of t = to.5 eus t by to milliamps here is a plot of i as a"
+ },
+ {
+  "t0": 865.52,
+  "t1": 894.39,
+  "text": "function of time and the current I is in milliamps here this is 0 and that is 1 milliamp at 0 minus I is equal to 1 milliamp and in fact it has been 1 milliamp for a long time because the switch has been closed for a long time so therefore the current I has been constant when the switch opens the current changes and at 0 plus that means"
+ },
+ {
+  "t0": 894.4,
+  "t1": 923.07,
+  "text": "just after t equal to 0 we have I is equal to.5 milliamp .5 milliamp is right here so therefore at t equal to Z there is a discontinuity before 0 we have 1 milliamp and after 0 we have .5 milliamp and subsequently I of T is given by5 eus T by T milliamps and that part of the curve is"
+ },
+ {
+  "t0": 923.08,
+  "t1": 952.91,
+  "text": "shown over here eventually of course as T tends to Infinity this term becomes zero and I tends to zero as we see here now how long does the transient last we expect it to last for five time constants what is the time constant the time constant is 50 milliseconds 5 * that is 250 milliseconds that"
+ },
+ {
+  "t0": 952.92,
+  "t1": 982.87,
+  "text": "is25 seconds here is zero here is. 1 second 2 second second and so on so. 25 seconds is here and uh we do observe that after 25 seconds the current does not change it becomes constant here is the capacitor current as a function of time and that is also plotted in milliamps this is zero and this is -.5"
+ },
+ {
+  "t0": 982.88,
+  "t1": 1013.15,
+  "text": "milliamps what is the situation at 0 minus at 0 minus we have this CC and it is in steady state VC is constant and therefore the capacitor current is zero and that is what we see over here and it has been zero for a long time because the switch has been closed for a long time so that explains this part of the plot what about 0 plus after t equal to 0 this circuit"
+ },
+ {
+  "t0": 1013.16,
+  "t1": 1041.91,
+  "text": "comes into picture and then we have IC = to minus I and since I starts off at 0.5 milliamps and goes to zero eventually IC starts off at -.5 milliamps and then goes to zero finally and uh notice that there is a discontinuity at t equal to"
+ },
+ {
+  "t0": 1041.92,
+  "t1": 1073.15,
+  "text": "Z all right let us now look at the capacitor voltage what is VC at 0 minus we already looked at that wec at 0 minus is 5 volts and it has been 5 volts for a long time and that explains this part of the plot what about t greater than Z for T greater than Z we have this circuit and VC now is equal to I * 5K + 5K that is 10K *"
+ },
+ {
+  "t0": 1073.16,
+  "t1": 1104.11,
+  "text": "I now I is5 milliamp at 0 Plus and then eventually it goes to zero so therefore VC would go from .5 milliamps * 10K that is 5 2 0 like that and as we would expect the capacitor voltage is of course continuous there is no discontinuity at t equal to"
+ },
+ {
+  "t0": 1104.12,
+  "t1": 1133.11,
+  "text": "Z the SQL file for this particular simulation is over here and you can run this simulation and look at all of these variables and also some other variables that you may be interested in here is our next example it is a series RC circuit with r equal to 5K and Cal to 1 microfarad and the input voltage is a square"
+ },
+ {
+  "t0": 1133.12,
+  "t1": 1163.67,
+  "text": "wave in this interval the input voltage is high that is 10 volts and in this interval it is low that is 0 volts and then it repeats it is periodic let us say that our capacitor is initially uncharged that means VC is equal to 0 volts at t equal to 0 as shown over here and at t equal to 0 the input voltage goes High to 10 volts as a"
+ },
+ {
+  "t0": 1163.68,
+  "t1": 1192.99,
+  "text": "result of that the capacitor is going to start charging like that toward 10 volts but that does not happen of course because at this point the input voltage goes back to 0 volts and now the capacitor starts discharging towards zero and that discharging process is also not completed because the input voltage once again becomes high so therefore the capacitor starts charging"
+ },
+ {
+  "t0": 1193.0,
+  "t1": 1222.27,
+  "text": "again and this process repeats until finally we have a steady state situation this kind of steady state is called periodic stady State as opposed to the DC stady State that we have looked at earlier what happens in the periodic stady State let us take this VC as an example VC starts off at this point it does change within one period"
+ },
+ {
+  "t0": 1222.28,
+  "t1": 1250.83,
+  "text": "but then after one period is over it comes back to the same value where it started so that is the meaning of periodic steady state let us now look at the current waveform the current is denoted by I see here the capacitor current in this first interval when the input voltage is high the current is positive and in fact that is responsible for this increase in the capacitor"
+ },
+ {
+  "t0": 1250.84,
+  "t1": 1280.59,
+  "text": "voltage in the second interval the input voltage has gone back to zero and and the current becomes negative as shown over here and uh this negative current is responsible for this decrease in VC so this keeps happening the current is positive here negative here positive again negative again and so on and finally the capacitor current waveform"
+ },
+ {
+  "t0": 1280.6,
+  "t1": 1311.67,
+  "text": "also reaches the periodic steady state that means within one period there is a change in ic but after one period is over the IC value comes back to where it started all right and our problem has to do with finding VC of T and IC of T in the periodic stady State let us look at the problem statement now this is our input voltage"
+ },
+ {
+  "t0": 1311.68,
+  "t1": 1339.71,
+  "text": "waveform it's a square wave going from 0 to V 0 and then back to zero T1 is the interval in which the input voltage is high that is V 0 and T2 is the interval in which the input voltage is low that is 0 volts all right so the problem is to find expressions for BC of T that is the"
+ },
+ {
+  "t0": 1339.72,
+  "t1": 1369.59,
+  "text": "capacitor voltage and IC of T the capacitor current in the periodic steady state and these expressions will be in terms of r c v 0 this value T1 and T2 here is a schematic diagram showing the capacitor voltage and the capacitor current as a function of time in the periodic stady"
+ },
+ {
+  "t0": 1369.6,
+  "t1": 1399.35,
+  "text": "State the light blue graph is the input voltage vs during this interval marked by T1 the input voltage is high equal to V 0 and during this interval marked by T2 here the input voltage is low that is zero during the T1 phase the capacitor voltage rises from V1 to V2 and during"
+ },
+ {
+  "t0": 1399.36,
+  "t1": 1427.51,
+  "text": "the t2 phase the capacitor voltage decreases from V2 to V1 So within one period the capacitor voltage comes back to where it started off namely V1 in the T1 phase when the capacitor voltage is increasing we have a positive capacitor current and in the t2 phase when the capacitor voltage is decreasing"
+ },
+ {
+  "t0": 1427.52,
+  "t1": 1456.47,
+  "text": "that means when the capacitor is discharging we have a negative capacitor current and uh the capacitor current is also periodic now the maximum value of IC is denoted by i1 over here and the minimum value is denoted by minus I2 now this minus sign is introduced to make our algebra easier so note that"
+ },
+ {
+  "t0": 1456.48,
+  "t1": 1486.47,
+  "text": "this I2 is a positive number so minus I2 is negative our objective is to find expressions for VC of T and and IC of t let us begin with VC and uh we should note first that VC will be represented by two expressions one expression in this T1 phase and another expression in this T2"
+ },
+ {
+  "t0": 1486.48,
+  "t1": 1517.71,
+  "text": "phase all right so let us begin with the T1 phase and in that phase let BCB a e to minus t by T plus b and we will call that as we see one where this superscript one indicates this T1 phase so we now need to find a and b the time constant of course in this case is simply R *"
+ },
+ {
+  "t0": 1517.72,
+  "t1": 1547.19,
+  "text": "C to summarize we learned how to treat an RC circuit with a switch we also looked at the Salient features of the current and voltage plots for that circuit we then started with an RC circuit with a square wave input we looked at the meaning of the term periodic stady State and started analyzing the circuit in that condition in the next class we will complete the analysis and also compare the results"
+ },
+ {
+  "t0": 1547.2,
+  "t1": 1568.7,
+  "text": "with plots obtained by Circuit simulation until then goodbye"
+ }
+]

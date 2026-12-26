@@ -1,0 +1,20 @@
+{
+ "text": "```latex\n\\begin{aligned}\n\\frac{\\partial T}{\\partial x} &= \\frac{\\partial}{\\partial x} \\left[ T_0 + \\Theta (T_W - T_0) \\right] \\\\\n&= (T_W - T_0) \\frac{\\partial \\Theta}{\\partial x} + \\Theta \\frac{d}{dx} T_N \\\\\n\\frac{\\partial T}{\\partial y} &= \\frac{\\partial}{\\partial y} \\left[ T_0 + \\Theta (T_W - T_0) \\right] \\\\\n&= (T_W - T_0) \\frac{\\partial \\Theta}{\\partial y} \\\\\n\\frac{\\partial^2 T}{\\partial y^2} &= (T_W - T_0) \\frac{\\partial^2 \\Theta}{\\partial y^2} \\\\\nu \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} &= \\alpha \\frac{\\partial^2 T}{\\partial y^2} \\\\\n&+ \\frac{\\mu}{\\rho c_p} \\left( \\frac{\\partial u}{\\partial y} \\right)^2 \\\\\n(T_W - T_0) \\left[ u \\frac{\\partial \\Theta}{\\partial x} + v \\frac{\\partial \\Theta}{\\partial y} \\right] \\\\\n&+ \\Theta u \\frac{d T_N}{d x} = \\lambda (T_W - T_0) \\\\\n\\frac{\\partial^2 \\Theta}{\\partial y^2} &= \\frac{\\nu}{\\alpha} \\left( \\frac{\\partial u}{\\partial y} \\right)^2 \\\\\n\\frac{d T_N}{d x} &= \\frac{d G}{d x}\n\\end{aligned}\n```",
+ "finish": "stop",
+ "seconds": 40.45,
+ "usage": {
+  "prompt_tokens": 2767,
+  "total_tokens": 3158,
+  "completion_tokens": 391,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8bbc8f7b7eb0d98aac4bce4d053f59366960f196e6d3e7c5e5f148cdd779ba19"
+ ],
+ "at": "2026-12-25T21:53:03+0000"
+}

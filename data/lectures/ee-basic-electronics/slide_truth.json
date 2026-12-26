@@ -1,0 +1,365 @@
+[
+ {
+  "slide_page": 80,
+  "text": "RL circuit: example\n                                R1\n                                                                Vs               R1 = 10 Ω\n                                           i                                     R2 = 40 Ω\n                                                                      10 V\n                  Vs                 v               R2                          L = 0.8 H\n                                                                                 t0 = 0\n                                                                             t   t1 = 0.1 s\n                                                                t0   t1\n                        1\n              i (Amp)\n                        0\n                            0   0.2    0.4     0.6        0.8\n                                  time (sec)",
+  "shown": [
+   [
+    46,
+    68
+   ]
+  ],
+  "keyframe_idx": [
+   3
+  ],
+  "keyframe_text": {
+   "3": "RL circuit: example\nR\n1\nR\n1 = 10 Ω V\ns\ni R 2 = 40 Ω\n10 V\nL = 0.8 H R\n2 v V s\nt\n0 = 0\nt\n0\ni\n(Amp)\n1\n0\n0 0.2 0.4\ntime (sec)\n0.6 0.8\nt\n1\nt t\n1 = 0.1 s"
+  },
+  "match_score": 0.995
+ },
+ {
+  "slide_page": 81,
+  "text": "RL circuit: example\n                                     R1\n                                                                     Vs               R1 = 10 Ω\n                                                i                                     R2 = 40 Ω\n                                                                           10 V\n                  Vs                      v               R2                          L = 0.8 H\n                                                                                      t0 = 0\n                                                                                  t   t1 = 0.1 s\n                                                                     t0   t1\n                         1\n              i (Amp)\n                         0\n                              0     0.2    0.4      0.6        0.8\n                                      time (sec)\n                        In reality, Vs changes at t = t1 ,\n                        and we need to work out the\n                        solution for t > t1 separately.",
+  "shown": [
+   [
+    68,
+    122
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.996
+ },
+ {
+  "slide_page": 82,
+  "text": "RL circuit: example\n                                     R1\n                                                                     Vs                           R1 = 10 Ω\n                                                i                                                 R2 = 40 Ω\n                                                                               10 V\n                  Vs                      v               R2                                      L = 0.8 H\n                                                                                                  t0 = 0\n                                                                                              t   t1 = 0.1 s\n                                                                     t0       t1\n                                                                          For t0 < t < t1 , i(t) = 1 − exp(−t/τ ) Amp.\n                         1\n                                                                          Consider t > t1 .\n              i (Amp)\n                         0\n                              0     0.2    0.4      0.6        0.8\n                                      time (sec)\n                        In reality, Vs changes at t = t1 ,\n                        and we need to work out the\n                        solution for t > t1 separately.",
+  "shown": [
+   [
+    122,
+    203
+   ]
+  ],
+  "keyframe_idx": [
+   4
+  ],
+  "keyframe_text": {
+   "4": "RL circuit: example\nR\n1\nR\n1 = 10 Ω V\ns\ni R 2 = 40 Ω\n10 V\nL = 0.8 H R\n2 v V s\nt\n0 = 0\nt\n0 t 1\nt t\n1 = 0.1 s\nFor t\n0 < t < t 1 , i(t) = 1 − exp(−t/τ ) Amp. 1\ni\n(Amp)\nConsider t > t\n1 .\n0\n0 0.2 0.4\ntime (sec)\n0.6\nIn reality, V\ns changes at t = t 1 ,\nand we need to work out the\nsolution for t > t\n1 separately.\n0.8"
+  },
+  "match_score": 0.998
+ },
+ {
+  "slide_page": 83,
+  "text": "RL circuit: example\n                                     R1\n                                                                     Vs                           R1 = 10 Ω\n                                                i                                                 R2 = 40 Ω\n                                                                               10 V\n                  Vs                      v               R2                                      L = 0.8 H\n                                                                                                  t0 = 0\n                                                                                              t   t1 = 0.1 s\n                                                                     t0       t1\n                                                                          For t0 < t < t1 , i(t) = 1 − exp(−t/τ ) Amp.\n                         1\n                                                                          Consider t > t1 .\n                                                                                      −\n                                                                          i(t+\n                                                                             1 ) = i(t1 ) = 1 − e\n                                                                                                 −1\n                                                                                                    = 0.632 A (Note: t1 /τ = 1).\n              i (Amp)\n                                                                          i(∞) = 0 A.\n                         0\n                              0     0.2    0.4      0.6        0.8\n                                      time (sec)\n                        In reality, Vs changes at t = t1 ,\n                        and we need to work out the\n                        solution for t > t1 separately.",
+  "shown": [
+   [
+    203,
+    290
+   ]
+  ],
+  "keyframe_idx": [
+   5
+  ],
+  "keyframe_text": {
+   "5": "RL circuit: example\nR\n1\nR\n1 = 10 Ω V\ns\ni R 2 = 40 Ω\n10 V\nL = 0.8 H R\n2 v V s\nt\n0 = 0\nt\n0 t 1\nt t\n1 = 0.1 s\nFor t\n0 < t < t 1 , i(t) = 1 − exp(−t/τ ) Amp. 1\nConsider t > t\n1 .\ni\n(Amp) − −1 i(t\n+ = 0.632 A (Note: t\n1 /τ = 1). 1 ) = i(t 1 ) = 1 − e\ni(∞) = 0 A.\n0\n0 0.2 0.4\ntime (sec)\n0.6\nIn reality, V\ns changes at t = t 1 ,\nand we need to work out the\nsolution for t > t\n1 separately.\n0.8"
+  },
+  "match_score": 0.998
+ },
+ {
+  "slide_page": 84,
+  "text": "RL circuit: example\n                                     R1\n                                                                     Vs                           R1 = 10 Ω\n                                                i                                                 R2 = 40 Ω\n                                                                               10 V\n                  Vs                      v               R2                                      L = 0.8 H\n                                                                                                  t0 = 0\n                                                                                              t   t1 = 0.1 s\n                                                                     t0       t1\n                                                                          For t0 < t < t1 , i(t) = 1 − exp(−t/τ ) Amp.\n                         1\n                                                                          Consider t > t1 .\n                                                                                      −\n                                                                          i(t+\n                                                                             1 ) = i(t1 ) = 1 − e\n                                                                                                 −1\n                                                                                                    = 0.632 A (Note: t1 /τ = 1).\n              i (Amp)\n                                                                          i(∞) = 0 A.\n                                                                          Let i(t) = A exp(−t/τ ) + B.\n                         0\n                              0     0.2    0.4      0.6        0.8\n                                      time (sec)\n                        In reality, Vs changes at t = t1 ,\n                        and we need to work out the\n                        solution for t > t1 separately.",
+  "shown": [
+   [
+    290,
+    306
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.999
+ },
+ {
+  "slide_page": 85,
+  "text": "RL circuit: example\n                                     R1\n                                                                     Vs                           R1 = 10 Ω\n                                                i                                                 R2 = 40 Ω\n                                                                               10 V\n                  Vs                      v               R2                                      L = 0.8 H\n                                                                                                  t0 = 0\n                                                                                              t   t1 = 0.1 s\n                                                                     t0       t1\n                                                                          For t0 < t < t1 , i(t) = 1 − exp(−t/τ ) Amp.\n                         1\n                                                                          Consider t > t1 .\n                                                                                      −\n                                                                          i(t+\n                                                                             1 ) = i(t1 ) = 1 − e\n                                                                                                 −1\n                                                                                                    = 0.632 A (Note: t1 /τ = 1).\n              i (Amp)\n                                                                          i(∞) = 0 A.\n                                                                          Let i(t) = A exp(−t/τ ) + B.\n                         0                                                It is convenient to rewrite i(t) as\n                              0     0.2    0.4      0.6        0.8        i(t) = A′ exp[−(t − t1 )/τ ] + B.\n                                      time (sec)\n                        In reality, Vs changes at t = t1 ,\n                        and we need to work out the\n                        solution for t > t1 separately.",
+  "shown": [
+   [
+    306,
+    377
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.991
+ },
+ {
+  "slide_page": 86,
+  "text": "RL circuit: example\n                                     R1\n                                                                     Vs                           R1 = 10 Ω\n                                                i                                                 R2 = 40 Ω\n                                                                               10 V\n                  Vs                      v               R2                                      L = 0.8 H\n                                                                                                  t0 = 0\n                                                                                              t   t1 = 0.1 s\n                                                                     t0       t1\n                                                                          For t0 < t < t1 , i(t) = 1 − exp(−t/τ ) Amp.\n                         1\n                                                                          Consider t > t1 .\n                                                                                      −\n                                                                          i(t+\n                                                                             1 ) = i(t1 ) = 1 − e\n                                                                                                 −1\n                                                                                                    = 0.632 A (Note: t1 /τ = 1).\n              i (Amp)\n                                                                          i(∞) = 0 A.\n                                                                          Let i(t) = A exp(−t/τ ) + B.\n                         0                                                It is convenient to rewrite i(t) as\n                              0     0.2    0.4      0.6        0.8        i(t) = A′ exp[−(t − t1 )/τ ] + B.\n                                      time (sec)\n                                                                          Using i(t+\n                                                                                   1 ) and i(∞), we get\n                        In reality, Vs changes at t = t1 ,                i(t) = 0.632 exp[−(t − t1 )/τ ] A.\n                        and we need to work out the\n                        solution for t > t1 separately.\n                                                                                                                                   M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    377,
+    390
+   ]
+  ],
+  "keyframe_idx": [
+   6
+  ],
+  "keyframe_text": {
+   "6": "RL circuit: example\nR\n1\nR\n1 = 10 Ω V\ns\ni R 2 = 40 Ω\n10 V\nL = 0.8 H R\n2 v V s\nt\n0 = 0\nt\n0 t 1\nt t\n1 = 0.1 s\nFor t\n0 < t < t 1 , i(t) = 1 − exp(−t/τ ) Amp. 1\nConsider t > t\n1 .\ni\n(Amp) − −1 i(t\n+ = 0.632 A (Note: t\n1 /τ = 1). 1 ) = i(t 1 ) = 1 − e\ni(∞) = 0 A.\nLet i(t) = A exp(−t/τ ) + B.\n0 It is convenient to rewrite i(t) as\n0 0.2 0.4\ntime (sec)\n0.6 0.8 i(t) = A ′ exp[−(t − t\n1 )/τ ] + B.\nUsing i(t +\n1 ) and i(∞), we get\nIn reality, V\ns changes at t = t 1 ,\nand we need to work out the\ni(t) = 0.632 exp[−(t − t\n1 )/τ ] A.\nsolution for t > t\n1 separately.\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 0.998
+ },
+ {
+  "slide_page": 87,
+  "text": "RL circuit: example\n                                     R1\n                                                                    Vs               R1 = 10 Ω\n                                               i                                     R2 = 40 Ω\n                                                                          10 V\n                  Vs                      v              R2                          L = 0.8 H\n                                                                                     t0 = 0\n                                                                                 t   t1 = 0.1 s\n                                                                    t0   t1\n                            i(t) = 0.632 exp[−(t − t1 )/τ ] A.\n                        1\n              i (Amp)\n                        0\n                              0     0.2    0.4     0.6        0.8\n                                      time (sec)",
+  "shown": [
+   [
+    390,
+    416
+   ]
+  ],
+  "keyframe_idx": [
+   7
+  ],
+  "keyframe_text": {
+   "7": "RL circuit: example\nR\n1\nR\n1 = 10 Ω V\ns\ni\nV\ns\nR\n2 = 40 Ω\n10 V\nL = 0.8 H R\n2 v\nt\n0 = 0\nt\n0\ni(t) = 0.632 exp[−(t − t\n1 )/τ ] A.\ni\n(Amp)\n1\n0\n0 0.2 0.4\ntime (sec)\n0.6 0.8\nt\n1\nt t\n1 = 0.1 s"
+  },
+  "match_score": 0.983
+ },
+ {
+  "slide_page": 88,
+  "text": "RL circuit: example\n                                     R1\n                                                                    Vs                            R1 = 10 Ω\n                                               i                                                  R2 = 40 Ω\n                                                                          10 V\n                  Vs                      v              R2                                       L = 0.8 H\n                                                                                                  t0 = 0\n                                                                                            t     t1 = 0.1 s\n                                                                    t0   t1\n                            i(t) = 0.632 exp[−(t − t1 )/τ ] A.           Combining the solutions for t0 < t < t1 and t > t1 ,\n                                                                         we get\n                        1\n                                                                                        1\n              i (Amp)\n                                                                              i (Amp)\n                        0\n                              0     0.2    0.4     0.6        0.8\n                                                                                        0\n                                      time (sec)\n                                                                                            0     0.2    0.4     0.6      0.8\n                                                                                                    time (sec)\n                                                                                        (SEQUEL file: ee101_rl1.sqproj)\n                                                                                                                                M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    416,
+    452
+   ]
+  ],
+  "keyframe_idx": [
+   8
+  ],
+  "keyframe_text": {
+   "8": "RL circuit: example\nR\n1\nR\n1 = 10 Ω V\ns\ni\nV\ns\nR\n2 = 40 Ω\n10 V\nL = 0.8 H R\n2 v\nt\n0 = 0\nt\n0\ni(t) = 0.632 exp[−(t − t\n1 )/τ ] A.\nt\nt\n1\nt\n1 = 0.1 s\nCombining the solutions for t\n0 < t < t 1 and t > t 1 ,\nwe get\n1\ni\n(Amp)\ni\n(Amp)\n1\n0\n0 0.2 0.4\ntime (sec)\n0.6 0.8\n0\n0 0.2 0.4\ntime (sec)\n0.6 0.8\n(SEQUEL file: ee101_rl1.sqproj)\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 0.999
+ },
+ {
+  "slide_page": 89,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k\n                              t=0\n                     i                              ic\n                         5k         1k\n                                    R2                   vc\n                         R1                 5 µF\n                                    6V",
+  "shown": [
+   [
+    452,
+    495
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.988
+ },
+ {
+  "slide_page": 90,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k                            5k                                     5k\n                              t=0\n                     i                              ic        i                      ic              i                      ic\n                         5k         1k                                  1k\n                                                         vc       5k                      vc             5k                      vc\n                                    R2                                                         AND\n                         R1                 5 µF                              5 µF                                   5 µF\n                                    6V                                  6V\n                                                                       t<0                                    t>0",
+  "shown": [
+   [
+    495,
+    626
+   ]
+  ],
+  "keyframe_idx": [
+   9
+  ],
+  "keyframe_text": {
+   "9": "RC circuit: The switch has been closed for a long time and opens at t = 0.\nR\n3 = 5 k t=0\ni\n5 k\ni i\nc\n5 k 1 k\nR\n1\nR\n2\n6 V\n5 µF\nv\nc\n5 k\ni i\nc\n5 k\n1 k\n5 µF\nv\nc AND\ni\nc\n5 k\n5 µF\n6 V\nt < 0 t > 0\nv\nc"
+  },
+  "match_score": 0.994
+ },
+ {
+  "slide_page": 91,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k                              5k                                     5k\n                              t=0\n                     i                              ic        i                        ic              i                      ic\n                         5k         1k                                    1k\n                                                         vc       5k                        vc             5k                      vc\n                                    R2                                                           AND\n                         R1                 5 µF                                5 µF                                   5 µF\n                                    6V                                     6V\n                                                                       t<0                                      t>0\n                    t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.",
+  "shown": [
+   [
+    626,
+    671
+   ]
+  ],
+  "keyframe_idx": [
+   10
+  ],
+  "keyframe_text": {
+   "10": "RC circuit: The switch has been closed for a long time and opens at t = 0.\nR\n3 = 5 k t=0\ni\n5 k\ni i\nc\n5 k 1 k\nR\n1\nR\n2\n6 V\n5 µF\nv\nc\n5 k\ni i\nc\n5 k\n1 k\n5 µF\nv\nc AND\ni\nc\n5 k\n5 µF\n6 V\nt < 0\nt = 0 − : capacitor is an open circuit ⇒ i(0 − ) = 6 V/(5 k + 1 k) = 1 mA.\nt > 0\nv\nc"
+  },
+  "match_score": 0.993
+ },
+ {
+  "slide_page": 92,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k                                5k                                     5k\n                              t=0\n                     i                              ic            i                      ic              i                      ic\n                         5k         1k                                      1k\n                                                         vc           5k                      vc             5k                      vc\n                                    R2                                                             AND\n                         R1                 5 µF                                  5 µF                                   5 µF\n                                    6V                                      6V\n                                                                           t<0                                    t>0\n                    t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                    vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V",
+  "shown": [
+   [
+    671,
+    681
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.994
+ },
+ {
+  "slide_page": 93,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k                                5k                                     5k\n                              t=0\n                     i                              ic            i                      ic              i                      ic\n                         5k         1k                                      1k\n                                                         vc           5k                      vc             5k                      vc\n                                    R2                                                             AND\n                         R1                 5 µF                                  5 µF                                   5 µF\n                                    6V                                      6V\n                                                                           t<0                                    t>0\n                    t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                    vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V\n                    ⇒ i(0+ ) = 5 V/(5 k + 5 k) = 0.5 mA.",
+  "shown": [
+   [
+    681,
+    707
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.996
+ },
+ {
+  "slide_page": 94,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k                                5k                                     5k\n                              t=0\n                     i                              ic            i                      ic              i                      ic\n                         5k         1k                                      1k\n                                                         vc           5k                      vc             5k                      vc\n                                    R2                                                             AND\n                         R1                 5 µF                                  5 µF                                   5 µF\n                                    6V                                      6V\n                                                                           t<0                                    t>0\n                    t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                    vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V\n                    ⇒ i(0+ ) = 5 V/(5 k + 5 k) = 0.5 mA.\n                    Let i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.",
+  "shown": [
+   [
+    707,
+    847
+   ]
+  ],
+  "keyframe_idx": [
+   11
+  ],
+  "keyframe_text": {
+   "11": "RC circuit: The switch has been closed for a long time and opens at t = 0.\nR\n3 = 5 k t=0\ni\n5 k\ni i\nc\n5 k 1 k\nR\n1\nR\n2 5 µF\nv\nc\n6 V\n5 k\ni i\nc\n5 k\n1 k\n5 µF\nv\nc AND\ni\nc\n5 k\n5 µF\n6 V\nt < 0\nt = 0 − : capacitor is an open circuit ⇒ i(0 − ) = 6 V/(5 k + 1 k) = 1 mA.\nv\nc (0 − ) = i(0\n− ) R\n1\n= 5 V ⇒ v\nc (0\n+ ) = 5 V\n⇒ i(0 + ) = 5 V/(5 k + 5 k) = 0.5 mA.\nLet i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\nt > 0\nv\nc"
+  },
+  "match_score": 0.996
+ },
+ {
+  "slide_page": 95,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                         R3 = 5 k                                5k                                     5k\n                              t=0\n                     i                              ic            i                      ic              i                      ic\n                         5k         1k                                      1k\n                                                         vc           5k                      vc             5k                      vc\n                                    R2                                                             AND\n                         R1                 5 µF                                  5 µF                                   5 µF\n                                    6V                                      6V\n                                                                           t<0                                    t>0\n                    t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                    vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V\n                    ⇒ i(0+ ) = 5 V/(5 k + 5 k) = 0.5 mA.\n                    Let i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\n                    Using i(0+ ) and i(∞) = 0 A, we get\n                    i(t) = 0.5 exp(-t/τ ) mA.",
+  "shown": [
+   [
+    847,
+    862
+   ]
+  ],
+  "keyframe_idx": [],
+  "keyframe_text": {},
+  "match_score": 0.999
+ },
+ {
+  "slide_page": 96,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                              R3 = 5 k                              5k                                     5k\n                                t=0\n                       i                                 ic          i                      ic              i                      ic\n                           5k            1k                                    1k\n                                                              vc         5k                      vc             5k                      vc\n                                         R2                                                           AND\n                           R1                    5 µF                                5 µF                                   5 µF\n                                         6V                                    6V\n                                                                              t<0                                    t>0\n                      t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                      vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V\n                      ⇒ i(0+ ) = 5 V/(5 k + 5 k) = 0.5 mA.\n                      Let i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\n                      Using i(0+ ) and i(∞) = 0 A, we get\n                      i(t) = 0.5 exp(-t/τ ) mA.\n                  1\n                                i (mA)\n                  0\n                           0                                   0.5\n                                  time (sec)",
+  "shown": [
+   [
+    862,
+    973
+   ]
+  ],
+  "keyframe_idx": [
+   12
+  ],
+  "keyframe_text": {
+   "12": "RC circuit: The switch has been closed for a long time and opens at t = 0.\nR\n3 = 5 k t=0\ni\n5 k\ni i\nc\n5 k 1 k\nR\n1\nR\n2 5 µF\nv\nc\n6 V\n5 k\ni i\nc\n5 k\n1 k\n5 µF\nv\nc\nt < 0\nv\nc (0 − ) = i(0\n− ) R\n1\n= 5 V ⇒ v\nc (0\n+ ) = 5 V\n⇒ i(0 + ) = 5 V/(5 k + 5 k) = 0.5 mA.\nLet i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\nUsing i(0 + ) and i(∞) = 0 A, we get\ni(t) = 0.5 exp(-t/τ ) mA.\n1\ni (mA)\n0\ntime (sec)\n5 k\n5 µF\n6 V\nt = 0 − : capacitor is an open circuit ⇒ i(0 − ) = 6 V/(5 k + 1 k) = 1 mA.\n0\nAND\ni\nc\n0.5\nt > 0\nv\nc"
+  },
+  "match_score": 0.996
+ },
+ {
+  "slide_page": 97,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                              R3 = 5 k                                         5k                                        5k\n                                t=0\n                       i                                 ic                 i                          ic              i                         ic\n                           5k            1k                                               1k\n                                                              vc                5k                          vc             5k                         vc\n                                         R2                                                                      AND\n                           R1                    5 µF                                           5 µF                                      5 µF\n                                         6V                                               6V\n                                                                                      t<0                                        t>0\n                      t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                      vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V\n                      ⇒ i(0+ ) = 5 V/(5 k + 5 k) = 0.5 mA.\n                      Let i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\n                      Using i(0+ ) and i(∞) = 0 A, we get\n                      i(t) = 0.5 exp(-t/τ ) mA.\n                  1                                                    0                                         5\n                                i (mA)\n                                                                                ic (mA)\n                                                                                                                            vc (V)\n                  0                                                                                              0\n                                                                     −0.5\n                           0                                   0.5          0                          0.5             0                         0.5\n                                  time (sec)                                      time (sec)                                time (sec)",
+  "shown": [
+   [
+    973,
+    1104
+   ]
+  ],
+  "keyframe_idx": [
+   13
+  ],
+  "keyframe_text": {
+   "13": "RC circuit: The switch has been closed for a long time and opens at t = 0.\nR\n3 = 5 k t=0\ni\n5 k\ni i\nc\n5 k 1 k\nR\n1\nR\n2 5 µF\n1 k\n5 k v\nc\n5 k\ni i\nc\nv\nc\n5 µF\n6 V\ni\nc\n5 k\nAND\n5 µF\nv\nc\n6 V\nt < 0 t > 0\nt = 0 − : capacitor is an open circuit ⇒ i(0 − ) = 6 V/(5 k + 1 k) = 1 mA.\nv\nc (0 − ) = i(0\n− ) R\n1\n= 5 V ⇒ v\nc (0\n+ ) = 5 V\n⇒ i(0 + ) = 5 V/(5 k + 5 k) = 0.5 mA.\nLet i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\nUsing i(0 + ) and i(∞) = 0 A, we get\ni(t) = 0.5 exp(-t/τ ) mA.\n1 5 0\ni\nc (mA) i (mA)\nv\nc (V)\n0 0\n0\ntime (sec)\n0.5\n−0.5\n0\ntime (sec)\n0.5 0\ntime (sec)\n0.5"
+  },
+  "match_score": 0.996
+ },
+ {
+  "slide_page": 98,
+  "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.\n                                              R3 = 5 k                                         5k                                             5k\n                                t=0\n                       i                                 ic                 i                          ic                  i                           ic\n                           5k            1k                                               1k\n                                                              vc                5k                          vc                 5k                           vc\n                                         R2                                                                      AND\n                           R1                    5 µF                                           5 µF                                           5 µF\n                                         6V                                               6V\n                                                                                      t<0                                             t>0\n                      t = 0− : capacitor is an open circuit ⇒ i(0− ) = 6 V/(5 k + 1 k) = 1 mA.\n                      vc (0− ) = i(0− ) R1 = 5 V ⇒ vc (0+ ) = 5 V\n                      ⇒ i(0+ ) = 5 V/(5 k + 5 k) = 0.5 mA.\n                      Let i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\n                      Using i(0+ ) and i(∞) = 0 A, we get\n                      i(t) = 0.5 exp(-t/τ ) mA.                                                                      (SEQUEL file: ee101_rc2.sqproj)\n                  1                                                    0                                         5\n                                i (mA)\n                                                                                ic (mA)\n                                                                                                                                 vc (V)\n                  0                                                                                              0\n                                                                     −0.5\n                           0                                   0.5          0                          0.5                0                            0.5\n                                  time (sec)                                      time (sec)                                     time (sec)                      M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    1104,
+    1121
+   ]
+  ],
+  "keyframe_idx": [
+   14
+  ],
+  "keyframe_text": {
+   "14": "RC circuit: The switch has been closed for a long time and opens at t = 0.\nR\n3 = 5 k t=0\ni\n5 k\ni i\nc\n5 k 1 k\nR\n1\nR\n2 5 µF\n1 k\n5 k v\nc\n5 k\ni i\nc\nv\nc\n5 µF\n6 V\ni\nc\n5 k\nAND\n5 µF\nv\nc\n6 V\nt < 0 t > 0\nt = 0 − : capacitor is an open circuit ⇒ i(0 − ) = 6 V/(5 k + 1 k) = 1 mA.\nv\nc (0 − ) = i(0\n− ) R\n1\n= 5 V ⇒ v\nc (0\n+ ) = 5 V\n⇒ i(0 + ) = 5 V/(5 k + 5 k) = 0.5 mA.\nLet i(t) = A exp(-t/τ ) + B for t > 0, with τ = 10 k × 5 µF = 50 ms.\nUsing i(0 + ) and i(∞) = 0 A, we get\ni(t) = 0.5 exp(-t/τ ) mA. (SEQUEL file: ee101_rc2.sqproj)\n1 5 0\ni\nc (mA) i (mA)\nv\nc (V)\n0 0\n0\ntime (sec)\n0.5\n−0.5\n0\ntime (sec)\n0.5 0\ntime (sec)\n0.5\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 0.997
+ },
+ {
+  "slide_page": 99,
+  "text": "RC circuit: example\n                R      iC\n                                                    10\n                5k\n           VS           C    Vc\n                                  VS , VC (Volts)\n                      1 µF\n                                                     0\n                                                    2\n                                                    1\n                                  iC (mA)\n                                                    0\n                                             −1\n                                                         0   10   20              30   40                  50\n                                                                       t (msec)\n                                                                                       M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    1121,
+    1305
+   ]
+  ],
+  "keyframe_idx": [
+   15
+  ],
+  "keyframe_text": {
+   "15": "RC circuit: example\nR i C\n10\nC\n1 µF\nVc\n0\n2\n1\ni\nC\n(mA)\nV\nS\nV\nS\n,\nV\nC\n(Volts)\n5k\n0\n−1\n0 10 20 30 40 50\nt (msec)\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 1.0
+ },
+ {
+  "slide_page": 100,
+  "text": "RC circuit: example\n                    R     iC\n                                                               10\n                    5k\n              VS           C    Vc\n                                             VS , VC (Volts)\n                         1 µF\nFind expressions for VC (t) and iC (t) in\nsteady state (in terms of R, C , V0 , T1 ,                      0\nT2 ).                                                          2\nV0\n                                                               1\n                                             iC (mA)\n                                                               0\n 0\n       T1      T2\n                                                        −1\n                                                                    0   10   20              30   40                  50\n                                                                                  t (msec)\n                                                                                                  M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    1305,
+    1358
+   ]
+  ],
+  "keyframe_idx": [
+   16
+  ],
+  "keyframe_text": {
+   "16": "RC circuit: example\nR i C\n10\nV\nS C\n1 µF\nVc\nV\nS\n,\nV\nC\n(Volts)\n5k\nFind expressions for V\nC (t) and i C (t) in\nsteady state (in terms of R, C , V 0 , T 1 ,\nT 2 ).\n0\n2\nV\n0\ni\nC\n(mA)\n1\n0\n0\nT\n1 T 2 −1\n0 10 20 30 40 50\nt (msec)\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 1.0
+ },
+ {
+  "slide_page": 101,
+  "text": "RC circuit: example\n                      iC        V0                   I1\n                R                         VS\n                                                           iC\n                                V2\n           VS         C    Vc                  VC\n                                                      0\n                                V1\n                                 0\n                                     T1        T2   −I2\n                                                          T1    T2\n                                                                     M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    1358,
+    1489
+   ]
+  ],
+  "keyframe_idx": [
+   17
+  ],
+  "keyframe_text": {
+   "17": "RC circuit: example\nR\nV\n0 i\nC\nI\n1 V\nS i\nC V\n2\nV\nS C\nV\nC Vc\nV\n1\n0\nT\n1 T 2\n0\n−I\n2\nT\n1 T 2\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 1.0
+ },
+ {
+  "slide_page": 102,
+  "text": "RC circuit: example\n                             iC        V0                   I1\n                   R                             VS\n                                                                  iC\n                                       V2\n              VS             C    Vc                  VC\n                                                             0\n                                       V1\n                                        0\n                                            T1        T2   −I2\n                                                                 T1    T2\n                       (1)\n 0 < t < T1    Let VC (t) = A e −t/τ + B\n                                                                            M. B. Patil, IIT Bombay",
+  "shown": [
+   [
+    1489,
+    1518
+   ]
+  ],
+  "keyframe_idx": [
+   18
+  ],
+  "keyframe_text": {
+   "18": "RC circuit: example\nV\n0 i\nC R\nI\n1 V\nS i\nC V\n2\nV\nS C\nV\nC Vc\nV\n1\n0\nT\n1\n0 < t < T 1\nT\n2\n0\n−I\n2\nT\n1 T 2\n(1) Let V\nC\n(t) = A e −t/τ + B\nM. B. Patil, IIT Bombay"
+  },
+  "match_score": 0.988
+ }
+]

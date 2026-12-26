@@ -1,0 +1,20 @@
+{
+ "text": "<u>Wave Equation in an absorbing media (Isotropic)</u>\n\nAssumptions\n\n<math display=\"block\">\\rho = 0</math>\n\nNo free charge\n\n<math display=\"block\">\\sigma = 0</math>\n\n<math display=\"block\">\\mu = \\mu_0</math>\n\nNon magnetic medium\n- normally true for optical frequencies\n\nFrom Eq 11. Eq 14\n\n<math display=\"block\">\\begin{aligned} \\vec{\\nabla} \\times \\vec{\\nabla} \\vec{E} &= -\\vec{\\nabla} \\times \\left( \\mu_0 \\frac{\\partial \\vec{H}}{\\partial t} \\right) \\\\ &= -\\mu_0 \\frac{\\partial (\\vec{\\nabla} \\times \\vec{H})}{\\partial t} \\\\ &= -\\mu_0 \\epsilon \\frac{\\partial^2 \\vec{E}}{\\partial t^2} \\end{aligned}</math>\n\n<math display=\"block\">\\vec{\\nabla} \\cdot (\\epsilon \\vec{E}) - \\vec{\\nabla}^2 \\vec{E} = -\\mu_0 \\epsilon \\frac{\\partial^2 \\vec{E}}{\\partial t^2}</math>\n\nusing 13 &\nassuming <math>\\epsilon</math>\nindependent of\ntime",
+ "finish": "stop",
+ "seconds": 55.35,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1290,
+  "completion_tokens": 292,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e27125a98c839c164361310e25fc8eb3de3d78f7833aaab4399302a53ead2292"
+ ],
+ "at": "2026-12-25T20:38:19+0000"
+}

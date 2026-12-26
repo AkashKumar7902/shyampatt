@@ -1,0 +1,20 @@
+{
+ "text": "<u>Equilibrium</u>\n\nEach fundamental process is balanced by an inverse process.\n\n<img alt=\"A simple diagram showing a horizontal line with a small upward-pointing triangle on the left and a small downward-pointing triangle on the right, representing a balance between two processes.\"/>\n\n<math display=\"block\">\\frac{\\partial n}{\\partial t} \\Big|_{R-G \\text{ centers}} = 0 = \\frac{\\partial p}{\\partial t} \\Big|_{R-G \\text{ centers}}</math>\n\n<math display=\"block\">C_n = \\text{electron capture coefficient}</math>\n\n<math display=\"block\">e_n = \\text{electron emission coefficient}</math>\n\n<math display=\"block\">\\Rightarrow C_n p_{TO} n_o = e_n n_{TO}</math>\n\n<math display=\"block\">e_{no} = C_{no} \\frac{p_{TO} n_o}{n_{TO}}</math>\n\n<math display=\"block\">e_{po} = C_{po} \\frac{n_{TO} p_o}{p_{TO}}</math>\n\nAssume\n\n<math display=\"block\">e_n \\approx e_{no}</math>\n\n<math display=\"block\">e_p \\approx e_{no}</math>\n\n<math display=\"block\">C_n \\approx C_{no}</math>\n\n<math display=\"block\">C_p \\approx C_{po}</math>\n\n3 / 20",
+ "finish": "stop",
+ "seconds": 74.85,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3122,
+  "completion_tokens": 302,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fe541615a8898d0890608ba11b7715a06abb20680db898aa6fb9b0b5d05268fd"
+ ],
+ "at": "2026-12-25T20:34:29+0000"
+}

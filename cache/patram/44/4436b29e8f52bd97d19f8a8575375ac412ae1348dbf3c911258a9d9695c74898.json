@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Classical Waterfall Model\"}",
+ "finish": "stop",
+ "seconds": 8.78,
+ "usage": {
+  "prompt_tokens": 2883,
+  "total_tokens": 2899,
+  "completion_tokens": 16,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: commonly used SDLC models ki list traditional aur agile\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "a947ea7a64382cde795daf51426131a09d6c8209ce4bd71a240a382f3be6e9e9"
+ ],
+ "at": "2026-12-25T23:42:18+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0452,
+   "top": [
+    [
+     "{\"",
+     -0.0452
+    ],
+    [
+     "```",
+     -3.3192
+    ],
+    [
+     "{\n",
+     -5.0867
+    ],
+    [
+     "null",
+     -7.575
+    ],
+    [
+     "false",
+     -7.7547
+    ],
+    [
+     "true",
+     -9.1531
+    ],
+    [
+     "[\"",
+     -9.2313
+    ],
+    [
+     "{",
+     -9.2703
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.3266
+    ],
+    [
+     "show",
+     -8.1625
+    ],
+    [
+     " shown",
+     -8.3344
+    ],
+    [
+     "sh",
+     -10.1235
+    ],
+    [
+     "seen",
+     -10.6
+    ],
+    [
+     "answer",
+     -10.7094
+    ],
+    [
+     "shows",
+     -11.7407
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.8807
+    ],
+    [
+     " false",
+     -14.0526
+    ],
+    [
+     "\":\"",
+     -14.7244
+    ],
+    [
+     ")\":",
+     -14.8104
+    ],
+    [
+     "\\\":",
+     -15.6619
+    ],
+    [
+     "':",
+     -16.0135
+    ],
+    [
+     "**:",
+     -16.5291
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.423,
+   "top": [
+    [
+     " true",
+     -0.423
+    ],
+    [
+     " false",
+     -1.0661
+    ],
+    [
+     " \"",
+     -8.0197
+    ],
+    [
+     " null",
+     -9.008
+    ],
+    [
+     "true",
+     -10.4221
+    ],
+    [
+     "false",
+     -10.7424
+    ],
+    [
+     " True",
+     -12.1643
+    ],
+    [
+     " False",
+     -12.5627
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0008,
+   "top": [
+    [
+     ",",
+     -0.0008
+    ],
+    [
+     "}",
+     -7.1187
+    ],
+    [
+     ",\"",
+     -12.2633
+    ],
+    [
+     "}\n",
+     -14.2711
+    ],
+    [
+     " \"",
+     -14.3883
+    ],
+    [
+     "<|im_end|>",
+     -15.1851
+    ],
+    [
+     "}\n\n",
+     -15.5758
+    ],
+    [
+     " (\"",
+     -15.6851
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -14.103
+    ],
+    [
+     " \"_",
+     -14.3374
+    ],
+    [
+     " \"(",
+     -14.3452
+    ],
+    [
+     " line",
+     -14.4624
+    ],
+    [
+     "<|im_end|>",
+     -15.0483
+    ],
+    [
+     " ",
+     -15.4155
+    ],
+    [
+     " \"$",
+     -15.6187
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -11.3451
+    ],
+    [
+     " line",
+     -13.0717
+    ],
+    [
+     "Line",
+     -13.3764
+    ],
+    [
+     "the",
+     -13.517
+    ],
+    [
+     "l",
+     -14.7045
+    ],
+    [
+     "text",
+     -14.9545
+    ],
+    [
+     "lines",
+     -15.0248
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.4313
+    ],
+    [
+     " null",
+     -13.9235
+    ],
+    [
+     ")\":",
+     -15.4625
+    ],
+    [
+     "**:",
+     -15.5328
+    ],
+    [
+     ":",
+     -15.8297
+    ],
+    [
+     " \":",
+     -15.9235
+    ],
+    [
+     "\",",
+     -15.9625
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0597,
+   "top": [
+    [
+     " \"",
+     -0.0597
+    ],
+    [
+     " null",
+     -2.8547
+    ],
+    [
+     " [\"",
+     -8.554
+    ],
+    [
+     " \"\\\"",
+     -10.3352
+    ],
+    [
+     " {\"",
+     -10.6946
+    ],
+    [
+     "null",
+     -10.7258
+    ],
+    [
+     " \"(",
+     -10.9993
+    ],
+    [
+     " \"\"",
+     -11.343
+    ]
+   ]
+  },
+  {
+   "token": "Class",
+   "logprob": -0.1664,
+   "top": [
+    [
+     "Class",
+     -0.1664
+    ],
+    [
+     "Classic",
+     -2.1966
+    ],
+    [
+     "The",
+     -4.7201
+    ],
+    [
+     "Traditional",
+     -5.1771
+    ],
+    [
+     "Fe",
+     -5.2162
+    ],
+    [
+     "the",
+     -5.6029
+    ],
+    [
+     "Coding",
+     -5.7865
+    ],
+    [
+     "Design",
+     -6.2826
+    ]
+   ]
+  },
+  {
+   "token": "ical",
+   "logprob": -0.0,
+   "top": [
+    [
+     "ical",
+     -0.0
+    ],
+    [
+     "ICAL",
+     -12.4141
+    ],
+    [
+     "icial",
+     -12.4531
+    ],
+    [
+     "i",
+     -12.9844
+    ],
+    [
+     "ial",
+     -13.3047
+    ],
+    [
+     "ica",
+     -13.6719
+    ],
+    [
+     "cial",
+     -13.7813
+    ],
+    [
+     "ically",
+     -14.3203
+    ]
+   ]
+  },
+  {
+   "token": " Water",
+   "logprob": -0.0005,
+   "top": [
+    [
+     " Water",
+     -0.0005
+    ],
+    [
+     " waterfall",
+     -8.3043
+    ],
+    [
+     "Water",
+     -9.4058
+    ],
+    [
+     " Waterproof",
+     -9.6089
+    ],
+    [
+     "\"}",
+     -11.1558
+    ],
+    [
+     " WATER",
+     -11.2183
+    ],
+    [
+     " Workflow",
+     -11.3589
+    ],
+    [
+     " water",
+     -11.5699
+    ]
+   ]
+  }
+ ]
+}

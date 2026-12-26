@@ -1,0 +1,20 @@
+{
+ "text": "Two single-core power cables have total conductor resistances of $0.7 \\ \\Omega$ and $0.5 \\ \\Omega$, respectively, and their insulation resistances (between core and sheath) are $600 \\ \\text{M}\\Omega$ and $900 \\ \\text{M}\\Omega$, respectively. When the two cables are joined in series, the ratio of insulation resistance to conductor resistance is $\\underline{\\hspace{2cm}} \\times 10^6$.\n\nGreen\n\n$C_1 \\xrightarrow{\\text{series}} C_2$\n\n$R_{C_1} = 0.7 \\ \\Omega$\n\n$R_{C_2} = 0.5$\n\nconductor - same current\n\n$R_C = R_{C_1} + R_{C_2}$\n\n$= 0.5 + 0.7 = 1.2 \\ \\Omega$\n\n$R_{i_1} = 600 \\ \\text{M}\\Omega$\n\n$R_{i_2} = 900 \\ \\text{M}\\Omega$\n\n$R_i = \\dfrac{R_{i_1} \\times R_{i_2}}{R_{i_1} + R_{i_2}} = \\dfrac{600 \\times 900}{600 + 900}$\n\n$\\dfrac{R_i}{R_C} = \\dfrac{360 \\times 10^6}{1.2} = \\underline{\\hspace{2cm}} \\ \\text{M}\\Omega$\n\n$= 300 \\ \\text{M}\\Omega$",
+ "finish": "stop",
+ "seconds": 75.64,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2359,
+  "completion_tokens": 339,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4b8ec1d4e2864c86022a031a01121f3d63e34f03cef910f08602b4ace272702f"
+ ],
+ "at": "2026-12-26T00:47:41+0000"
+}

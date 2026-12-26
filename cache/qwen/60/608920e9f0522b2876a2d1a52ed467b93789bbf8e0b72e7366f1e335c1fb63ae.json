@@ -1,0 +1,20 @@
+{
+ "text": "The text in the image is as follows:\n\n```\nn = 1/2π² [2m*]^(3/2) ∫₀^∞ (n^(1/2) (kBT)^(1/2)) / (1 + e^(n - n_c)) dn\n\n= 1/2π² [2m* kBT]^(3/2) ∫₀^∞ [n^(1/2) / (1 + e^(n - n_c))] dn\n\nFermi-Dirac integral of order 1/2\nF_(1/2)(n_c) = ∫₀^∞ [n^(1/2) / (1 + e^(n - n_c))] dn\n```",
+ "finish": "stop",
+ "seconds": 16.65,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 577,
+  "completion_tokens": 158,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "1237c0cf7d9b4ef03ec1d7908cc0faccc111c8955a7f374582c36fb7be9589b2"
+ ],
+ "at": "2026-12-25T21:39:28+0000"
+}

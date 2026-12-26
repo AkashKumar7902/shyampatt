@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Out of cultivated area, 40% is irrigated which produces 55% food; 60% is rain-fed producing 45% of about 250 M t of food.\"}",
+ "finish": "stop",
+ "seconds": 25.88,
+ "usage": {
+  "prompt_tokens": 2511,
+  "total_tokens": 2559,
+  "completion_tokens": 48,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: how much of India's cultivated land is irrigated vs rainfed and food share\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "bfe0198c9965666b02f022c72f6ac47c56f7149fc1f3b009a23b11a78db87c11"
+ ],
+ "at": "2026-12-26T03:12:54+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.1275,
+   "top": [
+    [
+     "{\"",
+     -0.1275
+    ],
+    [
+     "```",
+     -2.3765
+    ],
+    [
+     "{\n",
+     -3.6753
+    ],
+    [
+     "true",
+     -7.9019
+    ],
+    [
+     "[\"",
+     -8.3862
+    ],
+    [
+     "\"",
+     -9.4644
+    ],
+    [
+     "{",
+     -9.4878
+    ],
+    [
+     "The",
+     -9.9253
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.0986
+    ],
+    [
+     "show",
+     -8.3877
+    ],
+    [
+     " shown",
+     -8.4502
+    ],
+    [
+     "sh",
+     -10.5674
+    ],
+    [
+     "seen",
+     -10.7939
+    ],
+    [
+     "answer",
+     -11.3408
+    ],
+    [
+     "shows",
+     -11.6845
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.1077
+    ],
+    [
+     "\":\"",
+     -14.717
+    ],
+    [
+     ")\":",
+     -15.303
+    ],
+    [
+     "\\\":",
+     -15.342
+    ],
+    [
+     "':",
+     -16.0295
+    ],
+    [
+     " true",
+     -16.2795
+    ],
+    [
+     "**:",
+     -16.5608
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0026,
+   "top": [
+    [
+     " true",
+     -0.0026
+    ],
+    [
+     " false",
+     -6.0001
+    ],
+    [
+     " \"",
+     -9.9845
+    ],
+    [
+     "true",
+     -10.3673
+    ],
+    [
+     " True",
+     -13.1095
+    ],
+    [
+     " null",
+     -13.2736
+    ],
+    [
+     " yes",
+     -14.7189
+    ],
+    [
+     " ",
+     -14.8204
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0004,
+   "top": [
+    [
+     ",",
+     -0.0004
+    ],
+    [
+     "}",
+     -7.7708
+    ],
+    [
+     ",\"",
+     -11.7629
+    ],
+    [
+     "}\n",
+     -13.9739
+    ],
+    [
+     " \"",
+     -14.7551
+    ],
+    [
+     "}\n\n",
+     -15.4895
+    ],
+    [
+     "<|im_end|>",
+     -15.6926
+    ],
+    [
+     ".",
+     -15.8411
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.3369
+    ],
+    [
+     " line",
+     -14.5244
+    ],
+    [
+     " \"_",
+     -14.6963
+    ],
+    [
+     "<|im_end|>",
+     -14.8447
+    ],
+    [
+     " null",
+     -15.4229
+    ],
+    [
+     " \"$",
+     -15.5947
+    ],
+    [
+     " \".",
+     -15.6885
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     " line",
+     -13.68
+    ],
+    [
+     "label",
+     -13.7347
+    ],
+    [
+     "Line",
+     -14.0238
+    ],
+    [
+     "the",
+     -14.7581
+    ],
+    [
+     "lines",
+     -15.0628
+    ],
+    [
+     "page",
+     -15.2738
+    ],
+    [
+     "text",
+     -15.6409
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.3423
+    ],
+    [
+     ")\":",
+     -15.5142
+    ],
+    [
+     " \":",
+     -16.3423
+    ],
+    [
+     "”:",
+     -16.3501
+    ],
+    [
+     "**:",
+     -16.7642
+    ],
+    [
+     "':",
+     -16.7954
+    ],
+    [
+     "_",
+     -17.1548
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0024,
+   "top": [
+    [
+     " \"",
+     -0.0024
+    ],
+    [
+     " null",
+     -6.1889
+    ],
+    [
+     " [\"",
+     -8.5912
+    ],
+    [
+     " \"\\\"",
+     -10.4506
+    ],
+    [
+     " \"(",
+     -11.1225
+    ],
+    [
+     " \"\"",
+     -11.2553
+    ],
+    [
+     " ",
+     -11.4975
+    ],
+    [
+     " \"-",
+     -11.5209
+    ]
+   ]
+  },
+  {
+   "token": "Out",
+   "logprob": -0.0024,
+   "top": [
+    [
+     "Out",
+     -0.0024
+    ],
+    [
+     "40",
+     -7.2328
+    ],
+    [
+     "out",
+     -7.2758
+    ],
+    [
+     " Out",
+     -8.9243
+    ],
+    [
+     "In",
+     -9.4907
+    ],
+    [
+     "Of",
+     -9.8344
+    ],
+    [
+     "Our",
+     -10.6078
+    ],
+    [
+     "O",
+     -10.8032
+    ]
+   ]
+  },
+  {
+   "token": " of",
+   "logprob": -0.0,
+   "top": [
+    [
+     " of",
+     -0.0
+    ],
+    [
+     " ",
+     -12.9038
+    ],
+    [
+     "of",
+     -14.0913
+    ],
+    [
+     " Of",
+     -14.271
+    ],
+    [
+     " off",
+     -14.3491
+    ],
+    [
+     "-of",
+     -14.9663
+    ],
+    [
+     " OF",
+     -14.9663
+    ],
+    [
+     ".of",
+     -15.0366
+    ]
+   ]
+  },
+  {
+   "token": " cultivated",
+   "logprob": -0.0008,
+   "top": [
+    [
+     " cultivated",
+     -0.0008
+    ],
+    [
+     " cultured",
+     -8.3697
+    ],
+    [
+     " cul",
+     -9.0415
+    ],
+    [
+     " cultiv",
+     -9.2056
+    ],
+    [
+     " cultivating",
+     -9.7759
+    ],
+    [
+     "cult",
+     -9.7837
+    ],
+    [
+     " Cult",
+     -9.8462
+    ],
+    [
+     " cultivate",
+     -10.2447
+    ]
+   ]
+  }
+ ]
+}

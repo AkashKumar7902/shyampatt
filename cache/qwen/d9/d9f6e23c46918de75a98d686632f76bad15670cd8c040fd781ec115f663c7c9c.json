@@ -1,0 +1,20 @@
+{
+ "text": "Here is the text and formulas visible on the board, written in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{Expression (In short)}\n\\begin{itemize}\n    \\item $R$ has one of the forms:\n        \\begin{itemize}\n            \\item $\\{\\}$ \n            \\item $\\{e\\}$\n            \\item $\\{a\\}$\n        \\end{itemize}\n    \\item $a \\in \\Sigma$\n\\end{itemize}\n\n$L(R_1) \\cup L(R_2)$\n$L(R_1) \\cdot L(R_2)$\n\n\\textbf{Note:}\n\\begin{itemize}\n    \\item For every regular expression $R$, there is a unique language $L(R)$ corresponding to it.\n    \\item This statement is not true.\n\\end{itemize}\n\n\\end{document}\n```\n\nThis LaTeX code captures the visible content from the image, including the expressions and notes written on the board.",
+ "finish": "stop",
+ "seconds": 29.24,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1488,
+  "completion_tokens": 225,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2607daa4e75d970c596b6b29805dea748c4bcc44108551f0f27aaf9aa6af274f"
+ ],
+ "at": "2026-12-26T02:15:48+0000"
+}

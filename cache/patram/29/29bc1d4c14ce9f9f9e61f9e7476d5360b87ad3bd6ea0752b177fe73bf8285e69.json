@@ -1,0 +1,20 @@
+{
+ "text": "<u>Line Balancing</u>\n\n<img alt=\"A hand-drawn diagram on a chalkboard illustrating Line Balancing. It shows a sequence of 11 numbered circles connected by arrows. The circles are arranged in two main groups: a left group (1-6) and a right group (7-11). Arrows indicate the flow of work: 1 to 2, 2 to 3, 3 to 6, 6 to 5, 5 to 1, 1 to 4, 4 to 6, 6 to 9, 9 to 5, 5 to 11, 11 to 4, 4 to 8, 8 to 10, 10 to 6, and 6 to 7. The diagram illustrates the process of balancing lines in a production process.\"/><pre>graph TD; 1((1)) -- 2 --> 2((2)); 2 -- 3 --> 3((3)); 3 -- 6 --> 6((6)); 6 -- 5 --> 5((5)); 5 -- 1 --> 1((1)); 1 -- 4 --> 4((4)); 4 -- 6 --> 6((6)); 6 -- 9 --> 9((9)); 9 -- 5 --> 5((5)); 5 -- 11 --> 11((11)); 11 -- 4 --> 4((4)); 4 -- 8 --> 8((8)); 8 -- 10 --> 10((10)); 10 -- 6 --> 6((6)); 6 -- 7 --> 7((7));</pre>\n\n<img alt=\"NPTEL logo\"/>The logo for NPTEL (National Programme on Technology Enhanced Learning) is located in the bottom left corner. It features a circular emblem with a stylized gear or flower design in the center, surrounded by the text 'NPTEL' in a bold, sans-serif font.\n\nNPTEL",
+ "finish": "stop",
+ "seconds": 44.14,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 1185,
+  "completion_tokens": 417,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "270e8642c78d8c69ea7f49637a9eaa229848243012a6ddbf3a9ecf2b450556e0"
+ ],
+ "at": "2026-12-25T19:33:18+0000"
+}

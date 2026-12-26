@@ -1,0 +1,20 @@
+{
+ "text": "# Shooting Method - L8(7/11)\n\nThe 2nd order equation is split into two 1st order ODEs\n\n$$\\frac{d\\theta}{d\\eta} = \\theta' \\quad \\text{with} \\quad \\theta(0) = 1 \\quad (\\text{known}) \\tag{7}$$\n\n$$\\frac{d\\theta'}{d\\eta} = \\theta'' = -Pr \\left[ \\left( \\frac{m+1}{2} \\right) f \\theta' - \\gamma f \\theta + 2 Ec \\left( f' \\right)^2 \\right]$$\n$$\\text{with} \\quad \\theta'(0) \\quad (\\text{unknown}) \\tag{8}$$\n\n- Solution of Velocity Boundary Layer gives $f, f', f''$\n- Then, $\\theta'(0)$ is guessed and the two equations are solved by R-K method from $\\eta = 0$ to $\\eta = \\eta_{max}$.\n- At each iteration, BC $\\theta(\\eta_{max}) \\to 0$ is checked.\n- If NOT satisfied, $\\theta'(0)$ is revised\n\nMarch 28, 2013 9/13",
+ "finish": "stop",
+ "seconds": 48.85,
+ "usage": {
+  "prompt_tokens": 2497,
+  "total_tokens": 2764,
+  "completion_tokens": 267,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cef40f3b20d58326fc1d89df86a2c222107693015593cfb1006ed888902051db"
+ ],
+ "at": "2026-12-25T20:41:38+0000"
+}

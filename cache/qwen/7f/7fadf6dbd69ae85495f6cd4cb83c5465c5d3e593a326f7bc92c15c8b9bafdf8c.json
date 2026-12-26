@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a blackboard with mathematical equations written on it. Here is the content of the board in LaTeX:\n\n\\[\n\\begin{aligned}\n& \\phi(t) = \\int_{0}^{\\infty} dt e^{i \\omega t} \\phi(t) \\\\\n& \\phi(t) = \\phi_0 e^{-t/\\tau} \\\\\n& \\phi(t) = \\frac{\\phi_0 \\tau}{1 - i \\omega t \\tau} = \\phi_0 \\tau \\left[ \\frac{1}{1 + \\omega^2 \\tau^2} + \\frac{i \\omega}{1 + \\omega^2 \\tau^2} \\right] \\\\\n& Y(\\omega) = \\frac{i \\omega}{\\omega^2 + \\frac{R_i}{L}}\n\\end{aligned}\n\\]\n\nThe text \"relaxation time\" is also visible on the board.",
+ "finish": "stop",
+ "seconds": 26.95,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1459,
+  "completion_tokens": 196,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "1b9d7921350abe66f9c096ce38e8823e68bfecb3ebc5e7ff7040a553a1e6b42e"
+ ],
+ "at": "2026-12-25T22:09:39+0000"
+}

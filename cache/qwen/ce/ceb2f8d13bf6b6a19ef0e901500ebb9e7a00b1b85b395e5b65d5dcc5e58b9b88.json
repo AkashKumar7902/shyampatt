@@ -1,0 +1,20 @@
+{
+ "text": "T1: ADDR.BUS ← ADDR (CPU)\nT2: CTRL.BUS ← RD,CONT. (CPU)\nT3: DATA.BUS ← DATA.INS (MEM)\nT4: INSTR.REGR ← DATA.BUS (CPU)",
+ "finish": "stop",
+ "seconds": 4.2,
+ "usage": {
+  "prompt_tokens": 127,
+  "total_tokens": 180,
+  "completion_tokens": 53,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "dc69a4e1b8abd9223cc60c091efcbda2aff1f74d0867fc91b2887014db749709"
+ ],
+ "at": "2026-12-25T21:22:58+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "RC circuit: example\n\nR\ni_c\n+\nV_s\nC\nV_c\n-\n\nV_0\nV_2\nV_1\nV_s\nV_c\n0\nT_1\nT_2\n\nl_1\ni_c\n0\n- l_2\nT_1\nT_2\n\n0 < t < T_1 Let V_C^{(1)}(t) = A e^{-t/\\tau} + B\n\nM. B. Patil, IIT Bombay",
+ "finish": "stop",
+ "seconds": 22.33,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2129,
+  "completion_tokens": 109,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b408e508b4ee105a86a7ddc63b1d69afa4f194e37bbe1e7930e32b130c985ddb"
+ ],
+ "at": "2026-12-25T21:42:12+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "# Output Parameters - I - L8(8/11)\n\n- The Physical Thickness $\\Delta$ is notionally associated with value of $y$ where $\\theta$ ($\\gamma_{\\max}$) $\\approx$ 0.01.\n- Enthalpy Thickness $\\Delta_2$ is defined as\n\n$$\n\\Delta_2 = \\int_0^\\infty \\frac{\\rho C_p u (T - T_\\infty)}{\\rho_\\infty C_{p\\infty} U_\\infty (T_w - T_\\infty)} \\, dy \\tag{9}\n$$\n\n- Dimensionless Form ( Uniform Property )\n\n$$\n\\Delta_2^* = \\frac{\\Delta_2}{x} \\, Re_x^{0.5} = \\int_0^{\\gamma_{\\max}} f' \\, \\theta \\, d\\gamma \\tag{10}\n$$",
+ "finish": "stop",
+ "seconds": 29.56,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1000,
+  "completion_tokens": 193,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7a75dd995a52051b62d59b54a16e17a2cce9202ef0a0ee717dc718d48f8fb617"
+ ],
+ "at": "2026-12-25T20:41:35+0000"
+}

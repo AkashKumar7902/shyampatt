@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"The propulsion efficiency is a measure of how well the propulsive device is being used for propelling the aircraft.\"}",
+ "finish": "stop",
+ "seconds": 8.89,
+ "usage": {
+  "prompt_tokens": 2568,
+  "total_tokens": 2601,
+  "completion_tokens": 33,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: प्रोपल्सिव एफिशिएंसी की परिभाषा थ्रस्ट पावर और वेस्ट काइनेटिक एनर्जी के रूप में\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "64d089c149f33477997ed638416c7892c94bc357fad9d61b69b261f258d4dd98"
+ ],
+ "at": "2026-12-26T03:02:31+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0617,
+   "top": [
+    [
+     "{\"",
+     -0.0617
+    ],
+    [
+     "```",
+     -3.0863
+    ],
+    [
+     "{\n",
+     -4.6039
+    ],
+    [
+     "false",
+     -6.6274
+    ],
+    [
+     "null",
+     -7.0141
+    ],
+    [
+     "\"",
+     -8.0883
+    ],
+    [
+     "true",
+     -8.1039
+    ],
+    [
+     "[\"",
+     -8.8149
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.1406
+    ],
+    [
+     "show",
+     -8.3594
+    ],
+    [
+     " shown",
+     -8.4375
+    ],
+    [
+     "seen",
+     -10.3906
+    ],
+    [
+     "answer",
+     -10.6953
+    ],
+    [
+     "sh",
+     -10.7578
+    ],
+    [
+     "shows",
+     -11.5703
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -14.038
+    ],
+    [
+     ":",
+     -14.1786
+    ],
+    [
+     ")\":",
+     -15.0614
+    ],
+    [
+     "\":\"",
+     -15.1473
+    ],
+    [
+     "\\\":",
+     -15.6708
+    ],
+    [
+     "':",
+     -15.9989
+    ],
+    [
+     "”:",
+     -16.6239
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.5464,
+   "top": [
+    [
+     " true",
+     -0.5464
+    ],
+    [
+     " false",
+     -0.8661
+    ],
+    [
+     " \"",
+     -8.4704
+    ],
+    [
+     " null",
+     -9.5719
+    ],
+    [
+     "false",
+     -10.4469
+    ],
+    [
+     "true",
+     -10.4938
+    ],
+    [
+     " False",
+     -12.3844
+    ],
+    [
+     " True",
+     -12.3844
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0015,
+   "top": [
+    [
+     ",",
+     -0.0015
+    ],
+    [
+     "}",
+     -6.4925
+    ],
+    [
+     ",\"",
+     -12.2581
+    ],
+    [
+     "}\n",
+     -13.8519
+    ],
+    [
+     " \"",
+     -14.4456
+    ],
+    [
+     "<|im_end|>",
+     -14.5862
+    ],
+    [
+     "}\n\n",
+     -15.1097
+    ],
+    [
+     ".",
+     -15.4691
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.585
+    ],
+    [
+     " \"_",
+     -13.7803
+    ],
+    [
+     " \"(",
+     -13.9287
+    ],
+    [
+     " line",
+     -14.5303
+    ],
+    [
+     "<|im_end|>",
+     -14.624
+    ],
+    [
+     " \"$",
+     -14.8272
+    ],
+    [
+     " \".",
+     -14.9131
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.0435
+    ],
+    [
+     " line",
+     -13.3325
+    ],
+    [
+     "Line",
+     -13.7388
+    ],
+    [
+     "the",
+     -13.9575
+    ],
+    [
+     "lines",
+     -14.7153
+    ],
+    [
+     "page",
+     -15.1294
+    ],
+    [
+     "text",
+     -15.2388
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.509
+    ],
+    [
+     ")\":",
+     -15.3137
+    ],
+    [
+     " \":",
+     -16.1653
+    ],
+    [
+     " null",
+     -16.1965
+    ],
+    [
+     "_",
+     -16.2434
+    ],
+    [
+     "**:",
+     -16.3137
+    ],
+    [
+     "”:",
+     -16.47
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.031,
+   "top": [
+    [
+     " \"",
+     -0.031
+    ],
+    [
+     " null",
+     -3.5589
+    ],
+    [
+     " [\"",
+     -7.387
+    ],
+    [
+     " \"-",
+     -7.8557
+    ],
+    [
+     " \".",
+     -8.8479
+    ],
+    [
+     " \"(",
+     -8.9339
+    ],
+    [
+     " \"\"",
+     -9.2464
+    ],
+    [
+     " \"\\",
+     -9.3557
+    ]
+   ]
+  },
+  {
+   "token": "The",
+   "logprob": -0.0466,
+   "top": [
+    [
+     "The",
+     -0.0466
+    ],
+    [
+     "•",
+     -3.6266
+    ],
+    [
+     "the",
+     -5.4909
+    ],
+    [
+     "It",
+     -6.0651
+    ],
+    [
+     "J",
+     -6.7643
+    ],
+    [
+     "η",
+     -7.3503
+    ],
+    [
+     "Where",
+     -7.4362
+    ],
+    [
+     "Prop",
+     -7.4909
+    ]
+   ]
+  },
+  {
+   "token": " propulsion",
+   "logprob": -0.092,
+   "top": [
+    [
+     " propulsion",
+     -0.092
+    ],
+    [
+     " prop",
+     -3.3996
+    ],
+    [
+     " efficiency",
+     -4.052
+    ],
+    [
+     " denominator",
+     -4.3176
+    ],
+    [
+     " energy",
+     -5.0637
+    ],
+    [
+     " propagation",
+     -5.5715
+    ],
+    [
+     " den",
+     -5.7629
+    ],
+    [
+     " first",
+     -6.7317
+    ]
+   ]
+  },
+  {
+   "token": " efficiency",
+   "logprob": -0.0004,
+   "top": [
+    [
+     " efficiency",
+     -0.0004
+    ],
+    [
+     " eff",
+     -8.1175
+    ],
+    [
+     " energy",
+     -11.1371
+    ],
+    [
+     " Efficiency",
+     -12.1839
+    ],
+    [
+     " efficient",
+     -12.3011
+    ],
+    [
+     " ineff",
+     -12.6839
+    ],
+    [
+     " is",
+     -12.6996
+    ],
+    [
+     " efficacy",
+     -12.8949
+    ]
+   ]
+  }
+ ]
+}

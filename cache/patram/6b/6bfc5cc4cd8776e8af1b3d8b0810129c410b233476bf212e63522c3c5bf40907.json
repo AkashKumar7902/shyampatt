@@ -1,0 +1,20 @@
+{
+ "text": "# BL Energy Equation L8($\\frac{1}{11}$)\n\n$$\n\\rho C_p \\left[ u \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} \\right] = k \\frac{\\partial^2 T}{\\partial y^2} + \\mu \\left( \\frac{\\partial u}{\\partial y} \\right)^2 + u \\frac{dp_\\infty}{dx} + \\dot{Q}_{chem} + \\dot{Q}_{rad} \\quad (1)\n$$\n\n## Source Terms and Boundary Conditions:\n\n- $\\dot{Q}_{chem}$ and $\\dot{Q}_{rad}$ are presently neglected\n- $u \\frac{dp_\\infty}{dx}$ is important only in high-speed gas flows - presently neglected\n- at $y = 0$, $T = T_w \\left( x \\right)$ ( Wall Temperature )\n- as $y \\to \\infty$, $T = T_\\infty$ ( Constant Free Stream Temperature )\n\n0 March 28, 2019 3 / 13",
+ "finish": "stop",
+ "seconds": 36.36,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1042,
+  "completion_tokens": 235,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8a94b8a1012dc42f584932ec403e6b08ef1ee37e7bd464b66802f2238a4ebd13"
+ ],
+ "at": "2026-12-25T20:17:48+0000"
+}

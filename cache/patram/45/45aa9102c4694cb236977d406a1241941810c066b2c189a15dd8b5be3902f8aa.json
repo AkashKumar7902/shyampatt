@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Specific fuel consumption\"}",
+ "finish": "stop",
+ "seconds": 5.9,
+ "usage": {
+  "prompt_tokens": 2504,
+  "total_tokens": 2518,
+  "completion_tokens": 14,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: jet engine thrust aur performance parameters ka introduction lecture\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "c04933e7186e7fb7bf7d56cd71864eff4762eb5bd780aa5bdc7674f85d65eb8d"
+ ],
+ "at": "2026-12-26T03:12:55+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0327,
+   "top": [
+    [
+     "{\"",
+     -0.0327
+    ],
+    [
+     "```",
+     -3.8046
+    ],
+    [
+     "{\n",
+     -5.1874
+    ],
+    [
+     "false",
+     -6.4257
+    ],
+    [
+     "null",
+     -7.1913
+    ],
+    [
+     "true",
+     -7.3632
+    ],
+    [
+     "\"",
+     -8.0702
+    ],
+    [
+     "[\"",
+     -8.914
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0013,
+   "top": [
+    [
+     "shown",
+     -0.0013
+    ],
+    [
+     "Shown",
+     -7.2059
+    ],
+    [
+     " shown",
+     -8.4325
+    ],
+    [
+     "show",
+     -8.5653
+    ],
+    [
+     "seen",
+     -10.3388
+    ],
+    [
+     "sh",
+     -10.6122
+    ],
+    [
+     "answer",
+     -11.3466
+    ],
+    [
+     "shows",
+     -11.9559
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.8423
+    ],
+    [
+     " false",
+     -14.2954
+    ],
+    [
+     ")\":",
+     -14.9595
+    ],
+    [
+     "\":\"",
+     -15.1079
+    ],
+    [
+     "\\\":",
+     -15.8189
+    ],
+    [
+     "':",
+     -16.1157
+    ],
+    [
+     "”:",
+     -16.522
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.3961,
+   "top": [
+    [
+     " true",
+     -0.3961
+    ],
+    [
+     " false",
+     -1.1192
+    ],
+    [
+     " \"",
+     -8.0465
+    ],
+    [
+     " null",
+     -9.1676
+    ],
+    [
+     "true",
+     -10.1051
+    ],
+    [
+     "false",
+     -10.5738
+    ],
+    [
+     " True",
+     -11.7848
+    ],
+    [
+     " False",
+     -12.1832
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.002,
+   "top": [
+    [
+     ",",
+     -0.002
+    ],
+    [
+     "}",
+     -6.2238
+    ],
+    [
+     ",\"",
+     -12.2941
+    ],
+    [
+     "}\n",
+     -13.6457
+    ],
+    [
+     "<|im_end|>",
+     -14.3488
+    ],
+    [
+     " \"",
+     -14.716
+    ],
+    [
+     "}\n\n",
+     -14.8097
+    ],
+    [
+     ".",
+     -15.4425
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -14.1533
+    ],
+    [
+     "<|im_end|>",
+     -14.2705
+    ],
+    [
+     " \"_",
+     -14.2783
+    ],
+    [
+     " \"(",
+     -14.3877
+    ],
+    [
+     " line",
+     -14.458
+    ],
+    [
+     " ",
+     -15.1377
+    ],
+    [
+     " \"$",
+     -15.4268
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.4689
+    ],
+    [
+     " line",
+     -13.3751
+    ],
+    [
+     "Line",
+     -13.4845
+    ],
+    [
+     "the",
+     -13.8986
+    ],
+    [
+     "lines",
+     -14.9611
+    ],
+    [
+     "l",
+     -15.1173
+    ],
+    [
+     "page",
+     -15.3126
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.4993
+    ],
+    [
+     " null",
+     -14.7571
+    ],
+    [
+     ")\":",
+     -15.5696
+    ],
+    [
+     "**:",
+     -15.804
+    ],
+    [
+     "”:",
+     -16.0696
+    ],
+    [
+     "\",",
+     -16.1165
+    ],
+    [
+     " \":",
+     -16.2415
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0398,
+   "top": [
+    [
+     " \"",
+     -0.0398
+    ],
+    [
+     " null",
+     -3.2607
+    ],
+    [
+     " [\"",
+     -7.7529
+    ],
+    [
+     " \"(",
+     -10.245
+    ],
+    [
+     " {\"",
+     -10.4872
+    ],
+    [
+     " ",
+     -10.62
+    ],
+    [
+     " \"\"",
+     -10.9638
+    ],
+    [
+     "null",
+     -11.0888
+    ]
+   ]
+  },
+  {
+   "token": "Specific",
+   "logprob": -0.2432,
+   "top": [
+    [
+     "Specific",
+     -0.2432
+    ],
+    [
+     "s",
+     -2.9258
+    ],
+    [
+     "Actual",
+     -2.9985
+    ],
+    [
+     "J",
+     -3.0022
+    ],
+    [
+     "L",
+     -4.0977
+    ],
+    [
+     "specific",
+     -5.0244
+    ],
+    [
+     "NET",
+     -5.9287
+    ],
+    [
+     "Net",
+     -5.9307
+    ]
+   ]
+  },
+  {
+   "token": " fuel",
+   "logprob": -0.0,
+   "top": [
+    [
+     " fuel",
+     -0.0
+    ],
+    [
+     "fuel",
+     -10.7668
+    ],
+    [
+     " Fuel",
+     -12.173
+    ],
+    [
+     " fu",
+     -12.4699
+    ],
+    [
+     " ",
+     -12.7824
+    ],
+    [
+     " f",
+     -13.1261
+    ],
+    [
+     "Fuel",
+     -13.4465
+    ],
+    [
+     " fund",
+     -13.5636
+    ]
+   ]
+  },
+  {
+   "token": " consumption",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " consumption",
+     -0.0002
+    ],
+    [
+     " consum",
+     -9.0761
+    ],
+    [
+     " combustion",
+     -10.4979
+    ],
+    [
+     " con",
+     -11.2557
+    ],
+    [
+     "consum",
+     -11.3886
+    ],
+    [
+     " Consumption",
+     -11.412
+    ],
+    [
+     " c",
+     -11.5995
+    ],
+    [
+     " ",
+     -11.9823
+    ]
+   ]
+  }
+ ]
+}

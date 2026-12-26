@@ -1,0 +1,20 @@
+{
+ "text": "```\nm=1\nlim (z=0) = -1 ----①\n\nsidee at z=1 => lim (z->1) ((z-1)-f(z)) = lim (z->1) (2z+1/z)\nz=0, and z=1 => 3\nlim (z->1) (-1+3) = 2\n\nSolution\nSum of residues at z=0, and z=1\n= 2\n```",
+ "finish": "stop",
+ "seconds": 10.17,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1381,
+  "completion_tokens": 102,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "64c821672dd91470a6125f8ba1e49c8ca7817bc836f76a39cd0e0cc53f7f5dac"
+ ],
+ "at": "2026-12-26T03:18:10+0000"
+}

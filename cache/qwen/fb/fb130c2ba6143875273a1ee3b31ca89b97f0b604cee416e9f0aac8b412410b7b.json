@@ -1,0 +1,20 @@
+{
+ "text": "```\n\\int_{t_i}^{t_f} dt = - \\frac{A_t}{A} \\times \\frac{1}{\\sqrt{2g}} \\frac{dH}{\\sqrt{H}}\nt = - \\frac{A_t}{A_0} \\frac{1}{\\sqrt{2g}} \\int_{H_i}^{H_f} \\frac{dH}{\\sqrt{H}}\nt = - \\frac{A_t}{A_0} \\frac{1}{\\sqrt{2g}} 2 [\\sqrt{H_f} - \\sqrt{H_i}]\n```",
+ "finish": "stop",
+ "seconds": 12.55,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1412,
+  "completion_tokens": 133,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "29a48919b5c1555610ebcd06e41829c814734ff039de055120e1a0ffa8de1bf4"
+ ],
+ "at": "2026-12-26T02:56:21+0000"
+}

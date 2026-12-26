@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2022 MT Question 57\n\nSolution\n\nGiven:\n\\[ V_m = 7 \\times 10^{-6} \\, m^3/mol \\]\n\\[ T = 500K \\]\n\\[ R = 8.314 \\, J \\, mol^{-1} \\, K^{-1} \\]\n\nIsothermal compressibility\n\\[ \\kappa_T = 8 \\times 10^{-12} \\, Pa^{-1} \\]\n\nIsobaric expansivity\n\\[ \\alpha_P = 6 \\times 10^{-5} \\, K^{-1} \\]\n\nFormula:\n\\[ C_p - C_v = \\frac{\\alpha_P^2 V T}{R \\kappa_T} \\]\n\n\\[ C_p - C_v = \\frac{(6 \\times 10^{-5})^2 \\times 7 \\times 10^{-6} \\times 500}{8 \\times 10^{-12}} \\]\n\n\\[ = \\frac{36 \\times 35 \\times 10^{-2}}{8} \\]\n\n\\[ C_p - C_v = 1.575 \\]\n\nDulong-Petit's law:\nMolar heat capacity of all elemental solids will have the value of \\( 3R \\) @ RT which is independent of atomic mass & crystal structure\n\\[ C_p = 3R = 24.942 \\, J \\, mol^{-1} \\, K^{-1} \\]\n\nFrom Dulong-Petit's law\n\\[ C_p = 24.942 \\]\n\\[ C_v = 23.367 \\]\n\n\\[ \\frac{C_p}{C_v} = \\frac{24.942}{23.367} = 1.067 \\]\n\nNPTEL course/video:\nLec-14 Thermodynamic Property Relations-II of Basic Thermodynamics course by Prof. S. K. Som,\nDepartment of Mechanical Engineering, IIT Kharagpur\n\nText book reference:\nDavid. R. Gaskell, \"Introduction to the Thermodynamics of Materials\", 6th Edition(2018, CRC Press)",
+ "finish": "stop",
+ "seconds": 43.05,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1751,
+  "completion_tokens": 472,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5f8b050f0502ec03ac9a0fb84dba536db446e7e143e0cdafbd4ecad726f41830"
+ ],
+ "at": "2026-12-26T03:11:16+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "The text in the image is as follows:\n\n```\nF*(x̄) = ∑ωi G(||x̄ - F̄i||c)\nfor the case of Gaussian\nG(||x̄ - F̄i||c) = exp[-(x̄ - F̄i)^T C^T C(x̄ - F̄i)]\n               = exp[-½ (x̄ - F̄i)^T Σ^-1 (x̄ - F̄i)]\nwhere, the inverse matrix Σ^-1 is defined by\n       ½ Σ^-1 = C^T C\nand Σ is the covariance matrix.\n```",
+ "finish": "stop",
+ "seconds": 15.28,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 566,
+  "completion_tokens": 147,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "51ddd09797cbd88dbbb0ecb18a86db43a832e1c40da075c5117f0331f50c36fa"
+ ],
+ "at": "2026-12-25T21:25:25+0000"
+}

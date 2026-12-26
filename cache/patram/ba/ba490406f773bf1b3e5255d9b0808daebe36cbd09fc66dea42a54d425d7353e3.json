@@ -1,0 +1,20 @@
+{
+ "text": "easier to work with the log likelihood\n$$\\log L(\\lambda) = \\underline{\\lambda}(\\lambda) = 7 \\log \\left(\\frac{1}{\\lambda}\\right) + 21 \\log \\lambda + 2 \\sum_{i=1}^{7} \\log x_i$$\n$$- \\lambda \\sum_{i=1}^{7} x_i$$\nNow, differentiating with respect to $\\lambda$,\n$$\\frac{d\\lambda(\\lambda)}{d\\lambda} = \\frac{21}{\\lambda} - \\sum_{i=1}^{7} x_i$$\nSet the derivative equal to zero for\nmaximization\n$$E(\\hat{\\lambda} - \\lambda)$$",
+ "finish": "stop",
+ "seconds": 31.2,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2180,
+  "completion_tokens": 160,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cd65eb052a3b2393f8c7aa4cd299dbb4bb66bedafd65264193fe05ada3a0e1c3"
+ ],
+ "at": "2026-12-26T02:05:58+0000"
+}

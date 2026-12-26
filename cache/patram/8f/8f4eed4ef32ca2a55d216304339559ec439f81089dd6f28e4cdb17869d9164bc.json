@@ -1,0 +1,20 @@
+{
+ "text": "$$\n= \\frac{1}{(m-1)!} \\lim_{z \\to 0} \\left\\{ z f(z) \\right\\} = \\lim_{z \\to 0} \\left[ \\frac{z}{z-1} \\right]\n$$\n$$\nm=1\n$$\n$$\n\\text{residue at } (z=0) = -1 \\quad \\text{—①}\n$$\n$$\n\\text{residue at } z=1 \\Rightarrow \\lim_{z \\to 1} \\left( (z-1) f(z) \\right) = \\lim_{z \\to 1} \\left( \\frac{z^2+1}{z} \\right)\n$$\n$$\n= 3 \\quad \\text{—②}\n$$\n$$\nz=0, \\text{ and } z=1 \\Rightarrow -1 + 3 = 2\n$$\nGATE 2025 | IN | Q.33\n4/6\nSolution\nSum of residues at $z=0$, and $z=1$\n$$\n=\n$$",
+ "finish": "stop",
+ "seconds": 42.52,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2265,
+  "completion_tokens": 245,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7feb1e6e6d15068ec31172106cfc80689876860b141ecb9e8dc8e5fc1df4eacd"
+ ],
+ "at": "2026-12-26T01:47:30+0000"
+}

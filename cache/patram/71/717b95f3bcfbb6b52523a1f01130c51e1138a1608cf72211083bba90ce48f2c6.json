@@ -1,0 +1,20 @@
+{
+ "text": "HTTP Protocol (4)\n\n• Many header fields specify capabilities and content\n\t– E.g., Content-Type: text/html, Cookie: lect=8-4-http\n\n<table><tr><th>Function</th><th>Example Headers</th></tr><tr><td>Browser capabilities\n(client → server)</td><td>User-Agent, Accept, Accept-Charset, Accept-Encoding, Accept-Language</td></tr><tr><td>Caching related\n(mixed directions)</td><td>If-Modified-Since, If-None-Match, Date, Last-Modified, Expires, Cache-Control, ETag</td></tr><tr><td>Browser context\n(client → server)</td><td>Cookie, Referrer, Authorization, Host</td></tr><tr><td>Content delivery\n(server → client)</td><td>Content-Encoding, Content-Length, Content-Type, Content-Language, Content-Range, Set-Cookie</td></tr></table>\n\nCSE 461 University of Washington\n\n12",
+ "finish": "stop",
+ "seconds": 30.93,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1414,
+  "completion_tokens": 209,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3d0a10ff0c358613e0dc3c20de77aaf89979958ad138a4a271844e84bba1baa0"
+ ],
+ "at": "2026-12-25T20:20:18+0000"
+}

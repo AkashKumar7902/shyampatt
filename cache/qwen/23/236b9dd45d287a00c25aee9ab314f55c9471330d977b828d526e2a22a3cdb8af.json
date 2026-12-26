@@ -1,0 +1,20 @@
+{
+ "text": "Suppose for \\( A \\in R^{m \\times n} \\), \\( m < n \\),\nwe have \\( b \\in R^n \\):\n\\[ AB = b \\]\nNow, look for \\( \\xi \\neq 0 \\):\n\\[ A\\xi = 0 \\]\nClearly such a \\( \\xi \\) exists!\n\\[ A(\\beta + \\alpha\\xi) = AB + \\alpha A\\xi = b + 0 = b \\]\n\\((\\alpha \\in R)\\)",
+ "finish": "stop",
+ "seconds": 12.29,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1332,
+  "completion_tokens": 108,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ceba1acdd874762c0a79fbc47008fcf86f15662026e98e472725168217530019"
+ ],
+ "at": "2026-12-26T02:09:32+0000"
+}

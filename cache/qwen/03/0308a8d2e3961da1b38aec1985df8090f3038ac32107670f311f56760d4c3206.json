@@ -1,0 +1,20 @@
+{
+ "text": "The image contains handwritten mathematical expressions. Here is the content transcribed and formatted in LaTeX:\n\n```latex\n\\begin{align*}\n& \\text{LHS} \\left[ u_0 f' \\right] \\left[ \\theta' \\frac{\\partial n}{\\partial x} \\right] - \\left[ f' \\sqrt{v u_0} \\cdot \\frac{\\partial n}{\\partial x} + f \\frac{\\partial n}{\\partial x} \\right] \\theta' \\sqrt{\\frac{u_0}{v_x}} \\\\\n& \\text{RHS} \\left[ u_0 f' \\right] \\left[ \\theta' \\frac{\\partial n}{\\partial x} \\right] - \\left[ f' u_0 \\frac{\\partial n}{\\partial x} + f \\theta' \\sqrt{\\frac{u_0}{v_x}} \\cdot \\frac{d n}{d x} \\right] \\\\\n& \\quad - f \\theta' \\cdot \\sqrt{\\frac{u_0}{v_x}} \\frac{d n}{d x} + \\frac{f' u_0 \\theta}{q} \\frac{d G}{d x} \\\\\n& = \\alpha \\frac{u_0}{v_x} \\theta'' + \\frac{\\gamma}{q (z_0 - z)} \\frac{u_0^3}{v_x} (\\theta'')^2\n\\end{align*}\n```\n\nThis LaTeX code should render the mathematical expressions shown in the image.",
+ "finish": "stop",
+ "seconds": 38.33,
+ "usage": {
+  "prompt_tokens": 2459,
+  "total_tokens": 2795,
+  "completion_tokens": 336,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "950bb96d1957b34980252e7d74b96a2aff7129b35286411ed81aed32c88693b0"
+ ],
+ "at": "2026-12-25T21:55:29+0000"
+}

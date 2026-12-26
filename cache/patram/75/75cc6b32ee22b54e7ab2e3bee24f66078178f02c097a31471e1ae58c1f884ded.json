@@ -1,0 +1,212 @@
+{
+ "text": "RC circuit: example",
+ "finish": "stop",
+ "seconds": 1.18,
+ "usage": {
+  "prompt_tokens": 2024,
+  "total_tokens": 2029,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: series RC 5k 1 microfarad me capacitor voltage aur current ka waveform 10 V input\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "f5253e81482154d941865dd21460bf8dc4f32c6ff86693eb24b86a5560687660"
+ ],
+ "at": "2026-12-25T23:50:11+0000",
+ "first_tokens": [
+  {
+   "token": "RC",
+   "logprob": -0.8276,
+   "top": [
+    [
+     "RC",
+     -0.8276
+    ],
+    [
+     "NOT",
+     -1.0606
+    ],
+    [
+     "V",
+     -2.1359
+    ],
+    [
+     "10",
+     -3.0598
+    ],
+    [
+     "R",
+     -4.3967
+    ],
+    [
+     "5",
+     -5.0842
+    ],
+    [
+     "RS",
+     -5.6623
+    ],
+    [
+     "M",
+     -5.7561
+    ]
+   ]
+  },
+  {
+   "token": " circuit",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " circuit",
+     -0.0001
+    ],
+    [
+     " ",
+     -10.8234
+    ],
+    [
+     " circ",
+     -11.3547
+    ],
+    [
+     " Circuit",
+     -11.8781
+    ],
+    [
+     ":",
+     -12.1516
+    ],
+    [
+     "ircuit",
+     -12.8
+    ],
+    [
+     " cir",
+     -12.8312
+    ],
+    [
+     " circle",
+     -12.9172
+    ]
+   ]
+  },
+  {
+   "token": ":",
+   "logprob": -0.0006,
+   "top": [
+    [
+     ":",
+     -0.0006
+    ],
+    [
+     " :",
+     -8.0039
+    ],
+    [
+     " example",
+     -8.6523
+    ],
+    [
+     ";",
+     -10.8632
+    ],
+    [
+     ",",
+     -11.4961
+    ],
+    [
+     "<|im_end|>",
+     -12.0429
+    ],
+    [
+     " ",
+     -12.6367
+    ],
+    [
+     "::",
+     -13.1289
+    ]
+   ]
+  },
+  {
+   "token": " example",
+   "logprob": -0.0007,
+   "top": [
+    [
+     " example",
+     -0.0007
+    ],
+    [
+     " ",
+     -7.5187
+    ],
+    [
+     "example",
+     -10.0969
+    ],
+    [
+     " ex",
+     -10.925
+    ],
+    [
+     " exam",
+     -11.0266
+    ],
+    [
+     " examples",
+     -11.55
+    ],
+    [
+     " Example",
+     -11.5969
+    ],
+    [
+     " exemple",
+     -11.8781
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0019,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0019
+    ],
+    [
+     "\n",
+     -6.9025
+    ],
+    [
+     "\n\n",
+     -8.1173
+    ],
+    [
+     " V",
+     -8.8869
+    ],
+    [
+     "  \n",
+     -9.215
+    ],
+    [
+     " R",
+     -9.3869
+    ],
+    [
+     " ",
+     -10.2775
+    ],
+    [
+     " +",
+     -11.2228
+    ]
+   ]
+  }
+ ]
+}

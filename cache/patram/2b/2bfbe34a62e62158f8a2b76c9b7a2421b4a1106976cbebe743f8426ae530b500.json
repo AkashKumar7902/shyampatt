@@ -1,0 +1,326 @@
+{
+ "text": "L dI/dt + R",
+ "finish": "stop",
+ "seconds": 1.7,
+ "usage": {
+  "prompt_tokens": 2017,
+  "total_tokens": 2025,
+  "completion_tokens": 8,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: input pulse zero hone ke baad RL circuit me current decay ka equation\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "8c721e2bd2481bfee474b257ca6cc8786801710bce7d4e22407ee4f14981ab08"
+ ],
+ "at": "2026-12-25T23:37:59+0000",
+ "first_tokens": [
+  {
+   "token": "L",
+   "logprob": -0.4735,
+   "top": [
+    [
+     "L",
+     -0.4735
+    ],
+    [
+     "NOT",
+     -1.1086
+    ],
+    [
+     "LC",
+     -3.5906
+    ],
+    [
+     "LR",
+     -5.1375
+    ],
+    [
+     "LTR",
+     -6.0164
+    ],
+    [
+     "OCR",
+     -6.9734
+    ],
+    [
+     "Not",
+     -7.4578
+    ],
+    [
+     "RC",
+     -7.9773
+    ]
+   ]
+  },
+  {
+   "token": " d",
+   "logprob": -0.1369,
+   "top": [
+    [
+     " d",
+     -0.1369
+    ],
+    [
+     " (",
+     -2.7912
+    ],
+    [
+     " di",
+     -3.2814
+    ],
+    [
+     " *",
+     -5.0871
+    ],
+    [
+     "d",
+     -5.4894
+    ],
+    [
+     " DI",
+     -5.843
+    ],
+    [
+     "(d",
+     -6.4641
+    ],
+    [
+     "",
+     -6.6398
+    ]
+   ]
+  },
+  {
+   "token": "I",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "I",
+     -0.0015
+    ],
+    [
+     " I",
+     -6.8882
+    ],
+    [
+     "/d",
+     -9.4546
+    ],
+    [
+     "",
+     -10.1187
+    ],
+    [
+     "İ",
+     -10.7749
+    ],
+    [
+     "\\",
+     -11.0562
+    ],
+    [
+     "Id",
+     -11.0718
+    ],
+    [
+     "L",
+     -11.1187
+    ]
+   ]
+  },
+  {
+   "token": "/d",
+   "logprob": -0.1074,
+   "top": [
+    [
+     "/d",
+     -0.1074
+    ],
+    [
+     " /",
+     -3.1335
+    ],
+    [
+     " dt",
+     -3.2937
+    ],
+    [
+     "\n",
+     -4.5222
+    ],
+    [
+     "/",
+     -4.9128
+    ],
+    [
+     "dt",
+     -8.0339
+    ],
+    [
+     "  \n",
+     -8.3738
+    ],
+    [
+     "/t",
+     -8.4909
+    ]
+   ]
+  },
+  {
+   "token": "t",
+   "logprob": -0.0006,
+   "top": [
+    [
+     "t",
+     -0.0006
+    ],
+    [
+     "T",
+     -7.6773
+    ],
+    [
+     " t",
+     -9.6695
+    ],
+    [
+     "τ",
+     -11.9742
+    ],
+    [
+     "т",
+     -12.3258
+    ],
+    [
+     "tt",
+     -12.4664
+    ],
+    [
+     "I",
+     -12.6539
+    ],
+    [
+     "x",
+     -12.8101
+    ]
+   ]
+  },
+  {
+   "token": " +",
+   "logprob": -0.0024,
+   "top": [
+    [
+     " +",
+     -0.0024
+    ],
+    [
+     "+",
+     -6.6264
+    ],
+    [
+     " ",
+     -7.935
+    ],
+    [
+     " =",
+     -8.2084
+    ],
+    [
+     " R",
+     -9.2788
+    ],
+    [
+     "<|im_end|>",
+     -9.4741
+    ],
+    [
+     "\n",
+     -10.3881
+    ],
+    [
+     " RL",
+     -10.4663
+    ]
+   ]
+  },
+  {
+   "token": " R",
+   "logprob": -0.7183,
+   "top": [
+    [
+     " R",
+     -0.7183
+    ],
+    [
+     " RL",
+     -1.3707
+    ],
+    [
+     " RI",
+     -1.4
+    ],
+    [
+     " IR",
+     -6.3922
+    ],
+    [
+     " RE",
+     -6.4312
+    ],
+    [
+     " RR",
+     -6.5484
+    ],
+    [
+     " Ri",
+     -7.15
+    ],
+    [
+     " RC",
+     -7.2281
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.327,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.327
+    ],
+    [
+     " I",
+     -1.7054
+    ],
+    [
+     " =",
+     -2.6854
+    ],
+    [
+     "=",
+     -5.6317
+    ],
+    [
+     "0",
+     -5.784
+    ],
+    [
+     "l",
+     -6.1044
+    ],
+    [
+     "",
+     -6.1317
+    ],
+    [
+     " ",
+     -6.5458
+    ]
+   ]
+  }
+ ]
+}

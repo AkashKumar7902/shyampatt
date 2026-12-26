@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.07,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2020,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: what is degree of a field extension and how to find it\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "62cf02a3f8f75102203b494f2c56d2637b77be194d4f0baab666a1f63b70d0a8"
+ ],
+ "at": "2026-12-25T23:33:42+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.1645,
+   "top": [
+    [
+     "NOT",
+     -0.1645
+    ],
+    [
+     "K",
+     -2.7904
+    ],
+    [
+     "degree",
+     -3.2622
+    ],
+    [
+     "pol",
+     -4.4379
+    ],
+    [
+     "Sup",
+     -4.4906
+    ],
+    [
+     "not",
+     -5.4125
+    ],
+    [
+     "deg",
+     -5.5238
+    ],
+    [
+     "Not",
+     -6.0766
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.6514
+    ],
+    [
+     " on",
+     -11.8233
+    ],
+    [
+     " OR",
+     -11.9874
+    ],
+    [
+     " AN",
+     -12.6983
+    ],
+    [
+     " AT",
+     -12.7921
+    ],
+    [
+     " ONE",
+     -13.0811
+    ],
+    [
+     " UP",
+     -13.2452
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.2579
+    ],
+    [
+     " This",
+     -11.5469
+    ],
+    [
+     " this",
+     -11.836
+    ],
+    [
+     " THE",
+     -13.086
+    ],
+    [
+     "This",
+     -13.3907
+    ],
+    [
+     "_this",
+     -14.125
+    ],
+    [
+     " NOT",
+     -14.3985
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.9115
+    ],
+    [
+     " BO",
+     -10.4584
+    ],
+    [
+     " Board",
+     -11.7865
+    ],
+    [
+     "_BOARD",
+     -12.724
+    ],
+    [
+     "_board",
+     -12.7631
+    ],
+    [
+     " board",
+     -12.8724
+    ],
+    [
+     " BOOK",
+     -13.6849
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0003,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0003
+    ],
+    [
+     "\n\n",
+     -8.1328
+    ],
+    [
+     ".",
+     -10.4765
+    ],
+    [
+     "\n",
+     -11.914
+    ],
+    [
+     " —",
+     -12.2734
+    ],
+    [
+     "  \n",
+     -12.9219
+    ],
+    [
+     " (",
+     -13.2734
+    ],
+    [
+     "</",
+     -13.5
+    ]
+   ]
+  }
+ ]
+}

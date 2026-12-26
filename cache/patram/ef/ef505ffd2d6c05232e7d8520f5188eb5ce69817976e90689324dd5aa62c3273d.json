@@ -1,0 +1,20 @@
+{
+ "text": "Round-Robin Queuing\n\n• Idea to improve fairness:\n\t– Queue packets separately for each flow; take one packet in turn from each non-empty flow at the next output time\n\n<img alt=\"Diagram of Round-Robin Queuing showing three flows (Flow 1, Flow 2, Flow 3) with separate queues. Inputs are shown on the left, and the output is on the right. A pink arrow labeled 'Round robin output' indicates the order of packet selection.\"/>\n\nThe diagram illustrates the Round-Robin Queuing process. On the left, three arrows labeled 'Inputs' point to three separate queues. The top queue is labeled 'Flow 1' and contains two grey packets. The middle queue is labeled 'Flow 2' and contains seven pink packets. The bottom queue is labeled 'Flow 3' and contains three blue packets. Below the queues, the text 'Per flow queues' is written. A pink curved arrow labeled 'Round robin output' points from the queues to the right, where a single horizontal line represents the output. This indicates that packets are selected in a round-robin fashion, taking one packet from each non-empty queue in turn.\n\nIntroduction to Computer Networks\n\n5",
+ "finish": "stop",
+ "seconds": 39.82,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1454,
+  "completion_tokens": 249,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b6058bfc854553dca2ccf1301186c68a665b72a82b715c3585a779edf4111900"
+ ],
+ "at": "2026-12-25T20:21:51+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# JET AIRCRAFT PROPULSION\n\nTypical propulsive efficiency of small aircraft engines of similar power\n\n\\begin{tikzpicture}\n    \\begin{axis}[\n        title={},\n        xlabel={Flight Mach no.},\n        ylabel={Propulsive Efficiency, \\%},\n        xmin=0, xmax=1,\n        ymin=0, ymax=100,\n        xtick={0,0.25,0.5,0.75,1},\n        ytick={0,20,40,60,80,100},\n        legend pos=north west,\n        ymajorgrids=true,\n        grid style=dashed,\n    ]\n    \n    \\addplot[\n        domain=0:1,\n        samples=200,\n        color=red,\n    ] {80 - 20 * (x - 0.5)^2};\n    \\addlegendentry{Turbo-prop engine}\n    \n    \\addplot[\n        domain=0:1,\n        samples=200,\n        color=blue,\n    ] {90 - 30 * (x - 0.5)^2};\n    \\addlegendentry{Turbofan}\n    \n    \\addplot[\n        domain=0:1,\n        samples=200,\n        color=green,\n    ] {95 - 40 * (x - 0.5)^2};\n    \\addlegendentry{Turbojets}\n    \n    \\addplot[\n        domain=0:1,\n        samples=200,\n        color=purple,\n    ] {90 - 20 * (x - 0.5)^2};\n    \\addlegendentry{Prop-fans}\n    \n    \\end{axis}\n\\end{tikzpicture}\n```",
+ "finish": "stop",
+ "seconds": 29.49,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 810,
+  "completion_tokens": 386,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8e266f383d9442926794c6160c54dc29bca77541da76ddcc045574b181ee936d"
+ ],
+ "at": "2026-12-26T01:53:44+0000"
+}

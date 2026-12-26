@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Maintenance phase consumes maximum effort.\"}",
+ "finish": "stop",
+ "seconds": 4.09,
+ "usage": {
+  "prompt_tokens": 2883,
+  "total_tokens": 2900,
+  "completion_tokens": 17,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: which phase of software life cycle takes the most effort\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "88dda69d5cead6a6eda6139a6142a606801061d5f4ef362034e283bac3b6934d"
+ ],
+ "at": "2026-12-25T23:37:23+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0653,
+   "top": [
+    [
+     "{\"",
+     -0.0653
+    ],
+    [
+     "```",
+     -3.0626
+    ],
+    [
+     "{\n",
+     -4.3126
+    ],
+    [
+     "[\"",
+     -6.9571
+    ],
+    [
+     "[",
+     -7.918
+    ],
+    [
+     "true",
+     -7.9844
+    ],
+    [
+     "The",
+     -8.3594
+    ],
+    [
+     "\"",
+     -9.1719
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0017,
+   "top": [
+    [
+     "shown",
+     -0.0017
+    ],
+    [
+     "Shown",
+     -6.867
+    ],
+    [
+     " shown",
+     -8.3279
+    ],
+    [
+     "show",
+     -8.4373
+    ],
+    [
+     "sh",
+     -10.1638
+    ],
+    [
+     "answer",
+     -10.5545
+    ],
+    [
+     "seen",
+     -10.5779
+    ],
+    [
+     "shows",
+     -11.7654
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.1619
+    ],
+    [
+     ")\":",
+     -15.1228
+    ],
+    [
+     "\":\"",
+     -15.1775
+    ],
+    [
+     "\\\":",
+     -15.3416
+    ],
+    [
+     " true",
+     -15.7166
+    ],
+    [
+     "':",
+     -15.9119
+    ],
+    [
+     "**:",
+     -16.5212
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0077,
+   "top": [
+    [
+     " true",
+     -0.0077
+    ],
+    [
+     " false",
+     -4.9183
+    ],
+    [
+     " \"",
+     -8.3285
+    ],
+    [
+     "true",
+     -9.9808
+    ],
+    [
+     " [\"",
+     -11.8714
+    ],
+    [
+     " null",
+     -12.0355
+    ],
+    [
+     " True",
+     -12.2699
+    ],
+    [
+     " {\"",
+     -13.6605
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0005,
+   "top": [
+    [
+     ",",
+     -0.0005
+    ],
+    [
+     "}",
+     -7.6249
+    ],
+    [
+     ",\"",
+     -12.0038
+    ],
+    [
+     "}\n",
+     -14.1132
+    ],
+    [
+     " \"",
+     -14.996
+    ],
+    [
+     "}\n\n",
+     -15.5272
+    ],
+    [
+     "<|im_end|>",
+     -15.6444
+    ],
+    [
+     ".",
+     -15.6679
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.1147
+    ],
+    [
+     " [\"",
+     -14.5522
+    ],
+    [
+     " line",
+     -14.7632
+    ],
+    [
+     " \"_",
+     -14.896
+    ],
+    [
+     "<|im_end|>",
+     -14.896
+    ],
+    [
+     " null",
+     -14.9038
+    ],
+    [
+     " ",
+     -15.0679
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     " line",
+     -13.5497
+    ],
+    [
+     "label",
+     -13.5497
+    ],
+    [
+     "Line",
+     -13.6903
+    ],
+    [
+     "the",
+     -14.5653
+    ],
+    [
+     "lines",
+     -14.706
+    ],
+    [
+     "page",
+     -15.5185
+    ],
+    [
+     "text",
+     -15.7138
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.5498
+    ],
+    [
+     ")\":",
+     -15.4795
+    ],
+    [
+     " \":",
+     -16.0107
+    ],
+    [
+     "**:",
+     -16.1201
+    ],
+    [
+     "”:",
+     -16.1904
+    ],
+    [
+     "':",
+     -16.7295
+    ],
+    [
+     "\">",
+     -16.8701
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0856,
+   "top": [
+    [
+     " \"",
+     -0.0856
+    ],
+    [
+     " \"-",
+     -2.5515
+    ],
+    [
+     " null",
+     -6.152
+    ],
+    [
+     " [\"",
+     -7.1442
+    ],
+    [
+     " \"--",
+     -7.7223
+    ],
+    [
+     " \"\\\"",
+     -8.9255
+    ],
+    [
+     " \"(",
+     -9.7653
+    ],
+    [
+     " -",
+     -9.9216
+    ]
+   ]
+  },
+  {
+   "token": "Maintenance",
+   "logprob": -0.3973,
+   "top": [
+    [
+     "Maintenance",
+     -0.3973
+    ],
+    [
+     "Among",
+     -1.5706
+    ],
+    [
+     "–",
+     -2.4399
+    ],
+    [
+     "Testing",
+     -4.0574
+    ],
+    [
+     "Within",
+     -5.8367
+    ],
+    [
+     "Maint",
+     -6.2801
+    ],
+    [
+     "among",
+     -6.7352
+    ],
+    [
+     " –",
+     -7.3133
+    ]
+   ]
+  },
+  {
+   "token": " phase",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " phase",
+     -0.0001
+    ],
+    [
+     " Phase",
+     -10.7755
+    ],
+    [
+     "\"}",
+     -11.1817
+    ],
+    [
+     "phase",
+     -11.3848
+    ],
+    [
+     " ",
+     -11.502
+    ],
+    [
+     " phases",
+     -12.2286
+    ],
+    [
+     "-phase",
+     -12.7442
+    ],
+    [
+     " phrase",
+     -13.5489
+    ]
+   ]
+  },
+  {
+   "token": " consumes",
+   "logprob": -0.0003,
+   "top": [
+    [
+     " consumes",
+     -0.0003
+    ],
+    [
+     " consum",
+     -8.952
+    ],
+    [
+     "consum",
+     -9.9207
+    ],
+    [
+     " consumed",
+     -10.5145
+    ],
+    [
+     " consume",
+     -11.3426
+    ],
+    [
+     " consumers",
+     -11.3426
+    ],
+    [
+     " Consum",
+     -11.5614
+    ],
+    [
+     "\"}",
+     -11.6864
+    ]
+   ]
+  }
+ ]
+}

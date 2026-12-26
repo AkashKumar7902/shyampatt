@@ -1,0 +1,20 @@
+{
+ "text": "Inferring Loss from ACKs\n\n- TCP uses a cumulative ACK\n  - Carries highest in-order seq. number\n  - Normally a steady advance\n- Duplicate ACKs give us hints about what data hasn’t arrived\n  - Tell us some new data did arrive, but it was not next segment\n  - Thus the next segment may be lost\n\nCSE 461 University of Washington\n4",
+ "finish": "stop",
+ "seconds": 12.11,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 793,
+  "completion_tokens": 85,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a4749dbd5508e0097442938f2af0ff148f738ff1780ac30cdcac81478c3fd0ad"
+ ],
+ "at": "2026-12-25T21:29:02+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# Final Similarity Equation - L8(6/11)\n\nHence the final similarity equation will read as\n\n$$\n\\theta'' + Pr \\left[ \\left( \\frac{m+1}{2} \\right) \\theta' - \\gamma \\theta + 2 Ec (f'')^2 \\right] = 0 \\tag{6}\n$$\n\nwhere $Ec = (U^2(x)/2)/(Cp \\Delta T_{ref} x^\\gamma)$. If $Ec \\neq 0$, $\\gamma = 2m$\n\nThe Boundary Conditions are:\n\n$$\n\\theta(0) = 1 \\quad \\text{and} \\quad \\theta(\\infty) = 0\n$$\n\nSolution: $\\theta(\\eta) = F(m, B_r, Pr, \\gamma, Ec)$ If $Ec \\neq 0$, $\\gamma = 2m$\n\nMarch 28, 2013 8 / 13\n```",
+ "finish": "stop",
+ "seconds": 30.27,
+ "usage": {
+  "prompt_tokens": 2441,
+  "total_tokens": 2652,
+  "completion_tokens": 211,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "50a597c92d6363b1c8919764d2c49238594ac968d5fdd83849cdf17d6eb8357c"
+ ],
+ "at": "2026-12-25T20:40:49+0000"
+}

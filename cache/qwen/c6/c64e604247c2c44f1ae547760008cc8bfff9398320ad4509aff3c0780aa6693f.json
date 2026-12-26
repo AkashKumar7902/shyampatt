@@ -1,0 +1,20 @@
+{
+ "text": "Here is the handwritten content from the image, converted to LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\[\n\\text{LHS: } \\left[ U_{0} \\theta' \\right] \\left[ \\theta' \\frac{\\partial n}{\\partial x} \\right] - \\left[ f' \\cdot \\sqrt{u_{0}} u_{0x} \\cdot \\frac{\\partial n}{\\partial x} + f \\theta \\frac{\\partial n}{\\partial x} \\right] \\theta' \\sqrt{\\frac{u_{0}}{v_{x}}} \n\\]\n\n\\[\n\\text{LHS: } \\left[ U_{0} \\theta' \\right] \\left[ \\theta' \\frac{\\partial n}{\\partial x} \\right] - \\left[ f' \\cdot \\sqrt{u_{0}} u_{0x} \\cdot \\frac{\\partial n}{\\partial x} + f \\theta \\frac{\\partial n}{\\partial x} \\right] \\theta' \\sqrt{\\frac{u_{0}}{v_{x}}} \n\\]\n\n\\[\n- f \\theta' \\cdot \\sqrt{\\frac{u_{0}}{v_{x}}} \\frac{\\partial n}{\\partial x} + \\frac{f' u_{0} \\theta}{q} \\frac{\\partial q}{\\partial x}\n\\]\n\n\\[\n= \\alpha \\frac{U_{0}}{v_{x}} \\theta'' \\times \\frac{2}{q(1-u)} \\cdot \\frac{u^{3}}{v_{x}} (k'')^{2}\n\\]\n\n\\end{document}\n```\n\nThis LaTeX code should produce a document that matches the handwritten content in the image.",
+ "finish": "stop",
+ "seconds": 40.7,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1923,
+  "completion_tokens": 394,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "97d4f3cecbf34c9fb7f29f5ddeeef305dd7ebdcc5d12aee8288132c50ee34cd3"
+ ],
+ "at": "2026-12-25T21:55:19+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Similarity Equation - II - L8(5/11)\n\nHence the similarity equation will read as\n\nθ'' + Pr [(m+1)/2] f θ' - f' (x dG / G dx) + 2 Ec_x (f')^2 = 0\n\n(5)\n\nSimilarity solutions are possible only when\n- (x G)(dG/dx) = constant (γ, say) or\nG(x) = T_w(x) - T_∞ = ΔT_ref x^γ\n- Ec_x = (U_∞^2(x)/2)/(Cp(T_w(x) - T_∞)) = constant or\nEc_x = (C^2 / 2 Cp ΔT_ref) (x^(2m)) = constant\n- Hence, γ = 2m when Ec_x ≠ 0 (or, when viscous dissipation is accounted)\n\nMarch 28, 2010\n7:13",
+ "finish": "stop",
+ "seconds": 22.57,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 592,
+  "completion_tokens": 207,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cc568360d944f7e00309deff5ea2743c4b7dffdde902ae7f868a394a3f33daf8"
+ ],
+ "at": "2026-12-25T21:56:52+0000"
+}

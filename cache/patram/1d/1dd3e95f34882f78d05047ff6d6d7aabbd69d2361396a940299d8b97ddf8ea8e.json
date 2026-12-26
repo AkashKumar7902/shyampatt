@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Feasibility studies should help write a 'business case'\"}",
+ "finish": "stop",
+ "seconds": 12.94,
+ "usage": {
+  "prompt_tokens": 2883,
+  "total_tokens": 2906,
+  "completion_tokens": 23,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: what sections to include when writing a business case report\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "b29a612e22f561b379bbecc2debea219aeb6b90c34f7c603503a29b24f5de2b9"
+ ],
+ "at": "2026-12-25T23:43:36+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0485,
+   "top": [
+    [
+     "{\"",
+     -0.0485
+    ],
+    [
+     "```",
+     -3.3278
+    ],
+    [
+     "{\n",
+     -4.7302
+    ],
+    [
+     "true",
+     -7.4177
+    ],
+    [
+     "false",
+     -7.9177
+    ],
+    [
+     "null",
+     -7.988
+    ],
+    [
+     "[\"",
+     -8.2927
+    ],
+    [
+     "\"",
+     -8.6208
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0013,
+   "top": [
+    [
+     "shown",
+     -0.0013
+    ],
+    [
+     "Shown",
+     -7.3031
+    ],
+    [
+     " shown",
+     -8.3109
+    ],
+    [
+     "show",
+     -8.4437
+    ],
+    [
+     "seen",
+     -10.2406
+    ],
+    [
+     "sh",
+     -10.6468
+    ],
+    [
+     "answer",
+     -10.9906
+    ],
+    [
+     "shows",
+     -11.9828
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.1084
+    ],
+    [
+     ")\":",
+     -14.9209
+    ],
+    [
+     "\":\"",
+     -15.0303
+    ],
+    [
+     "\\\":",
+     -15.5693
+    ],
+    [
+     " false",
+     -15.9131
+    ],
+    [
+     "':",
+     -16.0225
+    ],
+    [
+     " true",
+     -16.1943
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0937,
+   "top": [
+    [
+     " true",
+     -0.0937
+    ],
+    [
+     " false",
+     -2.417
+    ],
+    [
+     " \"",
+     -8.8144
+    ],
+    [
+     "true",
+     -9.9082
+    ],
+    [
+     " null",
+     -10.3769
+    ],
+    [
+     "false",
+     -11.8379
+    ],
+    [
+     " True",
+     -11.8457
+    ],
+    [
+     " yes",
+     -13.416
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0025,
+   "top": [
+    [
+     ",",
+     -0.0025
+    ],
+    [
+     "}",
+     -6.0137
+    ],
+    [
+     ",\"",
+     -12.1192
+    ],
+    [
+     "}\n",
+     -13.7364
+    ],
+    [
+     " \"",
+     -14.6739
+    ],
+    [
+     "<|im_end|>",
+     -14.7129
+    ],
+    [
+     "}\n\n",
+     -14.8848
+    ],
+    [
+     ".",
+     -15.4864
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " line",
+     -14.3152
+    ],
+    [
+     " \"(",
+     -14.3777
+    ],
+    [
+     "<|im_end|>",
+     -14.4168
+    ],
+    [
+     " \"_",
+     -14.4793
+    ],
+    [
+     " null",
+     -14.7918
+    ],
+    [
+     " ",
+     -15.5496
+    ],
+    [
+     " \"$",
+     -15.6746
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.8696
+    ],
+    [
+     " line",
+     -13.2993
+    ],
+    [
+     "the",
+     -13.5102
+    ],
+    [
+     "Line",
+     -13.5415
+    ],
+    [
+     "lines",
+     -14.8071
+    ],
+    [
+     "page",
+     -14.9868
+    ],
+    [
+     "text",
+     -15.2368
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.0432
+    ],
+    [
+     " null",
+     -15.301
+    ],
+    [
+     ")\":",
+     -15.7229
+    ],
+    [
+     " \":",
+     -16.2776
+    ],
+    [
+     "”:",
+     -16.2854
+    ],
+    [
+     "**:",
+     -16.2932
+    ],
+    [
+     "\">",
+     -16.5588
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0386,
+   "top": [
+    [
+     " \"",
+     -0.0386
+    ],
+    [
+     " null",
+     -3.3242
+    ],
+    [
+     " [\"",
+     -7.0605
+    ],
+    [
+     " \"-",
+     -7.9316
+    ],
+    [
+     " \"\\\"",
+     -8.623
+    ],
+    [
+     " \"\"",
+     -9.8652
+    ],
+    [
+     " \"'",
+     -9.9277
+    ],
+    [
+     " \"(",
+     -9.9902
+    ]
+   ]
+  },
+  {
+   "token": "Fe",
+   "logprob": -0.1033,
+   "top": [
+    [
+     "Fe",
+     -0.1033
+    ],
+    [
+     "Should",
+     -3.1609
+    ],
+    [
+     "The",
+     -3.3064
+    ],
+    [
+     "Business",
+     -5.6081
+    ],
+    [
+     "Needs",
+     -6.1081
+    ],
+    [
+     "should",
+     -6.2683
+    ],
+    [
+     "•",
+     -6.4246
+    ],
+    [
+     "the",
+     -7.3581
+    ]
+   ]
+  },
+  {
+   "token": "as",
+   "logprob": -0.0,
+   "top": [
+    [
+     "as",
+     -0.0
+    ],
+    [
+     "iability",
+     -11.5576
+    ],
+    [
+     "asi",
+     -12.1983
+    ],
+    [
+     "AS",
+     -12.6436
+    ],
+    [
+     "asil",
+     -13.8545
+    ],
+    [
+     "ability",
+     -13.9014
+    ],
+    [
+     " as",
+     -14.0576
+    ],
+    [
+     "a",
+     -14.2764
+    ]
+   ]
+  },
+  {
+   "token": "ibility",
+   "logprob": -0.0004,
+   "top": [
+    [
+     "ibility",
+     -0.0004
+    ],
+    [
+     "ability",
+     -8.7809
+    ],
+    [
+     "ib",
+     -9.1324
+    ],
+    [
+     "IBILITY",
+     -10.1871
+    ],
+    [
+     "ility",
+     -10.3902
+    ],
+    [
+     "b",
+     -12.4293
+    ],
+    [
+     "ible",
+     -12.6793
+    ],
+    [
+     "ibilit",
+     -12.8121
+    ]
+   ]
+  }
+ ]
+}

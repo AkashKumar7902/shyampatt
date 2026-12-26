@@ -1,0 +1,20 @@
+{
+ "text": "$$\\{013\\}$$\n$$\\{01,13\\}$$\n$$\\{e\\}$$\n$$\\{010,101,010,1010,10101\\}$$\n$$\\{w|w\\text{ has a single }1\\}$$\n$$\\{w|w\\text{ has at most a single }13\\}$$\n$$\\{w|w\\text{ is div. by }3\\}$$\n$$0^{*}10^{*}$$\n$$0^{*}+0^{*}10^{*}$$\n$$(0+1)(0+1)(0+1)$$",
+ "finish": "stop",
+ "seconds": 36.52,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2164,
+  "completion_tokens": 144,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8bb9d91b2757e9a21e7b1a84ff47d714c13183fb66c422f7e4127525a417b769"
+ ],
+ "at": "2026-12-26T01:39:02+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "# Similarity Equation - II - L8(5/11)\n\nHence the similarity equation will read as\n\n$$\\theta'' + Pr \\left[ \\left( \\frac{m+1}{2} \\right) \\theta' - f' \\theta \\left( \\frac{x}{G} \\frac{dG}{dx} \\right) + 2 E C_x (f')^2 \\right] = 0 \\quad (5)$$\n\nSimilarity solutions are possible only when\n\n- $(x/G)(dG/dx) = \\text{constant} \\ (\\gamma, \\text{ say })$ or\n  $G(x) = T_w(x) - T_\\infty = \\Delta T_{ref} x^\\gamma$\n- $E C_x = (U_\\infty^2(x)/2) / (C p (T_w(x) - T_\\infty)) = \\text{constant}$ or\n  $$E C_x = \\left( \\frac{C^2}{2 C p \\Delta T_{ref}} \\right) \\left( \\frac{x^{2m}}{x^\\gamma} \\right) = \\text{constant}$$\n- Hence, $\\gamma = 2m$ when $E C_x \\neq 0$ ( or, when viscous dissipation is accounted )\n\n0 March 28, 2013 7 / 13",
+ "finish": "stop",
+ "seconds": 51.41,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1108,
+  "completion_tokens": 301,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cc568360d944f7e00309deff5ea2743c4b7dffdde902ae7f868a394a3f33daf8"
+ ],
+ "at": "2026-12-25T20:38:58+0000"
+}

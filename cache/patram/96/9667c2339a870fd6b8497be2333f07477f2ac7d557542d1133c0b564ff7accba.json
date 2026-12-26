@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Should include the cost of development, implementation, training, change management, and operations.\"}",
+ "finish": "stop",
+ "seconds": 10.17,
+ "usage": {
+  "prompt_tokens": 2884,
+  "total_tokens": 2912,
+  "completion_tokens": 28,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: cost benefit analysis steps and cost types including set-up cost\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "646002eb18c4d9945cc994c62ed1112eaf38252a46318e6cfed8b363840ea65b"
+ ],
+ "at": "2026-12-25T23:34:01+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.032,
+   "top": [
+    [
+     "{\"",
+     -0.032
+    ],
+    [
+     "```",
+     -4.1792
+    ],
+    [
+     "{\n",
+     -4.4839
+    ],
+    [
+     "false",
+     -6.2808
+    ],
+    [
+     "null",
+     -6.7964
+    ],
+    [
+     "true",
+     -8.0034
+    ],
+    [
+     "\"",
+     -8.3511
+    ],
+    [
+     "[\"",
+     -8.7339
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0017,
+   "top": [
+    [
+     "shown",
+     -0.0017
+    ],
+    [
+     "Shown",
+     -7.114
+    ],
+    [
+     "show",
+     -8.0359
+    ],
+    [
+     " shown",
+     -8.3327
+    ],
+    [
+     "sh",
+     -10.1374
+    ],
+    [
+     "seen",
+     -10.1999
+    ],
+    [
+     "answer",
+     -10.3249
+    ],
+    [
+     "shows",
+     -11.5359
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.176
+    ],
+    [
+     ":",
+     -13.6135
+    ],
+    [
+     "\":\"",
+     -14.2229
+    ],
+    [
+     ")\":",
+     -15.0354
+    ],
+    [
+     "\\\":",
+     -15.5432
+    ],
+    [
+     "':",
+     -15.9026
+    ],
+    [
+     "**:",
+     -16.262
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.6076,
+   "top": [
+    [
+     " true",
+     -0.6076
+    ],
+    [
+     " false",
+     -0.7877
+    ],
+    [
+     " \"",
+     -8.5993
+    ],
+    [
+     " null",
+     -9.0524
+    ],
+    [
+     "true",
+     -10.2477
+    ],
+    [
+     "false",
+     -10.318
+    ],
+    [
+     " True",
+     -12.0368
+    ],
+    [
+     " False",
+     -12.0836
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0008,
+   "top": [
+    [
+     ",",
+     -0.0008
+    ],
+    [
+     "}",
+     -7.1989
+    ],
+    [
+     ",\"",
+     -11.8708
+    ],
+    [
+     "}\n",
+     -14.1129
+    ],
+    [
+     "<|im_end|>",
+     -14.8473
+    ],
+    [
+     " \"",
+     -14.9723
+    ],
+    [
+     " (\"",
+     -15.1676
+    ],
+    [
+     ".",
+     -15.3395
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -12.9663
+    ],
+    [
+     " \"_",
+     -13.7085
+    ],
+    [
+     " \"(",
+     -13.9663
+    ],
+    [
+     "<|im_end|>",
+     -14.021
+    ],
+    [
+     " ",
+     -14.9038
+    ],
+    [
+     " line",
+     -14.9273
+    ],
+    [
+     " \"$",
+     -15.0679
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.1424
+    ],
+    [
+     "the",
+     -13.1815
+    ],
+    [
+     " line",
+     -13.1815
+    ],
+    [
+     "Line",
+     -13.1893
+    ],
+    [
+     "lines",
+     -14.369
+    ],
+    [
+     "text",
+     -14.9471
+    ],
+    [
+     "page",
+     -14.9784
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.5291
+    ],
+    [
+     ")\":",
+     -15.3806
+    ],
+    [
+     " null",
+     -15.3884
+    ],
+    [
+     "_",
+     -15.7166
+    ],
+    [
+     " \":",
+     -15.9041
+    ],
+    [
+     "**:",
+     -16.1462
+    ],
+    [
+     "”:",
+     -16.24
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0743,
+   "top": [
+    [
+     " \"",
+     -0.0743
+    ],
+    [
+     " null",
+     -2.7779
+    ],
+    [
+     " \"-",
+     -5.0514
+    ],
+    [
+     " [\"",
+     -6.2076
+    ],
+    [
+     " ",
+     -8.1295
+    ],
+    [
+     " -",
+     -9.1451
+    ],
+    [
+     " \"\\\"",
+     -9.3248
+    ],
+    [
+     " \"(",
+     -9.5357
+    ]
+   ]
+  },
+  {
+   "token": "Should",
+   "logprob": -1.0094,
+   "top": [
+    [
+     "Should",
+     -1.0094
+    ],
+    [
+     "4",
+     -1.1436
+    ],
+    [
+     "5",
+     -2.2044
+    ],
+    [
+     "Benefits",
+     -2.3199
+    ],
+    [
+     "Cost",
+     -2.8053
+    ],
+    [
+     "the",
+     -4.9527
+    ],
+    [
+     "–",
+     -5.2222
+    ],
+    [
+     "The",
+     -5.4234
+    ]
+   ]
+  },
+  {
+   "token": " include",
+   "logprob": -0.0,
+   "top": [
+    [
+     " include",
+     -0.0
+    ],
+    [
+     "include",
+     -11.3882
+    ],
+    [
+     " Include",
+     -12.5054
+    ],
+    [
+     " includes",
+     -12.5679
+    ],
+    [
+     " incl",
+     -13.1773
+    ],
+    [
+     " be",
+     -13.4429
+    ],
+    [
+     " ",
+     -13.482
+    ],
+    [
+     " in",
+     -13.8648
+    ]
+   ]
+  },
+  {
+   "token": " the",
+   "logprob": -0.0,
+   "top": [
+    [
+     " the",
+     -0.0
+    ],
+    [
+     " development",
+     -12.1402
+    ],
+    [
+     ":",
+     -12.3511
+    ],
+    [
+     " cost",
+     -12.5386
+    ],
+    [
+     " ",
+     -12.5621
+    ],
+    [
+     ",",
+     -14.3355
+    ],
+    [
+     "the",
+     -14.7808
+    ],
+    [
+     " all",
+     -15.1246
+    ]
+   ]
+  }
+ ]
+}

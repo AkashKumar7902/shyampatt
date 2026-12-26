@@ -1,0 +1,20 @@
+{
+ "text": "Comparison of Internet Transports\n• TCP is full-featured, UDP is a glorified packet\n\n| TCP (Streams) | UDP (Datagrams) |\n|---------------|----------------|\n| Connections   | Datagrams      |\n| Bytes are delivered once, reliably, and in order | Messages may be lost, reordered, duplicated |\n| Arbitrary length content | Limited message size |\n| Flow control matches sender to receiver | Can send regardless of receiver state |\n| Congestion control matches sender to network | Can send regardless of network state |\n\nCSE 461 University of Washington\n6",
+ "finish": "stop",
+ "seconds": 15.36,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 826,
+  "completion_tokens": 118,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9c243605c183983afa8dfbe2acd96bbf65739046045fb59c0a6025e10660d738"
+ ],
+ "at": "2026-12-25T21:28:23+0000"
+}

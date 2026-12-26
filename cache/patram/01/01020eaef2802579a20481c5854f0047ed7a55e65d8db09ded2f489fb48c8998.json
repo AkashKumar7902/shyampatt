@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2025 [EC]\n\n$\\rightarrow y''(t) = m(m-1)t^{m-2}$\n\n$ev_n(1) \\Rightarrow \\underline{t}^{m-1} \\cdot m(m-1) \\cdot \\underline{t}^{m-2} - 2t \\cdot m \\cdot \\underline{t}^{m-1} + 2t^m = 0$\n\n$\\Rightarrow t^m \\cdot m(m-1) - 2t^m \\cdot m + 2t^m = 0$\n\n$\\Rightarrow t^m \\left[ m(m-1) - 2m + 2 \\right] = 0$\n\n$\\therefore t^m \\neq 0$;\n\nSo, $m(m-1) - 2m + 2 = 0$",
+ "finish": "stop",
+ "seconds": 64.27,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2204,
+  "completion_tokens": 184,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5775804ccc708486707bdcea7dedf1c926c46217619103c41e02b95ffd6d608b"
+ ],
+ "at": "2026-12-26T02:10:14+0000"
+}

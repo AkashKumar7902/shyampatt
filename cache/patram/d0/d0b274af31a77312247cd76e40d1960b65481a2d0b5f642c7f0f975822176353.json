@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# LCR series circuit\n\n$$\\frac{dI}{dt} + RI + \\frac{1}{C} \\int^t \\quad = V(t)$$\n\n$$(-i\\omega L + R - \\frac{1}{C}) \\Rightarrow \\tilde{I}(\\omega) = Y(\\omega) \\tilde{V}(\\omega)$$\n\n$$\\frac{i\\omega}{Ri\\omega - \\frac{1}{LC}}$$\n\nNPTEL\n```",
+ "finish": "stop",
+ "seconds": 24.78,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2073,
+  "completion_tokens": 109,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9d48e9032108fd90f70771f46e844c621eebd1e21f18b8fdd01a9bad2b2da799"
+ ],
+ "at": "2026-12-25T21:07:48+0000"
+}

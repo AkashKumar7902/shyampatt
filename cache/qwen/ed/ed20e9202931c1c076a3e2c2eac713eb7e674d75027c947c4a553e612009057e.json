@@ -1,0 +1,20 @@
+{
+ "text": "```\nNote1 - Windows Journal\n\nTwo single-core power cables have total conductor resistances of 0.7 Ω and 0.5 Ω, respectively, and their insulation resistances (between core and sheath) are 600 MΩ and 900 MΩ, respectively. When the two cables are joined in series, the ratio of insulation resistance to conductor resistance is ___ x 10^6.\n\nGreen\nC1\nC2\nseries\nconductor - same current\n\nR_C = R_C1 + R_C2\n= 0.5 + 0.7 = 1.2 Ω\n\nR_i1 = 600 MΩ\nR_i2 = 900 MΩ\nR_i = \\frac{R_i1 \\times R_i2}{R_i1 + R_i2} = \\frac{600 \\times 900}{600 + 900}\n= 360 MΩ\n\n\\frac{R_i}{R_C} = \\frac{360 \\times 10^6}{1.2} = 300 MΩ\n```",
+ "finish": "stop",
+ "seconds": 30.99,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1528,
+  "completion_tokens": 249,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4b8ec1d4e2864c86022a031a01121f3d63e34f03cef910f08602b4ace272702f"
+ ],
+ "at": "2026-12-26T02:54:49+0000"
+}

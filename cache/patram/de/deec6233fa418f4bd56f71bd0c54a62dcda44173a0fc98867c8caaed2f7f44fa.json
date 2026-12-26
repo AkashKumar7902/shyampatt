@@ -1,0 +1,20 @@
+{
+ "text": "$$\\frac{\\partial z}{\\partial y} = C_{tw}$$\n\n$$\\frac{\\partial z}{\\partial y} = \\frac{u \\frac{\\partial u}{\\partial x} + v \\frac{\\partial v}{\\partial y} + \\frac{u_0}{G} \\frac{dG}{dx}}{k \\frac{\\partial u_0}{\\partial y} + \\frac{v}{c_p(\\bar{u}-\\bar{v})} \\left( \\frac{\\partial u_0}{\\partial y} \\right)}$$\n\n$$[u_0 + f'] \\left[ \\theta \\frac{\\partial^2 \\gamma}{\\partial x^2} \\right] - [f' n \\frac{\\partial \\gamma}{\\partial x} + f \\frac{dn}{dx}] \\theta' \\sqrt{\\frac{u_0}{v_x}} + \\frac{u_0 f' \\theta}{G} \\frac{dG}{dx}$$\n\n$$= \\alpha \\cdot \\frac{u_0}{v_x} \\cdot \\theta'' + \\frac{v}{c_p(\\bar{u}-\\bar{v})} \\frac{u_0^3}{v_x} (f'')^2$$\n\n$$n = \\sqrt{v u_0 x}$$\n\n$$u_0 = c x^m$$\n\n$$\\gamma = \\sqrt{\\frac{u_0}{v_x}}$$\n\n$$\\gamma = \\frac{n}{v_x} = \\sqrt{u_0}$$",
+ "finish": "stop",
+ "seconds": 46.1,
+ "usage": {
+  "prompt_tokens": 2497,
+  "total_tokens": 2843,
+  "completion_tokens": 346,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3476ec96518f30380fa642ad0ff18f2e1ed2f81d70e30b6a8214e592a45e7eb8"
+ ],
+ "at": "2026-12-25T20:26:15+0000"
+}

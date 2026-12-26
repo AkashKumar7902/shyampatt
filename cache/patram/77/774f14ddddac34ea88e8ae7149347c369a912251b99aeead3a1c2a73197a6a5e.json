@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nL.I.T. KGP\n\n<math>\\ln</math>\n\n<img alt=\"Flowchart of a likelihood ratio test. An input x-bar enters a box labeled 'Log likelihood ratio'. An arrow labeled 'log L(x-bar)' points from this box to a second box labeled 'Comparator'. An arrow labeled 'log R' points from the 'Comparator' box to the right. A final arrow points from the 'Comparator' box to the right.\"/><pre>graph LR; x_bar --> LR[Log likelihood ratio]; LR -- \"log L(x-bar)\" --> Comparator[Comparator]; Comparator -- \"log R\" --> Right[ ]; Comparator --> Right[ ];</pre>\n\n1. Only involves likelihood ratio computation.\n2. Computation is independent of <math>C_1, C_2, C_3, C_4, \\mu_1</math> and <math>\\mu_2</math>.",
+ "finish": "stop",
+ "seconds": 30.01,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1189,
+  "completion_tokens": 191,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5d09387067217a983132f61e7c7a02fd035811792059d9b39f57b6119c74a7e7"
+ ],
+ "at": "2026-12-25T20:07:49+0000"
+}

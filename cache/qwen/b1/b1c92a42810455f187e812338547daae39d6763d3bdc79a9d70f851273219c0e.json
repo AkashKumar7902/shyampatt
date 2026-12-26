@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board in Markdown format:\n\n```\n\\textbf{More examples}\n\\begin{tabular}{|c|c|}\n\\hline\nRE & Language \\\\\n\\hline\n01 & \\{01, 13\\} \\\\\n01 + 1 & \\{011, 13\\} \\\\\n(01 + \\epsilon)1 & \\{\\epsilon, 1, 0, 01, 10, 101, \\\\\n& 00, 001, 010, 0101, \\\\\n& 100, 1001, 1010, 1011\\} \\\\\n(0 + 10)^*(\\epsilon + 1) & \\{0, 1, 01, 10, 101, \\\\\n& 00, 001, 010, 0101, \\\\\n& 100, 1001, 1010, 1011\\} \\\\\n\\hline\n\\end{tabular}\n\n\\textbf{Examples (Lang \\(\\rightarrow\\) RE)}\n\\begin{tabular}{|c|c|}\n\\hline\nLang & RE \\\\\n\\hline\n\\{w | w has a single \\(\\epsilon\\)\\} & \\{01, 13\\} \\\\\n\\hline\n\\end{tabular}\n\nNote:\n- For example, there is LCR.\n- We of the \\(+\\).\n```",
+ "finish": "stop",
+ "seconds": 37.07,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1605,
+  "completion_tokens": 342,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "35eea199725fe7af8090b5857d365ba211977a4781ec8af7c9a952d3c19d13b2"
+ ],
+ "at": "2026-12-26T02:17:11+0000"
+}

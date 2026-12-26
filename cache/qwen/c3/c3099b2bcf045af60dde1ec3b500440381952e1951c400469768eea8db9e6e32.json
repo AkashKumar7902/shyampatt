@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n\\[\nS_8 \\quad \\pi_1 = (3 5 7 1 2 8 4 6)\n\\]\n\\[\n= (1 3 7 4) (2 5) (6 8) \\quad = (1 2 5) (3 6 7 4 8)\n\\]\n\n\\[\n\\pi_2 \\circ \\pi_1 = (3 5 7 1 2 8 4 6) (1 2 3 4 5 6 7 8)\n\\]\n\\[\n= (1 2 3 4 5 6 7 8) \\rightarrow (1 6 3 4 2) (5) (7 8)\n\\]\n\\[\n\\text{often not written in cycle notation}\n\\]\n\nNext consider\n\\[\n\\pi_1 \\circ \\pi_2 = (2 5 6 8 1 7 4 3) (1 2 3 4 5 6 7 8)\n\\]\n\\[\n= (1 2 3 4 5 6 7 8) (5 2 8 6 3 4 1 7)\n\\]\n```",
+ "finish": "stop",
+ "seconds": 22.63,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1541,
+  "completion_tokens": 278,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0a8ac7470c303ea08c961d4a09d13876fa1b2a386cfa3cae0fa953ae0c61e73e"
+ ],
+ "at": "2026-12-26T02:08:30+0000"
+}

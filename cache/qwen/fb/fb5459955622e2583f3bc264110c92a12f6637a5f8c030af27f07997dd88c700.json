@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": false,\n  \"line\": null\n}\n```",
+ "finish": "stop",
+ "seconds": 1.68,
+ "usage": {
+  "prompt_tokens": 1295,
+  "total_tokens": 1314,
+  "completion_tokens": 19,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: values se polynomial unique hai prove karne ke liye kaunsa polynomial consider kare\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "62cf02a3f8f75102203b494f2c56d2637b77be194d4f0baab666a1f63b70d0a8"
+ ],
+ "at": "2026-12-25T23:05:04+0000"
+}

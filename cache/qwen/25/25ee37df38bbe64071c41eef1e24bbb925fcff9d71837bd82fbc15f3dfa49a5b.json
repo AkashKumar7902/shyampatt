@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a blackboard with mathematical expressions written on it. Here is the content of the board in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\[ \\text{Re} \\chi(\\omega) = P \\frac{2}{\\pi} \\int_{0}^{\\infty} d\\omega' \\frac{\\omega' \\text{Im} \\chi(\\omega')}{\\omega'^2 - \\omega^2} \\]\n\n\\end{document}\n```\n\nThis LaTeX code corresponds to the visible part of the equation on the blackboard. The rest of the content on the board is not clear enough to be accurately transcribed into LaTeX.",
+ "finish": "stop",
+ "seconds": 19.49,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1415,
+  "completion_tokens": 152,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4722409a9cbc4ea8786367db6b1903de00d67aed1de0a8dc462e19671ac89595"
+ ],
+ "at": "2026-12-25T22:04:47+0000"
+}

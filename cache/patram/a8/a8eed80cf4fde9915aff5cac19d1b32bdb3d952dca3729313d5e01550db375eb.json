@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\nNow examine dielectric behaviour at microscopic level where instead of applied field, we work with local field — Then define <u>Polarizability</u> of an atom\n\n<math display=\"block\">\\alpha = \\frac{\\mu}{E_{loc}} = \\frac{P}{N E_{loc}}</math>\n\nfor dilute gases, <math>E_{loc} = E</math>, but not in crystals. For example in a material of cubic symmetry\n\n<math display=\"block\">E_{loc} = E + \\frac{P}{3\\epsilon_0} \\quad \\text{or in general } E_{loc} = E + \\beta \\frac{P}{\\epsilon_0}</math>\n\nThen <math>P = N\\alpha E_{loc} \\Rightarrow P = N\\alpha (E + \\beta \\frac{P}{\\epsilon_0})</math>\n\nor <math>\\left(1 - \\frac{N\\alpha\\beta}{\\epsilon_0}\\right)P = N\\alpha E</math>\n\n<math display=\"block\">\\alpha \\chi_{dielectric} = \\kappa - 1 = \\frac{P}{\\epsilon_0 E} = \\frac{N\\alpha}{\\epsilon_0 (1 - \\frac{N\\alpha\\beta}{\\epsilon_0})}</math>\n\n2 / 20",
+ "finish": "stop",
+ "seconds": 41.77,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1294,
+  "completion_tokens": 296,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "29766053d5099f3083e28247b1ef9b2f7b59e880d4986f52d6bb28d8841dae39"
+ ],
+ "at": "2026-12-25T20:29:15+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "DSL (2)\n\n• DSL uses passband modulation (called OFDM §2.5.1)\n\t– Separate bands for upstream and downstream (larger)\n\t– Modulation varies both amplitude and phase (called QAM)\n\t– High SNR, up to 15 bits/symbol, low SNR only 1 bit/symbol\n\nADSL2:\n\n<img alt=\"Diagram of ADSL2 frequency bands showing Voice, Upstream, and Downstream channels.\"/>\n\nThe diagram illustrates the ADSL2 frequency bands. It shows three horizontal bars representing different frequency ranges. The first bar, labeled 'Voice', is 0-4 kHz and is associated with 'Telephone'. An arrow labeled 'Freq.' points from this bar to the second bar. The second bar, labeled 'Upstream', is 26-138 kHz and is associated with 'Up to 1 Mbps'. The third bar, labeled 'Downstream', is 143 kHz to 1.1 MHz and is associated with 'Up to 12 Mbps'.\n\n<table><tr><th>Channel</th><th>Frequency Range</th><th>Bandwidth</th><th>Speed</th></tr><tr><td>Voice</td><td>0-4 kHz</td><td>4 kHz</td><td>Telephone</td></tr><tr><td>Upstream</td><td>26-138 kHz</td><td>112 kHz</td><td>Up to 1 Mbps</td></tr><tr><td>Downstream</td><td>143 kHz to 1.1 MHz</td><td>958 kHz</td><td>Up to 12 Mbps</td></tr></table>\n\nCSE 461 University of Washington\n\n11",
+ "finish": "stop",
+ "seconds": 64.23,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1568,
+  "completion_tokens": 363,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a0bb5ac700fd0ff10d8ef33fbd2ed8bba8df04f2f52d4ddac6d97784bca06374"
+ ],
+ "at": "2026-12-25T20:13:34+0000"
+}

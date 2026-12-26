@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nδ = 0.25 mm\n\nv_s = 2.5 cm/sec = 0.025 m/sec\n\nw = 0.5 m\n\nh = 0.75 m\n\nv_h = 0.3 m/sec\n\nL = ?\n\nη = (0.6 - 1) → 1\n\n\\frac{H}{v_s} = \\frac{L}{v_h}\n\n\\frac{0.75}{0.025} = \\frac{L}{0.3}\n\n∴ L = 9 m\n```",
+ "finish": "stop",
+ "seconds": 11.73,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1404,
+  "completion_tokens": 125,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6b87e48fb8125bc41f6f326ed483a0f5fe7e78a29ab22d9789d27b80468b7f2a"
+ ],
+ "at": "2026-12-26T03:27:39+0000"
+}

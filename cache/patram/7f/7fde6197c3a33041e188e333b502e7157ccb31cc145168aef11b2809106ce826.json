@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\n& \\int_{-\\infty}^{\\infty} \\frac{d\\omega' \\operatorname{Im} X(\\omega')}{\\omega' - \\omega} = \\frac{P}{\\pi} \\left\\{ \\int_{-\\infty}^{\\infty} \\frac{d\\omega' \\operatorname{Im} X(\\omega')}{\\omega' - \\omega} + \\int_{0}^{\\infty} d\\omega' \\frac{X(\\omega')}{\\omega' - \\omega} \\right. \\\\\n& \\left. \\frac{P}{\\pi} \\int_{-\\infty}^{\\infty} \\frac{d\\omega' \\operatorname{Re} X(\\omega')}{\\omega' - \\omega} \\right.\n\\end{aligned}\n$$\n\nNPTEL\nProf. V. Balakrishnan\nDepartment of Physics, IITM\n```",
+ "finish": "stop",
+ "seconds": 45.38,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2177,
+  "completion_tokens": 213,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7bd817ec4d28f3ca51a3acc8ebe3a7e96b81dce24737107a4f3b5e8f5d1f9fa2"
+ ],
+ "at": "2026-12-25T20:58:00+0000"
+}

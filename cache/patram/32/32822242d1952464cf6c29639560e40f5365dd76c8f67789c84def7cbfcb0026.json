@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.12,
+ "usage": {
+  "prompt_tokens": 2013,
+  "total_tokens": 2018,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: RL circuit current when pulse width equals one time constant\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "8c721e2bd2481bfee474b257ca6cc8786801710bce7d4e22407ee4f14981ab08"
+ ],
+ "at": "2026-12-25T23:37:56+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.1918,
+   "top": [
+    [
+     "NOT",
+     -0.1918
+    ],
+    [
+     "L",
+     -2.1322
+    ],
+    [
+     "RL",
+     -3.2514
+    ],
+    [
+     "LC",
+     -5.6186
+    ],
+    [
+     "Not",
+     -6.3217
+    ],
+    [
+     "LR",
+     -6.4272
+    ],
+    [
+     "RC",
+     -7.4193
+    ],
+    [
+     "The",
+     -7.5287
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.5147
+    ],
+    [
+     " OR",
+     -11.8194
+    ],
+    [
+     " on",
+     -11.8585
+    ],
+    [
+     " AN",
+     -12.6163
+    ],
+    [
+     " AT",
+     -12.6475
+    ],
+    [
+     " ONE",
+     -13.1163
+    ],
+    [
+     " UP",
+     -13.3116
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -10.9864
+    ],
+    [
+     " This",
+     -11.8536
+    ],
+    [
+     " this",
+     -11.9161
+    ],
+    [
+     " THE",
+     -12.9942
+    ],
+    [
+     "This",
+     -13.5254
+    ],
+    [
+     "_this",
+     -14.0332
+    ],
+    [
+     " THESE",
+     -14.3457
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.5387
+    ],
+    [
+     " BO",
+     -10.7028
+    ],
+    [
+     " Board",
+     -11.6637
+    ],
+    [
+     "_BOARD",
+     -12.5153
+    ],
+    [
+     "_board",
+     -12.6715
+    ],
+    [
+     " board",
+     -12.695
+    ],
+    [
+     " BOOK",
+     -13.7262
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n\n",
+     -9.0037
+    ],
+    [
+     ".",
+     -10.8553
+    ],
+    [
+     "\n",
+     -11.9959
+    ],
+    [
+     " —",
+     -12.9178
+    ],
+    [
+     "  \n",
+     -13.0037
+    ],
+    [
+     " (",
+     -13.2771
+    ],
+    [
+     "</",
+     -13.9568
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\n& \\frac{d}{dx} \\sqrt{\\frac{u_0}{x}} \\\\\n& v_x \\cdot \\gamma = \\frac{v_x}{x} \\\\\n& \\gamma = \\frac{v_x}{x} \\\\\n& [u_0 f'] \\left[ \\theta \\frac{d\\gamma}{dx} \\right] - [f' \\cdot \\sqrt{u_0} \\frac{d\\gamma}{dx} + f \\tan \\gamma \\theta' \\sqrt{\\frac{u_0}{x}}] \\\\\n& - [u_0 f'] \\left[ \\theta \\frac{d\\gamma}{dx} \\right] - [f \\theta' \\cdot \\sqrt{\\frac{u_0}{x}} \\frac{d\\gamma}{dx} + \\theta' \\sqrt{\\frac{u_0}{x}} \\frac{d\\gamma}{dx}] \\\\\n& - f \\theta' \\cdot \\sqrt{\\frac{u_0}{x}} \\frac{d\\gamma}{dx} + \\frac{f' u_0 \\theta}{\\gamma} \\frac{dG}{dx} \\\\\n& = \\alpha \\frac{u_0}{x}\n\\end{aligned}\n$$\n```",
+ "finish": "stop",
+ "seconds": 39.23,
+ "usage": {
+  "prompt_tokens": 767,
+  "total_tokens": 1047,
+  "completion_tokens": 280,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fb9af4a18cddb3fe00862e18164a88374ec8a8006992779fe4135a4730667455"
+ ],
+ "at": "2026-12-25T20:27:28+0000"
+}

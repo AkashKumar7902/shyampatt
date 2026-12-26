@@ -1,0 +1,20 @@
+{
+ "text": "Condition for perfect recall.\nKey vectors form an orthonormal set\n\n\\[\n\\overrightarrow{x_k} \\cdot \\overrightarrow{x_j} = \n\\begin{cases} \n1 & k=j \\\\\n0 & k \\neq j\n\\end{cases}\n\\]\n\n\\(\\overrightarrow{M}\\)\n\nlargest no. of pattern that can be reliably stored is given by\n\nRank of the matrix \\(\\overrightarrow{M}\\)\n\n\\(\\overrightarrow{M}\\) : matrix of dimension \\(l \\times m\\)\n\n\\(r\\) is the rank of the matrix \\(r \\leq \\min(l, m)\\).",
+ "finish": "stop",
+ "seconds": 16.14,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 553,
+  "completion_tokens": 134,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "37fa9d823120e4f5a8d6cc620cd690c3911d771851497ea2906b4bf29594fc10"
+ ],
+ "at": "2026-12-25T21:26:00+0000"
+}

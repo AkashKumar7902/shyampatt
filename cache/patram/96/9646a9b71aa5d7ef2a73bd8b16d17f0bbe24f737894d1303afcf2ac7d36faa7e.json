@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Where precipitation is less than crop requirements: strategy includes land treatment to increase run-off onto cropped areas, following water conservation, use of drought- tolerant crops -suitable management practices.\"}",
+ "finish": "stop",
+ "seconds": 14.62,
+ "usage": {
+  "prompt_tokens": 2559,
+  "total_tokens": 2606,
+  "completion_tokens": 47,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: फसल की ज़रूरत से कम बारिश हो तो वाटर कंजर्वेशन की रणनीति क्या होगी\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "a8b154980db333919c1a21565508e82d5fba3b2695034105260aa09ac98af2ae"
+ ],
+ "at": "2026-12-26T03:09:15+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0802,
+   "top": [
+    [
+     "{\"",
+     -0.0802
+    ],
+    [
+     "```",
+     -2.6857
+    ],
+    [
+     "{\n",
+     -4.8634
+    ],
+    [
+     "true",
+     -8.2931
+    ],
+    [
+     "[\"",
+     -8.9728
+    ],
+    [
+     "\"",
+     -9.6291
+    ],
+    [
+     "null",
+     -9.6291
+    ],
+    [
+     "{",
+     -9.6603
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0017,
+   "top": [
+    [
+     "shown",
+     -0.0017
+    ],
+    [
+     "Shown",
+     -6.8391
+    ],
+    [
+     "show",
+     -8.4836
+    ],
+    [
+     " shown",
+     -8.4836
+    ],
+    [
+     "seen",
+     -10.4367
+    ],
+    [
+     "sh",
+     -10.4367
+    ],
+    [
+     "answer",
+     -11.2805
+    ],
+    [
+     "shows",
+     -11.632
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.2035
+    ],
+    [
+     ")\":",
+     -15.2972
+    ],
+    [
+     "\":\"",
+     -15.4769
+    ],
+    [
+     "\\\":",
+     -15.5785
+    ],
+    [
+     "':",
+     -15.9379
+    ],
+    [
+     " true",
+     -16.4847
+    ],
+    [
+     "”:",
+     -16.6879
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0117,
+   "top": [
+    [
+     " true",
+     -0.0117
+    ],
+    [
+     " false",
+     -4.4692
+    ],
+    [
+     " \"",
+     -9.2114
+    ],
+    [
+     "true",
+     -10.2661
+    ],
+    [
+     " null",
+     -11.8442
+    ],
+    [
+     " True",
+     -12.9145
+    ],
+    [
+     "false",
+     -13.6958
+    ],
+    [
+     " ",
+     -14.3754
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0006,
+   "top": [
+    [
+     ",",
+     -0.0006
+    ],
+    [
+     "}",
+     -7.4286
+    ],
+    [
+     ",\"",
+     -12.3192
+    ],
+    [
+     " \"",
+     -14.4286
+    ],
+    [
+     "}\n",
+     -14.5145
+    ],
+    [
+     "<|im_end|>",
+     -15.3895
+    ],
+    [
+     "}\n\n",
+     -15.7255
+    ],
+    [
+     ".",
+     -15.8036
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.7266
+    ],
+    [
+     " \"(",
+     -13.8828
+    ],
+    [
+     " \"_",
+     -14.2578
+    ],
+    [
+     " line",
+     -15.0156
+    ],
+    [
+     " \".",
+     -15.25
+    ],
+    [
+     "<|im_end|>",
+     -15.3594
+    ],
+    [
+     " \"$",
+     -15.4063
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.9024
+    ],
+    [
+     " line",
+     -13.5195
+    ],
+    [
+     "Line",
+     -13.7852
+    ],
+    [
+     "the",
+     -14.3555
+    ],
+    [
+     "lines",
+     -15.1133
+    ],
+    [
+     "page",
+     -15.5117
+    ],
+    [
+     "text",
+     -15.5195
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.0068
+    ],
+    [
+     ")\":",
+     -15.1006
+    ],
+    [
+     "\"}",
+     -16.3428
+    ],
+    [
+     "”:",
+     -16.5068
+    ],
+    [
+     "\">",
+     -16.6318
+    ],
+    [
+     "**:",
+     -16.7568
+    ],
+    [
+     "':",
+     -17.0381
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.014,
+   "top": [
+    [
+     " \"",
+     -0.014
+    ],
+    [
+     " null",
+     -4.3587
+    ],
+    [
+     " ",
+     -7.3997
+    ],
+    [
+     " [\"",
+     -8.3216
+    ],
+    [
+     " \"(",
+     -10.2474
+    ],
+    [
+     " \"\\\"",
+     -10.4349
+    ],
+    [
+     " \"\"",
+     -10.5208
+    ],
+    [
+     " {\"",
+     -10.5911
+    ]
+   ]
+  },
+  {
+   "token": "Where",
+   "logprob": -0.337,
+   "top": [
+    [
+     "Where",
+     -0.337
+    ],
+    [
+     "1",
+     -1.2765
+    ],
+    [
+     "where",
+     -6.3604
+    ],
+    [
+     "Strategy",
+     -6.8682
+    ],
+    [
+     "3",
+     -7.4659
+    ],
+    [
+     " strategy",
+     -8.3448
+    ],
+    [
+     "Water",
+     -8.3604
+    ],
+    [
+     "strategy",
+     -8.3761
+    ]
+   ]
+  },
+  {
+   "token": " precipitation",
+   "logprob": -0.0003,
+   "top": [
+    [
+     " precipitation",
+     -0.0003
+    ],
+    [
+     " ",
+     -9.5521
+    ],
+    [
+     " rainfall",
+     -9.7787
+    ],
+    [
+     " prec",
+     -10.7005
+    ],
+    [
+     " pre",
+     -11.013
+    ],
+    [
+     " Prec",
+     -11.0677
+    ],
+    [
+     " the",
+     -11.3099
+    ],
+    [
+     " rain",
+     -11.3255
+    ]
+   ]
+  },
+  {
+   "token": " is",
+   "logprob": -0.0,
+   "top": [
+    [
+     " is",
+     -0.0
+    ],
+    [
+     " ",
+     -11.2181
+    ],
+    [
+     " <",
+     -11.4993
+    ],
+    [
+     " in",
+     -12.5306
+    ],
+    [
+     " Is",
+     -12.9915
+    ],
+    [
+     "is",
+     -13.4368
+    ],
+    [
+     " less",
+     -13.6946
+    ],
+    [
+     " IS",
+     -13.9759
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$S = \\pi H_2$\n$a x + b y = \\alpha$\n$c x + d y = \\beta$\n$a x_1 + b y_1 = \\alpha$\n$a x_2 + b y_2 = \\alpha$\n$\\left[ \\begin{array}{cc} a & b \\\\ c & d \\end{array} \\right] \\begin{bmatrix} x_1 - x_2 \\\\ y_1 - y_2 \\end{bmatrix} = 0$\n$(a, b)$\n$(x_2, y_2)$\n$(x_1, y_1)$\nhyperplanes\n$H_2$ is described by a normal\n& a bias.",
+ "finish": "stop",
+ "seconds": 26.88,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2174,
+  "completion_tokens": 154,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "971c662204371762de8da7b37f04cd401fb80c510aeddf6ee112b38e1585289d"
+ ],
+ "at": "2026-12-26T01:13:59+0000"
+}

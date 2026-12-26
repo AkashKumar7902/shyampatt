@@ -1,0 +1,20 @@
+{
+ "text": "For every edge e, say e = {u,v}\n- Remove e from G\n- Add vertices u' and v' and connect u' to u, u' to v', v' to v.\n- Gives graph Ge\nFeed Ge to an alg for HPC\nIf this alg says YES for any e output yes",
+ "finish": "stop",
+ "seconds": 5.48,
+ "usage": {
+  "prompt_tokens": 127,
+  "total_tokens": 195,
+  "completion_tokens": 68,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0481d443f8cfecd11719c84cb2d97926ab7837371d103f799cb4441cbdfaefb2"
+ ],
+ "at": "2026-12-25T21:23:42+0000"
+}

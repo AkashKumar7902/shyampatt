@@ -1,0 +1,20 @@
+{
+ "text": "Now, $P(T>1) = \\frac{1}{2}e^{-\\lambda} + \\frac{1}{2}(1+\\lambda)e^{-\\lambda} = \\frac{1}{2}(2+\\lambda)e^{-\\lambda}$\n\nIn the question, $P(T>1) = 2e^{-2}$\n\n$\\therefore \\frac{1}{2}(2+\\lambda)e^{-\\lambda} = 2e^{-2}$\n\n$(2+\\lambda)e^{-\\lambda} = 4e^{-2}$\n\nor $\\boxed{\\lambda=2}$\n\nReferences:\n\nNPTEL NOC: https://youtu.be/QQ1WZzV1qUE",
+ "finish": "stop",
+ "seconds": 22.78,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1425,
+  "completion_tokens": 146,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c49308342200bdacfc883a41ce663d27957b0cdf4fb6cc2e85af2671b32fd589"
+ ],
+ "at": "2026-12-26T03:29:59+0000"
+}

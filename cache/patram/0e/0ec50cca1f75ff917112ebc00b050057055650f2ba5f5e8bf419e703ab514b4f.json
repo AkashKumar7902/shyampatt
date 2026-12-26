@@ -1,0 +1,20 @@
+{
+ "text": "Caching\n\n- Resolution latency should be low\n\t- Adds delay to web browsing\n- Cache query/responses to answer future queries immediately\n\t- Including partial (iterative) answers\n\t- Responses carry a TTL for caching\n\n<img alt=\"Diagram illustrating the caching process in a nameserver.\"/>\n\nThe diagram illustrates the caching process in a nameserver. A 'query' is sent from a client to the 'Nameserver'. The 'Nameserver' then sends a 'response' back to the client. The 'response' is stored in a 'Cache' (represented by a pink cylinder). The 'Cache' is connected to the 'Nameserver' via a dashed line labeled 'out', indicating that the cached data is sent back to the client when a future query is made.\n\n<img alt=\"Video thumbnail of a man speaking.\"/>\n\nA video thumbnail showing a man with glasses and a purple shirt, speaking. He is positioned in front of a white door.\n\nCSE 461 University of Washington\n\n8",
+ "finish": "stop",
+ "seconds": 32.73,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1411,
+  "completion_tokens": 206,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "57ba83cb5365e84a7fe7888a6b0feadc322b9ac3d7427e26827e4962ce0e3f95"
+ ],
+ "at": "2026-12-25T20:20:02+0000"
+}

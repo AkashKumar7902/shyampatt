@@ -1,0 +1,20 @@
+{
+ "text": "We define\n\\[\n\\vec{L} = \\sum_{i=1}^{N} \\vec{D}\n\\]\nand\n\\[\n\\phi(\\vec{\\xi}) = \\frac{1}{\\lambda} \\sum_{i=1}^{N} \\left[ d_i - f(\\vec{x}_i) \\right] \\delta(\\vec{\\xi} - \\vec{x}_i).\n\\]\n\\[\n\\vec{L}_{\\lambda}(\\vec{x}) = \\phi(\\vec{\\xi}').\n\\]\n\\[\nF_{\\lambda}(\\vec{x}) = \\int_{R^m_0} G(\\vec{x}, \\vec{\\xi}') \\phi(\\vec{\\xi}') d\\vec{\\xi}'.\n\\]\n\\[\n= \\int_{R^m_0} G(\\vec{x}, \\vec{\\xi}') \\left\\{ \\frac{1}{\\lambda} \\sum_{i=1}^{N} \\left[ d_i - f(\\vec{x}_i) \\right] \\delta(\\vec{\\xi}' - \\vec{x}_i) \\right\\} d\\vec{\\xi}'\n\\]\nBy interchanging the order of summation and integration,",
+ "finish": "stop",
+ "seconds": 26.33,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 679,
+  "completion_tokens": 260,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8d108040649eba97fbed89494cc0a3c62a35953000196dd3b252a2d27c078468"
+ ],
+ "at": "2026-12-25T21:25:25+0000"
+}

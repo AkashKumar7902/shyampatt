@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board in LaTeX:\n\n```latex\n\\begin{align*}\nA x &= b \\\\\nR x &= \\hat{b} \\\\\n\\text{row rank}[A] &\\uparrow \\\\\n\\text{row rank}[A : b] &\\uparrow \\\\\n\\text{row rank}[R] &\\uparrow \\\\\n\\text{row rank}[R : \\hat{b}] &\\uparrow \\\\\nR &= \\begin{bmatrix}\n    \\text{[unclear]} \\\\\n    \\text{[unclear]}\n\\end{bmatrix} \\\\\n[R : \\hat{b}] &= \\begin{bmatrix}\n    \\text{[unclear]} \\\\\n    \\text{[unclear]}\n\\end{bmatrix} \\\\\n\\text{Nonsingular unless the ranks are equal}\n\\end{align*}\n```",
+ "finish": "stop",
+ "seconds": 22.01,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1445,
+  "completion_tokens": 182,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "1ef47100c7c52db5c43653b7db1a1b9a6b9b87eeee8b62776c04fa809de3aa18"
+ ],
+ "at": "2026-12-26T02:09:27+0000"
+}

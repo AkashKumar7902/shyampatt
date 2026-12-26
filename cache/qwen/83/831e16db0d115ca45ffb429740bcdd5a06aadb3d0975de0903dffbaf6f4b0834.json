@@ -1,0 +1,20 @@
+{
+ "text": "An air-core radio-frequency transformer as shown has a primary winding and a secondary winding. The mutual inductance M between the windings of the transformer is \\_\\_\\_\\_ μH. (Round off to 2 decimal places.)\n\n\\[\nV = V_{\\text{max}} \\sin(\\omega t)\n\\]\n\n\\[\n= \\left(\\frac{5}{2}\\right) \\sin(\\omega t) = 2.5 \\sin(\\omega t)\n\\]\n\n\\[\nI_1 = \\frac{2.5}{22} \\cdot \\sin(\\omega t) = 0.114 \\sin(\\omega t)\n\\]\n\n\\[\ne_2 = M \\frac{dI_1}{dt}\n\\]\n\n\\[\n= \\left(\\frac{73}{2}\\right) = M \\left[0.114 \\cos(\\omega t) \\cdot \\omega\\right]_{\\text{max}}\n\\]\n\n\\[\n\\Rightarrow \\frac{2M \\omega I_1}{\\omega I_1 - (-\\omega I_1)}\n\\]\n\n[unclear]",
+ "finish": "stop",
+ "seconds": 23.9,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1518,
+  "completion_tokens": 239,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0ad7d46e3e1846df1ee6499bf1b93dd99cc6c232c2a1f9e03e1b510da8153f20"
+ ],
+ "at": "2026-12-26T02:54:07+0000"
+}

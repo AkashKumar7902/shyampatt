@@ -1,0 +1,20 @@
+{
+ "text": "Recall\n\n• IP addresses are allocated in blocks called IP prefixes, e.g., 18.31.0.0/16\n\t– Hosts on one network in same prefix\n• A “/N” prefix has the first N bits fixed and contains <math>2^{32-N}</math> addresses\n\t– E.g., a “/24” has 256 addresses\n• Routers keep track of prefix lengths\n\t– Use it as part of longest prefix matching\n\n<img alt=\"A man with glasses and a purple shirt speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a purple collared shirt. He is looking slightly to the right of the camera with a neutral expression. The background is a plain, light-colored wall.\n\nCSE 461 University of Washington\n\n3",
+ "finish": "stop",
+ "seconds": 28.93,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1374,
+  "completion_tokens": 169,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6bebefb27d6fa3aacf6a4a1ff3f08f9babd7c527ff88abbe7375c74e8218434c"
+ ],
+ "at": "2026-12-25T20:17:28+0000"
+}

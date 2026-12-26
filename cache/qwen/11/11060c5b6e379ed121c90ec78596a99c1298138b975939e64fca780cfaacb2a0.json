@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nClaim: This \\( x R y \\) is an equivalence relation.\n\nProof:\n(i) Reflexive: \\( g \\equiv e \\Rightarrow exe^{-1} = x \\)\n\n(ii) Symmetry: \\( gxg^{-1} = y \\Rightarrow g^{-1}yg^{-1} = x \\)\nor \\( (g^{-1})y(g^{-1})^{-1} = x \\)\n\n(iii) Transitivity: \\( g_1xg_1^{-1} = y \\& g_2yg_2^{-1} = z \\)\n\n\\[ g_2(g_1xg_1^{-1})g_2^{-1} = g_2yg_2^{-1} = z \\]\n\\[ (g_2g_1)x(g_1^{-1}g_2^{-1}) = z \\]\ni.e. \\( (g_2g_1)x(g_2g_1)^{-1} = z \\)\n```",
+ "finish": "stop",
+ "seconds": 24.01,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1470,
+  "completion_tokens": 207,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "81357a58e7a800782e14d582bc3f34d7742196f1faeccaa45306f2877ba6c147"
+ ],
+ "at": "2026-12-26T02:06:41+0000"
+}

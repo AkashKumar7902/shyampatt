@@ -1,0 +1,20 @@
+{
+ "text": "Complication: Spoofing\n\n• Attackers can falsify their IP address\n\t– Put fake source address on packets\n\t– Historically network doesn't check\n\t– Hides location of the attackers\n\t– Called IP address <u>spoofing</u>\n\n<img alt=\"Diagram illustrating IP address spoofing. Alice's laptop says 'I hate that Bob!' and sends a packet to Trudy. Trudy replies 'Ha ha!' and sends a packet back to Alice. The packet from Trudy is labeled 'From: &quot;Bob&quot;' and has a fake source address, indicated by three grey boxes with arrows pointing to Alice's laptop.\"/>\n\nThe diagram illustrates IP address spoofing. On the left, a laptop labeled 'Alice' has a speech bubble saying 'I hate that Bob!'. On the right, a red figure labeled 'Trudy' has a speech bubble saying 'Ha ha!'. Between them are three grey rectangular boxes with arrows pointing from Trudy's side towards Alice's laptop, representing a packet being sent. Above the boxes, the text 'From: &quot;Bob&quot;' indicates the source address of the packet.\n\n<img alt=\"A small video frame showing a man with glasses and a striped shirt, likely the instructor, speaking.\"/>\n\nA small video frame showing a man with glasses and a striped shirt, likely the instructor, speaking.\n\nIntroduction to Computer Networks\n\n12",
+ "finish": "stop",
+ "seconds": 41.69,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1495,
+  "completion_tokens": 290,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "37307930ba4a8b03c12fd23552617e42e81963af982fe74e318f30d845ed90f0"
+ ],
+ "at": "2026-12-25T20:26:35+0000"
+}

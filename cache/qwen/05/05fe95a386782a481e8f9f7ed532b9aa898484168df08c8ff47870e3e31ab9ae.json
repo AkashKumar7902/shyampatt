@@ -1,0 +1,20 @@
+{
+ "text": "Spanning Tree Algorithm (3)\n\n- Details:\n  - Each switch initially believes it is the root of the tree\n  - Each switch sends periodic updates to neighbors with:\n    - Its address, address of the root, and distance (in hops) to root\n  - Switches favors ports with shorter distances to lowest root\n    - Uses lowest address as a tie for distances\n\nHi, I'm C, the root is A, it's 2 hops away or (C, A, 2)\n\nCSE 461 University of Washington\n12",
+ "finish": "stop",
+ "seconds": 8.36,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 825,
+  "completion_tokens": 117,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e48abd435d2e4934044ee30087054051ad9961cf55450adc44d156c68c9d6d31"
+ ],
+ "at": "2026-12-25T21:27:10+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```\nfigure (ii): Positive-sequence network\nj0.1\nj0.3\nE_g^-\nE_m^-\n\nfigure (iii): Negative-sequence network\nj0.1\nj0.3\n\nfigure (iv): Zero-sequence network\nj0.05\nj0.15\nj0.06\nj0.09\n\nV_{pf} = Z_{pu}\n\nI_f magnitude = -7.21 pu\n\nZ_{1eq} = j0.12\n\nZ_{2eq} = j0.12\n\nZ_1 = j0.12\nZ_2 = j0.12\n\nI_{a1} = \\frac{V_{pf}}{Z_{1eq} + Z_{2eq}}\n\nI_{a1} = \\frac{1}{j0.12 + j0.12}\n\nI_{a1} = -j4.166\n\nI_f = -j\\sqrt{3} I_{a1} = -j\\sqrt{3} \\times -j4.166 = -7.21 pu\n```",
+ "finish": "stop",
+ "seconds": 19.08,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1528,
+  "completion_tokens": 249,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "32a2d282a22ef815da6dab2b1953dae7c87733fa6fbba89aa571fef55f9b5e5b"
+ ],
+ "at": "2026-12-26T03:19:39+0000"
+}

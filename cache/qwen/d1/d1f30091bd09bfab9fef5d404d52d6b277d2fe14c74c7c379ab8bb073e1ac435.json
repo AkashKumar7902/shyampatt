@@ -1,0 +1,20 @@
+{
+ "text": "Computer Science and Information Technology (CS1)\nSubject: Digital Logic\nTopic: D Flip-flop\n\nQ.60\n2 marks\nConsider the given sequential circuit designed using D-Flip-flops. The circuit is initialized with some value (initial state). The number of distinct states the circuit will go through before returning back to the initial state is $\\boxed{7}$ . (Answer in integer)\n\nCharacteristic eq for D flip-flop is $Q_{n+1} = Q_n$\n\nCLK | Q3 | Q2 | Q1 | Q0\n--- | --- | --- | --- | ---\n0  | 0  | 0  | 0  | 0\n1  | 0  | 0  | 0  | 1\n2  | 0  | 0  | 1  | 1\n3  | 0  | 1  | 1  | 1\n4  | 1  | 1  | 1  | 1\n5  | 1  | 1  | 0  | 0\n6  | 1  | 0  | 0  | 0\n7  | 0  | 0  | 0  | 0\n8  | 0  | 0  | 0  | 0\n9  | 0  | 0  | 0  | 0\n\nD0 | Q0 | $\\overline{Q_0}$ |\n--- | --- | --- |\nD1 | Q1 | $\\overline{Q_1}$ |\nD2 | Q2 | $\\overline{Q_2}$ |\nD3 | Q3 | $\\overline{Q_3}$ |",
+ "finish": "stop",
+ "seconds": 41.81,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1650,
+  "completion_tokens": 371,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "feae61116863bae53e778271322197c7378111aa13012f4c6cc2396e626c4e57"
+ ],
+ "at": "2026-12-26T03:27:38+0000"
+}

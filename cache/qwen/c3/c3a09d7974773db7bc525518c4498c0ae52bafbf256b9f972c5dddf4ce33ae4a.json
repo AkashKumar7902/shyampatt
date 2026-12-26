@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2025 [EC]\n\nAll possible Correlation\n\n\\begin{tabular}{c c c c c c c}\n$d_{1}$ & $d_{2}$ & $d_{3}$ & $p_{1}$ & $p_{2}$ & $p_{3}$ & \\underline{H.} \\\\\n\\hline\n0 & 0 & 0 & 0 & 0 & 0 & 000000 \\\\\n0 & 0 & 1 & 0 & 1 & 1 & 001011 \\\\\n0 & 1 & 0 & 1 & 0 & 0 & 010110 \\\\\n0 & 1 & 1 & 1 & 0 & 1 & 011101 \\\\\n1 & 0 & 0 & 1 & 1 & 0 & 100101 \\\\\n1 & 0 & 1 & 1 & 0 & 0 & 101110 \\\\\n1 & 0 & 0 & 0 & 1 & 1 & 110011 \\\\\n1 & 1 & 1 & 0 & 0 & 0 & 1111000 \\\\\n\\end{tabular}\n\nWeight\n\ndiff $\\rightarrow$ 1\n\nsame $\\rightarrow$ 0",
+ "finish": "stop",
+ "seconds": 24.29,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1577,
+  "completion_tokens": 298,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "28c97c38fea2acd0ddd17b89e35f4c40272f3d99820b237328e6f7f2cc880e44"
+ ],
+ "at": "2026-12-26T03:07:21+0000"
+}

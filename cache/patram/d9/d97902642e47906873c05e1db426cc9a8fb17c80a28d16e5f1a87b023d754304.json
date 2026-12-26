@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Thus the relation splits the group G into disjoint conjugacy classes.\"}",
+ "finish": "stop",
+ "seconds": 8.01,
+ "usage": {
+  "prompt_tokens": 2032,
+  "total_tokens": 2056,
+  "completion_tokens": 24,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: what do elements of same conjugacy class in symmetric group have in common\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "9a529e1099b329bc2a3e9ad971b2fd62a86652888ddba97e23e3585fcd0e7bbb"
+ ],
+ "at": "2026-12-26T03:07:11+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.1275,
+   "top": [
+    [
+     "{\"",
+     -0.1275
+    ],
+    [
+     "```",
+     -2.4688
+    ],
+    [
+     "{\n",
+     -3.5137
+    ],
+    [
+     "false",
+     -6.4473
+    ],
+    [
+     "null",
+     -6.795
+    ],
+    [
+     "true",
+     -7.7286
+    ],
+    [
+     "\"",
+     -8.1036
+    ],
+    [
+     "[\"",
+     -8.5567
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.1783
+    ],
+    [
+     " shown",
+     -8.1939
+    ],
+    [
+     "show",
+     -8.4126
+    ],
+    [
+     "seen",
+     -10.3814
+    ],
+    [
+     "answer",
+     -10.3814
+    ],
+    [
+     "sh",
+     -11.0533
+    ],
+    [
+     "shows",
+     -11.4204
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.5554
+    ],
+    [
+     " false",
+     -14.157
+    ],
+    [
+     "\":\"",
+     -14.9304
+    ],
+    [
+     ")\":",
+     -15.0242
+    ],
+    [
+     "\\\":",
+     -15.5632
+    ],
+    [
+     "':",
+     -15.9929
+    ],
+    [
+     "\",",
+     -16.4304
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.3101,
+   "top": [
+    [
+     " true",
+     -0.3101
+    ],
+    [
+     " false",
+     -1.3236
+    ],
+    [
+     " \"",
+     -8.3788
+    ],
+    [
+     " null",
+     -9.285
+    ],
+    [
+     "true",
+     -10.1288
+    ],
+    [
+     "false",
+     -10.8319
+    ],
+    [
+     " True",
+     -11.8944
+    ],
+    [
+     " False",
+     -12.7382
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0012,
+   "top": [
+    [
+     ",",
+     -0.0012
+    ],
+    [
+     "}",
+     -6.7002
+    ],
+    [
+     ",\"",
+     -11.8565
+    ],
+    [
+     "}\n",
+     -13.2002
+    ],
+    [
+     "}\n\n",
+     -14.5205
+    ],
+    [
+     "<|im_end|>",
+     -14.7549
+    ],
+    [
+     " \"",
+     -14.9111
+    ],
+    [
+     " (\"",
+     -15.2627
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.9512
+    ],
+    [
+     " \"(",
+     -14.0449
+    ],
+    [
+     " line",
+     -14.2715
+    ],
+    [
+     "<|im_end|>",
+     -14.3965
+    ],
+    [
+     " \"_",
+     -14.7168
+    ],
+    [
+     " ",
+     -15.6152
+    ],
+    [
+     " \"$",
+     -15.6543
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.3225
+    ],
+    [
+     " line",
+     -13.5256
+    ],
+    [
+     "Line",
+     -13.971
+    ],
+    [
+     "the",
+     -14.4788
+    ],
+    [
+     "page",
+     -15.0022
+    ],
+    [
+     "lines",
+     -15.0803
+    ],
+    [
+     "row",
+     -15.6819
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.5271
+    ],
+    [
+     ")\":",
+     -16.1443
+    ],
+    [
+     " \":",
+     -16.324
+    ],
+    [
+     "”:",
+     -16.4646
+    ],
+    [
+     "**:",
+     -16.6209
+    ],
+    [
+     "_",
+     -16.6365
+    ],
+    [
+     "':",
+     -16.7771
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.1151,
+   "top": [
+    [
+     " \"",
+     -0.1151
+    ],
+    [
+     " \"(",
+     -2.7655
+    ],
+    [
+     " null",
+     -3.117
+    ],
+    [
+     " [\"",
+     -7.8162
+    ],
+    [
+     " \"\\\"",
+     -8.8865
+    ],
+    [
+     " \"[",
+     -9.0897
+    ],
+    [
+     " \"\"",
+     -9.6756
+    ],
+    [
+     " \"$",
+     -9.7615
+    ]
+   ]
+  },
+  {
+   "token": "Thus",
+   "logprob": -0.1314,
+   "top": [
+    [
+     "Thus",
+     -0.1314
+    ],
+    [
+     "dis",
+     -2.9688
+    ],
+    [
+     "i",
+     -3.3291
+    ],
+    [
+     "Th",
+     -5.1021
+    ],
+    [
+     "Then",
+     -5.7466
+    ],
+    [
+     "This",
+     -5.8091
+    ],
+    [
+     "Dis",
+     -6.0044
+    ],
+    [
+     "H",
+     -6.0689
+    ]
+   ]
+  },
+  {
+   "token": " the",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " the",
+     -0.0002
+    ],
+    [
+     ",",
+     -9.1443
+    ],
+    [
+     " ",
+     -9.7068
+    ],
+    [
+     " The",
+     -11.4255
+    ],
+    [
+     " th",
+     -11.4255
+    ],
+    [
+     ":",
+     -11.9568
+    ],
+    [
+     " this",
+     -12.3396
+    ],
+    [
+     " t",
+     -12.7458
+    ]
+   ]
+  },
+  {
+   "token": " relation",
+   "logprob": -0.0013,
+   "top": [
+    [
+     " relation",
+     -0.0013
+    ],
+    [
+     " re",
+     -7.5369
+    ],
+    [
+     " rel",
+     -7.8533
+    ],
+    [
+     " r",
+     -9.4549
+    ],
+    [
+     " ",
+     -9.5018
+    ],
+    [
+     " relations",
+     -9.8611
+    ],
+    [
+     "relation",
+     -10.744
+    ],
+    [
+     " Relation",
+     -10.8611
+    ]
+   ]
+  }
+ ]
+}

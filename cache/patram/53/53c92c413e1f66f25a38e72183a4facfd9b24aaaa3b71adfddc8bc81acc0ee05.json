@@ -1,0 +1,20 @@
+{
+ "text": "How to Search <math>S_1</math>\n\n<math>R</math> = longest element of <math>S</math>\n<math>r[1..p]</math>\n\n<math>R[1] = A[1]</math>\n\n<math>R[1]</math> must appear in <math>B</math>\n\n<math>k</math> = smallest s.t. <math>B[k] = R[1] = A[1]</math>\n\n<math>R[2..p]</math> is a subsequence of\n<math>A[2..m]</math>\n\nalso of <math>B[k..N]</math>",
+ "finish": "stop",
+ "seconds": 14.13,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 559,
+  "completion_tokens": 133,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "79df75d385c9c6935a68e3d707e41dc1251592db4fac278ba223d3472dfa811e"
+ ],
+ "at": "2026-12-25T20:02:25+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "The text in the image is as follows:\n\n```\n-ℏ² ∇² Ψ(r) = εΨ(r) → Born-Von\nKarman Boundary\nConditions.\n{\nΨ(x+L, y, z) = Ψ(x, y, z)\nΨ(x, y+L, z) = Ψ(x, y, z)\nΨ(x, y, z+L) = Ψ(x, y, z)\n}\nsolution\nΨ_k(⃗r) = 1/√V e^(i⃗k·⃗r)\nε = ℏ²/2m ⃗k·⃗k = ℏ² k\n⃗k = k_x ⃗x + k_y ⃗y + k_z ⃗z\n```",
+ "finish": "stop",
+ "seconds": 14.24,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 592,
+  "completion_tokens": 173,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15b727703de20f4cd6a6b68d734a744b7f044b7235e49e31f1f6de247b83fb42"
+ ],
+ "at": "2026-12-25T21:33:11+0000"
+}

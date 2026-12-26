@@ -1,0 +1,20 @@
+{
+ "text": "Boltzmann distribution\n\n- Probability distribution that gives the probability that a system will be in a certain state as a function of that state's energy and temperature of the system\n\n\\[\np_i \\propto e^{\\frac{-E_i}{kT}}\n\\]\n\n- The ratio of probabilities of two states $\\longrightarrow$ Boltzmann factor\n\n\\[\n\\frac{p_i}{p_j} = e^{\\frac{(E_i - E_j)}{kT}}\n\\]",
+ "finish": "stop",
+ "seconds": 19.16,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1381,
+  "completion_tokens": 102,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6a4c159fce80506a9bc3beee1118cf69803a661e5dd8090823b45a432d2fa25e"
+ ],
+ "at": "2026-12-26T03:41:41+0000"
+}

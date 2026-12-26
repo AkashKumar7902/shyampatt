@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.21,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2023,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: why are truss members assumed to be two force members carrying only axial load\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "060d95b1d729bba1f5ffe4dccca21ee59d6cd4fd2280fc6b41d901e715212c82"
+ ],
+ "at": "2026-12-25T23:22:32+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.5373,
+   "top": [
+    [
+     "NOT",
+     -0.5373
+    ],
+    [
+     "",
+     -1.3503
+    ],
+    [
+     "Met",
+     -2.6755
+    ],
+    [
+     "Sum",
+     -4.2991
+    ],
+    [
+     "S",
+     -4.3948
+    ],
+    [
+     "Not",
+     -4.7385
+    ],
+    [
+     "F",
+     -4.8186
+    ],
+    [
+     "",
+     -5.6116
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " OR",
+     -11.5006
+    ],
+    [
+     " IN",
+     -11.6568
+    ],
+    [
+     " on",
+     -11.9302
+    ],
+    [
+     " AT",
+     -12.5318
+    ],
+    [
+     " AN",
+     -12.7193
+    ],
+    [
+     " ONE",
+     -12.774
+    ],
+    [
+     "<|im_end|>",
+     -12.9459
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.1602
+    ],
+    [
+     " This",
+     -11.6133
+    ],
+    [
+     " this",
+     -11.9024
+    ],
+    [
+     " THE",
+     -12.6055
+    ],
+    [
+     "This",
+     -13.418
+    ],
+    [
+     "_this",
+     -13.9415
+    ],
+    [
+     " NOT",
+     -14.0821
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.9916
+    ],
+    [
+     " BO",
+     -10.7103
+    ],
+    [
+     " Board",
+     -12.0775
+    ],
+    [
+     "_BOARD",
+     -12.7181
+    ],
+    [
+     "_board",
+     -12.8197
+    ],
+    [
+     " board",
+     -13.2181
+    ],
+    [
+     " CH",
+     -13.4525
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n\n",
+     -8.6279
+    ],
+    [
+     ".",
+     -10.4795
+    ],
+    [
+     "\n",
+     -11.5185
+    ],
+    [
+     "  \n",
+     -12.8232
+    ],
+    [
+     " —",
+     -13.1123
+    ],
+    [
+     " (",
+     -13.1201
+    ],
+    [
+     "</",
+     -13.456
+    ]
+   ]
+  }
+ ]
+}

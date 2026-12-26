@@ -1,0 +1,364 @@
+{
+ "text": "Roughly understand what customer wants:",
+ "finish": "stop",
+ "seconds": 6.64,
+ "usage": {
+  "prompt_tokens": 2868,
+  "total_tokens": 2877,
+  "completion_tokens": 9,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Analyze the collected data to understand what customer wants\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "3f189f934d6cede7cf675a8e9ae88d29b0229e76411dc028804ddba40b944582"
+ ],
+ "at": "2026-12-25T23:29:04+0000",
+ "first_tokens": [
+  {
+   "token": "R",
+   "logprob": -0.0722,
+   "top": [
+    [
+     "R",
+     -0.0722
+    ],
+    [
+     "NOT",
+     -2.8148
+    ],
+    [
+     "Not",
+     -5.7133
+    ],
+    [
+     "Analy",
+     -5.8578
+    ],
+    [
+     "rough",
+     -8.1313
+    ],
+    [
+     " Rough",
+     -8.307
+    ],
+    [
+     "An",
+     -8.5492
+    ],
+    [
+     "The",
+     -8.6469
+    ]
+   ]
+  },
+  {
+   "token": "ough",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "ough",
+     -0.0001
+    ],
+    [
+     " roughly",
+     -10.3932
+    ],
+    [
+     "ought",
+     -10.401
+    ],
+    [
+     "rough",
+     -10.6901
+    ],
+    [
+     " rough",
+     -11.8463
+    ],
+    [
+     " Rough",
+     -12.1041
+    ],
+    [
+     "ogh",
+     -12.3463
+    ],
+    [
+     "ugh",
+     -12.4869
+    ]
+   ]
+  },
+  {
+   "token": "ly",
+   "logprob": -0.0,
+   "top": [
+    [
+     "ly",
+     -0.0
+    ],
+    [
+     "l",
+     -12.385
+    ],
+    [
+     "ily",
+     -13.596
+    ],
+    [
+     "y",
+     -13.6038
+    ],
+    [
+     "LY",
+     -14.4163
+    ],
+    [
+     "li",
+     -14.4397
+    ],
+    [
+     "lyn",
+     -14.5491
+    ],
+    [
+     "ely",
+     -15.0178
+    ]
+   ]
+  },
+  {
+   "token": " understand",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " understand",
+     -0.0002
+    ],
+    [
+     " under",
+     -8.8238
+    ],
+    [
+     " underst",
+     -10.3473
+    ],
+    [
+     " Understand",
+     -11.1129
+    ],
+    [
+     " understanding",
+     -11.9723
+    ],
+    [
+     " understood",
+     -12.3238
+    ],
+    [
+     " understandable",
+     -12.4645
+    ],
+    [
+     " understands",
+     -12.5426
+    ]
+   ]
+  },
+  {
+   "token": " what",
+   "logprob": -0.0,
+   "top": [
+    [
+     " what",
+     -0.0
+    ],
+    [
+     "what",
+     -11.8736
+    ],
+    [
+     " ",
+     -11.9829
+    ],
+    [
+     " customer",
+     -12.3189
+    ],
+    [
+     " the",
+     -13.5689
+    ],
+    [
+     " whether",
+     -13.6158
+    ],
+    [
+     " that",
+     -13.7251
+    ],
+    [
+     " What",
+     -13.772
+    ]
+   ]
+  },
+  {
+   "token": " customer",
+   "logprob": -0.0,
+   "top": [
+    [
+     " customer",
+     -0.0
+    ],
+    [
+     "customer",
+     -10.9043
+    ],
+    [
+     " customers",
+     -11.6152
+    ],
+    [
+     " ",
+     -13.0137
+    ],
+    [
+     " the",
+     -13.6621
+    ],
+    [
+     " custom",
+     -13.8496
+    ],
+    [
+     " Customer",
+     -13.9356
+    ],
+    [
+     " cust",
+     -14.3418
+    ]
+   ]
+  },
+  {
+   "token": " wants",
+   "logprob": -0.0,
+   "top": [
+    [
+     " wants",
+     -0.0
+    ],
+    [
+     " Wants",
+     -10.9824
+    ],
+    [
+     " want",
+     -12.4824
+    ],
+    [
+     " w",
+     -14.584
+    ],
+    [
+     " ",
+     -15.0996
+    ],
+    [
+     " needs",
+     -15.3262
+    ],
+    [
+     " wanting",
+     -15.3731
+    ],
+    [
+     " is",
+     -15.4121
+    ]
+   ]
+  },
+  {
+   "token": ":",
+   "logprob": -0.018,
+   "top": [
+    [
+     ":",
+     -0.018
+    ],
+    [
+     "<|im_end|>",
+     -4.0627
+    ],
+    [
+     ".",
+     -8.7561
+    ],
+    [
+     ":\n\n",
+     -8.7639
+    ],
+    [
+     ":\n",
+     -9.2092
+    ],
+    [
+     ":</",
+     -9.5686
+    ],
+    [
+     " :",
+     -9.6233
+    ],
+    [
+     ":<",
+     -10.8889
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0
+    ],
+    [
+     "  \n",
+     -10.7715
+    ],
+    [
+     " ",
+     -13.1075
+    ],
+    [
+     " NOT",
+     -13.6856
+    ],
+    [
+     "  ",
+     -13.9356
+    ],
+    [
+     " (",
+     -14.1309
+    ],
+    [
+     " —",
+     -14.334
+    ],
+    [
+     " :",
+     -14.6387
+    ]
+   ]
+  }
+ ]
+}

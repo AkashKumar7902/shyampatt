@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a blackboard with some mathematical expressions written on it. Here is the content of the board in LaTeX:\n\n\\[\n\\begin{aligned}\n& \\chi(\\omega) \\neq 0 \\\\\n& \\int_{-\\infty}^{\\infty} \\frac{\\chi(\\omega')}{\\omega' - \\omega} d\\omega' \\\\\n& \\Re[\\chi] \\\\\n& \\Im[\\chi]\n\\end{aligned}\n\\]\n\nThe expressions are:\n\n1. $\\chi(\\omega) \\neq 0$\n2. $\\int_{-\\infty}^{\\infty} \\frac{\\chi(\\omega')}{\\omega' - \\omega} d\\omega'$\n3. $\\Re[\\chi]$\n4. $\\Im[\\chi]$",
+ "finish": "stop",
+ "seconds": 24.18,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1426,
+  "completion_tokens": 163,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "19b437fbaf819ded042b0c45bab6e16864d424aba6be04eba5d7bbbbc2d9a960"
+ ],
+ "at": "2026-12-25T22:05:21+0000"
+}

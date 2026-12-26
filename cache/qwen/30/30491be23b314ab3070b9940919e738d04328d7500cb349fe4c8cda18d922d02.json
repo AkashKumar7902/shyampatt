@@ -1,0 +1,20 @@
+{
+ "text": "The text in the image is:\n\n\\[\n\\begin{aligned}\n& \\sqrt{u_x} = \\frac{h_x \\cdot x}{k} = -\\frac{x}{k^2} \\cdot k \\theta'(0) \\sqrt{\\frac{u_{xx}}{v_x}} \\\\\n& = -\\theta'(0) \\sqrt{\\frac{u_{xx}}{v_x}} \\\\\n& -y_2 = -\\theta'(0) R_{2x}^{1/2} \\\\\n& \\therefore N u_x R_{2x} = -\\theta'(0)\n\\end{aligned}\n\\]",
+ "finish": "stop",
+ "seconds": 9.74,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 522,
+  "completion_tokens": 137,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9378ad58139d08471293fc20bffb5b3fd620c3439031e37deae51e9faf22c987"
+ ],
+ "at": "2026-12-25T22:00:35+0000"
+}

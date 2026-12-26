@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2022 MT Question 13\n\nGATE PORTAL\nNPTEL\n\nSolution\n\nGiven : Flow behavior of the alloy is expressed by the equation $\\sigma = 3SD \\varepsilon^{0.3}$ MPa\n\nAluminium cylinder is cold extruded from 30mm ($d_o$) to 20 mm ($d_f$)\n\nThe ideal plastic work of deformation per unit volume\n\nFor ideal deformation - process True strain\n\n$U_p = \\int \\sigma d\\varepsilon$\n\n$\\varepsilon = \\ln R$\n\n$R \\Rightarrow$ reduction ratio $= \\frac{A_o}{A_f} = \\frac{d_o^2}{d_f^2}$\n\n$\\varepsilon = \\ln \\left( \\frac{30^2}{20^2} \\right) = 0.8109$\n\n$U_p = \\int_0^{0.8109} 350 \\varepsilon^{0.3} d\\varepsilon$\n\n$= 350 \\left[ \\frac{\\varepsilon^{1.3}}{1.3} \\right]_0^{0.8109}$\n\n$= \\frac{350}{1.3} \\left[ 0.8109^{1.3} \\right]$\n\n$U_p = 205 \\cdot D \\times 10^6 \\text{ J/m}^3$\n\n$U_p = \\text{MPa} \\frac{3}{3}$\n\n$= 10^6 \\frac{2}{3} \\frac{3}{3}$\n\n$= 10^6 \\frac{2}{3} \\frac{3}{3} \\frac{1}{3}$\n\n$U_p = 10^6 \\frac{2}{3} \\frac{3}{3} \\frac{1}{3}$\n\nNPTEL Course/ Video : Lecture 29 – Extraction of Titanium of Non-ferrous Extractive Metallurgy course by Prof. H.S.Ray,\nDepartment of Metallurgical & Materials Engineering, IIT Kharagpur.",
+ "finish": "stop",
+ "seconds": 70.89,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2462,
+  "completion_tokens": 442,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a34f7cfdcb7e96bdd35d3aae15b88fa0b41544e074c80bb2a5cca71d0faf73ac"
+ ],
+ "at": "2026-12-26T01:34:25+0000"
+}

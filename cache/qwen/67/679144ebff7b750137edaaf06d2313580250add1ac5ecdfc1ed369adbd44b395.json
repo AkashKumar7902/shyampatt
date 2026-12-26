@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": true,\n  \"line\": \"R1 = 10 Ω\\nR2 = 40 Ω\\nL = 0.8 H\\nt0 = 0\\nt1 = 0.1 s\"\n}\n```",
+ "finish": "stop",
+ "seconds": 5.64,
+ "usage": {
+  "prompt_tokens": 1304,
+  "total_tokens": 1363,
+  "completion_tokens": 59,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: RL circuit numerical 10 V pulse 0.8 henry inductor, 10 aur 40 ohm resistor\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "27b0940439dfcd4beb5bd40e53da10e94f3229eaed614af3c8cd3bd50bc8ad83"
+ ],
+ "at": "2026-12-25T23:02:45+0000"
+}

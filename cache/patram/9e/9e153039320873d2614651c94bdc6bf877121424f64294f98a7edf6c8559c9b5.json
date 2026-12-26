@@ -1,0 +1,98 @@
+{
+ "text": "AND",
+ "finish": "stop",
+ "seconds": 0.81,
+ "usage": {
+  "prompt_tokens": 2064,
+  "total_tokens": 2066,
+  "completion_tokens": 2,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: पल्स खत्म होने के ठीक पहले और बाद इंडक्टर करंट समान क्यों रहता है\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "725a99d73a73776005c610c5c2cfb923629a625c652602ce39596280b64ca4e5"
+ ],
+ "at": "2026-12-25T23:34:54+0000",
+ "first_tokens": [
+  {
+   "token": "AND",
+   "logprob": -0.5458,
+   "top": [
+    [
+     "AND",
+     -0.5458
+    ],
+    [
+     "RC",
+     -2.1537
+    ],
+    [
+     "t",
+     -2.3755
+    ],
+    [
+     "NOT",
+     -2.9491
+    ],
+    [
+     "v",
+     -3.9803
+    ],
+    [
+     "R",
+     -4.1122
+    ],
+    [
+     "5",
+     -4.1981
+    ],
+    [
+     "",
+     -4.4051
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0003,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0003
+    ],
+    [
+     "\n\n",
+     -9.1722
+    ],
+    [
+     "\n",
+     -9.6488
+    ],
+    [
+     " t",
+     -9.9613
+    ],
+    [
+     "  \n",
+     -10.9378
+    ],
+    [
+     " (",
+     -11.4925
+    ],
+    [
+     " ",
+     -11.766
+    ],
+    [
+     " v",
+     -11.8832
+    ]
+   ]
+  }
+ ]
+}

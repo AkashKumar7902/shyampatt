@@ -1,0 +1,20 @@
+{
+ "text": "Retransmissions\n\n• With sliding window, the strategy for detecting loss is the <u>timeout</u>\n\t– Set timer when a segment is sent\n\t– Cancel timer when ack is received\n\t– If timer fires, <u>retransmit</u> data as lost\n\n<img alt=\"Diagram illustrating the retransmission strategy. A blue rectangle representing a data segment is sent from a source device to a destination device. A stopwatch icon is positioned above the source device, with a speech bubble pointing to it that says 'Retransmit!'. A grey cloud icon is placed between the two devices, representing the network path.\"/>\n\n<img alt=\"A small video frame showing a man with glasses and a purple shirt speaking, likely the instructor or a student.\"/>\n\nCSE 461 University of Washington\n\n3",
+ "finish": "stop",
+ "seconds": 26.25,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1373,
+  "completion_tokens": 168,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4dfe09c02757cf3f5cec6026815d5ac37297bf9c1185d3619f0df1b0180577a4"
+ ],
+ "at": "2026-12-25T20:18:19+0000"
+}

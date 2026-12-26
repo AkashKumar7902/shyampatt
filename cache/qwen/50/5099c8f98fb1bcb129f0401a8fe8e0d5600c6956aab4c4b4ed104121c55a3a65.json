@@ -1,0 +1,20 @@
+{
+ "text": "Computer Science and Information Technology (CS1)\nSubject: Programming and Data Structures\nTopic: Pointers\n\nQ.34\n1 mark\n\n\\#include <stdio.h>\n\nvoid foo(int *p, int x) {\n    \\textcolor{red}{*p = x;}\n}\n\nint main() {\n    int *z;\n    int a = 20, b = 25;\n    z = \\&a;\n    \\textcolor{yellow}{foo(z, b);}\n    printf(\"\\%d\", a);\n    return 0;\n}\n\nThe output of the given C program is \\textcolor{blue}{25}. (Answer in integer)\n\nGATE 2025",
+ "finish": "stop",
+ "seconds": 18.53,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1424,
+  "completion_tokens": 145,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "555d76fb7f042c299e3b5437baf75d639cdba223896e57c2c00f79222f7aaed2"
+ ],
+ "at": "2026-12-26T03:07:03+0000"
+}

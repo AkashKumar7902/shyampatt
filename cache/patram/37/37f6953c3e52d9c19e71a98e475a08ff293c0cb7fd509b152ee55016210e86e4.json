@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\n&= -\\frac{h}{k} \\frac{d}{dx} \\sqrt{\\frac{u}{x}} \\\\\n&= -\\frac{h}{k} \\theta'(0) \\sqrt{\\frac{u}{x}} \\\\\nNu_x &= \\frac{h x}{k} = -\\frac{x}{k} \\theta'(0) \\sqrt{\\frac{u}{x}} \\\\\n&= -\\theta'(0) \\sqrt{\\frac{u}{x}} \\\\\n&= -\\theta'(0) \\text{Re}^{-\\frac{1}{2}} \\\\\n&= -\\theta'(0) \\\\\n\\therefore Nu_x \\text{Re}^{-\\frac{1}{2}} &= \\text{Nusselt} \\\\\nNu &= \\text{Nusselt}\n\\end{aligned}\n$$\n```",
+ "finish": "stop",
+ "seconds": 47.41,
+ "usage": {
+  "prompt_tokens": 767,
+  "total_tokens": 957,
+  "completion_tokens": 190,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ce545cdabac1b130d334cbb670e8a92a4e9d97e9613960d732cd5b3c1ebb5618"
+ ],
+ "at": "2026-12-25T19:28:08+0000"
+}

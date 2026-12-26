@@ -1,0 +1,20 @@
+{
+ "text": "```\nGIVEN:\n- Lossless Transmission Line.\n  - \\( Z_0 = 50 \\Omega \\)\n  - \\( Z_L = \\text{Unknown} \\)\n  - \\( |\\Gamma| = 0.6 \\)\n\nGenerator\n\\[ Z_{in, max} = S Z_0 \\]\n\\[ S = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|} \\]\n\n\\[\n\\begin{tikzpicture}\n  \\draw (0,0) -- (4,0) node[midway, above] {$Z_0 = 50 \\Omega$};\n  \\draw (4,0) -- (4,2);\n  \\draw (4,2) -- (8,2) node[midway, above] {Unknown Load};\n  \\draw (8,2) -- (8,0);\n  \\draw (4,0) -- (8,0) node[midway, below] {$Z_{in, max}$};\n  \\draw[->] (4,1) arc (90:-90:1) node[midway, right] {};\n  \\draw[->] (7,1) arc (-90:90:1) node[midway, left] {};\n\\end{tikzpicture}\n\\]\n```",
+ "finish": "stop",
+ "seconds": 26.16,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1556,
+  "completion_tokens": 277,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "341e973039d9949692fbc55def32fa26d6b4ee12bb1e1629b1ab4756890ac142"
+ ],
+ "at": "2026-12-26T03:41:21+0000"
+}

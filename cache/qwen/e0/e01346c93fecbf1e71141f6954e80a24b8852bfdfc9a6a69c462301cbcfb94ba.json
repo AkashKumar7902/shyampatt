@@ -1,0 +1,20 @@
+{
+ "text": "Computer Science and Information Technology (CS1)\nSubject: Compiler Design\nTopic: Control Flow Graph\n\nQ.52 2 marks\nRefer to the given 3-address code sequence. This code sequence is split into basic blocks. The number of basic blocks is \\_\\_\\_\\_\\_6\\_\\_\\_\\_\\_. (Answer in integer)\n\n| | |\n|---|---|\n| 1001: $i = 1$ | |\n| 1002: $j = 1$ | |\n| 1003: $t1 = 10*i$ | |\n| 1004: $t2 = t1 + j$ | |\n| 1005: $t3 = 8*t2$ | |\n| 1006: $t4 = t3 - 88$ | |\n| 1007: $a[t4] = 0.0$ | |\n| 1008: $j = j + 1$ | |\n| 1009: if $j <= 10$ goto 1003 | |\n| 1010: $i = i + 1$ | |\n| 1011: if $i <= 10$ goto 1002 | |\n| 1012: $i = 1$ | |\n| 1013: $t5 = i - 1$ | |\n| 1014: $t6 = 88*t5$ | |\n| 1015: $a[t6] = 1.0$ | |\n| 1016: $i = i + 1$ | |\n| 1017: if $i <= 10$ goto 1013 |",
+ "finish": "stop",
+ "seconds": 39.13,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1674,
+  "completion_tokens": 395,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6e6a7271aa279668de00665a2514b415f610f9bee9b083723e6aae46ba50f2ce"
+ ],
+ "at": "2026-12-26T03:07:12+0000"
+}

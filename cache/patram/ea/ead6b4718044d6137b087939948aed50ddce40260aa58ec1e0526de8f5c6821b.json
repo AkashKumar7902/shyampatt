@@ -1,0 +1,20 @@
+{
+ "text": "802.11 Link Layer\n\n• Multiple access uses CSMA/CA (next); RTS/CTS optional\n• Frames are ACKed and retransmitted with ARQ\n• Funky addressing (three addresses!) due to AP\n• Errors are detected with a 32-bit CRC\n• Many, many features (e.g., encryption, power save)\n\nPacket from Network layer (IP)\n\n<table><tr><th></th><th>Frame control</th><th>Duration</th><th>Address 1 (recipient)</th><th>Address 2 (transmitter)</th><th>Address 3</th><th>Sequence</th><th>Data</th><th>Check sequence</th></tr><tr><td>Bytes</td><td>2</td><td>2</td><td>6</td><td>6</td><td>6</td><td>2</td><td>0–2312</td><td>4</td></tr></table>\n\nCSE 461 University of Washington\n\n19",
+ "finish": "stop",
+ "seconds": 29.7,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1427,
+  "completion_tokens": 222,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c3340eb80e46fd31a4ba2249e8727358462d80369da4de9264d44b2783cfb90e"
+ ],
+ "at": "2026-12-25T20:14:18+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$T_y$: 700 mm\n$T_x$: 50 mm\n$T_y$: 300 mm\n$d = 100$ mm\n$A_{st} = 200$ mm$^2$\n$z_c = 0.0004$\n$z_a$\n$z_{st}$\n$z_c$\n$(z \\times y)$\n$\\left[ \\frac{E_c}{\\pi a} = \\frac{z_{st}}{d - \\pi a} \\right]$\n$C = T$\n$\\left[ \\frac{E_{st}}{E_c} = m \\right]$\n$E_a = m E_c = m \\times \\frac{\\sigma_c}{E_c}$\n$\\left[ \\frac{E_{st}}{E_{max}} = \\frac{d - \\pi a}{\\pi a} \\right]$\n$\\sigma_c = E_c E_c$\n$\\sigma_{st} = E_{st} z_{st}$\n$\\sigma_{st} = m \\frac{\\sigma_c}{E_c} \\times \\frac{z_{st}}{E_{max}} \\times \\frac{d - \\pi a}{\\pi a} = m \\sigma_c \\frac{d - \\pi a}{\\pi a}$\n$\\frac{T}{A_{st}} = \\sigma_c m \\frac{d - \\pi a}{\\pi a}$\n$\\left[ T = A_{st} \\sigma_c m \\frac{d - \\pi a}{\\pi a} \\right]$\n$\\left[ F = \\sigma \\times A \\right] \\left[ F = \\int_0^{\\pi a} \\sigma (y) b dy \\right]$\n$\\left[ C = \\frac{1}{2} b \\times \\pi a \\times \\sigma_c \\right]$\n19-04-2026\nGATE 2025 CE Set-1\n221",
+ "finish": "stop",
+ "seconds": 77.67,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2436,
+  "completion_tokens": 416,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7cea458b9a5bd57be3956cf29759ffd8ef21e2cb6a8ba9d08960cf9538c61628"
+ ],
+ "at": "2026-12-26T00:42:43+0000"
+}

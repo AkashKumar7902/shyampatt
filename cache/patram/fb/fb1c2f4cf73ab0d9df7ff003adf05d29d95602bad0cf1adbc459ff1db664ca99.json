@@ -1,0 +1,20 @@
+{
+ "text": "Fetching a Web page with HTTP\n\n• Start with the page URL:\nhttp://en.wikipedia.org/wiki/Vegemite\nProtocol                      Server                      Page on server\n• Steps:\n\t– Resolve the server to IP address (DNS)\n\t– Set up TCP connection to the server\n\t– Send HTTP request for the page\n\t– (Await HTTP response for the page)\n\t- ** Execute / fetch embedded resources / render\n\t– Clean up any idle TCP connections\n\n<img alt=\"A man with glasses and a purple shirt speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a purple button-down shirt. He is looking directly at the camera with his mouth slightly open as if speaking. The background is a plain, light-colored wall with a white door frame visible on the left.\n\nCSE 461 University of Washington\n\n6",
+ "finish": "stop",
+ "seconds": 28.82,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1385,
+  "completion_tokens": 180,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "dbd31445cd1df4f6a9403b8a26a8a0620f492636d1d115ca36f80b76f75e3b5f"
+ ],
+ "at": "2026-12-25T20:19:58+0000"
+}

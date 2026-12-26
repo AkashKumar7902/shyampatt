@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Shyampatt: slides</title>
+<style>
+@font-face{font-family:"STIX Two Text";src:url(../web/fonts/stix-two-text-latin.woff2);font-weight:400 700}
+@font-face{font-family:"STIX Two Text";font-style:italic;src:url(../web/fonts/stix-two-text-italic-latin.woff2);font-weight:400 700}
+@font-face{font-family:"Tiro";src:url(../web/fonts/tiro-devanagari-hindi.woff2)}
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:25px/1.38 "STIX Two Text","Tiro",serif;color:#1b1b18;background:#f6f3ea;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1280px;height:720px;padding:54px 64px;background:#f6f3ea;break-after:page;overflow:hidden;position:relative}
+h1{font-size:56px;line-height:1.15;margin:0 0 14px;font-weight:600}
+h2{font-size:38px;line-height:1.18;margin:0 0 22px;font-weight:600}
+p{margin:0 0 14px}.quiet{color:#5e5b52;font-size:21px}
+mark{background:#ffe96b;padding:0 4px}
+.cols{display:flex;gap:44px;align-items:flex-start}.cols>*{flex:1;min-width:0}
+img{width:100%;border:1px solid #d9d4c5;display:block}
+.shot{height:470px;object-fit:cover;object-position:top}
+ol,ul{margin:0;padding-left:30px}li{margin-bottom:13px}
+table{border-collapse:collapse;width:100%;margin:0 0 20px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:9px 12px;border-bottom:1px solid #d9d4c5}
+th{font-weight:600;border-bottom-color:#1b1b18;vertical-align:bottom;font-size:21px}
+th:first-child,td:first-child{text-align:left}
+tr.ours td{font-weight:600;background:#fff6bf}
+.big{font-size:74px;font-weight:600;line-height:1}
+</style></head><body>
+
+<section>
+  <h1><span style="font-family:Tiro">श्यामपट्ट</span> Shyampatt</h1>
+  <p style="font-size:31px">Search what the teacher <mark>wrote</mark> on the board, not only what was said.</p>
+  <p class="quiet">Patram Innovision Hackathon · Track 2: read, then retrieve · Akash Kumar</p>
+  <img src="shots/deck-found.png" style="height:430px;object-fit:contain;object-position:left top;margin-top:22px;border:0" alt="A question, and the line on the board that answers it">
+</section>
+
+<section>
+  <h2>The formula is on the board. It was never said.</h2>
+  <div class="cols">
+    <div>
+      <p>A student revising for an exam needs one minute out of hours of lectures. Search covers titles and captions.</p>
+      <p>But the teacher says “so this becomes equal to that” while writing the formula.</p>
+      <p>Students also ask in Hindi and Hinglish about lectures given in English.</p>
+    </div>
+    <div>
+      <p class="big">482 of 1771</p>
+      <p>words on the slides of two held-out lectures were never spoken while the slide was up.</p>
+      <p class="quiet">On chalkboards and handwritten sheets there is no text to search at all.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Patram 1.5 reads every board. A second model must quote the line.</h2>
+  <div class="cols">
+    <ol style="flex:0 0 520px">
+      <li>One picture per state of the board, slide or sheet, from 12 NPTEL lectures.</li>
+      <li><b>Patram 1.5 reads each one</b>: words, formulas as LaTeX, labels in drawings.</li>
+      <li>Search over those readings and the captions proposes five boards.</li>
+      <li>Qwen2.5-VL-7B looks at the five and must copy the line that answers the question.</li>
+      <li>If it cannot, the answer is <mark>“not found”</mark>.</li>
+    </ol>
+    <img src="shots/writeup-notfound.png" style="max-height:500px;object-fit:contain;border:0" alt="A question the lectures do not answer, shown as not found">
+  </div>
+</section>
+
+<section>
+  <h2>Finding the board: Patram is ahead, not yet proven</h2>
+  <table>
+    <tr><th>Search over</th><th>Right board first</th><th>Shown, and right</th><th>Unanswerable, but given a result</th></tr>
+    <tr><td>Captions only</td><td>117 of 204</td><td>94 of 204</td><td>2 of 130</td></tr>
+    <tr><td>Tesseract + captions</td><td>117 of 204</td><td>95 of 204</td><td>2 of 130</td></tr>
+    <tr class="ours"><td>Patram + captions</td><td>134 of 204</td><td>112 of 204</td><td>7 of 130</td></tr>
+  </table>
+  <p>Six lectures held back, settings frozen first, scored once. The lead over Tesseract is 8.3 points, with a 95&nbsp;% range of −0.5 to +17.7.</p>
+  <p>Handwriting on paper is where Patram is far ahead: it read <b>514 of 593</b> symbols; ordinary OCR read 99 of 593.</p>
+  <p class="quiet">Questions were written by a closed model and by code, and no person has checked them.</p>
+</section>
+
+<section>
+  <h2>A harder test: handwritten final answers, official key</h2>
+  <table>
+    <tr><th>316 GATE solution videos, held back</th><th>Right</th><th>Wrong</th><th>To a person</th></tr>
+    <tr class="ours"><td>Patram and Qwen read the same number</td><td>214</td><td>20</td><td>82</td></tr>
+    <tr><td>Patram alone</td><td>261</td><td>55</td><td>0</td></tr>
+    <tr><td>Qwen alone</td><td>231</td><td>85</td><td>0</td></tr>
+    <tr><td>Tesseract</td><td>21</td><td>241</td><td>54</td></tr>
+  </table>
+  <p>Nobody on this project wrote the answer key: GATE publishes it.</p>
+  <p><b>We missed our own limit.</b> Of the accepted answers, <mark>8.5&nbsp;% are wrong</mark>. The rule was chosen to stay under 5&nbsp;%, and on practice videos it did (2.8&nbsp;%).</p>
+</section>
+
+<section>
+  <h2>Where it fails</h2>
+  <ul>
+    <li><b>It misses often.</b> 73 of 204 answerable questions got “not found”, and 19 got a wrong board.</li>
+    <li><b>Choosing the answer is harder than reading it.</b> In 13 of the 20 wrong GATE answers, both models took another number on the frame.</li>
+    <li><b>Two models agreeing is not proof.</b></li>
+    <li><b>The site searches a new question; it cannot check it</b> without a GPU. The notebook checks any question.</li>
+    <li><b>Small test.</b> Six held-out lectures, all in English. No student has tried it yet.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Try it, and check us</h2>
+  <div class="cols">
+    <div>
+      <p><b>One command</b> prints every number from stored readings, with no GPU, key or network:</p>
+      <p style="font:23px monospace">python eval/run.py</p>
+      <p><b>Your own pages:</b> the Kaggle notebook runs the same reading, search and check on your photos or PDF.</p>
+      <p><b>Code:</b> github.com/AkashKumar7902/shyampatt</p>
+      <p class="quiet" style="margin-top:26px">Next: questions written and checked by students; lectures taught in Hindi; a second look for typed questions on the site.</p>
+    </div>
+    <img src="shots/deck-gate.png" style="max-height:470px;object-fit:contain;object-position:top;border:0" alt="The GATE answers page">
+  </div>
+</section>
+</body></html>

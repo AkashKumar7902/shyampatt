@@ -1,0 +1,20 @@
+{
+ "text": "Q.61 Let \\( X_1, X_2, \\ldots, X_7 \\) be a random sample from a population having the probability density function\n\n\\[ f(x) = \\frac{1}{2} \\lambda^3 x^2 e^{-\\lambda x}, \\quad x > 0, \\]\n\nwhere \\(\\lambda > 0\\) is an unknown parameter. Let \\(\\hat{\\lambda}\\) be the maximum likelihood estimator of \\(\\lambda\\), and \\(E(\\hat{\\lambda} - \\lambda) = \\alpha \\lambda\\) be the corresponding bias, where \\(\\alpha\\) is a real constant. Then the value of \\(\\frac{1}{\\alpha}\\) equals ________ (answer in integer).\n\nGiven, \\(X_1, X_2, \\ldots, X_7\\) is a random sample from a population with pdf\n\n\\[ L(\\lambda) = f(x_1, \\ldots, x_n, \\lambda) \\]\n\\[ = \\prod_{i=1}^{n} f(x_i, \\lambda) \\]",
+ "finish": "stop",
+ "seconds": 20.37,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1510,
+  "completion_tokens": 231,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "56ed6b3177158bcb05e0cc66d13c4cf1bfce4c3e95cb90eb2511bb933f668c53"
+ ],
+ "at": "2026-12-26T03:25:52+0000"
+}

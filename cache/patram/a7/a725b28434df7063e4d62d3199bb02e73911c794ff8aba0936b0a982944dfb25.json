@@ -1,0 +1,20 @@
+{
+ "text": "Recall:\n\n<math display=\"block\">\\psi \\sim e^{j\\vec{k} \\cdot \\vec{r}}</math>\n\nWhat we want is that\n\n<math display=\"block\">e^{j\\vec{k} \\cdot (\\vec{r} + \\vec{R})} = e^{j\\vec{k} \\cdot \\vec{R}}</math>\n\nwhich can happen only if\n\n<math display=\"block\">\\begin{aligned} e^{j\\vec{k} \\cdot \\vec{R}} &= 1 \\\\ \\text{for all } \\vec{k} &= \\vec{K}, \\text{ this is indeed true.} \\end{aligned}</math>\n\n19 / 29",
+ "finish": "stop",
+ "seconds": 26.65,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1147,
+  "completion_tokens": 149,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "660c1dd8a686774c47da37bb3e775f385e6f73f307a53d79ba2998fd1ceede69"
+ ],
+ "at": "2026-12-25T21:02:12+0000"
+}

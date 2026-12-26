@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\nPage Width\n\nB I\n\n<img alt=\"Hand-drawn graph of the absorption coefficient alpha(lambda) versus wavelength lambda. The y-axis is labeled alpha(lambda) and has a logarithmic scale with labels 10^6, 10^5, 10^4, and 10^-8. The x-axis is labeled lambda (nm) and has labels 200, 700, and 1400. A solid curve starts at (200, 10^6) and decreases to (1400, 10^-8). A dashed curve starts at (200, 10^6) and increases to (700, 10^5).\"/>\n\nSource of light → range of wavelength\n\n<math display=\"block\">G_{ph}(x, \\lambda) = \\alpha(\\lambda) I_0 \\exp(-\\alpha(\\lambda)x)</math>\n\n<math>\\lambda(\\text{nm})</math>      <math>\\text{Si} - \\alpha(\\text{cm}^{-1})</math><table><tr><td>250</td><td><math>1.8 \\times 10^6</math></td></tr><tr><td>350</td><td><math>1.0 \\times 10^5</math></td></tr><tr><td>500</td><td><math>1.1 \\times 10^4</math></td></tr><tr><td>700</td><td><math>1.4 \\times 10^3</math></td></tr></table>\n\n8 / 20",
+ "finish": "stop",
+ "seconds": 48.13,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3161,
+  "completion_tokens": 341,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "47223457e116537f92af2497ba4f02ffd30fe74733e3889d40f622f70146dca4"
+ ],
+ "at": "2026-12-25T20:30:56+0000"
+}

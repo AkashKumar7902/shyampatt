@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nSuch that $\\frac{F(a_i) = G(a_i)}{5}$\nfor all $i = 1, \\dots, n+1$, then $F = G$.\n\nProof Look at $F-G \\in K[X]$\n$\\deg(F-G) \\leq n$, since $\\deg F \\leq n$\n$\\deg G \\leq n$\n$a_1, \\dots, a_{n+1} \\in K$ distinct\n$\\square$\n```",
+ "finish": "stop",
+ "seconds": 23.83,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2070,
+  "completion_tokens": 106,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f3000924f1d6728ea48e647d8fa805386bda9a7637059ad50faf9c18c07da073"
+ ],
+ "at": "2026-12-25T20:54:30+0000"
+}

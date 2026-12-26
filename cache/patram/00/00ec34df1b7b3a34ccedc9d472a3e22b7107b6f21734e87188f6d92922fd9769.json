@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nLIT, KGP\n\n<img alt=\"Block diagram of a function f with inputs x and alpha, and output y.\"/>\n\nA block diagram of a function <math>f</math>. An input arrow labeled <math>\\vec{x}</math> points into the left side of the block. An input arrow labeled <math>\\vec{\\alpha}</math> (adjustment parameter) points into the top side of the block. An output arrow labeled <math>\\vec{y}</math> points out of the right side of the block.\n\n<math>\\vec{y}</math> can assume values <math>+1, -1</math>.\n\nExample :-\n\n<math display=\"block\">f(\\vec{x}, \\vec{\\alpha}) = \\text{sgn}(\\vec{x} \\cdot \\vec{x} - \\vec{\\alpha})</math>\n\n<math>\\vec{x}</math> is a 2-input vector.",
+ "finish": "stop",
+ "seconds": 28.47,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1193,
+  "completion_tokens": 195,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "01a34923107df76b4cfe7e66eb36834da9bfc84dab229e7c415f248a33a8ea7e"
+ ],
+ "at": "2026-12-25T20:06:39+0000"
+}

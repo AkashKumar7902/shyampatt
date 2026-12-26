@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{Group} \\\\\n$(S, +)$\n\n\\textit{Cayley table}\n\n(i) (Closure) $\\forall a, b \\in S$ \\\\\n$a + b \\in S$\n\n(ii) (Associativity) $\\forall a, b,$ \\\\\n$(a + b) + c = a + (b$\n\n(iii) (Existence of unique identity) \\\\\n$\\exists e \\in S$, $a \\cdot e = a$\n\n(iv) (Existence of an inverse) \\\\\n$\\forall a \\in S$, $\\exists ! -a : a + (-a = 0$\n\n\\end{document}\n```\n\nThis LaTeX code captures the visible text and symbols from the board. The lecturer, logos, and watermarks have been omitted.",
+ "finish": "stop",
+ "seconds": 22.92,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1456,
+  "completion_tokens": 193,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "353ec7460e0a7416033a5325fa564eef0d09357ed088b7235081bf7f2a6d6ab9"
+ ],
+ "at": "2026-12-26T02:11:25+0000"
+}

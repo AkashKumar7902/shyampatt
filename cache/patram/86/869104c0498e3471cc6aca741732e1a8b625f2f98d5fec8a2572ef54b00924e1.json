@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"If the values of F and G are equal at n+1 distinct elements in K, Then F = G (def the corr. coeff. of F and G are equal)\"}",
+ "finish": "stop",
+ "seconds": 10.16,
+ "usage": {
+  "prompt_tokens": 2040,
+  "total_tokens": 2087,
+  "completion_tokens": 47,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: degree n tak ke do polynomials n+1 points par same value de to equal honge kya\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "fe7cc821ed152b3bfa1a345af9e650ae02f746e2b325569944d90bf39b72745f"
+ ],
+ "at": "2026-12-25T23:51:13+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.1305,
+   "top": [
+    [
+     "{\"",
+     -0.1305
+    ],
+    [
+     "```",
+     -2.298
+    ],
+    [
+     "{\n",
+     -3.8995
+    ],
+    [
+     "true",
+     -7.9073
+    ],
+    [
+     "[\"",
+     -8.798
+    ],
+    [
+     "The",
+     -9.0636
+    ],
+    [
+     "false",
+     -9.1027
+    ],
+    [
+     "Looking",
+     -9.298
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.1137
+    ],
+    [
+     " shown",
+     -8.4027
+    ],
+    [
+     "show",
+     -8.6215
+    ],
+    [
+     "seen",
+     -10.8793
+    ],
+    [
+     "sh",
+     -11.0356
+    ],
+    [
+     "answer",
+     -11.4887
+    ],
+    [
+     "shows",
+     -11.7309
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.9109
+    ],
+    [
+     "\":\"",
+     -15.2781
+    ],
+    [
+     ")\":",
+     -15.3328
+    ],
+    [
+     "\\\":",
+     -15.7781
+    ],
+    [
+     "':",
+     -16.1843
+    ],
+    [
+     " true",
+     -16.5593
+    ],
+    [
+     "**:",
+     -16.6687
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0305,
+   "top": [
+    [
+     " true",
+     -0.0305
+    ],
+    [
+     " false",
+     -3.5105
+    ],
+    [
+     " \"",
+     -9.3523
+    ],
+    [
+     "true",
+     -10.321
+    ],
+    [
+     " null",
+     -11.3757
+    ],
+    [
+     " True",
+     -12.5554
+    ],
+    [
+     "false",
+     -12.9304
+    ],
+    [
+     " yes",
+     -14.1257
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0003,
+   "top": [
+    [
+     ",",
+     -0.0003
+    ],
+    [
+     "}",
+     -8.1584
+    ],
+    [
+     ",\"",
+     -12.1428
+    ],
+    [
+     "}\n",
+     -13.4006
+    ],
+    [
+     " \"",
+     -14.5959
+    ],
+    [
+     "}\n\n",
+     -15.2053
+    ],
+    [
+     ".",
+     -15.5803
+    ],
+    [
+     " (\"",
+     -15.6428
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " line",
+     -13.9104
+    ],
+    [
+     " \"(",
+     -14.0667
+    ],
+    [
+     " \"_",
+     -14.9182
+    ],
+    [
+     "<|im_end|>",
+     -15.1135
+    ],
+    [
+     " \"$",
+     -15.387
+    ],
+    [
+     " null",
+     -15.4026
+    ],
+    [
+     " \".",
+     -15.5354
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "the",
+     -13.4851
+    ],
+    [
+     "Line",
+     -13.6257
+    ],
+    [
+     "label",
+     -13.7976
+    ],
+    [
+     " line",
+     -13.8523
+    ],
+    [
+     "lines",
+     -14.9226
+    ],
+    [
+     "page",
+     -15.157
+    ],
+    [
+     "note",
+     -15.8211
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.6995
+    ],
+    [
+     " \":",
+     -15.8948
+    ],
+    [
+     ")\":",
+     -16.0042
+    ],
+    [
+     "”:",
+     -16.4338
+    ],
+    [
+     "_",
+     -16.5432
+    ],
+    [
+     "':",
+     -16.6526
+    ],
+    [
+     "**:",
+     -16.762
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0106,
+   "top": [
+    [
+     " \"",
+     -0.0106
+    ],
+    [
+     " \"<",
+     -5.3221
+    ],
+    [
+     " null",
+     -5.537
+    ],
+    [
+     " [\"",
+     -7.5214
+    ],
+    [
+     " \"(",
+     -7.7753
+    ],
+    [
+     " \"\\\"",
+     -8.7401
+    ],
+    [
+     " \">",
+     -9.3729
+    ],
+    [
+     " \"\"",
+     -9.4745
+    ]
+   ]
+  },
+  {
+   "token": "If",
+   "logprob": -0.4676,
+   "top": [
+    [
+     "If",
+     -0.4676
+    ],
+    [
+     "equal",
+     -1.8001
+    ],
+    [
+     "Let",
+     -2.2469
+    ],
+    [
+     "The",
+     -3.9451
+    ],
+    [
+     "F",
+     -3.9685
+    ],
+    [
+     "Then",
+     -4.1326
+    ],
+    [
+     "the",
+     -5.5057
+    ],
+    [
+     "equ",
+     -5.8025
+    ]
+   ]
+  },
+  {
+   "token": " the",
+   "logprob": -0.0019,
+   "top": [
+    [
+     " the",
+     -0.0019
+    ],
+    [
+     " The",
+     -6.9037
+    ],
+    [
+     " ",
+     -8.1615
+    ],
+    [
+     " F",
+     -9.0678
+    ],
+    [
+     " t",
+     -9.7006
+    ],
+    [
+     " th",
+     -9.9584
+    ],
+    [
+     " values",
+     -10.4584
+    ],
+    [
+     ",",
+     -10.5521
+    ]
+   ]
+  },
+  {
+   "token": " values",
+   "logprob": -0.1752,
+   "top": [
+    [
+     " values",
+     -0.1752
+    ],
+    [
+     " Values",
+     -2.1227
+    ],
+    [
+     " value",
+     -3.8785
+    ],
+    [
+     " Value",
+     -4.5153
+    ],
+    [
+     " V",
+     -5.8434
+    ],
+    [
+     " val",
+     -6.5035
+    ],
+    [
+     " Val",
+     -6.5621
+    ],
+    [
+     " v",
+     -7.1246
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$\\sigma_3 = 100$\n$\\sigma_1 = \\sigma_3 + \\sigma_d = 100 + 150$\n$\\sigma_1 = 250$\n$\\phi = 0$\n$\\alpha = 45 + \\phi/2 = 45 + 0 = 45$\n$\\sigma_1 = \\sigma_3 \\tan^2 \\alpha + 2c \\tan \\alpha$\n$250 = 100 \\tan^2(45) + 2c \\tan(45)$\n$250 = 100 \\times 1^2 + 2c \\times 1$\n$\\Rightarrow 2c = 150$\n$c = 75 \\text{ kPa}$\n$S = 75 \\text{ kPa}$\n$(\\sigma_d)$\ncell\nclay\ncell pressure ($\\sigma_3$)\n$\\sigma_1 = \\sigma_3 + \\sigma_d$\n(Vertical)",
+ "finish": "stop",
+ "seconds": 43.83,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2218,
+  "completion_tokens": 198,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3cb09ac00fd214ec1b6e8ebdfcbb7e2da5ce4bb81a7f7558761baef9d0cd2c15"
+ ],
+ "at": "2026-12-26T02:19:07+0000"
+}

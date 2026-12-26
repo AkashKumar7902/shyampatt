@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n\\[\n\\begin{aligned}\n& \\delta(u_1) \\\\\n& u_1 \\\\\n& \\downarrow \\\\\n& v \\\\\n& \\leftarrow \\\\\n& u_2 \\\\\n& \\leftarrow \\\\\n& \\delta(u_3) \\\\\n& \\delta(v) ?! \\\\\n& \\text{We assume that } G_v \\text{ has no} \\\\\n& \\text{negative cycles.} \\\\\n& \\text{If } G_v \\text{ has no negative cycles,} \\\\\n& ① \\text{Contrapositive of Th.1 is True:} \\\\\n& \\quad \\nexists (u,v) \\in E. \\\\\n& \\quad \\delta(u) + \\omega(u,v) \\geqslant \\delta(v).\n\\end{aligned}\n\\]\n```",
+ "finish": "stop",
+ "seconds": 17.81,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1434,
+  "completion_tokens": 171,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c6666544f88f59f248c21c3968c5386d39324843aff2ae765a4aa29ad1478aa7"
+ ],
+ "at": "2026-12-26T02:03:56+0000"
+}

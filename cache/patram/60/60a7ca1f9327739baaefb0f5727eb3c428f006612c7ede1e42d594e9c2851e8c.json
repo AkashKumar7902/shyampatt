@@ -1,0 +1,20 @@
+{
+ "text": "If $\\lambda_1, \\lambda_2, \\lambda_3, \\lambda_4$, and $\\lambda_5$ are eigen values of $P$, then $\\prod_{i=1}^{5} \\lambda_i$ equals\n(answer in integer).\n$\\det(P) = 0$\nWe have to find $\\prod_{i=1}^{5} \\lambda_i$.\nWe will use the fact that $\\prod_{i=1}^{5} \\lambda_i = \\det(P)$.\nAs\n$P = \\begin{pmatrix} 0 & 1 & 1 & 1 & 1 \\\\ -1 & 0 & 1 & 1 & 1 \\\\ -1 & -1 & 0 & 1 & 1 \\\\ -1 & -1 & -1 & 0 & 1 \\\\ -1 & -1 & -1 & -1 & 0 \\end{pmatrix}$",
+ "finish": "stop",
+ "seconds": 63.75,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2219,
+  "completion_tokens": 199,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f4567ba0614b364ee1d40e6fa8cd907ea0685bbfef5a42ecf59f379f727a911c"
+ ],
+ "at": "2026-12-26T01:09:41+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```\nx_4 = 1.5\nx_1 = 8\n\n\\delta = \\xi \\omega_n t_d\n....... free damped vibration\n\n= \\xi \\omega_n \\frac{2\\pi}{\\omega_d}\n= \\xi \\omega_n \\frac{2\\pi}{\\sqrt{\\omega_n^2(1-\\xi^2)}}\n= \\frac{2\\pi\\xi}{\\sqrt{1-\\xi^2}}\n\n\\xi \\ll 1\n...... 1 - \\xi^2 \\approx 1\n\\therefore \\sqrt{1-\\xi^2} \\approx 1\n\\Rightarrow \\delta = 2\\pi\\xi\n```",
+ "finish": "stop",
+ "seconds": 14.73,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1429,
+  "completion_tokens": 150,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6ec0a79ecbd1dec7ebe320870233ba3c45dfbc42d03f4163cb2a1cf0d826c161"
+ ],
+ "at": "2026-12-26T03:04:03+0000"
+}

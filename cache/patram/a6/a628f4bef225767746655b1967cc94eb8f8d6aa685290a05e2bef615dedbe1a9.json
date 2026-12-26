@@ -1,0 +1,20 @@
+{
+ "text": "# Michaelis-Menten equation\n\n$$v = \\frac{V_{max}[S]_0}{K_m + [S]_0}$$\n\n- $v$: The initial rate of the reaction.\n- $V_{max}$: The maximum rate achieved\n- $[S]_0$: The concentration of the substrate.\n- $K_m$: The Michaelis constant\n\n$$\\frac{1}{v} = \\frac{K_M}{[S]_0 V_{max}} + \\frac{1}{V_{max}}$$\n\n$$y = mx + c$$\n\n$y = \\frac{1}{v}$  $x = \\frac{1}{[S]_0}$\n\n$m = \\frac{K_M}{V_{max}}$\n\nGiven,\nSlope = $0.36 \\times 10^{-2}$ s\nIntercept = $1.20$ mol$^{-1}$ L s\n$K_M =$ ?\n\n[Figure: A graph with the vertical axis labeled $\\frac{1}{v}$ and the horizontal axis labeled $\\frac{1}{[S]_0}$. A straight line is drawn through the origin with a positive slope. A dashed line is drawn parallel to the solid line, shifted upward. Handwritten notes in red ink are present: a checkmark at the top left, the equation $y = \\frac{1}{v}$, the equation $x = \\frac{1}{[S]_0}$, the equation $m = \\frac{K_M}{V_{max}}$, and the annotation $c = \\frac{1}{V_{max}}$ near the dashed line.]\n\nNPTEL reference: https://www.youtube.com/watch?v=pnoOtxlAk9g",
+ "finish": "stop",
+ "seconds": 105.5,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2387,
+  "completion_tokens": 367,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f3564e7fc4100dc28f50584cffe17301880dc3fd0b4d80e6cbd9199ce2df05c0"
+ ],
+ "at": "2026-12-26T00:40:28+0000"
+}

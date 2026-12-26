@@ -1,0 +1,20 @@
+{
+ "text": "20062013 - Windows Journal\n\nFile Edit View Insert Actions Tools Help\n\n100%\n\nB I\n\n<img alt=\"Hand-drawn diagram of a hole in a surface. A horizontal line represents the surface, with a diagonal line passing through it. An arrow labeled 'holes' points to the diagonal line. Below the surface, a horizontal arrow points to the right and is labeled 'x'.\"/>\n\n<math display=\"block\"> \\begin{aligned} \\text{Flux of holes crossing } x=0 &= P_{\\rightarrow} - P_{\\leftarrow} / (\\text{Area} \\times t) \\\\ &= - A \\frac{dp}{dx} \\Big|_{x=0} \\frac{c^2}{2} / (\\text{Area} \\times t) \\\\ &= - \\frac{c^2}{2t} \\frac{dp}{dx} \\Big|_{x=0} \\\\ &= - \\frac{c^2}{2} \\frac{dp}{dx} \\Big|_{x=0} \\\\ &= - D_p \\frac{dp}{dx} \\Big|_{x=0} \\\\ &\\downarrow \\text{Diffusion coefficient for holes} \\end{aligned} </math>\n\n<math display=\"block\"> I_p^{\\text{diff}} = - g D_p \\frac{dp}{dx} \\Big|_{x=0} \\times A </math>\n\n<math display=\"block\"> \\boxed{ J_p^{\\text{diff}} = - g D_p \\frac{dp}{dx} \\Big|_{x=0} } </math>\n\n5\n\n5 / 20",
+ "finish": "stop",
+ "seconds": 85.79,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3169,
+  "completion_tokens": 349,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a85f23239bae549c3f1d21dcd72bf580dc25dd4b98c50800ebd58937e8143982"
+ ],
+ "at": "2026-12-25T20:42:05+0000"
+}

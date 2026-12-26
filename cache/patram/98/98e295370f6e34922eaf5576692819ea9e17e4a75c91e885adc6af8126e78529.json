@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Similarity transf. in linear algebra\"}",
+ "finish": "stop",
+ "seconds": 9.15,
+ "usage": {
+  "prompt_tokens": 2028,
+  "total_tokens": 2046,
+  "completion_tokens": 18,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: group is made of which two things in linear algebra\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "22f3352d524abb188e281ee6dc6582cea49cbaa941830161a7b4400318faa717"
+ ],
+ "at": "2026-12-26T02:56:25+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0937,
+   "top": [
+    [
+     "{\"",
+     -0.0937
+    ],
+    [
+     "```",
+     -2.6488
+    ],
+    [
+     "{\n",
+     -4.1371
+    ],
+    [
+     "false",
+     -7.6176
+    ],
+    [
+     "null",
+     -7.9301
+    ],
+    [
+     "true",
+     -7.9535
+    ],
+    [
+     "[\"",
+     -8.2816
+    ],
+    [
+     "Looking",
+     -8.7816
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -7.0533
+    ],
+    [
+     "show",
+     -8.3307
+    ],
+    [
+     " shown",
+     -8.3463
+    ],
+    [
+     "seen",
+     -10.2525
+    ],
+    [
+     "answer",
+     -10.6353
+    ],
+    [
+     "sh",
+     -10.9713
+    ],
+    [
+     "shows",
+     -11.5182
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.5408
+    ],
+    [
+     " false",
+     -14.6189
+    ],
+    [
+     "\":\"",
+     -14.8455
+    ],
+    [
+     ")\":",
+     -15.3142
+    ],
+    [
+     "\\\":",
+     -15.4939
+    ],
+    [
+     "':",
+     -16.0252
+    ],
+    [
+     " true",
+     -16.1658
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.2132,
+   "top": [
+    [
+     " true",
+     -0.2132
+    ],
+    [
+     " false",
+     -1.6513
+    ],
+    [
+     " \"",
+     -9.251
+    ],
+    [
+     " null",
+     -9.8916
+    ],
+    [
+     "true",
+     -10.0478
+    ],
+    [
+     "false",
+     -11.2197
+    ],
+    [
+     " True",
+     -11.7275
+    ],
+    [
+     " False",
+     -12.8994
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0003,
+   "top": [
+    [
+     ",",
+     -0.0003
+    ],
+    [
+     "}",
+     -8.2613
+    ],
+    [
+     ",\"",
+     -12.4331
+    ],
+    [
+     "}\n",
+     -13.9019
+    ],
+    [
+     " \"",
+     -15.0191
+    ],
+    [
+     "}\n\n",
+     -15.6363
+    ],
+    [
+     ".",
+     -15.73
+    ],
+    [
+     "<|im_end|>",
+     -15.8628
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " line",
+     -14.3667
+    ],
+    [
+     " \"(",
+     -14.648
+    ],
+    [
+     "<|im_end|>",
+     -15.2183
+    ],
+    [
+     " \"_",
+     -15.3042
+    ],
+    [
+     " null",
+     -15.4917
+    ],
+    [
+     " \"$",
+     -15.8589
+    ],
+    [
+     " \".",
+     -16.1714
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "Line",
+     -13.5701
+    ],
+    [
+     " line",
+     -13.6013
+    ],
+    [
+     "label",
+     -13.656
+    ],
+    [
+     "the",
+     -14.6326
+    ],
+    [
+     "page",
+     -14.9216
+    ],
+    [
+     "lines",
+     -15.0154
+    ],
+    [
+     "row",
+     -15.5545
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.5549
+    ],
+    [
+     ")\":",
+     -16.0784
+    ],
+    [
+     "”:",
+     -16.4143
+    ],
+    [
+     " \":",
+     -16.6174
+    ],
+    [
+     "**:",
+     -16.7424
+    ],
+    [
+     "':",
+     -16.9456
+    ],
+    [
+     "\">",
+     -17.1018
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0193,
+   "top": [
+    [
+     " \"",
+     -0.0193
+    ],
+    [
+     " null",
+     -4.0044
+    ],
+    [
+     " [\"",
+     -7.7583
+    ],
+    [
+     " \"(",
+     -9.2153
+    ],
+    [
+     " \"...",
+     -9.856
+    ],
+    [
+     " \"\\\"",
+     -9.9107
+    ],
+    [
+     " \"$",
+     -10.2935
+    ],
+    [
+     " \"\"",
+     -10.395
+    ]
+   ]
+  },
+  {
+   "token": "Similar",
+   "logprob": -0.2222,
+   "top": [
+    [
+     "Similar",
+     -0.2222
+    ],
+    [
+     "Action",
+     -2.0831
+    ],
+    [
+     "M",
+     -4.2203
+    ],
+    [
+     "Sim",
+     -4.5328
+    ],
+    [
+     "sim",
+     -5.6207
+    ],
+    [
+     "action",
+     -5.7027
+    ],
+    [
+     "similar",
+     -6.0054
+    ],
+    [
+     "When",
+     -6.0211
+    ]
+   ]
+  },
+  {
+   "token": "ity",
+   "logprob": -0.0024,
+   "top": [
+    [
+     "ity",
+     -0.0024
+    ],
+    [
+     "ily",
+     -7.3725
+    ],
+    [
+     "ities",
+     -7.8218
+    ],
+    [
+     "iy",
+     -8.2202
+    ],
+    [
+     "iti",
+     -8.4702
+    ],
+    [
+     "ty",
+     -9.4468
+    ],
+    [
+     "it",
+     -9.6811
+    ],
+    [
+     "iry",
+     -9.9702
+    ]
+   ]
+  },
+  {
+   "token": " transf",
+   "logprob": -0.7874,
+   "top": [
+    [
+     " transf",
+     -0.7874
+    ],
+    [
+     " trans",
+     -0.9554
+    ],
+    [
+     " transform",
+     -2.4095
+    ],
+    [
+     " tran",
+     -3.5482
+    ],
+    [
+     " transforms",
+     -3.8216
+    ],
+    [
+     " tr",
+     -5.8255
+    ],
+    [
+     " Trans",
+     -5.8802
+    ],
+    [
+     " tras",
+     -6.2669
+    ]
+   ]
+  }
+ ]
+}

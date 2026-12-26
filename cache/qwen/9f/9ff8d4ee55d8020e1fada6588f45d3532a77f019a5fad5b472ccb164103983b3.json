@@ -1,0 +1,20 @@
+{
+ "text": "Generalized Hebbian Algorithm (GHA)\n\n\\[\n\\Delta \\omega_{ji}(\\eta) = \\eta \\, y_j(\\eta) \\left[ x_i(\\eta) - \\sum_{k=1}^j \\omega_{kj}(\\eta) y_k(\\eta) \\right]\n\\]\n\n\\[\ni = 1, 2, \\ldots, m\n\\]\n\n\\[\nj = 1, 2, \\ldots, l\n\\]\n\n\\[\n\\Delta \\omega_{ji}(\\eta) = \\eta \\, y_j(\\eta) \\left[ x_i'(\\eta) - \\omega_{ji}(\\eta) y_j(\\eta) \\right]\n\\]\n\n\\[\ni = 1, 2, \\ldots, m\n\\]\n\n\\[\nj = 1, 2, \\ldots, l\n\\]\n\n\\[\nx_i'(\\eta) = x_i(\\eta) - \\sum_{k=1}^{j-1} \\omega_{ki}(\\eta) y_k(\\eta)\n\\]\n\n\\[\n\\Delta \\omega_{jl}(\\eta) = \\eta \\, y_l(\\eta) \\, x_i''(\\eta)\n\\]\n\n\\[\nx_i''(\\eta) = x_i'(\\eta) - \\omega_{ji}(\\eta) y_j(\\eta)\n\\]",
+ "finish": "stop",
+ "seconds": 25.43,
+ "usage": {
+  "prompt_tokens": 637,
+  "total_tokens": 933,
+  "completion_tokens": 296,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "51d3de0a1452869eca6596d26a7aa9980a27eab78023e3753424371e4678f6ab"
+ ],
+ "at": "2026-12-25T21:25:43+0000"
+}

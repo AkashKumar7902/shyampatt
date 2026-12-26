@@ -1,0 +1,20 @@
+{
+ "text": "Useful data:\n\n\\begin{align*}\nm(t) &= A_m \\cos(\\omega_m t) \\\\\nc(t) &= A_c \\cos(\\omega_c t) \\\\\ns(t) &= A_c \\left[1 + m(t)\\right] \\cos(\\omega_c t)\n\\end{align*}\n\n\\begin{align*}\nP_{\\mathrm{T}} &= P_{\\mathrm{C}} \\left[1 + \\frac{\\lambda^2}{2}\\right] \\\\\n&= P_{\\mathrm{C}} + \\frac{P_{\\mathrm{C}} \\lambda^2}{2} \\\\\n\\lambda &\\rightarrow M \\\\\nM &= \\frac{A_m}{P_{\\mathrm{C}}} \\\\\n\\mathrm{USB} - P_{\\mathrm{C}} \\frac{\\lambda^2}{2} \\\\\n\\mathrm{CSB} \\rightarrow\n\\end{align*}\n\n\\begin{align*}\n\\omega_c - \\omega_m &\\quad \\uparrow P_{\\mathrm{C}} \\\\\n\\omega_c &\\quad \\uparrow P_{\\mathrm{C}} \\\\\n\\omega_c + \\omega_m &\\quad \\uparrow P_{\\mathrm{C}} \\frac{\\lambda^2}{2}\n\\end{align*}",
+ "finish": "stop",
+ "seconds": 22.25,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1552,
+  "completion_tokens": 273,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6ae34cbc21d62519ccb7b98940dc35d0d24473970ba9494857ac8669dff7f40f"
+ ],
+ "at": "2026-12-26T02:55:05+0000"
+}

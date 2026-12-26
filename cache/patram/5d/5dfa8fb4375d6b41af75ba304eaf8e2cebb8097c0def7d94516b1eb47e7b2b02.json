@@ -1,0 +1,20 @@
+{
+ "text": "$$U_n = c x^m$$\n\n$$n = \\sqrt{y U_0 x}$$\n\n$$= \\sqrt{c V \\cdot x \\frac{m+1}{2}}$$\n\n$$= \\sqrt{c V} \\cdot x \\frac{m+1}{2}$$\n\n$$\\frac{d n}{d x} = \\sqrt{c V} \\cdot \\left(\\frac{m+1}{2}\\right) x \\frac{m-1}{2}$$\n\n$$\\frac{x}{n} \\frac{d n}{d x} = \\frac{x}{\\sqrt{c V}} \\cdot x \\frac{m+1}{2}$$",
+ "finish": "stop",
+ "seconds": 35.2,
+ "usage": {
+  "prompt_tokens": 823,
+  "total_tokens": 975,
+  "completion_tokens": 152,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f2b4701149d89a771d73707984b25543e7e2b4a02acc3145695b6625b430d6f0"
+ ],
+ "at": "2026-12-25T20:37:53+0000"
+}

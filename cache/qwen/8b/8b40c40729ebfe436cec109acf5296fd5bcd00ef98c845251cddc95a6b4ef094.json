@@ -1,0 +1,20 @@
+{
+ "text": "```\nConstant rate:\nt_c = -\\frac{W}{A} \\left[ \\frac{x_c - x_i}{N_c} \\right]\n\nN_c = 2 kg/m^2h.\n\nt_c = -\\frac{W}{A} \\left[ \\frac{0.2 - 0.35}{2} \\right]\n    = 0.075 \\frac{W}{A}\n\nFalling rate:\nt_b = \\frac{-W}{A} \\int_{x_c}^{x_b} \\frac{dx}{N}\n\nN = 10x\n\nt_b = -\\frac{W}{A} \\int_{0.2}^{0.1} \\frac{dx}{10x}\n     = -\\frac{W}{A} + \\frac{1}{10} \\ln \\left( \\frac{0.1}{0.2} \\right)\n     = -\\frac{W}{A} + \\frac{1}{10} \\ln \\left( \\frac{1}{2} \\right)\n     = -\\frac{W}{10A} \\left[ \\ln 10 - \\ln 2 \\right]\n     = -\\frac{W}{10A} (-0.693)\n     = \\frac{W}{A} (0.0693)\n\nS = t_c + t_b\nS = 0.075 \\frac{W}{A} + 0.0693 \\frac{W}{A}\nS = \\frac{W}{A} (0.075 + 0.0693)\n\\frac{W}{A} = \\frac{S}{0.075 + 0.0693}\n\\approx 35 kg/m^2.\n```",
+ "finish": "stop",
+ "seconds": 39.13,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1677,
+  "completion_tokens": 398,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "60f571d732d03c09dda601144f8abeb16d65e2e8454dcfb546798555ee5906f6"
+ ],
+ "at": "2026-12-26T03:11:07+0000"
+}

@@ -1,0 +1,174 @@
+{
+ "text": "> γ²",
+ "finish": "stop",
+ "seconds": 4.05,
+ "usage": {
+  "prompt_tokens": 2009,
+  "total_tokens": 2013,
+  "completion_tokens": 4,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Check benefits are greater than costs\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "34c4a72066ca1140ce9ddf1309abdb160add7b485cce4836a99d687ea923db09"
+ ],
+ "at": "2026-12-25T23:28:10+0000",
+ "first_tokens": [
+  {
+   "token": ">",
+   "logprob": -0.4303,
+   "top": [
+    [
+     ">",
+     -0.4303
+    ],
+    [
+     "NOT",
+     -2.6842
+    ],
+    [
+     "Check",
+     -2.7286
+    ],
+    [
+     "benef",
+     -3.2008
+    ],
+    [
+     "der",
+     -3.5367
+    ],
+    [
+     "cost",
+     -3.9107
+    ],
+    [
+     "<",
+     -4.1568
+    ],
+    [
+     "Not",
+     -4.7799
+    ]
+   ]
+  },
+  {
+   "token": " γ",
+   "logprob": -0.9864,
+   "top": [
+    [
+     " γ",
+     -0.9864
+    ],
+    [
+     " y",
+     -1.0928
+    ],
+    [
+     " x",
+     -3.2657
+    ],
+    [
+     " z",
+     -3.3233
+    ],
+    [
+     " ",
+     -3.3887
+    ],
+    [
+     " r",
+     -3.5225
+    ],
+    [
+     "γ",
+     -3.7579
+    ],
+    [
+     " Y",
+     -3.833
+    ]
+   ]
+  },
+  {
+   "token": "²",
+   "logprob": -0.493,
+   "top": [
+    [
+     "²",
+     -0.493
+    ],
+    [
+     "2",
+     -1.3722
+    ],
+    [
+     "^",
+     -3.4212
+    ],
+    [
+     "₂",
+     -3.6205
+    ],
+    [
+     "z",
+     -4.3177
+    ],
+    [
+     "c",
+     -5.1244
+    ],
+    [
+     "<|im_end|>",
+     -5.183
+    ],
+    [
+     "",
+     -5.2533
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.008,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.008
+    ],
+    [
+     " (",
+     -6.7679
+    ],
+    [
+     ")",
+     -6.9788
+    ],
+    [
+     " d",
+     -7.5296
+    ],
+    [
+     "\n",
+     -7.7132
+    ],
+    [
+     " ",
+     -8.014
+    ],
+    [
+     " der",
+     -8.2874
+    ],
+    [
+     " <",
+     -8.4515
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image written in LaTeX:\n\n```latex\n\\begin{equation}\n\\frac{\\partial T}{\\partial y^2} = \\left( \\gamma w + \\frac{4 U_0 dG}{G} \\frac{dG}{dx} - \\lambda \\frac{\\partial \\theta}{\\partial y^2} \\right)\n\\end{equation}\n\n\\begin{equation}\nU_0 \\frac{\\partial \\eta}{\\partial x} + \\nu \\frac{\\partial \\eta}{\\partial t} + \\frac{4 U_0 dG}{G} \\frac{dG}{dx} + \\frac{\\nu}{c_p (\\tau_w - \\tau)} \\left( \\frac{\\partial u}{\\partial y} \\right)^2\n\\end{equation}\n\n\\begin{equation}\n\\left[ U_0 \\frac{\\partial \\eta}{\\partial x} \\right] \\left[ \\theta \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f' \\eta \\frac{\\partial \\eta}{\\partial x} + f \\frac{d \\eta}{dx} \\right] \\theta \\sqrt{\\frac{u_0}{v_x}} + \\frac{4 U_0 dG}{G} \\frac{dG}{dx}\n\\end{equation}\n\n\\begin{equation}\n= q \\cdot \\frac{U_0}{v_x} \\cdot \\theta' + \\frac{\\nu}{c_p (\\tau_w - \\tau)} \\frac{u_0^3}{v_x} (f')^2\n\\end{equation}\n\n\\begin{equation}\n\\eta = \\sqrt{\\gamma u_0 v_x}\n\\end{equation}\n\n\\begin{equation}\nU_d = c \\cdot m\n\\end{equation}\n\n\\begin{equation}\n\\gamma = \\sqrt{\\frac{u_0}{v_x}}\n\\end{equation}\n```\n\nThis LaTeX code should render the mathematical expressions seen in the image.",
+ "finish": "stop",
+ "seconds": 36.52,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 874,
+  "completion_tokens": 450,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "20f5b186248a2bb6c75132d669c4c98a3b3550b8309a166796f04bdabe7fb6a1"
+ ],
+ "at": "2026-12-25T21:53:58+0000"
+}

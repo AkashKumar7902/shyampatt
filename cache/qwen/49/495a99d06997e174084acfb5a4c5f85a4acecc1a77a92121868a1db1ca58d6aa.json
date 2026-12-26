@@ -1,0 +1,20 @@
+{
+ "text": "Feedback Signals\n- Several possible signals, with different pros/cons\n  - We'll look at classic TCP that uses packet loss as a signal\n\n| Signal | Example Protocol | Pros / Cons |\n|--------|------------------|-------------|\n| Packet loss | TCP NewReno Cubic TCP (Linux) | Hard to get wrong Hear about congestion late |\n| Packet delay | Compound TCP (Windows) | Hear about congestion early Need to infer congestion |\n| Router indication | TCPs with Explicit Congestion Notification | Hear about congestion early Require router support |\n\nCSE 461 University of Washington\n14",
+ "finish": "stop",
+ "seconds": 17.35,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 832,
+  "completion_tokens": 124,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "af1e268043589cf88a2b7d2da50bd8ae3f4970b31ca6c42cd1f18df7d202b3e0"
+ ],
+ "at": "2026-12-25T21:28:56+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Here is the handwritten content from the image, converted into LaTeX:\n\n\\[\n\\frac{\\partial T}{\\partial y^2} = \\left( \\tau_w - \\lambda \\frac{\\partial T}{\\partial y^2} \\right)\n\\]\n\n\\[\nu \\frac{\\partial \\theta}{\\partial x} + \\nu \\frac{\\partial \\theta}{\\partial y} + \\frac{u \\theta}{G} \\frac{dG}{dx} = \\lambda \\frac{\\partial^2 \\theta}{\\partial y^2}\n\\]\n\n\\[\n\\left[ u_{0+} \\right] \\left[ \\theta \\right]' \\frac{\\partial \\eta}{\\partial x} - \\left[ f \\eta \\frac{\\partial \\eta}{\\partial x} + f \\frac{\\partial \\eta}{\\partial x} \\right] \\theta' \\sqrt{u_x} \\frac{\\partial \\theta}{\\partial x} + \\frac{u_0 \\theta}{G} \\frac{dG}{dx} (f')^2\n\\]\n\n\\[\n= q \\cdot \\frac{u_0}{v_x} \\cdot \\theta'' + \\frac{\\nu}{c_p (m_0 - \\theta)} \\cdot \\frac{u_0^3}{v_x} (f')^2\n\\]",
+ "finish": "stop",
+ "seconds": 31.76,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 718,
+  "completion_tokens": 294,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6169a9b47d3bfd2202accdbf767bfa242769959e257958854d28b29b3c23cce4"
+ ],
+ "at": "2026-12-25T19:40:11+0000"
+}

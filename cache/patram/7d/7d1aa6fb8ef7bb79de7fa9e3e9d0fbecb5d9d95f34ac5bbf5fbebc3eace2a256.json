@@ -1,0 +1,20 @@
+{
+ "text": "$$1.2 = V_{c(max)} - V_{c(min)}$$\n\n$$V_{c(max)} = V_{c(min)} + V_{c(max)} e^{-\\frac{T}{2\\tau}}$$\n\n$$V_{c(max)} = 5(1-e^x) + V_{c(max)} e^x$$\n\n$$V_{c(max)} = 5(1-e^x) + V_{c(max)} e^x \\cdot e^x$$\n\n$$1.2 = V_{c(max)} - V_{c(max)} e^{-\\frac{T}{2\\tau}}$$\n\n$$1.2 = V_{c(max)} \\left[ 1 - e^{-\\frac{T}{2\\tau}} \\right]$$\n\n$$\\frac{1.2}{1-e^{-\\frac{T}{2\\tau}}} = \\frac{1.2}{1-e^x}$$\n\n$$\\Rightarrow V_{c(max)} \\left[ 1 - e^{2x} \\right] = 5(1-e^x)$$\n\n$$\\Rightarrow V_{c(max)} = \\frac{5(1-e^x)}{1-e^{2x}}$$",
+ "finish": "stop",
+ "seconds": 52.37,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2279,
+  "completion_tokens": 259,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15a44658cb288bc9be121ee5fe477f3940916c3df3fcac64553878e6674cfcd6"
+ ],
+ "at": "2026-12-26T00:40:43+0000"
+}

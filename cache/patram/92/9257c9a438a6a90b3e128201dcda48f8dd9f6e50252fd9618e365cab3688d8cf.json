@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\n<img alt=\"Hand-drawn diagram of a light ray incident on a surface. The incident ray has wave vector k and angle theta_i. The reflected ray has wave vector k' and angle theta_r. The refracted ray has wave vector k'' and angle theta_t. The refracted ray is labeled 'refracted ray'. The incident ray is labeled 'incident ray'. The angle between the incident and reflected rays is theta_i. The angle between the incident and refracted rays is theta_t. The angle between the reflected and refracted rays is theta_r. The refracted ray is labeled 'refracted ray'.\"/>\n\n<math display=\"block\">n = \\frac{n_2}{n_1}</math>\n\nEM wave equation for incident, reflected and refracted light wave\n\n<math display=\"block\">\\bar{E}_i = \\bar{E}_e e^{i(\\vec{k} \\cdot \\vec{r} - \\omega t)}</math>\n\n<math display=\"block\">\\bar{E}_r = \\bar{E}'_e e^{i(\\vec{k}' \\cdot \\vec{r} - \\omega t)}</math>\n\n<math display=\"block\">\\bar{E}_t = \\bar{E}''_e e^{i(\\vec{k}'' \\cdot \\vec{r} - \\omega t)}</math>\n\n<math display=\"block\">r \\text{ is taken relative to zero. } \\bar{H}_i = \\frac{\\vec{k} \\times \\bar{E}_i}{\\omega \\mu_0}; \\quad \\bar{H}_r = \\frac{\\vec{k}' \\times \\bar{E}_r}{\\omega \\mu_0}; \\quad \\bar{H}_t = \\vec{k}'' \\times \\bar{E}_t'</math>",
+ "finish": "stop",
+ "seconds": 115.27,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1391,
+  "completion_tokens": 393,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "686d6bf704078b1a9ce5816edfe84bceab3019f1b42abe26967b857259fed90a"
+ ],
+ "at": "2026-12-25T20:39:47+0000"
+}

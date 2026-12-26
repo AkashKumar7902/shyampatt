@@ -1,0 +1,20 @@
+{
+ "text": "Solution:\n\nD=60 mm , L=400 mm, V=25 m/min , f=0.2 mm/rev\n\nC=75 , n=0.25, TCT=3 min, LC= 5 Rs./min\n\n$\\Rightarrow$ Taylor's equation\n$V T^n = C$\n$\\Rightarrow (25) T = 75$\nTool life\n$T = 81$ min\n\nCutting speed relation with number of revolution\n$N = 1000 \\times \\frac{V}{\\pi D}$\n\nMachining time, $T_m = \\frac{L}{f N}$\n$T_m = \\frac{400}{0.2 \\times \\frac{1000 \\times 25}{\\pi \\times 60}}$\n$T_m = 15.0857$ min\nNumber of tool failure/piece $= \\frac{T_m}{T}$\n$= \\frac{15.0857}{81} = 0.1862$",
+ "finish": "stop",
+ "seconds": 45.95,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2231,
+  "completion_tokens": 211,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9106959d327e0095f6a0f4f0b8a277fd9c77fa29cfe8f577e786ccbe02801bde"
+ ],
+ "at": "2026-12-26T01:41:41+0000"
+}

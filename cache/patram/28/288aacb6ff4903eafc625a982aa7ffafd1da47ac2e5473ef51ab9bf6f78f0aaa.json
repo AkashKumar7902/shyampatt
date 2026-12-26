@@ -1,0 +1,136 @@
+{
+ "text": "K=P",
+ "finish": "stop",
+ "seconds": 0.87,
+ "usage": {
+  "prompt_tokens": 2016,
+  "total_tokens": 2019,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: example of real valued function that is not a polynomial function, sine\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "abeba396ee0fa41edd3ea83b912556f0997edc7607c341f7e3843c1518ca51ee"
+ ],
+ "at": "2026-12-25T23:42:29+0000",
+ "first_tokens": [
+  {
+   "token": "K",
+   "logprob": -0.4054,
+   "top": [
+    [
+     "K",
+     -0.4054
+    ],
+    [
+     "NOT",
+     -1.13
+    ],
+    [
+     "k",
+     -5.8712
+    ],
+    [
+     "Not",
+     -6.3869
+    ],
+    [
+     "not",
+     -7.6095
+    ],
+    [
+     "The",
+     -7.7736
+    ],
+    [
+     "3",
+     -7.8908
+    ],
+    [
+     "S",
+     -8.0861
+    ]
+   ]
+  },
+  {
+   "token": "=P",
+   "logprob": -0.4362,
+   "top": [
+    [
+     "=P",
+     -0.4362
+    ],
+    [
+     " =",
+     -1.228
+    ],
+    [
+     "=",
+     -3.2375
+    ],
+    [
+     "=p",
+     -4.7404
+    ],
+    [
+     "=R",
+     -5.0275
+    ],
+    [
+     "=F",
+     -7.2326
+    ],
+    [
+     "=r",
+     -7.9201
+    ],
+    [
+     "=L",
+     -7.924
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0008,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0008
+    ],
+    [
+     "\n\n",
+     -8.8435
+    ],
+    [
+     "\n",
+     -8.9763
+    ],
+    [
+     "  \n",
+     -9.7498
+    ],
+    [
+     ".",
+     -9.8592
+    ],
+    [
+     " (",
+     -10.1013
+    ],
+    [
+     " ",
+     -10.3826
+    ],
+    [
+     "<",
+     -10.5779
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "RL circuit: example\n\nR1 = 10 Ω\nR2 = 40 Ω\nL = 0.8 H\nt0 = 0\nt1 = 0.1 s\n\nFor t0 < t < t1, i(t) = 1 - exp(-t/τ) Amp.\nConsider t > t1.\ni(t1+) = i(t1-) = 1 - e^-1 = 0.632 A (Note: t1/τ = 1).\ni(∞) = 0 A.\n\nLet i(t) = A exp(-t/τ) + B.\nIt is convenient to rewrite i(t) as\ni(t) = A' exp[-(t - t1)/τ] + B.\nUsing i(t1+) and i(∞), we get\ni(t) = 0.632 exp[-(t - t1)/τ] A.\n\nIn reality, V_s changes at t = t1,\nand we need to work out the\nsolution for t > t1 separately.\n\nM. B. Patil, IIT Bombay",
+ "finish": "stop",
+ "seconds": 22.95,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1462,
+  "completion_tokens": 238,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c8d0b63afdbc984f7db82813038258594e7179c386dbf7d7927fe4ca32566b51"
+ ],
+ "at": "2026-12-25T22:17:12+0000"
+}

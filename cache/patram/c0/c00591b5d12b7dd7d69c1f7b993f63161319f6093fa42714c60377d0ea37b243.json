@@ -1,0 +1,174 @@
+{
+ "text": "Req. Analysis",
+ "finish": "stop",
+ "seconds": 1.59,
+ "usage": {
+  "prompt_tokens": 2868,
+  "total_tokens": 2872,
+  "completion_tokens": 4,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: what activities are done in requirements analysis and specification phase\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "9ffac434c9ba28250c835f1dd3b81d741632c880b8353bc265160db434a6a7bf"
+ ],
+ "at": "2026-12-25T23:41:13+0000",
+ "first_tokens": [
+  {
+   "token": "Req",
+   "logprob": -0.3873,
+   "top": [
+    [
+     "Req",
+     -0.3873
+    ],
+    [
+     "NOT",
+     -1.4873
+    ],
+    [
+     "Reg",
+     -3.4648
+    ],
+    [
+     "Not",
+     -3.5566
+    ],
+    [
+     " Req",
+     -4.3906
+    ],
+    [
+     "REQ",
+     -6.0156
+    ],
+    [
+     "Design",
+     -6.0664
+    ],
+    [
+     "req",
+     -6.0859
+    ]
+   ]
+  },
+  {
+   "token": ".",
+   "logprob": -0.001,
+   "top": [
+    [
+     ".",
+     -0.001
+    ],
+    [
+     " Analysis",
+     -7.1743
+    ],
+    [
+     " .",
+     -9.7915
+    ],
+    [
+     "..",
+     -10.479
+    ],
+    [
+     " analysis",
+     -11.3384
+    ],
+    [
+     "Analysis",
+     -11.6821
+    ],
+    [
+     ",",
+     -11.8227
+    ],
+    [
+     ".,",
+     -11.8618
+    ]
+   ]
+  },
+  {
+   "token": " Analysis",
+   "logprob": -0.003,
+   "top": [
+    [
+     " Analysis",
+     -0.003
+    ],
+    [
+     " ",
+     -6.0008
+    ],
+    [
+     "   ",
+     -9.0789
+    ],
+    [
+     "  ",
+     -9.1258
+    ],
+    [
+     " analysis",
+     -9.6805
+    ],
+    [
+     " Analyst",
+     -10.368
+    ],
+    [
+     "    ",
+     -10.5633
+    ],
+    [
+     "Analysis",
+     -10.8289
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n",
+     -9.7517
+    ],
+    [
+     ",",
+     -10.4392
+    ],
+    [
+     "\n\n",
+     -10.6501
+    ],
+    [
+     " Design",
+     -10.7048
+    ],
+    [
+     "  \n",
+     -10.9704
+    ],
+    [
+     " and",
+     -11.2282
+    ],
+    [
+     ".",
+     -11.8064
+    ]
+   ]
+  }
+ ]
+}

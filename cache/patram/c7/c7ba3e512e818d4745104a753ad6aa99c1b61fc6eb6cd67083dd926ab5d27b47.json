@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\begin{aligned}\n& \\{ (x_1, x_2, x_3, x_4) : x_1, x_2, x_3, x_4 \\in \\mathbb{R} \\} \\\\\n& = \\{ x_1 (1, 0, 1, 0) + x_2 (0, 1, 0, 0) + x_3 (0, 0, 0, 1) \\} \\\\\n& v_1 = (1, 0, 1, 0) \\quad , \\quad v_2 = (0, 1, 0, 0) \\quad , \\quad v_3 = (0, 0, 0, 1) \\\\\n& \\text{Note } \\{ v_1, v_2, v_3 \\} \\text{ are linearly independent.} \\\\\n& \\text{As } M = \\text{span} \\{ v_1, v_2, v_3 \\} \\\\\n& \\Rightarrow \\dim(M) = 3 .\n\\end{aligned}\n$$\n\nOrthogonal complement:\n\nDef. Let $V$ be an inner product space. For any set $S$, the orthogonal complement of $S$, denoted $S^{\\perp}$, which is.",
+ "finish": "stop",
+ "seconds": 45.95,
+ "usage": {
+  "prompt_tokens": 1690,
+  "total_tokens": 1979,
+  "completion_tokens": 289,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0e0baa1122a09f46eb70a8917ac112d8ffd358ae4d150ee7628ef3aaf0928e42"
+ ],
+ "at": "2026-12-26T01:08:35+0000"
+}

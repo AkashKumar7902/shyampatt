@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2022 MT Question 53\n\nSolution\n\nGiven:\n\\[\n\\Delta \\overline{H}_{Au} = -8300 \\text{ J mol}^{-1}\n\\]\n\\( x_{Au} = 0.25 \\)\n\\( T = 1400 \\text{ K} \\)\n\nRegular Solution Model\n\nFormula:\n\\[\n\\alpha_{Au} = \\gamma_{Au} \\cdot x_{Au}\n\\]\n\nActivity coefficient\n\nFor regular solution model\n\\[\n\\Delta_{mix}^{Hm} = \\alpha \\cdot x_A \\cdot x_B \\quad \\rightarrow \\alpha \\text{ is constant}\n\\]\n\nPartial molar enthalpy\n\\[\n\\Delta \\overline{H}_B = \\Delta_{mix}^{Hm} + (1 - x_B) \\frac{d \\Delta_{mix}^{Hm}}{dx_B}\n\\]\n\n\\(\\alpha = \\frac{\\Delta \\overline{H}_{Au}}{x_{Ag}^2}\\)\n\nActivity coefficient of components A & B of binary alloy solution is\n\\[\n\\ln \\gamma_A = \\frac{\\alpha}{RT} x_B^2\n\\]\n\\[\n\\ln \\gamma_B = \\frac{\\alpha}{RT} x_A^2\n\\]\n\nFor Ag-Au\n\\[\n\\ln \\gamma_{Au} = \\frac{\\alpha}{RT} (x_{Ag})^2\n\\]\n\nTo Find:\nActivity of Au in the melt \\(\\int \\alpha_{Au}\\)\n\nNPTEL Course/video: Lecture 41: Non-ideal solutions (contd.) of Chemical Engineering Thermodynamics course by Prof. Gargi Das, Department of Chemical Engineering, IIT Kharagpur.\n\nText Book Reference: David. R. Gaskell, \"Introduction to the Thermodynamics of Materials\", Sixth Edition(2018, CRC Press)",
+ "finish": "stop",
+ "seconds": 50.66,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1686,
+  "completion_tokens": 407,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "19e5d5aaa039056f2656fb69de2366885aca5837c87e633fa0cc2d42354de35d"
+ ],
+ "at": "2026-12-26T03:04:04+0000"
+}

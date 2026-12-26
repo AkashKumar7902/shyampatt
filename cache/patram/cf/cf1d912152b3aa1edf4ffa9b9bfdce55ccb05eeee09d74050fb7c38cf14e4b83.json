@@ -1,0 +1,20 @@
+{
+ "text": "$$\\frac{u_{0}}{v_{x}}$$\n$$\\eta = \\frac{v_{x}}{v_{x}}$$\n$$LHS \\left[ u_{0} f' \\right] \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\sqrt{u_{0}} \\frac{d\\eta}{dx} + f \\theta \\frac{d\\eta}{dx} \\right]$$\n$$LHS \\left[ u_{0} f' \\right] \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\theta \\frac{d\\eta}{dx} + f \\theta \\frac{d\\eta}{dx} \\right]$$\n$$- f' \\theta \\sqrt{u_{0}} \\frac{d\\eta}{dx} + f' \\frac{u_{0}}{v_{x}} \\frac{d\\theta}{dx}$$\n$$= x \\frac{u_{0}}{v_{x}} \\theta'' + \\frac{2}{v_{x}} \\frac{u_{0}^{3}}{v_{x}^{2}} \\left( \\frac{d}{dx} \\right)^{2}$$\n$$- f' \\sqrt{\\frac{v_{x}}{u_{0}}}$$",
+ "finish": "stop",
+ "seconds": 46.87,
+ "usage": {
+  "prompt_tokens": 823,
+  "total_tokens": 1127,
+  "completion_tokens": 304,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "593e19feb0c3c94a8cd637ba6e8494f2e82353a1db1442c2b4d9511dd699204e"
+ ],
+ "at": "2026-12-25T20:33:15+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a green chalkboard with the following written and drawn:\n\n- The title: `Metod of joints`\n- A horizontal line labeled `F1`\n- A vertical line labeled `B`\n- A triangle with vertices labeled `A`, `C`, and `D`\n- A diagonal line connecting points `A` and `D`\n\nHere is the LaTeX representation of the text and diagram:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{Metod of joints}\n\n\\begin{equation*}\n\\overline{F_1} \\quad B\n\\end{equation*}\n\n\\begin{tikzpicture}[scale=0.8]\n    \\draw (0,0) -- (4,0) -- (2,3) -- cycle;\n    \\draw (0,0) -- (5,0);\n    \\node at (0,0) [below left] {$A$};\n    \\node at (4,0) [below right] {$D$};\n    \\node at (2,3) [above] {$C$};\n\\end{tikzpicture}\n\n\\end{document}\n```\n\nThis LaTeX code will produce a document that includes the title, the horizontal and vertical lines, and the triangle with the specified labels.",
+ "finish": "stop",
+ "seconds": 32.26,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1544,
+  "completion_tokens": 281,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "047f15d739176b5ea2c24d822f75ab03559b48bb4671e7930d89f552cfdefc88"
+ ],
+ "at": "2026-12-25T22:13:35+0000"
+}

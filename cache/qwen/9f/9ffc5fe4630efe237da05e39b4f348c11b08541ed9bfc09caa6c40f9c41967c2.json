@@ -1,0 +1,20 @@
+{
+ "text": "```\n\\(\\mu = 0.15 \\text{ /h}\\)\n\\(x_{30} = 33 g/L\\)\n\\(x_{24} = ?\\)\n\nx_5 = x_0 e^{0.15}\n33g = x_0 e^{0.15 \\times 30}\nx_0 = \\frac{33}{e^{0.15 \\times 30}} = \\frac{33}{90.02} = 0.367 g/L\n\nx_{24} = 0.367 \\times e^{0.15 \\times 24}\nx_{24} = 13.43 g/L\n```",
+ "finish": "stop",
+ "seconds": 19.2,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1442,
+  "completion_tokens": 163,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f7cadb242f2520651e969fc02fa8a7a15f35f0334ba077af0abdb53f7dd9d5a2"
+ ],
+ "at": "2026-12-26T03:39:02+0000"
+}

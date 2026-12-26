@@ -1,0 +1,20 @@
+{
+ "text": "# Mathematical Derivation\n\n- Differentiate $H$:\n  - $\\frac{\\partial H}{\\partial q} = \\frac{\\partial}{\\partial q} [q^2 A(q)]$\n- Product Rule:\n  - $\\frac{\\partial H}{\\partial q} = 2q A(q) + q^2 \\frac{dA(q)}{dq}$\n- Relate to given EOM:\n  - $m\\ddot{q} = -(2q A(q) + q^2 \\frac{dA(q)}{dq})$\n  - Given: $m\\ddot{q} = -5q A(q)$\n\nGATE 2025 | PHYSICS (PH) | Q.62 | NAT | 2 Mark",
+ "finish": "stop",
+ "seconds": 34.57,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2182,
+  "completion_tokens": 162,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0562d9f0d600258f49d9da4afae962c27d12614f3f781a3a1c04b7e7d617af52"
+ ],
+ "at": "2026-12-26T02:12:17+0000"
+}

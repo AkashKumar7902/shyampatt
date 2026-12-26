@@ -1,0 +1,20 @@
+{
+ "text": "DV/LS Comparison\n\n| Goal | Distance Vector | Link-State |\n|------|-----------------|------------|\n| Correctness | Distributed Bellman-Ford | Replicated Dijkstra |\n| Efficient paths | Approx. with shortest paths | Approx. with shortest paths |\n| Fair paths | Approx. with shortest paths | Approx. with shortest paths |\n| Fast convergence | Slow – many exchanges | Fast – flood and compute |\n| Scalability | Excellent – storage/compute | Moderate – storage/compute |\n\nCSE 461 University of Washington\n13",
+ "finish": "stop",
+ "seconds": 16.48,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 821,
+  "completion_tokens": 113,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "700d80bb09302e5b250c0a8ee950fba78939703e4b8fa9a0fb4bc0aad0c91dca"
+ ],
+ "at": "2026-12-25T21:28:13+0000"
+}

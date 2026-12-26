@@ -1,0 +1,20 @@
+{
+ "text": "DNS Resource Records\n\n• A zone is comprised of DNS resource records that give information for its domain names\n\n<table><tr><th>Type</th><th>Meaning</th></tr><tr><td>SOA</td><td>Start of authority, has key zone parameters</td></tr><tr><td>A</td><td>IPv4 address of a host</td></tr><tr><td>AAAA (“quad A”)</td><td>IPv6 address of a host</td></tr><tr><td>CNAME</td><td>Canonical name for an alias</td></tr><tr><td>MX</td><td>Mail exchanger for the domain</td></tr><tr><td>NS</td><td>Nameserver of domain or delegated subdomain</td></tr></table>\n\nCSE 461 University of Washington\n\n10",
+ "finish": "stop",
+ "seconds": 27.96,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1389,
+  "completion_tokens": 184,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "bd70287786bbea75040e03e7a49b9ae64bb2b203fbd3b7314632a0b98ed6fd9b"
+ ],
+ "at": "2026-12-25T20:19:54+0000"
+}

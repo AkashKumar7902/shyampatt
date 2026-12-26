@@ -1,0 +1,20 @@
+{
+ "text": "Motivation (2)\n\n• Flow A and flow B have the same average rate\n\t- ➡ 1 Mbps over 3.5 secs\n\t\t- But they have very different behaviors!\n• Average rate alone is not a good descriptor of behavior ...\n\n<img alt=\"Graph of Bandwidth (Mbps) vs Time (secs) showing two flows, Flow A and Flow B, with different behaviors.\"/>\n\nThe graph plots Bandwidth (Mbps) on the y-axis (ranging from 0 to 2) against Time (secs) on the x-axis (ranging from 0 to 3.5). Flow A is represented by a blue line that remains constant at 1 Mbps for the entire duration. Flow B is represented by a pink line that shows two distinct rectangular pulses. The first pulse occurs between approximately 1.2 and 1.8 seconds, with a height of approximately 2.5 Mbps. The second pulse occurs between approximately 2.5 and 3.2 seconds, with a height of approximately 2.5 Mbps. Arrows point from the labels 'Flow A' and 'Flow B' to their respective lines.\n\nIntroduction to Computer Networks\n\n4",
+ "finish": "stop",
+ "seconds": 34.42,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1449,
+  "completion_tokens": 244,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9a7bf01db5019eb035bb9af4855cc0357cf77cd79248828bf9eaa7dedc9e1a65"
+ ],
+ "at": "2026-12-25T20:21:52+0000"
+}

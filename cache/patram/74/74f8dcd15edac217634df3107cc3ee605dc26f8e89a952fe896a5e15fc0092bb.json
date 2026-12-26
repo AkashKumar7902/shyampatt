@@ -1,0 +1,20 @@
+{
+ "text": "Such that $\\frac{F(a_i)=G(a_i)}{for all i=1,...,n+1}$ then $F=G$.\n5\nProof Look at $F-G \\in K[X]$\n$\\deg(F-G) \\le n$, since $\\deg F \\le n$\n$\\deg G \\le n$\n$a_1,...,a_{n+1} \\in K$ distinct\n$(F-G)(a_i)=F(a_i)-G(a_i)=0$\n$\\forall i=1,...,n+1$\n$\\Rightarrow x-a_1, x-a_2,...,x-a_{n+1}$ divide $F-G$.",
+ "finish": "stop",
+ "seconds": 19.07,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2160,
+  "completion_tokens": 140,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5184cf6134e9e1845e0b3b60f06fdbf1d9d92e1dfeed02dcabbbadbab21dc36c"
+ ],
+ "at": "2026-12-25T20:54:49+0000"
+}

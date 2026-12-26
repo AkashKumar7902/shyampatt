@@ -1,0 +1,20 @@
+{
+ "text": "Dispatching Rules.\n\n<u>Jobshop sched</u>\n\nRule:\n\n- n jobs\n- m machines\n\nChoose job\nwith smallest\nprocessing\ntime\n\nJ1\n\nJ2\n\nSPT\n\nJ3\n\nDo not keep\na mlc idle\nuntil there are\njobs waiting\n\n<table><tr><td>M1(7)</td><td>M3(8)</td><td>M2(10)</td></tr><tr><td>M2(6)</td><td>M1(4)</td><td>M3(6)</td></tr><tr><td>M1(8)</td><td>M2(8)</td><td>M3</td></tr></table>\n\nNon delay\nSchedules\n\n(71)\n\n<img alt=\"NPTTEL logo\"/> NPTTEL",
+ "finish": "stop",
+ "seconds": 20.17,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 935,
+  "completion_tokens": 167,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f537537d80b4070f01c120f03dd4b6ea1e3a6d9f17bbc672ae7cbec344870d62"
+ ],
+ "at": "2026-12-25T19:32:46+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Error Correction in Practice\n\n- Heavily used in physical layer\n  - LDPC is the future, used for demanding links like 802.11, DVB, WiMAX, LTE, power-line, ...\n  - Convolutional codes widely used in practice\n\n- Error detection (w/ retransmission) is used in the link layer and above for residual errors\n\n- Correction also used in the application layer\n  - Called Forward Error Correction (FEC)\n  - Normally with an erasure error model\n  - E.g., Reed-Solomon (CDs, DVDs, etc.)\n\nCSE 461 University of Washington\n22",
+ "finish": "stop",
+ "seconds": 17.7,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 847,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "babb9778ce37dd354d745426f27b1529b3dd5567322556239f11356ec47b56ed"
+ ],
+ "at": "2026-12-25T21:26:54+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Airplane A and Airplane B are cruising at altitudes of 2 km and 4 km, respectively. The free stream density and static pressure at altitude 2 km are 1.01 kg/m³ and 79.50 kPa, respectively, and at altitude 4 km, they are 0.82 kg/m³ and 61.70 kPa, respectively. The differential pressure reading from the pitot-static tubes is 3 kPa for both the airplanes. Assuming incompressible flow, the ratio of cruise speeds of Airplane A to Airplane B is __________\n\nA\n-2km\nB\n4km\n\n$\\rho = 1.01 \\text{ kg/m}^3$\n\n$\\rho = 0.82 \\text{ kg/m}^3$\n\n$P = 79.5 \\text{ kPa}$\n\n$P = 61.7 \\text{ kPa}$\n\n$\\Delta P = 3 \\text{ kPa}$\n\n$\\Delta P = 2 \\text{ kPa}$\n\n$\\varphi = \\frac{1}{2} \\rho u^2$\n\n$\\frac{\\varphi_A}{\\varphi_B} = \\frac{\\frac{1}{2} \\rho_A u_A^2}{\\frac{1}{2} \\rho_B u_B^2}$\n\n$\\left(\\frac{u_A}{u_B}\\right)^2 = \\frac{\\rho_B}{\\rho_A}$\n\n$\\frac{u_A}{u_B} = \\sqrt{\\frac{\\rho_B}{\\rho_A}} = \\sqrt{\\frac{0.82}{1.01}} = \\sqrt{0.82}$",
+ "finish": "stop",
+ "seconds": 32.51,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1645,
+  "completion_tokens": 366,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e7eb9b9513a6a74dccbbe407026e39bb4d017d5117830e063347080ce81ec474"
+ ],
+ "at": "2026-12-26T03:00:23+0000"
+}

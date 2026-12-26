@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2022 MT Question 53\nGATE PORTAL\nNPTEL\nSolution\nGiven: $\\Delta H_{Au} = -8300 \\text{ J mol}^{-1}$\n$x_{Au} = 0.25$\n$T = 1400 \\text{ K}$\nRegular Solution Model\nTo Find:\nActivity of Au in the melt } $a_{Au}$\nFormula:\n$a_{Au} = \\gamma_{Au} \\cdot x_{Au}$\nActivity coefficient\nFor regular solution model $\\Delta_{mix} H_m = \\alpha x_A x_B \\rightarrow \\alpha$ is constant\nPartial molar enthalpy $\\Delta H_B = \\Delta_{mix} H_m + (1-x_B) \\frac{d \\Delta_{mix} H_m}{dx_B}$\n$\\ln \\gamma_A = \\frac{\\Delta H_A}{RT}$\n$\\Delta H_B = \\alpha x_A^2$\n$\\alpha = \\frac{\\Delta H_{Au}}{x_{Au}^2}$\nActivity coefficient of components A & B of binary alloy solution is\n$\\ln \\gamma_A = \\frac{\\alpha}{RT} x_B^2$\n$\\ln \\gamma_B = \\frac{\\alpha}{RT} x_A^2$\nFor Ag-Au\n$\\ln \\gamma_{Au} = \\frac{\\alpha}{RT} (x_{Ag})^2$\nNPTEL Course/video: Lecture 41: Non-ideal solutions (contd.) of Chemical Engineering Thermodynamics course by Prof. Gargi Das, Department of Chemical Engineering, IIT Kharagpur.\nText Book Reference: David. R. Gaskell, \"Introduction to the Thermodynamics of Materials\", Sixth Edition(2018, CRC Press)",
+ "finish": "stop",
+ "seconds": 97.7,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2390,
+  "completion_tokens": 370,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "19e5d5aaa039056f2656fb69de2366885aca5837c87e633fa0cc2d42354de35d"
+ ],
+ "at": "2026-12-26T01:19:23+0000"
+}

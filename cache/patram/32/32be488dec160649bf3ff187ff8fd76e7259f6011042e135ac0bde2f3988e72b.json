@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2022 | MT | Question 49\n\nGATE PORTAL\nNPTEL\n\nThe emf of the cell Au-Pb(liquid) | PbCl$_2$-KCl(liquid) | Cl$_2$ (gas, 0.5 atm), C(graphite) is 1.2327 V at 873 K. Activity of Pb in the Au-Pb alloy is 0.72 and the activity of PbCl$_2$ in the electrolyte is 0.18. The standard Gibbs energy of formation of PbCl$_2$(liquid) at 873 K is -232.84 KJ.mol$^{-1}$ (round off to 1 decimal place).\n\nGiven: R = 8.314 J.K$^{-1}$.mol$^{-1}$ and F = 96500 C.mol$^{-1}$.\n\nThe half cell reactions are as follow :-\n\nAt Left Electrode : Pb (in Au)(E) = Pb$^{2+}$ (melt) + 2e$^{-}$\n\nAt Right Electrode : Cl$_2$ (g, 0.5 atm) + 2e$^{-}$ = 2Cl$^{-}$ (melt)\n\nCell reaction : Pb (in Au)(E) + Cl$_2$ (g, 0.5 atm) = PbCl$_2$ (in KCl)(E)\n\nUsing Nernst Eq$^n$ :-\n\n$E_{cell} = E_{cell}^0 - \\frac{RT}{nF} \\ln K$\n\n$K = \\frac{a_{PbCl_2}}{a_{Pb} \\times P_{Cl_2}} = \\frac{0.18}{0.72 \\times 0.5}$\n\n$= \\frac{1}{2}$ or 0.5\n\n$E_{cell} = \\boxed{E_{cell}^0} + \\frac{8.314 \\times 873}{2 \\times 96500} \\ln (0.5) = 1.2066$ V\n\nNPTEL Course/Video: Mod-01 Lec-04, Environmental Degradation of Materials by Dr. Kallol Mondal, Department of Metallurgy and Material Science, IIT Kanpur",
+ "finish": "stop",
+ "seconds": 118.83,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2506,
+  "completion_tokens": 486,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "02fdf116b3fbe9d53fe224fa4edf55e55db7c84c722124743fcd5c3825dc20a9"
+ ],
+ "at": "2026-12-26T02:28:54+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "A book formula in CNF is an\n<u>AND</u> of clauses.\n\n<math display=\"block\">\\Lambda : \\text{AND}</math>\n\n<math display=\"block\">C_1 \\wedge C_2 \\wedge C_3 \\dots \\wedge C_k</math>\n\nclause\n\nThis formula evaluates to <math>T</math> iff every\nclause evaluates to <math>T</math>.\n\nA b.f. in CNF is said to be satisfiable if\n<math>\\exists</math> an assignment to the variables <u>s.t.</u>\nthe formula evaluates to <math>T</math>.",
+ "finish": "stop",
+ "seconds": 13.81,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 559,
+  "completion_tokens": 133,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8dd7b3c4929548e89c0b7db6e6da6eb7d88a4f0b10db1ad1b39112960ba98dcc"
+ ],
+ "at": "2026-12-25T20:05:33+0000"
+}

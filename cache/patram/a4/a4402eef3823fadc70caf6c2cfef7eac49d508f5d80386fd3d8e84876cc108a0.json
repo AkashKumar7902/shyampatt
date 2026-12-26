@@ -1,0 +1,20 @@
+{
+ "text": "$$\\theta = 0.5 \\text{ (50\\%)}$$\n$$k_d = 0.25 \\times 10^{-7}$$\n\n$$\\theta = \\frac{[L]}{<dt[L]}$$\n\n$$0.5 \\left( 0.25 \\times 10^{-7} + [L] \\right) = [L]$$\n$$0.125 \\times 10^{-7} + 0.5[L] = [L]$$\n\n$$10^{-7} \\quad 0.125 = 0.5 [L]$$\n\n$$[L] = \\frac{0.125}{0.5} \\times 10^{-7} \\text{ M}$$\n$$0.25 \\times 10^{-7} \\text{ M}$$\n$$25 \\text{ nM}$$\n\n$$10^{-9}$$",
+ "finish": "stop",
+ "seconds": 58.64,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2213,
+  "completion_tokens": 193,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5629fd5bd2ac267accf960e294240dc972bbf3645a78841ce0eec6c438854ea5"
+ ],
+ "at": "2026-12-26T01:24:15+0000"
+}

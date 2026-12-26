@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image, written in Markdown with LaTeX for the formulas:\n\n```\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{Definition:} A regular expression (in short RE) is said to be a regular expression if it has one of the following forms.\n\n\\begin{tabular}{|c|c|c|}\n\\hline\nRegexp & Language & Comment \\\\\n\\hline\n\\emptyset & \\{\\} & \\\\\n\\epsilon & \\{ \\epsilon \\} & \\\\\na & \\{ a \\} & a \\in \\Sigma \\\\\nR_1 \\cup R_2 & L(R_1) \\cup L(R_2) & \\\\\nR_1 \\cdot R_2 & L(R_1) \\cdot L(R_2) & \\\\\nR_1^* & (L(R_1))^* & \\\\\n(R_1) & L(R_1) & \\\\\n\\hline\n\\end{tabular}\n\n\\textbf{Note:}\n- For every regular exp. \\( R \\), there is a unique language \\( L(R) \\) corresponding to it.\n- The converse is not true.\n- We often replace \\( \\cup \\) with the + symbol and drop the \\(\\cdot\\) symbol.\n\n\\end{document}\n```",
+ "finish": "stop",
+ "seconds": 35.46,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1545,
+  "completion_tokens": 282,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e7be48414f8a2c453fc88a31274cdbe2748ab1376c86542d1528bd3ccecec880"
+ ],
+ "at": "2026-12-26T02:16:53+0000"
+}

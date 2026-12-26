@@ -1,0 +1,20 @@
+{
+ "text": "Problem\n\n• Sliding window uses pipelining to keep the network busy\n\t– What if the receiver is overloaded?\n\n<img alt=\"Diagram illustrating a sliding window protocol with a receiver overloaded.\"/>\n\nThe diagram illustrates a sliding window protocol. On the left, a large grey server labeled \"Big Iron\" is shown. A blue arrow labeled \"Streaming video\" points from the server to a smartphone labeled \"Wee Mobile\". Above the arrow, there are three horizontal blue lines representing the sliding window. A pink speech bubble above the smartphone contains the text \"Arg ...\".\n\nCSE 461 University of Washington\n\n3\n\n<img alt=\"Video thumbnail of a man speaking.\"/>\n\nA small video thumbnail showing a man with glasses and a purple shirt speaking. He is positioned in front of a white door.",
+ "finish": "stop",
+ "seconds": 25.63,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1366,
+  "completion_tokens": 161,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a48f5a7fa079fbc42c4f1d549ff298cb0c8e5808cb7c9b0ab746cdf3b084cafe"
+ ],
+ "at": "2026-12-25T20:18:18+0000"
+}

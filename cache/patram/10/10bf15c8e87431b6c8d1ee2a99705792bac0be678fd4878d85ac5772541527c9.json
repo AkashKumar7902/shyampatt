@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.38,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2020,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: why can't capacitor voltage change suddenly, proof using infinite current\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "af2bf8d759390cebfeceb5aae816fceb5304cd8752d4f95c178f3121e89a1aeb"
+ ],
+ "at": "2026-12-25T23:43:04+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0895,
+   "top": [
+    [
+     "NOT",
+     -0.0895
+    ],
+    [
+     "V",
+     -2.8504
+    ],
+    [
+     "C",
+     -4.8895
+    ],
+    [
+     "i",
+     -5.366
+    ],
+    [
+     "I",
+     -6.0848
+    ],
+    [
+     "Not",
+     -6.4442
+    ],
+    [
+     "The",
+     -6.5535
+    ],
+    [
+     "v",
+     -6.9989
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " OR",
+     -11.6629
+    ],
+    [
+     " IN",
+     -11.6707
+    ],
+    [
+     " on",
+     -11.741
+    ],
+    [
+     " AT",
+     -12.5301
+    ],
+    [
+     " AN",
+     -12.5379
+    ],
+    [
+     " ONE",
+     -12.5614
+    ],
+    [
+     "<|im_end|>",
+     -12.991
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.0284
+    ],
+    [
+     " this",
+     -11.6612
+    ],
+    [
+     " This",
+     -11.8096
+    ],
+    [
+     " THE",
+     -12.9034
+    ],
+    [
+     "This",
+     -13.4659
+    ],
+    [
+     " THESE",
+     -13.7862
+    ],
+    [
+     "_this",
+     -13.794
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -10.0454
+    ],
+    [
+     " BO",
+     -11.0454
+    ],
+    [
+     " Board",
+     -12.2954
+    ],
+    [
+     "_board",
+     -12.7563
+    ],
+    [
+     "_BOARD",
+     -12.9204
+    ],
+    [
+     " board",
+     -13.0844
+    ],
+    [
+     " BOOK",
+     -13.3813
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0011,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0011
+    ],
+    [
+     "\n\n",
+     -6.8462
+    ],
+    [
+     ".",
+     -10.5494
+    ],
+    [
+     " —",
+     -11.2681
+    ],
+    [
+     "\n",
+     -11.7056
+    ],
+    [
+     " (",
+     -11.8931
+    ],
+    [
+     "</",
+     -13.0025
+    ],
+    [
+     "  \n",
+     -13.0962
+    ]
+   ]
+  }
+ ]
+}

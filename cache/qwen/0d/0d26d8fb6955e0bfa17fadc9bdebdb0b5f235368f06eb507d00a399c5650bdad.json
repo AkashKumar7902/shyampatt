@@ -1,0 +1,20 @@
+{
+ "text": "Partitioning three-address instructions into basic blocks.\n\nINPUT: A sequence of three-address instructions.\n\nOUTPUT: A list of the basic blocks for that sequence in which each instruction is assigned to exactly one basic block.\n\nMETHOD: First, we determine those instructions in the intermediate code that are leaders.\nThe rules for finding leaders are:\n1. The first three-address instruction in the intermediate code is a leader.\n2. Any instruction that is the target of a conditional or unconditional jump is a leader.\n3. Any instruction that immediately follows a conditional or unconditional jump is a leader.\nThen, for each leader, its basic block consists of itself and all instructions up to but not including the next leader or the end of the intermediate program.\n\n\\begin{align*}\n1001: & \\quad i = 1 \\\\\n1002: & \\quad j = 1 \\\\\n1003: & \\quad t1 = 10 * i \\\\\n1004: & \\quad t2 = t1 + j \\\\\n1005: & \\quad t3 = 8 * t2 \\\\\n1006: & \\quad t4 = t3 - 88 \\\\\n1007: & \\quad a[t4] = 0.0 \\\\\n1008: & \\quad j = j + 1 \\\\\n1009: & \\quad \\text{if } i <= 10 \\text{ goto } 1003 \\\\\n1010: & \\quad i = i + 1 \\\\\n1011: & \\quad \\text{if } i <= 10 \\text{ goto } 1002 \\\\\n1012: & \\quad i = 1 \\\\\n1013: & \\quad t5 = i - 1 \\\\\n1014: & \\quad t6 = 88 * t5 \\\\\n1015: & \\quad a[t6] = 1.0 \\\\\n1016: & \\quad i = i + 1 \\\\\n1017: & \\quad \\text{if } i <= 10 \\text{ goto } 1013\n\\end{align*}\n\nB1\n\nB2\n\nB3\n\nB4\n\nB5\n\nB6",
+ "finish": "stop",
+ "seconds": 46.7,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1762,
+  "completion_tokens": 483,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "891a5c71966bbbad6bbf5e2f1d3854099934cd58e5769a287bf31e16ccef023e"
+ ],
+ "at": "2026-12-26T03:07:16+0000"
+}

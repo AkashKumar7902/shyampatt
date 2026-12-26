@@ -1,0 +1,20 @@
+{
+ "text": "© GET\nLIT. KGP\n\n<math display=\"block\">\\vec{x}(n) \\quad n = 1, 2, \\dots, \\dots</math>\n\n<math display=\"block\">\\vec{x}(n) \\in H_1</math>\n\n<math display=\"block\">\\vec{y} = 1.</math>\n\n✓\n\n<math display=\"block\">\\vec{w}(n+1) = \\vec{w}(n) + \\vec{x}(n)</math>\n\n<math display=\"block\">\\vec{w}(0) = \\vec{0}</math>\n\n✓\n\n<math display=\"block\">\\vec{w}(1) = \\vec{x}(0)</math>\n\n<math display=\"block\">\\vec{w}(2) = \\vec{w}(1) + \\vec{x}(1)</math>\n\n<math display=\"block\">\\vec{w}(n+1) = \\vec{x}(0) + \\vec{x}(1) + \\dots + \\vec{x}(n)</math>\n\n<math>G_1</math> and <math>G_2</math> are linearly separable",
+ "finish": "stop",
+ "seconds": 26.44,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1241,
+  "completion_tokens": 243,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "70b5cc75c99a394ffbe1f6a50a766f560d3df12747bceff9382f9f714764743c"
+ ],
+ "at": "2026-12-25T20:07:17+0000"
+}

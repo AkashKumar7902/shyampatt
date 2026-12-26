@@ -1,0 +1,20 @@
+{
+ "text": "```\nDATE 2020\nStatistics (11) 320 Marks\n\nQ.28 Let X be a random variable with distribution function F, such that\nlim_{h→0} F(3+h) = 1/4 and F(3) = 3/4.\nThen 16 Pr(X=3) equals ________ (answer in integer).\n\nPr(X=3) = ?\n\nWe know that\nPr(X=x) = F(x) - lim_{h→0} F(x+h)\n∴ Pr(X=3) = F(3) - lim_{h→0} F(3+h)\n```",
+ "finish": "stop",
+ "seconds": 15.36,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1416,
+  "completion_tokens": 137,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9fc8d1062ad2ca4679443221f2601b7cea75b0d77af77df383fc286725b117bd"
+ ],
+ "at": "2026-12-26T03:03:36+0000"
+}

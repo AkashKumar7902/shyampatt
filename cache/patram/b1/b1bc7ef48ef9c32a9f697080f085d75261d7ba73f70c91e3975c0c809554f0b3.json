@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# Similarity Variables - L8($\\frac{3}{11}$)\n\nRecall the following definitions\n\n$$\n\\begin{aligned}\nU_{\\infty} &= C x^m \\\\\n\\eta &= y \\sqrt{\\frac{U_{\\infty}}{\\nu x}} \\quad \\psi = f(\\eta) n(x) \\quad n(x) = \\sqrt{\\nu U_{\\infty}} x \\\\\nu &= U_{\\infty} f' \\quad v = -\\frac{\\partial \\psi}{\\partial x} = -\\left[ f' n(x) \\frac{\\partial \\eta}{\\partial x} + f \\frac{dn}{dx} \\right] \\\\\n\\frac{\\partial \\theta}{\\partial x} &= \\theta' \\frac{\\partial \\eta}{\\partial x} \\quad \\frac{\\partial \\theta}{\\partial y} = \\theta' \\frac{\\partial \\eta}{\\partial y} = \\theta' \\sqrt{\\frac{U_{\\infty}}{\\nu x}} \\\\\n\\frac{\\partial^2 \\theta}{\\partial y^2} &= \\theta'' \\frac{U_{\\infty}}{\\nu x} \\quad \\left( \\frac{\\partial u}{\\partial y} \\right)^2 = \\frac{U_{\\infty}^3}{\\nu x} (f'')^2\n\\end{aligned}\n$$\n\nSubstitution gives ( see next slide )\n\n0 March 28, 2010 5 / 13\n```",
+ "finish": "stop",
+ "seconds": 58.31,
+ "usage": {
+  "prompt_tokens": 2441,
+  "total_tokens": 2774,
+  "completion_tokens": 333,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "efff46bdb44bed6891c0a5e9edd1d54c36468da227622bf6a592b8cc3db8ae4c"
+ ],
+ "at": "2026-12-25T20:24:26+0000"
+}

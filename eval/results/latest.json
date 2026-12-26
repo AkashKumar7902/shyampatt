@@ -1,0 +1,5204 @@
+{
+ "generated_at": "2026-12-26T01:52:19+0530",
+ "commit": "254c143",
+ "split": "dev",
+ "live": false,
+ "tables": [
+  {
+   "id": "E1",
+   "title": "Words on the slides that were never said while the slide was up",
+   "command": "python eval/run.py",
+   "note": "Distinct content words per slide (PDF text, build steps of one slide counted once, headers and footers removed) missing from the captions within 30 s of the slide's time on screen. Exact word forms: 'model' does not match 'models'. No reader involved.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "all lectures",
+     "type": "rate",
+     "n": 138,
+     "m": 424,
+     "rate": 0.32547169811320753,
+     "low": 0.2826130933779655,
+     "high": 0.3714643763768709,
+     "note": ""
+    },
+    {
+     "label": "only tokens with a digit",
+     "type": "rate",
+     "n": 5,
+     "m": 20,
+     "rate": 0.25,
+     "low": 0.11186170069997625,
+     "high": 0.46870087939258864,
+     "note": "captions may spell a number out, which counts as not said here; an upper bound"
+    },
+    {
+     "label": "without those tokens",
+     "type": "rate",
+     "n": 133,
+     "m": 404,
+     "rate": 0.3292079207920792,
+     "low": 0.2851812482897602,
+     "high": 0.37645197463335256,
+     "note": ""
+    },
+    {
+     "label": "ee-basic-electronics",
+     "type": "rate",
+     "n": 33,
+     "m": 82,
+     "rate": 0.4024390243902439,
+     "low": 0.3029744308441843,
+     "high": 0.5106354470805927,
+     "note": ""
+    },
+    {
+     "label": "cs-software-engg",
+     "type": "rate",
+     "n": 105,
+     "m": 342,
+     "rate": 0.30701754385964913,
+     "low": 0.26050088914837927,
+     "high": 0.3578213315969749,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "E1b",
+   "title": "Words on the slides never said: the bracket",
+   "command": "python eval/run.py",
+   "note": "Lectures with a transcript and slide times: ee-basic-electronics. Their transcript passages are 236 s long (median), so 'within 30 s' is generous to the transcript.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "automatic captions, all lectures with slides: exact words, within 30 s",
+     "type": "rate",
+     "n": 138,
+     "m": 424,
+     "rate": 0.32547169811320753,
+     "low": 0.2826130933779655,
+     "high": 0.3714643763768709,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, all lectures with slides: exact words, anywhere in the lecture",
+     "type": "rate",
+     "n": 98,
+     "m": 424,
+     "rate": 0.23113207547169812,
+     "low": 0.19352825789758835,
+     "high": 0.27356406037337605,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, all lectures with slides: stemmed words, within 30 s",
+     "type": "rate",
+     "n": 117,
+     "m": 424,
+     "rate": 0.2759433962264151,
+     "low": 0.23555255551298807,
+     "high": 0.32035770971281563,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, all lectures with slides: stemmed words, anywhere in the lecture",
+     "type": "rate",
+     "n": 81,
+     "m": 424,
+     "rate": 0.19103773584905662,
+     "low": 0.156458311370586,
+     "high": 0.2311653175197327,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, lectures with a transcript: exact words, within 30 s",
+     "type": "rate",
+     "n": 33,
+     "m": 82,
+     "rate": 0.4024390243902439,
+     "low": 0.3029744308441843,
+     "high": 0.5106354470805927,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, lectures with a transcript: exact words, anywhere in the lecture",
+     "type": "rate",
+     "n": 30,
+     "m": 82,
+     "rate": 0.36585365853658536,
+     "low": 0.2697862496607124,
+     "high": 0.47392733248585595,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, lectures with a transcript: stemmed words, within 30 s",
+     "type": "rate",
+     "n": 31,
+     "m": 82,
+     "rate": 0.3780487804878049,
+     "low": 0.28078371523417406,
+     "high": 0.4862286321717972,
+     "note": ""
+    },
+    {
+     "label": "automatic captions, lectures with a transcript: stemmed words, anywhere in the lecture",
+     "type": "rate",
+     "n": 28,
+     "m": 82,
+     "rate": 0.34146341463414637,
+     "low": 0.24799344871051698,
+     "high": 0.4491226029172457,
+     "note": ""
+    },
+    {
+     "label": "NPTEL transcript, same lectures: exact words, within 30 s",
+     "type": "rate",
+     "n": 21,
+     "m": 82,
+     "rate": 0.25609756097560976,
+     "low": 0.17403576098688708,
+     "high": 0.35998893382505526,
+     "note": ""
+    },
+    {
+     "label": "NPTEL transcript, same lectures: exact words, anywhere in the lecture",
+     "type": "rate",
+     "n": 18,
+     "m": 82,
+     "rate": 0.21951219512195122,
+     "low": 0.14360785578787846,
+     "high": 0.3205205432458553,
+     "note": ""
+    },
+    {
+     "label": "NPTEL transcript, same lectures: stemmed words, within 30 s",
+     "type": "rate",
+     "n": 20,
+     "m": 82,
+     "rate": 0.24390243902439024,
+     "low": 0.1637988503586909,
+     "high": 0.3469270791938486,
+     "note": ""
+    },
+    {
+     "label": "NPTEL transcript, same lectures: stemmed words, anywhere in the lecture",
+     "type": "rate",
+     "n": 17,
+     "m": 82,
+     "rate": 0.2073170731707317,
+     "low": 0.13366390325626248,
+     "high": 0.3071657305180684,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "title": "Reading: share of a slide's words that the reader got",
+   "command": "python eval/run.py",
+   "note": "Key: text layer of the slide PDF, matched to the last keyframe showing that slide. Word counts, order ignored. Words are not independent, so the true range is wider than the one printed.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract",
+     "type": "rate",
+     "n": 480,
+     "m": 548,
+     "rate": 0.8759124087591241,
+     "low": 0.845664921919551,
+     "high": 0.9009263197664482,
+     "note": ""
+    },
+    {
+     "label": "  ee-basic-electronics",
+     "type": "rate",
+     "n": 90,
+     "m": 127,
+     "rate": 0.7086614173228346,
+     "low": 0.6244382316555538,
+     "high": 0.7806321524043142,
+     "note": ""
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 390,
+     "m": 421,
+     "rate": 0.9263657957244655,
+     "low": 0.8973780152108808,
+     "high": 0.9476430920636505,
+     "note": ""
+    },
+    {
+     "label": "  Tesseract: precision, as the reader wrote it",
+     "type": "rate",
+     "n": 480,
+     "m": 830,
+     "rate": 0.5783132530120482,
+     "low": 0.5444321560172966,
+     "high": 0.6114727808449355,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Tesseract: precision, after clean-up",
+     "type": "rate",
+     "n": 480,
+     "m": 830,
+     "rate": 0.5783132530120482,
+     "low": 0.5444321560172966,
+     "high": 0.6114727808449355,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Tesseract: words read that are not in the PDF text",
+     "type": "rate",
+     "n": 238,
+     "m": 830,
+     "rate": 0.28674698795180725,
+     "low": 0.25701801059747614,
+     "high": 0.31844085363921476,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Tesseract (prepared)",
+     "type": "rate",
+     "n": 484,
+     "m": 548,
+     "rate": 0.8832116788321168,
+     "low": 0.8536154356333981,
+     "high": 0.9074727233668923,
+     "note": ""
+    },
+    {
+     "label": "  ee-basic-electronics",
+     "type": "rate",
+     "n": 90,
+     "m": 127,
+     "rate": 0.7086614173228346,
+     "low": 0.6244382316555538,
+     "high": 0.7806321524043142,
+     "note": ""
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 394,
+     "m": 421,
+     "rate": 0.9358669833729216,
+     "low": 0.9082987429482946,
+     "high": 0.9555529182487891,
+     "note": ""
+    },
+    {
+     "label": "  Tesseract (prepared): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 484,
+     "m": 849,
+     "rate": 0.5700824499411072,
+     "low": 0.5365394838334804,
+     "high": 0.6029940704523266,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Tesseract (prepared): precision, after clean-up",
+     "type": "rate",
+     "n": 484,
+     "m": 849,
+     "rate": 0.5700824499411072,
+     "low": 0.5365394838334804,
+     "high": 0.6029940704523266,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Tesseract (prepared): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 249,
+     "m": 849,
+     "rate": 0.29328621908127206,
+     "low": 0.2636481896108759,
+     "high": 0.32478645278981144,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt)",
+     "type": "rate",
+     "n": 15,
+     "m": 19,
+     "rate": 0.7894736842105263,
+     "low": 0.5666572136911628,
+     "high": 0.9149232342638266,
+     "note": "271 of 280 keyframes have no reading; 22 slides skipped"
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 15,
+     "m": 19,
+     "rate": 0.7894736842105263,
+     "low": 0.5666572136911628,
+     "high": 0.9149232342638266,
+     "note": ""
+    },
+    {
+     "label": "  Patram 1.5 (markdown prompt): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 18,
+     "m": 33,
+     "rate": 0.5454545454545454,
+     "low": 0.37985938415770437,
+     "high": 0.7015706159317617,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Patram 1.5 (markdown prompt): precision, after clean-up",
+     "type": "rate",
+     "n": 15,
+     "m": 21,
+     "rate": 0.7142857142857143,
+     "low": 0.5004361911516968,
+     "high": 0.8618613712823846,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Patram 1.5 (markdown prompt): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 6,
+     "m": 21,
+     "rate": 0.2857142857142857,
+     "low": 0.1381386287176154,
+     "high": 0.4995638088483033,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared)",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "277 of 280 keyframes have no reading; 23 slides skipped"
+    },
+    {
+     "label": "  Patram 1.5 (markdown prompt, prepared): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Patram 1.5 (markdown prompt, prepared): precision, after clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Patram 1.5 (markdown prompt, prepared): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (board prompt)",
+     "type": "rate",
+     "n": 15,
+     "m": 19,
+     "rate": 0.7894736842105263,
+     "low": 0.5666572136911628,
+     "high": 0.9149232342638266,
+     "note": "271 of 280 keyframes have no reading; 22 slides skipped"
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 15,
+     "m": 19,
+     "rate": 0.7894736842105263,
+     "low": 0.5666572136911628,
+     "high": 0.9149232342638266,
+     "note": ""
+    },
+    {
+     "label": "  Patram 1.5 (board prompt): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 18,
+     "m": 23,
+     "rate": 0.782608695652174,
+     "low": 0.5809651681324879,
+     "high": 0.9033602203455142,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Patram 1.5 (board prompt): precision, after clean-up",
+     "type": "rate",
+     "n": 15,
+     "m": 15,
+     "rate": 1.0,
+     "low": 0.7961166964035129,
+     "high": 1.0,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Patram 1.5 (board prompt): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 0,
+     "m": 15,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.20388330359648707,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared)",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "273 of 280 keyframes have no reading; 23 slides skipped"
+    },
+    {
+     "label": "  Patram 1.5 (board prompt, prepared): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Patram 1.5 (board prompt, prepared): precision, after clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Patram 1.5 (board prompt, prepared): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt)",
+     "type": "rate",
+     "n": 18,
+     "m": 19,
+     "rate": 0.9473684210526315,
+     "low": 0.7536126862526763,
+     "high": 0.9906480060413981,
+     "note": "271 of 280 keyframes have no reading; 22 slides skipped"
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 18,
+     "m": 19,
+     "rate": 0.9473684210526315,
+     "low": 0.7536126862526763,
+     "high": 0.9906480060413981,
+     "note": ""
+    },
+    {
+     "label": "  Patram 1.5 (ocr prompt): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 18,
+     "m": 56,
+     "rate": 0.32142857142857145,
+     "low": 0.2140099472090593,
+     "high": 0.4517736019575339,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Patram 1.5 (ocr prompt): precision, after clean-up",
+     "type": "rate",
+     "n": 18,
+     "m": 46,
+     "rate": 0.391304347826087,
+     "low": 0.263932249508255,
+     "high": 0.5354315687977798,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Patram 1.5 (ocr prompt): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 28,
+     "m": 46,
+     "rate": 0.6086956521739131,
+     "low": 0.46456843120222024,
+     "high": 0.736067750491745,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared)",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "273 of 280 keyframes have no reading; 23 slides skipped"
+    },
+    {
+     "label": "  Patram 1.5 (ocr prompt, prepared): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Patram 1.5 (ocr prompt, prepared): precision, after clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Patram 1.5 (ocr prompt, prepared): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt)",
+     "type": "rate",
+     "n": 19,
+     "m": 19,
+     "rate": 1.0,
+     "low": 0.8318207737404363,
+     "high": 0.9999999999999999,
+     "note": "271 of 280 keyframes have no reading; 22 slides skipped"
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 19,
+     "m": 19,
+     "rate": 1.0,
+     "low": 0.8318207737404363,
+     "high": 0.9999999999999999,
+     "note": ""
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (board prompt): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 19,
+     "m": 21,
+     "rate": 0.9047619047619048,
+     "low": 0.7108586073515344,
+     "high": 0.9734812328017302,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (board prompt): precision, after clean-up",
+     "type": "rate",
+     "n": 19,
+     "m": 21,
+     "rate": 0.9047619047619048,
+     "low": 0.7108586073515344,
+     "high": 0.9734812328017302,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (board prompt): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 2,
+     "m": 21,
+     "rate": 0.09523809523809523,
+     "low": 0.026518767198269788,
+     "high": 0.2891413926484656,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared)",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "273 of 280 keyframes have no reading; 23 slides skipped"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (board prompt, prepared): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (board prompt, prepared): precision, after clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (board prompt, prepared): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt)",
+     "type": "rate",
+     "n": 15,
+     "m": 19,
+     "rate": 0.7894736842105263,
+     "low": 0.5666572136911628,
+     "high": 0.9149232342638266,
+     "note": "271 of 280 keyframes have no reading; 22 slides skipped"
+    },
+    {
+     "label": "  cs-software-engg",
+     "type": "rate",
+     "n": 15,
+     "m": 19,
+     "rate": 0.7894736842105263,
+     "low": 0.5666572136911628,
+     "high": 0.9149232342638266,
+     "note": ""
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (ocr prompt): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 15,
+     "m": 22,
+     "rate": 0.6818181818181818,
+     "low": 0.47318597580088406,
+     "high": 0.836394069069972,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (ocr prompt): precision, after clean-up",
+     "type": "rate",
+     "n": 15,
+     "m": 22,
+     "rate": 0.6818181818181818,
+     "low": 0.47318597580088406,
+     "high": 0.836394069069972,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (ocr prompt): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 7,
+     "m": 22,
+     "rate": 0.3181818181818182,
+     "low": 0.16360593093002795,
+     "high": 0.5268140241991159,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared)",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "277 of 280 keyframes have no reading; 23 slides skipped"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (ocr prompt, prepared): precision, as the reader wrote it",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "before the clean-up"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (ocr prompt, prepared): precision, after clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "readers.clean; what is indexed and scored"
+    },
+    {
+     "label": "  Qwen2.5-VL-7B (ocr prompt, prepared): words read that are not in the PDF text",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": "logos and text inside pictures count here too"
+    },
+    {
+     "label": "Patram 1.5 (strict prompt)",
+     "type": "not_run",
+     "note": "no reading of these frames"
+    },
+    {
+     "label": "Patram 1.5 (strict prompt, prepared)",
+     "type": "not_run",
+     "note": "no reading of these frames"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (markdown prompt)",
+     "type": "not_run",
+     "note": "no reading of these frames"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (markdown prompt, prepared)",
+     "type": "not_run",
+     "note": "no reading of these frames"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (strict prompt)",
+     "type": "not_run",
+     "note": "no reading of these frames"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (strict prompt, prepared)",
+     "type": "not_run",
+     "note": "no reading of these frames"
+    }
+   ]
+  },
+  {
+   "id": "E2b",
+   "title": "Reading: mean difference per slide",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract (prepared) minus Tesseract",
+     "type": "diff",
+     "m": 23,
+     "diff": 0.021739130434782608,
+     "low": 0.0,
+     "high": 0.027777777777777776,
+     "n": 23,
+     "note": "slides, resampled by lecture"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt) minus Tesseract",
+     "type": "diff",
+     "m": 1,
+     "diff": -0.10526315789473684,
+     "low": -0.10526315789473684,
+     "high": -0.10526315789473684,
+     "n": 1,
+     "note": "slides, resampled by lecture"
+    },
+    {
+     "label": "Patram 1.5 (board prompt) minus Tesseract",
+     "type": "diff",
+     "m": 1,
+     "diff": -0.10526315789473684,
+     "low": -0.10526315789473684,
+     "high": -0.10526315789473684,
+     "n": 1,
+     "note": "slides, resampled by lecture"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt) minus Tesseract",
+     "type": "diff",
+     "m": 1,
+     "diff": 0.05263157894736836,
+     "low": 0.05263157894736836,
+     "high": 0.05263157894736836,
+     "n": 1,
+     "note": "slides, resampled by lecture"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt) minus Tesseract",
+     "type": "diff",
+     "m": 1,
+     "diff": 0.10526315789473684,
+     "low": 0.10526315789473684,
+     "high": 0.10526315789473684,
+     "n": 1,
+     "note": "slides, resampled by lecture"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt) minus Tesseract",
+     "type": "diff",
+     "m": 1,
+     "diff": -0.10526315789473684,
+     "low": -0.10526315789473684,
+     "high": -0.10526315789473684,
+     "n": 1,
+     "note": "slides, resampled by lecture"
+    }
+   ]
+  },
+  {
+   "id": "H-dev-board",
+   "title": "Handwriting: board, development lectures, 11 key frames",
+   "command": "python eval/run.py",
+   "note": "Key drafted by two closed models (claude-opus-5-6, claude-sonnet-5-6) from the pictures alone; 0 of 47 frames have checked_by set. Skipped: 1 frames with no lines and no labels, 23 held-out frames (hidden until the freeze). Precision is a lower bound: the key leaves hidden writing out. Ranges are Wilson ranges over tokens, which are not independent.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract: words recall",
+     "type": "rate",
+     "n": 3,
+     "m": 39,
+     "rate": 0.07692307692307693,
+     "low": 0.026507395097205205,
+     "high": 0.20321071297573554,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: words precision",
+     "type": "rate",
+     "n": 3,
+     "m": 26,
+     "rate": 0.11538461538461539,
+     "low": 0.040032445923591814,
+     "high": 0.28975903379070655,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: words precision, before clean-up",
+     "type": "rate",
+     "n": 3,
+     "m": 26,
+     "rate": 0.11538461538461539,
+     "low": 0.040032445923591814,
+     "high": 0.28975903379070655,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols recall",
+     "type": "rate",
+     "n": 18,
+     "m": 256,
+     "rate": 0.0703125,
+     "low": 0.044935547304242984,
+     "high": 0.10839432950920608,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols precision",
+     "type": "rate",
+     "n": 18,
+     "m": 85,
+     "rate": 0.21176470588235294,
+     "low": 0.1383623595145172,
+     "high": 0.3100933432956931,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols precision, before clean-up",
+     "type": "rate",
+     "n": 18,
+     "m": 85,
+     "rate": 0.21176470588235294,
+     "low": 0.1383623595145172,
+     "high": 0.3100933432956931,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols recall, lenient",
+     "type": "rate",
+     "n": 18,
+     "m": 256,
+     "rate": 0.0703125,
+     "low": 0.044935547304242984,
+     "high": 0.10839432950920608,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Tesseract: symbols precision, lenient",
+     "type": "rate",
+     "n": 18,
+     "m": 85,
+     "rate": 0.21176470588235294,
+     "low": 0.1383623595145172,
+     "high": 0.3100933432956931,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): words recall",
+     "type": "rate",
+     "n": 3,
+     "m": 39,
+     "rate": 0.07692307692307693,
+     "low": 0.026507395097205205,
+     "high": 0.20321071297573554,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): words precision",
+     "type": "rate",
+     "n": 3,
+     "m": 26,
+     "rate": 0.11538461538461539,
+     "low": 0.040032445923591814,
+     "high": 0.28975903379070655,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): words precision, before clean-up",
+     "type": "rate",
+     "n": 3,
+     "m": 26,
+     "rate": 0.11538461538461539,
+     "low": 0.040032445923591814,
+     "high": 0.28975903379070655,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols recall",
+     "type": "rate",
+     "n": 18,
+     "m": 256,
+     "rate": 0.0703125,
+     "low": 0.044935547304242984,
+     "high": 0.10839432950920608,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols precision",
+     "type": "rate",
+     "n": 18,
+     "m": 85,
+     "rate": 0.21176470588235294,
+     "low": 0.1383623595145172,
+     "high": 0.3100933432956931,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 18,
+     "m": 85,
+     "rate": 0.21176470588235294,
+     "low": 0.1383623595145172,
+     "high": 0.3100933432956931,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols recall, lenient",
+     "type": "rate",
+     "n": 18,
+     "m": 256,
+     "rate": 0.0703125,
+     "low": 0.044935547304242984,
+     "high": 0.10839432950920608,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Tesseract (prepared): symbols precision, lenient",
+     "type": "rate",
+     "n": 18,
+     "m": 85,
+     "rate": 0.21176470588235294,
+     "low": 0.1383623595145172,
+     "high": 0.3100933432956931,
+     "note": ""
+    },
+    {
+     "label": "no key frame read",
+     "type": "not_run",
+     "note": "Patram 1.5 (markdown prompt); Patram 1.5 (markdown prompt, prepared); Patram 1.5 (board prompt); Patram 1.5 (board prompt, prepared); Patram 1.5 (strict prompt); Patram 1.5 (strict prompt, prepared); Patram 1.5 (ocr prompt); Patram 1.5 (ocr prompt, prepared); Qwen2.5-VL-7B (markdown prompt); Qwen2.5-VL-7B (markdown prompt, prepared); Qwen2.5-VL-7B (board prompt); Qwen2.5-VL-7B (board prompt, prepared); Qwen2.5-VL-7B (strict prompt); Qwen2.5-VL-7B (strict prompt, prepared); Qwen2.5-VL-7B (ocr prompt); Qwen2.5-VL-7B (ocr prompt, prepared)"
+    }
+   ]
+  },
+  {
+   "id": "H-dev-paper",
+   "title": "Handwriting: paper, development lectures, 12 key frames",
+   "command": "python eval/run.py",
+   "note": "Key drafted by two closed models (claude-opus-5-6, claude-sonnet-5-6) from the pictures alone; 0 of 47 frames have checked_by set. Skipped: 1 frames with no lines and no labels, 23 held-out frames (hidden until the freeze). Precision is a lower bound: the key leaves hidden writing out. Ranges are Wilson ranges over tokens, which are not independent.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract: words recall",
+     "type": "rate",
+     "n": 32,
+     "m": 110,
+     "rate": 0.2909090909090909,
+     "low": 0.21423583286042736,
+     "high": 0.3816934493884516,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: words precision",
+     "type": "rate",
+     "n": 32,
+     "m": 84,
+     "rate": 0.38095238095238093,
+     "low": 0.2844714917644011,
+     "high": 0.4878455865866441,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: words precision, before clean-up",
+     "type": "rate",
+     "n": 32,
+     "m": 84,
+     "rate": 0.38095238095238093,
+     "low": 0.2844714917644011,
+     "high": 0.4878455865866441,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols recall",
+     "type": "rate",
+     "n": 68,
+     "m": 593,
+     "rate": 0.11467116357504216,
+     "low": 0.09146904295268769,
+     "high": 0.14283347876457228,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols precision",
+     "type": "rate",
+     "n": 68,
+     "m": 135,
+     "rate": 0.5037037037037037,
+     "low": 0.42043501624264656,
+     "high": 0.5867674433688949,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols precision, before clean-up",
+     "type": "rate",
+     "n": 68,
+     "m": 135,
+     "rate": 0.5037037037037037,
+     "low": 0.42043501624264656,
+     "high": 0.5867674433688949,
+     "note": ""
+    },
+    {
+     "label": "Tesseract: symbols recall, lenient",
+     "type": "rate",
+     "n": 68,
+     "m": 593,
+     "rate": 0.11467116357504216,
+     "low": 0.09146904295268769,
+     "high": 0.14283347876457228,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Tesseract: symbols precision, lenient",
+     "type": "rate",
+     "n": 68,
+     "m": 135,
+     "rate": 0.5037037037037037,
+     "low": 0.42043501624264656,
+     "high": 0.5867674433688949,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): words recall",
+     "type": "rate",
+     "n": 35,
+     "m": 110,
+     "rate": 0.3181818181818182,
+     "low": 0.23853757486237734,
+     "high": 0.41009658361490886,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): words precision",
+     "type": "rate",
+     "n": 35,
+     "m": 107,
+     "rate": 0.32710280373831774,
+     "low": 0.24554957616895898,
+     "high": 0.42064031005741587,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): words precision, before clean-up",
+     "type": "rate",
+     "n": 35,
+     "m": 107,
+     "rate": 0.32710280373831774,
+     "low": 0.24554957616895898,
+     "high": 0.42064031005741587,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols recall",
+     "type": "rate",
+     "n": 100,
+     "m": 593,
+     "rate": 0.16863406408094436,
+     "low": 0.14065208968688497,
+     "high": 0.20088158872642614,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols precision",
+     "type": "rate",
+     "n": 100,
+     "m": 211,
+     "rate": 0.47393364928909953,
+     "low": 0.40763014412357224,
+     "high": 0.5411693098678583,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 100,
+     "m": 211,
+     "rate": 0.47393364928909953,
+     "low": 0.40763014412357224,
+     "high": 0.5411693098678583,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared): symbols recall, lenient",
+     "type": "rate",
+     "n": 100,
+     "m": 593,
+     "rate": 0.16863406408094436,
+     "low": 0.14065208968688497,
+     "high": 0.20088158872642614,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Tesseract (prepared): symbols precision, lenient",
+     "type": "rate",
+     "n": 100,
+     "m": 211,
+     "rate": 0.47393364928909953,
+     "low": 0.40763014412357224,
+     "high": 0.5411693098678583,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): words recall",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): words precision",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): words precision, before clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 2,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.6576197760453506,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): symbols recall",
+     "type": "rate",
+     "n": 30,
+     "m": 42,
+     "rate": 0.7142857142857143,
+     "low": 0.5643279060868935,
+     "high": 0.8283297544515731,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): symbols precision",
+     "type": "rate",
+     "n": 30,
+     "m": 49,
+     "rate": 0.6122448979591837,
+     "low": 0.4724599933493704,
+     "high": 0.7357098837297352,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 30,
+     "m": 49,
+     "rate": 0.6122448979591837,
+     "low": 0.4724599933493704,
+     "high": 0.7357098837297352,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): symbols recall, lenient",
+     "type": "rate",
+     "n": 30,
+     "m": 42,
+     "rate": 0.7142857142857143,
+     "low": 0.5643279060868935,
+     "high": 0.8283297544515731,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): symbols precision, lenient",
+     "type": "rate",
+     "n": 30,
+     "m": 49,
+     "rate": 0.6122448979591837,
+     "low": 0.4724599933493704,
+     "high": 0.7357098837297352,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt): words recall",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): words precision",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt): words precision, before clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt): symbols recall",
+     "type": "rate",
+     "n": 29,
+     "m": 42,
+     "rate": 0.6904761904761905,
+     "low": 0.5397400594207429,
+     "high": 0.8092889721690051,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): symbols precision",
+     "type": "rate",
+     "n": 29,
+     "m": 52,
+     "rate": 0.5576923076923077,
+     "low": 0.42339761685556154,
+     "high": 0.6840494327058475,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 29,
+     "m": 52,
+     "rate": 0.5576923076923077,
+     "low": 0.42339761685556154,
+     "high": 0.6840494327058475,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt): symbols recall, lenient",
+     "type": "rate",
+     "n": 29,
+     "m": 42,
+     "rate": 0.6904761904761905,
+     "low": 0.5397400594207429,
+     "high": 0.8092889721690051,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): symbols precision, lenient",
+     "type": "rate",
+     "n": 29,
+     "m": 52,
+     "rate": 0.5576923076923077,
+     "low": 0.42339761685556154,
+     "high": 0.6840494327058475,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): words recall",
+     "type": "rate",
+     "n": 1,
+     "m": 3,
+     "rate": 0.3333333333333333,
+     "low": 0.06149194402093078,
+     "high": 0.7923404011921757,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): words precision",
+     "type": "rate",
+     "n": 1,
+     "m": 2,
+     "rate": 0.5,
+     "low": 0.09453120463920084,
+     "high": 0.9054687953607992,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): words precision, before clean-up",
+     "type": "rate",
+     "n": 1,
+     "m": 2,
+     "rate": 0.5,
+     "low": 0.09453120463920084,
+     "high": 0.9054687953607992,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): symbols recall",
+     "type": "rate",
+     "n": 34,
+     "m": 42,
+     "rate": 0.8095238095238095,
+     "low": 0.6669922586404059,
+     "high": 0.9001799176929347,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): symbols precision",
+     "type": "rate",
+     "n": 34,
+     "m": 45,
+     "rate": 0.7555555555555555,
+     "low": 0.6132661982256074,
+     "high": 0.8576452062821709,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 34,
+     "m": 45,
+     "rate": 0.7555555555555555,
+     "low": 0.6132661982256074,
+     "high": 0.8576452062821709,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): symbols recall, lenient",
+     "type": "rate",
+     "n": 34,
+     "m": 42,
+     "rate": 0.8095238095238095,
+     "low": 0.6669922586404059,
+     "high": 0.9001799176929347,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): symbols precision, lenient",
+     "type": "rate",
+     "n": 34,
+     "m": 45,
+     "rate": 0.7555555555555555,
+     "low": 0.6132661982256074,
+     "high": 0.8576452062821709,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): words recall",
+     "type": "rate",
+     "n": 1,
+     "m": 3,
+     "rate": 0.3333333333333333,
+     "low": 0.06149194402093078,
+     "high": 0.7923404011921757,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): words precision",
+     "type": "rate",
+     "n": 1,
+     "m": 2,
+     "rate": 0.5,
+     "low": 0.09453120463920084,
+     "high": 0.9054687953607992,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): words precision, before clean-up",
+     "type": "rate",
+     "n": 1,
+     "m": 2,
+     "rate": 0.5,
+     "low": 0.09453120463920084,
+     "high": 0.9054687953607992,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): symbols recall",
+     "type": "rate",
+     "n": 30,
+     "m": 42,
+     "rate": 0.7142857142857143,
+     "low": 0.5643279060868935,
+     "high": 0.8283297544515731,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): symbols precision",
+     "type": "rate",
+     "n": 30,
+     "m": 47,
+     "rate": 0.6382978723404256,
+     "low": 0.4953589642234514,
+     "high": 0.7603378683625733,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 30,
+     "m": 47,
+     "rate": 0.6382978723404256,
+     "low": 0.4953589642234514,
+     "high": 0.7603378683625733,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): symbols recall, lenient",
+     "type": "rate",
+     "n": 30,
+     "m": 42,
+     "rate": 0.7142857142857143,
+     "low": 0.5643279060868935,
+     "high": 0.8283297544515731,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): symbols precision, lenient",
+     "type": "rate",
+     "n": 30,
+     "m": 47,
+     "rate": 0.6382978723404256,
+     "low": 0.4953589642234514,
+     "high": 0.7603378683625733,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): words recall",
+     "type": "rate",
+     "n": 1,
+     "m": 3,
+     "rate": 0.3333333333333333,
+     "low": 0.06149194402093078,
+     "high": 0.7923404011921757,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): words precision",
+     "type": "rate",
+     "n": 1,
+     "m": 2,
+     "rate": 0.5,
+     "low": 0.09453120463920084,
+     "high": 0.9054687953607992,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): words precision, before clean-up",
+     "type": "rate",
+     "n": 1,
+     "m": 2,
+     "rate": 0.5,
+     "low": 0.09453120463920084,
+     "high": 0.9054687953607992,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): symbols recall",
+     "type": "rate",
+     "n": 34,
+     "m": 42,
+     "rate": 0.8095238095238095,
+     "low": 0.6669922586404059,
+     "high": 0.9001799176929347,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): symbols precision",
+     "type": "rate",
+     "n": 34,
+     "m": 47,
+     "rate": 0.723404255319149,
+     "low": 0.5824143625833024,
+     "high": 0.8306343669787376,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 34,
+     "m": 47,
+     "rate": 0.723404255319149,
+     "low": 0.5824143625833024,
+     "high": 0.8306343669787376,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): symbols recall, lenient",
+     "type": "rate",
+     "n": 34,
+     "m": 42,
+     "rate": 0.8095238095238095,
+     "low": 0.6669922586404059,
+     "high": 0.9001799176929347,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): symbols precision, lenient",
+     "type": "rate",
+     "n": 34,
+     "m": 47,
+     "rate": 0.723404255319149,
+     "low": 0.5824143625833024,
+     "high": 0.8306343669787376,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): words recall",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): words precision",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): words precision, before clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 28,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.12064330643947074,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): symbols recall",
+     "type": "rate",
+     "n": 34,
+     "m": 42,
+     "rate": 0.8095238095238095,
+     "low": 0.6669922586404059,
+     "high": 0.9001799176929347,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): symbols precision",
+     "type": "rate",
+     "n": 34,
+     "m": 53,
+     "rate": 0.6415094339622641,
+     "low": 0.5069114144879365,
+     "high": 0.7569804752562204,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 34,
+     "m": 56,
+     "rate": 0.6071428571428571,
+     "low": 0.47633402698507216,
+     "high": 0.7241958435149718,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): symbols recall, lenient",
+     "type": "rate",
+     "n": 34,
+     "m": 42,
+     "rate": 0.8095238095238095,
+     "low": 0.6669922586404059,
+     "high": 0.9001799176929347,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): symbols precision, lenient",
+     "type": "rate",
+     "n": 34,
+     "m": 53,
+     "rate": 0.6415094339622641,
+     "low": 0.5069114144879365,
+     "high": 0.7569804752562204,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): words recall",
+     "type": "rate",
+     "n": 2,
+     "m": 3,
+     "rate": 0.6666666666666666,
+     "low": 0.2076595988078242,
+     "high": 0.9385080559790691,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): words precision",
+     "type": "rate",
+     "n": 2,
+     "m": 2,
+     "rate": 1.0,
+     "low": 0.3423802239546494,
+     "high": 1.0,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): words precision, before clean-up",
+     "type": "rate",
+     "n": 2,
+     "m": 3,
+     "rate": 0.6666666666666666,
+     "low": 0.2076595988078242,
+     "high": 0.9385080559790691,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): symbols recall",
+     "type": "rate",
+     "n": 31,
+     "m": 42,
+     "rate": 0.7380952380952381,
+     "low": 0.5893126917005247,
+     "high": 0.8469735977866604,
+     "note": "11 of 12 key frames not read, left out"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): symbols precision",
+     "type": "rate",
+     "n": 31,
+     "m": 42,
+     "rate": 0.7380952380952381,
+     "low": 0.5893126917005247,
+     "high": 0.8469735977866604,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 31,
+     "m": 42,
+     "rate": 0.7380952380952381,
+     "low": 0.5893126917005247,
+     "high": 0.8469735977866604,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): symbols recall, lenient",
+     "type": "rate",
+     "n": 31,
+     "m": 42,
+     "rate": 0.7380952380952381,
+     "low": 0.5893126917005247,
+     "high": 0.8469735977866604,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): symbols precision, lenient",
+     "type": "rate",
+     "n": 31,
+     "m": 42,
+     "rate": 0.7380952380952381,
+     "low": 0.5893126917005247,
+     "high": 0.8469735977866604,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): words recall",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "11 of 12 key frames not read, left out; 1 looped, scored as not read"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): words precision",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): words precision, before clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): symbols recall",
+     "type": "rate",
+     "n": 0,
+     "m": 42,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.08379879207691124,
+     "note": "11 of 12 key frames not read, left out; 1 looped, scored as not read"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): symbols precision",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): symbols precision, before clean-up",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): symbols recall, lenient",
+     "type": "rate",
+     "n": 0,
+     "m": 42,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.08379879207691124,
+     "note": "partial = d, U = u"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): symbols precision, lenient",
+     "type": "rate",
+     "n": 0,
+     "m": 0,
+     "rate": null,
+     "low": null,
+     "high": null,
+     "note": ""
+    },
+    {
+     "label": "no key frame read",
+     "type": "not_run",
+     "note": "Patram 1.5 (markdown prompt, prepared); Patram 1.5 (strict prompt); Patram 1.5 (strict prompt, prepared); Qwen2.5-VL-7B (markdown prompt); Qwen2.5-VL-7B (markdown prompt, prepared); Qwen2.5-VL-7B (strict prompt); Qwen2.5-VL-7B (strict prompt, prepared); Qwen2.5-VL-7B (ocr prompt, prepared)"
+    }
+   ]
+  },
+  {
+   "id": "E3.1",
+   "title": "Find the moment: Hit@1",
+   "command": "python eval/run.py",
+   "note": "204 questions (68 distinct, each in en, hinglish and hi), written by a model before the lectures were read. Searched: 6 lectures. Ranges resample lectures, then questions. Rows marked [T] search only the lectures with an NPTEL transcript, on their own questions: compare them with each other.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Speech only (captions) · all",
+     "type": "rate",
+     "n": 75,
+     "m": 204,
+     "rate": 0.36764705882352944,
+     "low": 0.24074074074074073,
+     "high": 0.5277777777777778,
+     "note": "median moment 28 s"
+    },
+    {
+     "label": "Speech only (captions) · kind = handwritten",
+     "type": "rate",
+     "n": 57,
+     "m": 132,
+     "rate": 0.4318181818181818,
+     "low": 0.2777777777777778,
+     "high": 0.6416666666666667,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · kind = typed",
+     "type": "rate",
+     "n": 18,
+     "m": 72,
+     "rate": 0.25,
+     "low": 0.125,
+     "high": 0.3888888888888889,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = en",
+     "type": "rate",
+     "n": 28,
+     "m": 68,
+     "rate": 0.4117647058823529,
+     "low": 0.27941176470588236,
+     "high": 0.5555555555555556,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = hi",
+     "type": "rate",
+     "n": 20,
+     "m": 68,
+     "rate": 0.29411764705882354,
+     "low": 0.125,
+     "high": 0.5,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = hinglish",
+     "type": "rate",
+     "n": 27,
+     "m": 68,
+     "rate": 0.39705882352941174,
+     "low": 0.25,
+     "high": 0.5939062500000005,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · all",
+     "type": "rate",
+     "n": 43,
+     "m": 204,
+     "rate": 0.2107843137254902,
+     "low": 0.035679271708683485,
+     "high": 0.4074074074074074,
+     "note": "median moment 55 s"
+    },
+    {
+     "label": "Tesseract boards · kind = handwritten",
+     "type": "rate",
+     "n": 7,
+     "m": 132,
+     "rate": 0.05303030303030303,
+     "low": 0.007575757575757576,
+     "high": 0.12121212121212122,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · kind = typed",
+     "type": "rate",
+     "n": 36,
+     "m": 72,
+     "rate": 0.5,
+     "low": 0.3194444444444444,
+     "high": 0.6666666666666666,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = en",
+     "type": "rate",
+     "n": 18,
+     "m": 68,
+     "rate": 0.2647058823529412,
+     "low": 0.04411764705882353,
+     "high": 0.5147058823529411,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = hi",
+     "type": "rate",
+     "n": 10,
+     "m": 68,
+     "rate": 0.14705882352941177,
+     "low": 0.015625,
+     "high": 0.29411764705882354,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = hinglish",
+     "type": "rate",
+     "n": 15,
+     "m": 68,
+     "rate": 0.22058823529411764,
+     "low": 0.029370915032679752,
+     "high": 0.4444444444444444,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · all",
+     "type": "rate",
+     "n": 81,
+     "m": 204,
+     "rate": 0.39705882352941174,
+     "low": 0.2962962962962963,
+     "high": 0.5098039215686274,
+     "note": "median moment 30 s"
+    },
+    {
+     "label": "Tesseract boards + speech · kind = handwritten",
+     "type": "rate",
+     "n": 48,
+     "m": 132,
+     "rate": 0.36363636363636365,
+     "low": 0.24982638888888895,
+     "high": 0.5,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · kind = typed",
+     "type": "rate",
+     "n": 33,
+     "m": 72,
+     "rate": 0.4583333333333333,
+     "low": 0.3194444444444444,
+     "high": 0.5972222222222222,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = en",
+     "type": "rate",
+     "n": 33,
+     "m": 68,
+     "rate": 0.4852941176470588,
+     "low": 0.3472222222222222,
+     "high": 0.640625,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = hi",
+     "type": "rate",
+     "n": 17,
+     "m": 68,
+     "rate": 0.25,
+     "low": 0.11652777777777783,
+     "high": 0.4063878676470593,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = hinglish",
+     "type": "rate",
+     "n": 31,
+     "m": 68,
+     "rate": 0.45588235294117646,
+     "low": 0.3055555555555556,
+     "high": 0.640625,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · all",
+     "type": "rate",
+     "n": 44,
+     "m": 204,
+     "rate": 0.21568627450980393,
+     "low": 0.057291666666666664,
+     "high": 0.39705882352941174,
+     "note": "median moment 54 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = handwritten",
+     "type": "rate",
+     "n": 10,
+     "m": 132,
+     "rate": 0.07575757575757576,
+     "low": 0.016628787878787892,
+     "high": 0.15833333333333333,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = typed",
+     "type": "rate",
+     "n": 34,
+     "m": 72,
+     "rate": 0.4722222222222222,
+     "low": 0.3055555555555556,
+     "high": 0.6388888888888888,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = en",
+     "type": "rate",
+     "n": 18,
+     "m": 68,
+     "rate": 0.2647058823529412,
+     "low": 0.0625,
+     "high": 0.4853145424836602,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hi",
+     "type": "rate",
+     "n": 10,
+     "m": 68,
+     "rate": 0.14705882352941177,
+     "low": 0.015625,
+     "high": 0.29411764705882354,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hinglish",
+     "type": "rate",
+     "n": 16,
+     "m": 68,
+     "rate": 0.23529411764705882,
+     "low": 0.0625,
+     "high": 0.4264705882352941,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · all",
+     "type": "rate",
+     "n": 81,
+     "m": 204,
+     "rate": 0.39705882352941174,
+     "low": 0.2962962962962963,
+     "high": 0.5098039215686274,
+     "note": "median moment 30 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = handwritten",
+     "type": "rate",
+     "n": 48,
+     "m": 132,
+     "rate": 0.36363636363636365,
+     "low": 0.24982638888888895,
+     "high": 0.5,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = typed",
+     "type": "rate",
+     "n": 33,
+     "m": 72,
+     "rate": 0.4583333333333333,
+     "low": 0.3194444444444444,
+     "high": 0.5972222222222222,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = en",
+     "type": "rate",
+     "n": 33,
+     "m": 68,
+     "rate": 0.4852941176470588,
+     "low": 0.3472222222222222,
+     "high": 0.640625,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hi",
+     "type": "rate",
+     "n": 17,
+     "m": 68,
+     "rate": 0.25,
+     "low": 0.11652777777777783,
+     "high": 0.4063878676470593,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hinglish",
+     "type": "rate",
+     "n": 31,
+     "m": 68,
+     "rate": 0.45588235294117646,
+     "low": 0.3055555555555556,
+     "high": 0.640625,
+     "note": ""
+    },
+    {
+     "label": "random order",
+     "type": "value",
+     "value": "2.5",
+     "unit": "% expected",
+     "note": "board moments shuffled, computed exactly"
+    },
+    {
+     "label": "[T] Speech only (captions)",
+     "type": "rate",
+     "n": 38,
+     "m": 108,
+     "rate": 0.35185185185185186,
+     "low": 0.21296296296296297,
+     "high": 0.5092592592592593,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 29 s"
+    },
+    {
+     "label": "[T] Speech only (NPTEL transcript)",
+     "type": "rate",
+     "n": 55,
+     "m": 108,
+     "rate": 0.5092592592592593,
+     "low": 0.3611111111111111,
+     "high": 0.6574074074074074,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 70 s"
+    },
+    {
+     "label": "[T] Tesseract boards",
+     "type": "rate",
+     "n": 21,
+     "m": 108,
+     "rate": 0.19444444444444445,
+     "low": 0.018518518518518517,
+     "high": 0.42615740740740826,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "[T] Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 23,
+     "m": 108,
+     "rate": 0.21296296296296297,
+     "low": 0.037037037037037035,
+     "high": 0.4444444444444444,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "control, typed_auto (lines copied from slides): Tesseract boards",
+     "type": "rate",
+     "n": 32,
+     "m": 34,
+     "rate": 0.9411764705882353,
+     "low": 0.8090639295407052,
+     "high": 0.9837173449367485,
+     "note": "Wilson range; flatters word search"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "never read at all",
+     "type": "not_run",
+     "note": "Patram 1.5 (strict prompt); Patram 1.5 (strict prompt, prepared); Qwen2.5-VL-7B (markdown prompt); Qwen2.5-VL-7B (markdown prompt, prepared); Qwen2.5-VL-7B (strict prompt); Qwen2.5-VL-7B (strict prompt, prepared)"
+    }
+   ]
+  },
+  {
+   "id": "E3.2",
+   "title": "Find the moment: Hit@5",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Speech only (captions) · all",
+     "type": "rate",
+     "n": 131,
+     "m": 204,
+     "rate": 0.6421568627450981,
+     "low": 0.5147058823529411,
+     "high": 0.7778186274509805,
+     "note": "median moment 28 s"
+    },
+    {
+     "label": "Speech only (captions) · kind = handwritten",
+     "type": "rate",
+     "n": 85,
+     "m": 132,
+     "rate": 0.6439393939393939,
+     "low": 0.4652777777777778,
+     "high": 0.8425925925925926,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · kind = typed",
+     "type": "rate",
+     "n": 46,
+     "m": 72,
+     "rate": 0.6388888888888888,
+     "low": 0.4861111111111111,
+     "high": 0.7777777777777778,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = en",
+     "type": "rate",
+     "n": 48,
+     "m": 68,
+     "rate": 0.7058823529411765,
+     "low": 0.5694444444444444,
+     "high": 0.84375,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = hi",
+     "type": "rate",
+     "n": 35,
+     "m": 68,
+     "rate": 0.5147058823529411,
+     "low": 0.3611111111111111,
+     "high": 0.6834375000000004,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = hinglish",
+     "type": "rate",
+     "n": 48,
+     "m": 68,
+     "rate": 0.7058823529411765,
+     "low": 0.5588235294117647,
+     "high": 0.8529411764705882,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · all",
+     "type": "rate",
+     "n": 93,
+     "m": 204,
+     "rate": 0.45588235294117646,
+     "low": 0.23958333333333334,
+     "high": 0.6852124183006537,
+     "note": "median moment 55 s"
+    },
+    {
+     "label": "Tesseract boards · kind = handwritten",
+     "type": "rate",
+     "n": 37,
+     "m": 132,
+     "rate": 0.2803030303030303,
+     "low": 0.14578598484848487,
+     "high": 0.4236111111111111,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · kind = typed",
+     "type": "rate",
+     "n": 56,
+     "m": 72,
+     "rate": 0.7777777777777778,
+     "low": 0.5416666666666666,
+     "high": 0.9583333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = en",
+     "type": "rate",
+     "n": 34,
+     "m": 68,
+     "rate": 0.5,
+     "low": 0.25,
+     "high": 0.7361111111111112,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = hi",
+     "type": "rate",
+     "n": 23,
+     "m": 68,
+     "rate": 0.3382352941176471,
+     "low": 0.10294117647058823,
+     "high": 0.6111111111111112,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = hinglish",
+     "type": "rate",
+     "n": 36,
+     "m": 68,
+     "rate": 0.5294117647058824,
+     "low": 0.3125,
+     "high": 0.75,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · all",
+     "type": "rate",
+     "n": 149,
+     "m": 204,
+     "rate": 0.7303921568627451,
+     "low": 0.5784313725490197,
+     "high": 0.8802083333333334,
+     "note": "median moment 30 s"
+    },
+    {
+     "label": "Tesseract boards + speech · kind = handwritten",
+     "type": "rate",
+     "n": 86,
+     "m": 132,
+     "rate": 0.6515151515151515,
+     "low": 0.4791666666666667,
+     "high": 0.8425925925925926,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · kind = typed",
+     "type": "rate",
+     "n": 63,
+     "m": 72,
+     "rate": 0.875,
+     "low": 0.7222222222222222,
+     "high": 0.9861111111111112,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = en",
+     "type": "rate",
+     "n": 52,
+     "m": 68,
+     "rate": 0.7647058823529411,
+     "low": 0.6029411764705882,
+     "high": 0.9166666666666666,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = hi",
+     "type": "rate",
+     "n": 44,
+     "m": 68,
+     "rate": 0.6470588235294118,
+     "low": 0.4721813725490196,
+     "high": 0.8235294117647058,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = hinglish",
+     "type": "rate",
+     "n": 53,
+     "m": 68,
+     "rate": 0.7794117647058824,
+     "low": 0.6176470588235294,
+     "high": 0.9333333333333333,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · all",
+     "type": "rate",
+     "n": 91,
+     "m": 204,
+     "rate": 0.44607843137254904,
+     "low": 0.21875,
+     "high": 0.6805555555555556,
+     "note": "median moment 54 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = handwritten",
+     "type": "rate",
+     "n": 36,
+     "m": 132,
+     "rate": 0.2727272727272727,
+     "low": 0.10833333333333334,
+     "high": 0.4236111111111111,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = typed",
+     "type": "rate",
+     "n": 55,
+     "m": 72,
+     "rate": 0.7638888888888888,
+     "low": 0.5,
+     "high": 0.9583333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = en",
+     "type": "rate",
+     "n": 34,
+     "m": 68,
+     "rate": 0.5,
+     "low": 0.25,
+     "high": 0.7352941176470589,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hi",
+     "type": "rate",
+     "n": 23,
+     "m": 68,
+     "rate": 0.3382352941176471,
+     "low": 0.10294117647058823,
+     "high": 0.6111111111111112,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hinglish",
+     "type": "rate",
+     "n": 34,
+     "m": 68,
+     "rate": 0.5,
+     "low": 0.234375,
+     "high": 0.7364583333333347,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · all",
+     "type": "rate",
+     "n": 148,
+     "m": 204,
+     "rate": 0.7254901960784313,
+     "low": 0.5784313725490197,
+     "high": 0.8697916666666666,
+     "note": "median moment 30 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = handwritten",
+     "type": "rate",
+     "n": 86,
+     "m": 132,
+     "rate": 0.6515151515151515,
+     "low": 0.4791666666666667,
+     "high": 0.8425925925925926,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = typed",
+     "type": "rate",
+     "n": 62,
+     "m": 72,
+     "rate": 0.8611111111111112,
+     "low": 0.7222222222222222,
+     "high": 0.9583333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = en",
+     "type": "rate",
+     "n": 52,
+     "m": 68,
+     "rate": 0.7647058823529411,
+     "low": 0.6029411764705882,
+     "high": 0.9166666666666666,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hi",
+     "type": "rate",
+     "n": 43,
+     "m": 68,
+     "rate": 0.6323529411764706,
+     "low": 0.47054227941176474,
+     "high": 0.8,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hinglish",
+     "type": "rate",
+     "n": 53,
+     "m": 68,
+     "rate": 0.7794117647058824,
+     "low": 0.6176470588235294,
+     "high": 0.9333333333333333,
+     "note": ""
+    },
+    {
+     "label": "random order",
+     "type": "value",
+     "value": "11.5",
+     "unit": "% expected",
+     "note": "board moments shuffled, computed exactly"
+    },
+    {
+     "label": "[T] Speech only (captions)",
+     "type": "rate",
+     "n": 67,
+     "m": 108,
+     "rate": 0.6203703703703703,
+     "low": 0.4351851851851852,
+     "high": 0.7870370370370371,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 29 s"
+    },
+    {
+     "label": "[T] Speech only (NPTEL transcript)",
+     "type": "rate",
+     "n": 90,
+     "m": 108,
+     "rate": 0.8333333333333334,
+     "low": 0.6666666666666666,
+     "high": 0.9537037037037037,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 70 s"
+    },
+    {
+     "label": "[T] Tesseract boards",
+     "type": "rate",
+     "n": 40,
+     "m": 108,
+     "rate": 0.37037037037037035,
+     "low": 0.14814814814814814,
+     "high": 0.6203703703703703,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "[T] Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 43,
+     "m": 108,
+     "rate": 0.39814814814814814,
+     "low": 0.17592592592592593,
+     "high": 0.6203703703703703,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "never read at all",
+     "type": "not_run",
+     "note": "Patram 1.5 (strict prompt); Patram 1.5 (strict prompt, prepared); Qwen2.5-VL-7B (markdown prompt); Qwen2.5-VL-7B (markdown prompt, prepared); Qwen2.5-VL-7B (strict prompt); Qwen2.5-VL-7B (strict prompt, prepared)"
+    }
+   ]
+  },
+  {
+   "id": "E3.3",
+   "title": "Find the moment: MRR@10",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Speech only (captions) · all",
+     "type": "value",
+     "value": "0.498 [0.388, 0.637]",
+     "unit": "",
+     "note": "N = 204; median moment 28 s"
+    },
+    {
+     "label": "Speech only (captions) · kind = handwritten",
+     "type": "value",
+     "value": "0.533 [0.379, 0.735]",
+     "unit": "",
+     "note": "N = 132"
+    },
+    {
+     "label": "Speech only (captions) · kind = typed",
+     "type": "value",
+     "value": "0.435 [0.330, 0.548]",
+     "unit": "",
+     "note": "N = 72"
+    },
+    {
+     "label": "Speech only (captions) · language = en",
+     "type": "value",
+     "value": "0.547 [0.439, 0.675]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Speech only (captions) · language = hi",
+     "type": "value",
+     "value": "0.410 [0.267, 0.590]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Speech only (captions) · language = hinglish",
+     "type": "value",
+     "value": "0.538 [0.410, 0.693]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract boards · all",
+     "type": "value",
+     "value": "0.310 [0.121, 0.518]",
+     "unit": "",
+     "note": "N = 204; median moment 55 s"
+    },
+    {
+     "label": "Tesseract boards · kind = handwritten",
+     "type": "value",
+     "value": "0.142 [0.071, 0.222]",
+     "unit": "",
+     "note": "N = 132"
+    },
+    {
+     "label": "Tesseract boards · kind = typed",
+     "type": "value",
+     "value": "0.618 [0.428, 0.772]",
+     "unit": "",
+     "note": "N = 72"
+    },
+    {
+     "label": "Tesseract boards · language = en",
+     "type": "value",
+     "value": "0.362 [0.138, 0.605]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract boards · language = hi",
+     "type": "value",
+     "value": "0.222 [0.054, 0.405]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract boards · language = hinglish",
+     "type": "value",
+     "value": "0.346 [0.156, 0.553]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract boards + speech · all",
+     "type": "value",
+     "value": "0.534 [0.423, 0.649]",
+     "unit": "",
+     "note": "N = 204; median moment 30 s"
+    },
+    {
+     "label": "Tesseract boards + speech · kind = handwritten",
+     "type": "value",
+     "value": "0.485 [0.356, 0.635]",
+     "unit": "",
+     "note": "N = 132"
+    },
+    {
+     "label": "Tesseract boards + speech · kind = typed",
+     "type": "value",
+     "value": "0.624 [0.505, 0.734]",
+     "unit": "",
+     "note": "N = 72"
+    },
+    {
+     "label": "Tesseract boards + speech · language = en",
+     "type": "value",
+     "value": "0.604 [0.477, 0.744]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract boards + speech · language = hi",
+     "type": "value",
+     "value": "0.404 [0.284, 0.533]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract boards + speech · language = hinglish",
+     "type": "value",
+     "value": "0.593 [0.460, 0.743]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract (prepared) boards · all",
+     "type": "value",
+     "value": "0.317 [0.133, 0.512]",
+     "unit": "",
+     "note": "N = 204; median moment 54 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = handwritten",
+     "type": "value",
+     "value": "0.156 [0.070, 0.242]",
+     "unit": "",
+     "note": "N = 132"
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = typed",
+     "type": "value",
+     "value": "0.611 [0.429, 0.763]",
+     "unit": "",
+     "note": "N = 72"
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = en",
+     "type": "value",
+     "value": "0.371 [0.164, 0.594]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hi",
+     "type": "value",
+     "value": "0.231 [0.061, 0.421]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hinglish",
+     "type": "value",
+     "value": "0.348 [0.161, 0.544]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · all",
+     "type": "value",
+     "value": "0.538 [0.426, 0.657]",
+     "unit": "",
+     "note": "N = 204; median moment 30 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = handwritten",
+     "type": "value",
+     "value": "0.487 [0.359, 0.640]",
+     "unit": "",
+     "note": "N = 132"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = typed",
+     "type": "value",
+     "value": "0.633 [0.510, 0.741]",
+     "unit": "",
+     "note": "N = 72"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = en",
+     "type": "value",
+     "value": "0.607 [0.477, 0.748]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hi",
+     "type": "value",
+     "value": "0.415 [0.293, 0.544]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hinglish",
+     "type": "value",
+     "value": "0.594 [0.461, 0.744]",
+     "unit": "",
+     "note": "N = 68"
+    },
+    {
+     "label": "[T] Speech only (captions)",
+     "type": "value",
+     "value": "0.481 [0.348, 0.625]",
+     "unit": "",
+     "note": "N = 108; lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 29 s"
+    },
+    {
+     "label": "[T] Speech only (NPTEL transcript)",
+     "type": "value",
+     "value": "0.645 [0.502, 0.766]",
+     "unit": "",
+     "note": "N = 108; lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 70 s"
+    },
+    {
+     "label": "[T] Tesseract boards",
+     "type": "value",
+     "value": "0.285 [0.101, 0.524]",
+     "unit": "",
+     "note": "N = 108; lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "[T] Tesseract (prepared) boards",
+     "type": "value",
+     "value": "0.301 [0.116, 0.530]",
+     "unit": "",
+     "note": "N = 108; lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "never read at all",
+     "type": "not_run",
+     "note": "Patram 1.5 (strict prompt); Patram 1.5 (strict prompt, prepared); Qwen2.5-VL-7B (markdown prompt); Qwen2.5-VL-7B (markdown prompt, prepared); Qwen2.5-VL-7B (strict prompt); Qwen2.5-VL-7B (strict prompt, prepared)"
+    }
+   ]
+  },
+  {
+   "id": "E3.4",
+   "title": "Find the moment: Hit@1 by landing point (the second we send the viewer to, within 30 s)",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Speech only (captions) · all",
+     "type": "rate",
+     "n": 84,
+     "m": 204,
+     "rate": 0.4117647058823529,
+     "low": 0.25980392156862747,
+     "high": 0.5944444444444444,
+     "note": "median moment 28 s"
+    },
+    {
+     "label": "Speech only (captions) · kind = handwritten",
+     "type": "rate",
+     "n": 66,
+     "m": 132,
+     "rate": 0.5,
+     "low": 0.3125,
+     "high": 0.7407407407407407,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · kind = typed",
+     "type": "rate",
+     "n": 18,
+     "m": 72,
+     "rate": 0.25,
+     "low": 0.125,
+     "high": 0.3888888888888889,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = en",
+     "type": "rate",
+     "n": 32,
+     "m": 68,
+     "rate": 0.47058823529411764,
+     "low": 0.3055555555555556,
+     "high": 0.6666666666666666,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = hi",
+     "type": "rate",
+     "n": 22,
+     "m": 68,
+     "rate": 0.3235294117647059,
+     "low": 0.1388888888888889,
+     "high": 0.5441865808823532,
+     "note": ""
+    },
+    {
+     "label": "Speech only (captions) · language = hinglish",
+     "type": "rate",
+     "n": 30,
+     "m": 68,
+     "rate": 0.4411764705882353,
+     "low": 0.2777777777777778,
+     "high": 0.6333333333333333,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · all",
+     "type": "rate",
+     "n": 45,
+     "m": 204,
+     "rate": 0.22058823529411764,
+     "low": 0.04411764705882353,
+     "high": 0.4166666666666667,
+     "note": "median moment 55 s"
+    },
+    {
+     "label": "Tesseract boards · kind = handwritten",
+     "type": "rate",
+     "n": 8,
+     "m": 132,
+     "rate": 0.06060606060606061,
+     "low": 0.009259259259259259,
+     "high": 0.125,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · kind = typed",
+     "type": "rate",
+     "n": 37,
+     "m": 72,
+     "rate": 0.5138888888888888,
+     "low": 0.3194444444444444,
+     "high": 0.6666666666666666,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = en",
+     "type": "rate",
+     "n": 20,
+     "m": 68,
+     "rate": 0.29411764705882354,
+     "low": 0.04411764705882353,
+     "high": 0.5972222222222222,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = hi",
+     "type": "rate",
+     "n": 10,
+     "m": 68,
+     "rate": 0.14705882352941177,
+     "low": 0.03333333333333333,
+     "high": 0.27941176470588236,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards · language = hinglish",
+     "type": "rate",
+     "n": 15,
+     "m": 68,
+     "rate": 0.22058823529411764,
+     "low": 0.029370915032679752,
+     "high": 0.4444444444444444,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · all",
+     "type": "rate",
+     "n": 89,
+     "m": 204,
+     "rate": 0.4362745098039216,
+     "low": 0.33796296296296297,
+     "high": 0.546875,
+     "note": "median moment 30 s"
+    },
+    {
+     "label": "Tesseract boards + speech · kind = handwritten",
+     "type": "rate",
+     "n": 57,
+     "m": 132,
+     "rate": 0.4318181818181818,
+     "low": 0.2986111111111111,
+     "high": 0.5833333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · kind = typed",
+     "type": "rate",
+     "n": 32,
+     "m": 72,
+     "rate": 0.4444444444444444,
+     "low": 0.3055555555555556,
+     "high": 0.5833333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = en",
+     "type": "rate",
+     "n": 37,
+     "m": 68,
+     "rate": 0.5441176470588235,
+     "low": 0.38216911764705885,
+     "high": 0.7333333333333333,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = hi",
+     "type": "rate",
+     "n": 18,
+     "m": 68,
+     "rate": 0.2647058823529412,
+     "low": 0.125,
+     "high": 0.421875,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards + speech · language = hinglish",
+     "type": "rate",
+     "n": 34,
+     "m": 68,
+     "rate": 0.5,
+     "low": 0.35294117647058826,
+     "high": 0.671875,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · all",
+     "type": "rate",
+     "n": 46,
+     "m": 204,
+     "rate": 0.22549019607843138,
+     "low": 0.06372549019607843,
+     "high": 0.40687636165577346,
+     "note": "median moment 54 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = handwritten",
+     "type": "rate",
+     "n": 11,
+     "m": 132,
+     "rate": 0.08333333333333333,
+     "low": 0.018518518518518517,
+     "high": 0.1597222222222222,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · kind = typed",
+     "type": "rate",
+     "n": 35,
+     "m": 72,
+     "rate": 0.4861111111111111,
+     "low": 0.3194444444444444,
+     "high": 0.6388888888888888,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = en",
+     "type": "rate",
+     "n": 20,
+     "m": 68,
+     "rate": 0.29411764705882354,
+     "low": 0.0625,
+     "high": 0.5588235294117647,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hi",
+     "type": "rate",
+     "n": 10,
+     "m": 68,
+     "rate": 0.14705882352941177,
+     "low": 0.03333333333333333,
+     "high": 0.27941176470588236,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards · language = hinglish",
+     "type": "rate",
+     "n": 16,
+     "m": 68,
+     "rate": 0.23529411764705882,
+     "low": 0.0625,
+     "high": 0.4264705882352941,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · all",
+     "type": "rate",
+     "n": 89,
+     "m": 204,
+     "rate": 0.4362745098039216,
+     "low": 0.33796296296296297,
+     "high": 0.546875,
+     "note": "median moment 30 s"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = handwritten",
+     "type": "rate",
+     "n": 57,
+     "m": 132,
+     "rate": 0.4318181818181818,
+     "low": 0.2986111111111111,
+     "high": 0.5833333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · kind = typed",
+     "type": "rate",
+     "n": 32,
+     "m": 72,
+     "rate": 0.4444444444444444,
+     "low": 0.3055555555555556,
+     "high": 0.5833333333333334,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = en",
+     "type": "rate",
+     "n": 37,
+     "m": 68,
+     "rate": 0.5441176470588235,
+     "low": 0.38216911764705885,
+     "high": 0.7333333333333333,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hi",
+     "type": "rate",
+     "n": 18,
+     "m": 68,
+     "rate": 0.2647058823529412,
+     "low": 0.125,
+     "high": 0.421875,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech · language = hinglish",
+     "type": "rate",
+     "n": 34,
+     "m": 68,
+     "rate": 0.5,
+     "low": 0.35294117647058826,
+     "high": 0.671875,
+     "note": ""
+    },
+    {
+     "label": "random order",
+     "type": "value",
+     "value": "3.2",
+     "unit": "% expected",
+     "note": "board moments shuffled, computed exactly"
+    },
+    {
+     "label": "[T] Speech only (captions)",
+     "type": "rate",
+     "n": 42,
+     "m": 108,
+     "rate": 0.3888888888888889,
+     "low": 0.21296296296296297,
+     "high": 0.5925925925925926,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 29 s"
+    },
+    {
+     "label": "[T] Speech only (NPTEL transcript)",
+     "type": "rate",
+     "n": 35,
+     "m": 108,
+     "rate": 0.32407407407407407,
+     "low": 0.12037037037037036,
+     "high": 0.5462962962962963,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response; median passage 70 s"
+    },
+    {
+     "label": "[T] Tesseract boards",
+     "type": "rate",
+     "n": 22,
+     "m": 108,
+     "rate": 0.2037037037037037,
+     "low": 0.037037037037037035,
+     "high": 0.4351851851851852,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "[T] Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 24,
+     "m": 108,
+     "rate": 0.2222222222222222,
+     "low": 0.05555555555555555,
+     "high": 0.4444444444444444,
+     "note": "lectures: ee-basic-electronics, mech-convective-heat, phys-linear-response"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared) boards",
+     "type": "not_run",
+     "note": "273 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt) boards",
+     "type": "not_run",
+     "note": "271 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared) boards",
+     "type": "not_run",
+     "note": "277 of 280 keyframes have no reading; not searched until complete"
+    },
+    {
+     "label": "never read at all",
+     "type": "not_run",
+     "note": "Patram 1.5 (strict prompt); Patram 1.5 (strict prompt, prepared); Qwen2.5-VL-7B (markdown prompt); Qwen2.5-VL-7B (markdown prompt, prepared); Qwen2.5-VL-7B (strict prompt); Qwen2.5-VL-7B (strict prompt, prepared)"
+    }
+   ]
+  },
+  {
+   "id": "E3.5",
+   "title": "Hit@1 by lecture (the lecture that holds the answer)",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "civil-mechanics-solids · Speech only (captions)",
+     "type": "rate",
+     "n": 18,
+     "m": 24,
+     "rate": 0.75,
+     "low": 0.5510055583116656,
+     "high": 0.8800063384126703,
+     "note": ""
+    },
+    {
+     "label": "civil-mechanics-solids · Tesseract boards",
+     "type": "rate",
+     "n": 0,
+     "m": 24,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.13797620655132792,
+     "note": ""
+    },
+    {
+     "label": "civil-mechanics-solids · Tesseract boards + speech",
+     "type": "rate",
+     "n": 13,
+     "m": 24,
+     "rate": 0.5416666666666666,
+     "low": 0.35074865225073715,
+     "high": 0.7210866638699854,
+     "note": ""
+    },
+    {
+     "label": "civil-mechanics-solids · Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 0,
+     "m": 24,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.13797620655132792,
+     "note": ""
+    },
+    {
+     "label": "civil-mechanics-solids · Tesseract (prepared) boards + speech",
+     "type": "rate",
+     "n": 13,
+     "m": 24,
+     "rate": 0.5416666666666666,
+     "low": 0.35074865225073715,
+     "high": 0.7210866638699854,
+     "note": ""
+    },
+    {
+     "label": "cs-software-engg · Speech only (captions)",
+     "type": "rate",
+     "n": 8,
+     "m": 36,
+     "rate": 0.2222222222222222,
+     "low": 0.11716331916128725,
+     "high": 0.38084703082142346,
+     "note": ""
+    },
+    {
+     "label": "cs-software-engg · Tesseract boards",
+     "type": "rate",
+     "n": 20,
+     "m": 36,
+     "rate": 0.5555555555555556,
+     "low": 0.39581061637891446,
+     "high": 0.7045873136245434,
+     "note": ""
+    },
+    {
+     "label": "cs-software-engg · Tesseract boards + speech",
+     "type": "rate",
+     "n": 17,
+     "m": 36,
+     "rate": 0.4722222222222222,
+     "low": 0.31986041408461635,
+     "high": 0.6299406209136547,
+     "note": ""
+    },
+    {
+     "label": "cs-software-engg · Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 18,
+     "m": 36,
+     "rate": 0.5,
+     "low": 0.3447432529897015,
+     "high": 0.6552567470102986,
+     "note": ""
+    },
+    {
+     "label": "cs-software-engg · Tesseract (prepared) boards + speech",
+     "type": "rate",
+     "n": 17,
+     "m": 36,
+     "rate": 0.4722222222222222,
+     "low": 0.31986041408461635,
+     "high": 0.6299406209136547,
+     "note": ""
+    },
+    {
+     "label": "ee-basic-electronics · Speech only (captions)",
+     "type": "rate",
+     "n": 10,
+     "m": 36,
+     "rate": 0.2777777777777778,
+     "low": 0.1584833786805556,
+     "high": 0.439924901305613,
+     "note": ""
+    },
+    {
+     "label": "ee-basic-electronics · Tesseract boards",
+     "type": "rate",
+     "n": 16,
+     "m": 36,
+     "rate": 0.4444444444444444,
+     "low": 0.2954126863754566,
+     "high": 0.6041893836210855,
+     "note": ""
+    },
+    {
+     "label": "ee-basic-electronics · Tesseract boards + speech",
+     "type": "rate",
+     "n": 16,
+     "m": 36,
+     "rate": 0.4444444444444444,
+     "low": 0.2954126863754566,
+     "high": 0.6041893836210855,
+     "note": ""
+    },
+    {
+     "label": "ee-basic-electronics · Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 16,
+     "m": 36,
+     "rate": 0.4444444444444444,
+     "low": 0.2954126863754566,
+     "high": 0.6041893836210855,
+     "note": ""
+    },
+    {
+     "label": "ee-basic-electronics · Tesseract (prepared) boards + speech",
+     "type": "rate",
+     "n": 16,
+     "m": 36,
+     "rate": 0.4444444444444444,
+     "low": 0.2954126863754566,
+     "high": 0.6041893836210855,
+     "note": ""
+    },
+    {
+     "label": "math-galois · Speech only (captions)",
+     "type": "rate",
+     "n": 12,
+     "m": 36,
+     "rate": 0.3333333333333333,
+     "low": 0.20214618741007417,
+     "high": 0.4966600225795522,
+     "note": ""
+    },
+    {
+     "label": "math-galois · Tesseract boards",
+     "type": "rate",
+     "n": 2,
+     "m": 36,
+     "rate": 0.05555555555555555,
+     "low": 0.015369986525553617,
+     "high": 0.18144657344678355,
+     "note": ""
+    },
+    {
+     "label": "math-galois · Tesseract boards + speech",
+     "type": "rate",
+     "n": 12,
+     "m": 36,
+     "rate": 0.3333333333333333,
+     "low": 0.20214618741007417,
+     "high": 0.4966600225795522,
+     "note": ""
+    },
+    {
+     "label": "math-galois · Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 3,
+     "m": 36,
+     "rate": 0.08333333333333333,
+     "low": 0.028748611111890116,
+     "high": 0.21826691386217598,
+     "note": ""
+    },
+    {
+     "label": "math-galois · Tesseract (prepared) boards + speech",
+     "type": "rate",
+     "n": 12,
+     "m": 36,
+     "rate": 0.3333333333333333,
+     "low": 0.20214618741007417,
+     "high": 0.4966600225795522,
+     "note": ""
+    },
+    {
+     "label": "mech-convective-heat · Speech only (captions)",
+     "type": "rate",
+     "n": 16,
+     "m": 36,
+     "rate": 0.4444444444444444,
+     "low": 0.2954126863754566,
+     "high": 0.6041893836210855,
+     "note": ""
+    },
+    {
+     "label": "mech-convective-heat · Tesseract boards",
+     "type": "rate",
+     "n": 1,
+     "m": 36,
+     "rate": 0.027777777777777776,
+     "low": 0.004920407085360526,
+     "high": 0.1416971878852477,
+     "note": ""
+    },
+    {
+     "label": "mech-convective-heat · Tesseract boards + speech",
+     "type": "rate",
+     "n": 12,
+     "m": 36,
+     "rate": 0.3333333333333333,
+     "low": 0.20214618741007417,
+     "high": 0.4966600225795522,
+     "note": ""
+    },
+    {
+     "label": "mech-convective-heat · Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 2,
+     "m": 36,
+     "rate": 0.05555555555555555,
+     "low": 0.015369986525553617,
+     "high": 0.18144657344678355,
+     "note": ""
+    },
+    {
+     "label": "mech-convective-heat · Tesseract (prepared) boards + speech",
+     "type": "rate",
+     "n": 12,
+     "m": 36,
+     "rate": 0.3333333333333333,
+     "low": 0.20214618741007417,
+     "high": 0.4966600225795522,
+     "note": ""
+    },
+    {
+     "label": "phys-linear-response · Speech only (captions)",
+     "type": "rate",
+     "n": 11,
+     "m": 36,
+     "rate": 0.3055555555555556,
+     "low": 0.1800445151699979,
+     "high": 0.4685627298178997,
+     "note": ""
+    },
+    {
+     "label": "phys-linear-response · Tesseract boards",
+     "type": "rate",
+     "n": 4,
+     "m": 36,
+     "rate": 0.1111111111111111,
+     "low": 0.04406640269669905,
+     "high": 0.253148087279096,
+     "note": ""
+    },
+    {
+     "label": "phys-linear-response · Tesseract boards + speech",
+     "type": "rate",
+     "n": 11,
+     "m": 36,
+     "rate": 0.3055555555555556,
+     "low": 0.1800445151699979,
+     "high": 0.4685627298178997,
+     "note": ""
+    },
+    {
+     "label": "phys-linear-response · Tesseract (prepared) boards",
+     "type": "rate",
+     "n": 5,
+     "m": 36,
+     "rate": 0.1388888888888889,
+     "low": 0.06081814970651184,
+     "high": 0.2865953052710121,
+     "note": ""
+    },
+    {
+     "label": "phys-linear-response · Tesseract (prepared) boards + speech",
+     "type": "rate",
+     "n": 11,
+     "m": 36,
+     "rate": 0.3055555555555556,
+     "low": 0.1800445151699979,
+     "high": 0.4685627298178997,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "E3.6",
+   "title": "Paired differences in Hit@1",
+   "command": "python eval/run.py",
+   "note": "Same resampling. Only 6 lectures here, so the ranges are rough.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract boards minus Speech only (captions)",
+     "type": "diff",
+     "m": 204,
+     "diff": -0.1568627450980392,
+     "low": -0.4479166666666667,
+     "high": 0.13425925925925927,
+     "note": "better on 33, worse on 65"
+    },
+    {
+     "label": "Tesseract (prepared) boards minus Speech only (captions)",
+     "type": "diff",
+     "m": 204,
+     "diff": -0.15196078431372548,
+     "low": -0.4322916666666667,
+     "high": 0.11771514161220069,
+     "note": "better on 35, worse on 66"
+    },
+    {
+     "label": "Tesseract boards + speech minus Tesseract boards",
+     "type": "diff",
+     "m": 204,
+     "diff": 0.18627450980392157,
+     "low": 0.009259259259259259,
+     "high": 0.3690662202380953,
+     "note": "better on 54, worse on 16"
+    },
+    {
+     "label": "Tesseract (prepared) boards + speech minus Tesseract (prepared) boards",
+     "type": "diff",
+     "m": 204,
+     "diff": 0.18137254901960784,
+     "low": 0.0196078431372549,
+     "high": 0.354201388888889,
+     "note": "better on 55, worse on 18"
+    }
+   ]
+  },
+  {
+   "id": "E3.7",
+   "title": "Hit@1 with half of the ranker switched off",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract boards, words only",
+     "type": "rate",
+     "n": 41,
+     "m": 204,
+     "rate": 0.20098039215686275,
+     "low": 0.151747399117294,
+     "high": 0.2612667287825801,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards, meaning only",
+     "type": "rate",
+     "n": 35,
+     "m": 204,
+     "rate": 0.1715686274509804,
+     "low": 0.1260265212310472,
+     "high": 0.2292512913802899,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards, both, as shipped",
+     "type": "rate",
+     "n": 43,
+     "m": 204,
+     "rate": 0.2107843137254902,
+     "low": 0.1604230469928012,
+     "high": 0.2718365193365852,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards, words only",
+     "type": "rate",
+     "n": 40,
+     "m": 204,
+     "rate": 0.19607843137254902,
+     "low": 0.14742781911673272,
+     "high": 0.25596358956838516,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards, meaning only",
+     "type": "rate",
+     "n": 42,
+     "m": 204,
+     "rate": 0.20588235294117646,
+     "low": 0.1560792473451631,
+     "high": 0.26655759976946714,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards, both, as shipped",
+     "type": "rate",
+     "n": 44,
+     "m": 204,
+     "rate": 0.21568627450980393,
+     "low": 0.16477849956890464,
+     "high": 0.277103785975238,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "E3.8",
+   "title": "The 10 worst questions (from eval/results/per_question.json)",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "hw-civil-mechanics-solids-19-1-en",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] free body diagram of truss member in tension with arrows at both ends"
+    },
+    {
+     "label": "hw-civil-mechanics-solids-19-1-hi",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] टेंशन वाले ट्रस मेंबर का फ्री बॉडी डायग्राम, दोनों सिरों पर एरो कैसे बनाएं"
+    },
+    {
+     "label": "hw-math-galois-11-0-en",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] can two different polynomials give same function over a field"
+    },
+    {
+     "label": "hw-math-galois-11-0-hi",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] क्या पॉलिनोमियल फंक्शन से ओरिजिनल पॉलिनोमियल वापस पता कर सकते हैं"
+    },
+    {
+     "label": "hw-math-galois-21-1-hi",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] इंटीजर्स मॉड p फील्ड पर कौन सा पॉलिनोमियल सभी नॉन-जीरो एलिमेंट्स पर जीरो होता है"
+    },
+    {
+     "label": "hw-math-galois-22-1-hi",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] वैल्यूज़ से पॉलिनोमियल यूनिक है यह प्रूव करने के लिए कौन सा पॉलिनोमियल लें"
+    },
+    {
+     "label": "hw-math-galois-3-0-hi",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] फील्ड के ऊपर पॉलिनोमियल से उसी फील्ड पर फंक्शन कैसे बनता है"
+    },
+    {
+     "label": "hw-math-galois-32-0-en",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] can two different polynomials give same function over an infinite field"
+    },
+    {
+     "label": "hw-math-galois-32-0-hi",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] इनफाइनाइट फील्ड पर दो अलग पॉलिनॉमियल सेम फंक्शन दे सकते हैं क्या"
+    },
+    {
+     "label": "hw-math-galois-32-0-hinglish",
+     "type": "value",
+     "value": "first: 0, top five: 0 of 5 systems",
+     "unit": "",
+     "note": "[handwritten] infinite field pe do alag polynomials same function de sakte hai kya"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "title": "Not found: the rule at threshold 0.5",
+   "command": "python eval/run.py",
+   "note": "'Wrong' = an unanswerable question got a result, or the first result was not the moment. The share depends on the mix of questions. Full curve: eval/results/notfound_curve.json and .png",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Tesseract boards: answerable questions given a result",
+     "type": "rate",
+     "n": 35,
+     "m": 204,
+     "rate": 0.1715686274509804,
+     "low": 0.1260265212310472,
+     "high": 0.2292512913802899,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards: unanswerable questions given a result (should be 0)",
+     "type": "rate",
+     "n": 25,
+     "m": 175,
+     "rate": 0.14285714285714285,
+     "low": 0.09867274616861922,
+     "high": 0.20238417440276046,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'lecture removed'",
+     "type": "rate",
+     "n": 1,
+     "m": 15,
+     "rate": 0.06666666666666667,
+     "low": 0.01186689536153232,
+     "high": 0.2981653010887565,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'lecture removed, near miss'",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'near miss: absent'",
+     "type": "rate",
+     "n": 4,
+     "m": 36,
+     "rate": 0.1111111111111111,
+     "low": 0.04406640269669905,
+     "high": 0.253148087279096,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'near miss: mentioned'",
+     "type": "rate",
+     "n": 8,
+     "m": 72,
+     "rate": 0.1111111111111111,
+     "low": 0.05738819605512796,
+     "high": 0.20422938322101775,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'never shown'",
+     "type": "rate",
+     "n": 1,
+     "m": 30,
+     "rate": 0.03333333333333333,
+     "low": 0.005908590316197976,
+     "high": 0.16670391146115726,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'never shown, near miss'",
+     "type": "rate",
+     "n": 11,
+     "m": 21,
+     "rate": 0.5238095238095238,
+     "low": 0.32369534446905174,
+     "high": 0.7165599402458462,
+     "note": ""
+    },
+    {
+     "label": "Tesseract boards: wrong among all results given",
+     "type": "rate",
+     "n": 47,
+     "m": 60,
+     "rate": 0.7833333333333333,
+     "low": 0.6637997232345094,
+     "high": 0.8687695600460952,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards: answerable questions given a result",
+     "type": "rate",
+     "n": 33,
+     "m": 204,
+     "rate": 0.16176470588235295,
+     "low": 0.11756552350983777,
+     "high": 0.218466850671987,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards: unanswerable questions given a result (should be 0)",
+     "type": "rate",
+     "n": 26,
+     "m": 175,
+     "rate": 0.14857142857142858,
+     "low": 0.10345011027532655,
+     "high": 0.2087898995669111,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'lecture removed'",
+     "type": "rate",
+     "n": 1,
+     "m": 15,
+     "rate": 0.06666666666666667,
+     "low": 0.01186689536153232,
+     "high": 0.2981653010887565,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'lecture removed, near miss'",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'near miss: absent'",
+     "type": "rate",
+     "n": 4,
+     "m": 36,
+     "rate": 0.1111111111111111,
+     "low": 0.04406640269669905,
+     "high": 0.253148087279096,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'near miss: mentioned'",
+     "type": "rate",
+     "n": 8,
+     "m": 72,
+     "rate": 0.1111111111111111,
+     "low": 0.05738819605512796,
+     "high": 0.20422938322101775,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'never shown'",
+     "type": "rate",
+     "n": 1,
+     "m": 30,
+     "rate": 0.03333333333333333,
+     "low": 0.005908590316197976,
+     "high": 0.16670391146115726,
+     "note": ""
+    },
+    {
+     "label": "    of these, 'never shown, near miss'",
+     "type": "rate",
+     "n": 12,
+     "m": 21,
+     "rate": 0.5714285714285714,
+     "low": 0.36546554224185784,
+     "high": 0.7553003119028359,
+     "note": ""
+    },
+    {
+     "label": "Tesseract (prepared) boards: wrong among all results given",
+     "type": "rate",
+     "n": 46,
+     "m": 59,
+     "rate": 0.7796610169491526,
+     "low": 0.6586730052801925,
+     "high": 0.8664580242577301,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "title": "Cost and size",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "lecture hours",
+     "type": "value",
+     "value": "3.10",
+     "unit": "h",
+     "note": "6 lectures"
+    },
+    {
+     "label": "keyframes per lecture hour",
+     "type": "value",
+     "value": "90",
+     "unit": "",
+     "note": "280 keyframes with writing; frames of the lecturer alone are not read"
+    },
+    {
+     "label": "Tesseract: notes",
+     "type": "value",
+     "value": "5",
+     "unit": "KB per hour",
+     "note": "388 moments; dropped 238 noise and 2 running blocks of 713 read"
+    },
+    {
+     "label": "Tesseract (prepared): notes",
+     "type": "value",
+     "value": "5",
+     "unit": "KB per hour",
+     "note": "444 moments; dropped 274 noise and 2 running blocks of 804 read"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): seconds per call",
+     "type": "value",
+     "value": "14.4",
+     "unit": "s, median",
+     "note": "N = 9; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): tokens per call",
+     "type": "value",
+     "value": "1217 in, 139 out",
+     "unit": "",
+     "note": "N = 9"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 9,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.299145051727044,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 6,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.39033429165637346,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared): seconds per call",
+     "type": "value",
+     "value": "9.9",
+     "unit": "s, median",
+     "note": "N = 3; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared): tokens per call",
+     "type": "value",
+     "value": "1964 in, 55 out",
+     "unit": "",
+     "note": "N = 3"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 2,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.6576197760453506,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (markdown prompt, prepared): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): seconds per call",
+     "type": "value",
+     "value": "16.0",
+     "unit": "s, median",
+     "note": "N = 9; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): tokens per call",
+     "type": "value",
+     "value": "1257 in, 362 out",
+     "unit": "",
+     "note": "N = 9"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): readings cut off at the length limit",
+     "type": "rate",
+     "n": 1,
+     "m": 9,
+     "rate": 0.1111111111111111,
+     "low": 0.01989088741690992,
+     "high": 0.4349997083707909,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 1,
+     "m": 6,
+     "rate": 0.16666666666666666,
+     "low": 0.030053369411815023,
+     "high": 0.5635028250257673,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (board prompt): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): seconds per call",
+     "type": "value",
+     "value": "39.0",
+     "unit": "s, median",
+     "note": "N = 7; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): tokens per call",
+     "type": "value",
+     "value": "2277 in, 179 out",
+     "unit": "",
+     "note": "N = 7"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 7,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.35433043867586833,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 6,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.39033429165637346,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (board prompt, prepared): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): seconds per call",
+     "type": "value",
+     "value": "27.1",
+     "unit": "s, median",
+     "note": "N = 9; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): tokens per call",
+     "type": "value",
+     "value": "1218 in, 224 out",
+     "unit": "",
+     "note": "N = 9"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 9,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.299145051727044,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 6,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.39033429165637346,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): seconds per call",
+     "type": "value",
+     "value": "38.4",
+     "unit": "s, median",
+     "note": "N = 7; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): tokens per call",
+     "type": "value",
+     "value": "2238 in, 226 out",
+     "unit": "",
+     "note": "N = 7"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 7,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.35433043867586833,
+     "note": ""
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 6,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.39033429165637346,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Patram 1.5 (ocr prompt, prepared): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): seconds per call",
+     "type": "value",
+     "value": "19.6",
+     "unit": "s, median",
+     "note": "N = 9; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): tokens per call",
+     "type": "value",
+     "value": "738 in, 138 out",
+     "unit": "",
+     "note": "N = 9"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 9,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.299145051727044,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 6,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.39033429165637346,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): seconds per call",
+     "type": "value",
+     "value": "17.6",
+     "unit": "s, median",
+     "note": "N = 7; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): tokens per call",
+     "type": "value",
+     "value": "2109 in, 154 out",
+     "unit": "",
+     "note": "N = 7"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 7,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.35433043867586833,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 6,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.39033429165637346,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (board prompt, prepared): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): seconds per call",
+     "type": "value",
+     "value": "10.8",
+     "unit": "s, median",
+     "note": "N = 9; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): tokens per call",
+     "type": "value",
+     "value": "699 in, 325 out",
+     "unit": "",
+     "note": "N = 9"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): readings cut off at the length limit",
+     "type": "rate",
+     "n": 1,
+     "m": 9,
+     "rate": 0.1111111111111111,
+     "low": 0.01989088741690992,
+     "high": 0.4349997083707909,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 1,
+     "m": 6,
+     "rate": 0.16666666666666666,
+     "low": 0.030053369411815023,
+     "high": 0.5635028250257673,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared): seconds per call",
+     "type": "value",
+     "value": "5.0",
+     "unit": "s, median",
+     "note": "N = 3; calls overlap on the server, so this is waiting time and not GPU time"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared): tokens per call",
+     "type": "value",
+     "value": "1224 in, 52 out",
+     "unit": "",
+     "note": "N = 3"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared): readings cut off at the length limit",
+     "type": "rate",
+     "n": 0,
+     "m": 3,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.5614970356393196,
+     "note": ""
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared): not read, answer looped (paper)",
+     "type": "rate",
+     "n": 0,
+     "m": 2,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.6576197760453506,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "Qwen2.5-VL-7B (ocr prompt, prepared): not read, answer looped (slides)",
+     "type": "rate",
+     "n": 0,
+     "m": 1,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.7934506882081973,
+     "note": "cut off and mostly repeated lines; not indexed"
+    },
+    {
+     "label": "video (720p or below)",
+     "type": "value",
+     "value": "1018",
+     "unit": "MB",
+     "note": "6 of 6 lectures"
+    },
+    {
+     "label": "search index size",
+     "type": "value",
+     "value": "1.03",
+     "unit": "MB",
+     "note": "794 moments (Tesseract and captions) with their vectors"
+    }
+   ]
+  },
+  {
+   "id": "E6",
+   "title": "Public benchmarks: reading (LectureVideoDB sample)",
+   "command": "python eval/run.py",
+   "note": "Ranges are bootstraps over courses. Labels checked by eye on 30 random words per medium were wrong for 14 whiteboard, 5 blackboard, 5 paper, 0 slide words (whiteboard crops checked by an AI helper, not a person). See the amendment in eval/PREREGISTRATION.md.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "lecturevideodb: tesseract, word recall",
+     "type": "value",
+     "value": "0.307 [0.113, 0.547]",
+     "unit": "mean per image",
+     "note": "N = 300 images; 0 missing, scored as empty"
+    },
+    {
+     "label": "lecturevideodb: tesseract, word precision",
+     "type": "value",
+     "value": "0.274 [0.087, 0.533]",
+     "unit": "mean per image",
+     "note": ""
+    },
+    {
+     "label": "lecturevideodb: tesseract_raw, word recall",
+     "type": "value",
+     "value": "0.292 [0.093, 0.534]",
+     "unit": "mean per image",
+     "note": "N = 300 images; 0 missing, scored as empty"
+    },
+    {
+     "label": "lecturevideodb: tesseract_raw, word precision",
+     "type": "value",
+     "value": "0.279 [0.079, 0.542]",
+     "unit": "mean per image",
+     "note": ""
+    },
+    {
+     "label": "accessmath (reading)",
+     "type": "not_run",
+     "note": "no text ground truth, so it cannot be scored"
+    }
+   ]
+  },
+  {
+   "id": "E6b",
+   "title": "Public benchmarks: retrieval (ViDoRe v3 pharmaceuticals, annotations CC BY 4.0)",
+   "command": "python eval/run.py",
+   "note": "",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "vidore_v3_pharma: bm25_markdown, hit@1",
+     "type": "value",
+     "value": "0.537 [0.480, 0.593]",
+     "unit": "",
+     "note": "N = 300 questions"
+    },
+    {
+     "label": "vidore_v3_pharma: bm25_markdown, ndcg@5",
+     "type": "value",
+     "value": "0.518 [0.475, 0.559]",
+     "unit": "",
+     "note": "N = 300 questions"
+    },
+    {
+     "label": "vidore_v3_pharma: bm25_tesseract, hit@1",
+     "type": "value",
+     "value": "0.510 [0.453, 0.567]",
+     "unit": "",
+     "note": "N = 300 questions"
+    },
+    {
+     "label": "vidore_v3_pharma: bm25_tesseract, ndcg@5",
+     "type": "value",
+     "value": "0.489 [0.447, 0.531]",
+     "unit": "",
+     "note": "N = 300 questions"
+    }
+   ]
+  },
+  {
+   "id": "E7",
+   "title": "Find the frame where this was written (LectureVideoDB; 800 frames, 551 queries made from human labels)",
+   "command": "python eval/run.py",
+   "note": "BM25 over each reader's text. Word spotting only: no questions, no paraphrase. '<medium> only' = no frame of another medium answers the query. Labels checked by eye on 30 random words per medium were wrong for 14 whiteboard, 5 blackboard, 5 paper, 0 slide words (whiteboard crops checked by an AI helper, not a person). See the amendment in eval/PREREGISTRATION.md.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "tesseract: hit@1, overall",
+     "type": "rate",
+     "n": 319,
+     "m": 551,
+     "rate": 0.5789473684210527,
+     "low": 0.5204983269224756,
+     "high": 0.6420459786984234,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, overall",
+     "type": "rate",
+     "n": 349,
+     "m": 551,
+     "rate": 0.6333938294010889,
+     "low": 0.5745454545454546,
+     "high": 0.6955719557195572,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: recall@10, overall",
+     "type": "value",
+     "value": "0.458 [0.397, 0.523]",
+     "unit": "over 551 queries",
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: mrr@10, overall",
+     "type": "value",
+     "value": "0.603 [0.546, 0.665]",
+     "unit": "over 551 queries",
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, slides",
+     "type": "rate",
+     "n": 145,
+     "m": 150,
+     "rate": 0.9666666666666667,
+     "low": 0.9397590361445783,
+     "high": 0.9924242424242424,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, slides",
+     "type": "rate",
+     "n": 149,
+     "m": 150,
+     "rate": 0.9933333333333333,
+     "low": 0.9787234042553191,
+     "high": 1.0,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, whiteboard",
+     "type": "rate",
+     "n": 67,
+     "m": 134,
+     "rate": 0.5,
+     "low": 0.4015151515151515,
+     "high": 0.6181852879944483,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, whiteboard",
+     "type": "rate",
+     "n": 82,
+     "m": 134,
+     "rate": 0.6119402985074627,
+     "low": 0.5033524572418273,
+     "high": 0.7368421052631579,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, paper",
+     "type": "rate",
+     "n": 63,
+     "m": 150,
+     "rate": 0.42,
+     "low": 0.32431966449207833,
+     "high": 0.5146198830409356,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, paper",
+     "type": "rate",
+     "n": 71,
+     "m": 150,
+     "rate": 0.47333333333333333,
+     "low": 0.37161679536679537,
+     "high": 0.5731747967479673,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, blackboard",
+     "type": "rate",
+     "n": 44,
+     "m": 117,
+     "rate": 0.37606837606837606,
+     "low": 0.2949559994861254,
+     "high": 0.47619047619047616,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, blackboard",
+     "type": "rate",
+     "n": 47,
+     "m": 117,
+     "rate": 0.4017094017094017,
+     "low": 0.32710280373831774,
+     "high": 0.49473955507325007,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, slides only",
+     "type": "rate",
+     "n": 117,
+     "m": 121,
+     "rate": 0.9669421487603306,
+     "low": 0.936,
+     "high": 0.9920634920634921,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, slides only",
+     "type": "rate",
+     "n": 120,
+     "m": 121,
+     "rate": 0.9917355371900827,
+     "low": 0.9747899159663865,
+     "high": 1.0,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, whiteboard only",
+     "type": "rate",
+     "n": 37,
+     "m": 101,
+     "rate": 0.36633663366336633,
+     "low": 0.2571428571428571,
+     "high": 0.4936708860759494,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, whiteboard only",
+     "type": "rate",
+     "n": 51,
+     "m": 101,
+     "rate": 0.504950495049505,
+     "low": 0.37999612403100774,
+     "high": 0.6413094749794913,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, paper only",
+     "type": "rate",
+     "n": 33,
+     "m": 113,
+     "rate": 0.2920353982300885,
+     "low": 0.18965063520871142,
+     "high": 0.4,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, paper only",
+     "type": "rate",
+     "n": 40,
+     "m": 113,
+     "rate": 0.35398230088495575,
+     "low": 0.2413793103448276,
+     "high": 0.4700980392156861,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@1, blackboard only",
+     "type": "rate",
+     "n": 2,
+     "m": 64,
+     "rate": 0.03125,
+     "low": 0.0,
+     "high": 0.07936507936507936,
+     "note": "95% by resampling videos"
+    },
+    {
+     "label": "tesseract: hit@5, blackboard only",
+     "type": "rate",
+     "n": 3,
+     "m": 64,
+     "rate": 0.046875,
+     "low": 0.0,
+     "high": 0.10909090909090909,
+     "note": "95% by resampling videos"
+    },
+    {
+     "high": 0.99812734082397,
+     "label": "oracle (human labels): hit@1, overall",
+     "low": 0.9825173435467552,
+     "m": 551,
+     "n": 546,
+     "note": "95% by resampling videos",
+     "rate": 0.9909255898366606,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, overall",
+     "low": 1.0,
+     "m": 551,
+     "n": 551,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "label": "oracle (human labels): recall@10, overall",
+     "note": "95% by resampling videos",
+     "type": "value",
+     "unit": "over 551 queries",
+     "value": "0.976 [0.967, 0.983]"
+    },
+    {
+     "label": "oracle (human labels): mrr@10, overall",
+     "note": "95% by resampling videos",
+     "type": "value",
+     "unit": "over 551 queries",
+     "value": "0.995 [0.989, 0.999]"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, slides",
+     "low": 0.9588235294117647,
+     "m": 150,
+     "n": 147,
+     "note": "95% by resampling videos",
+     "rate": 0.98,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, slides",
+     "low": 1.0,
+     "m": 150,
+     "n": 150,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, whiteboard",
+     "low": 0.960780453913849,
+     "m": 134,
+     "n": 132,
+     "note": "95% by resampling videos",
+     "rate": 0.9850746268656716,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, whiteboard",
+     "low": 1.0,
+     "m": 134,
+     "n": 134,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, paper",
+     "low": 1.0,
+     "m": 150,
+     "n": 150,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, paper",
+     "low": 1.0,
+     "m": 150,
+     "n": 150,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, blackboard",
+     "low": 1.0,
+     "m": 117,
+     "n": 117,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, blackboard",
+     "low": 1.0,
+     "m": 117,
+     "n": 117,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, slides only",
+     "low": 0.9487179487179487,
+     "m": 121,
+     "n": 118,
+     "note": "95% by resampling videos",
+     "rate": 0.9752066115702479,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, slides only",
+     "low": 1.0,
+     "m": 121,
+     "n": 121,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, whiteboard only",
+     "low": 0.9484536082474226,
+     "m": 101,
+     "n": 99,
+     "note": "95% by resampling videos",
+     "rate": 0.9801980198019802,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, whiteboard only",
+     "low": 1.0,
+     "m": 101,
+     "n": 101,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, paper only",
+     "low": 1.0,
+     "m": 113,
+     "n": 113,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, paper only",
+     "low": 1.0,
+     "m": 113,
+     "n": 113,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@1, blackboard only",
+     "low": 1.0,
+     "m": 64,
+     "n": 64,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "high": 1.0,
+     "label": "oracle (human labels): hit@5, blackboard only",
+     "low": 1.0,
+     "m": 64,
+     "n": 64,
+     "note": "95% by resampling videos",
+     "rate": 1.0,
+     "type": "rate"
+    },
+    {
+     "label": "Patram and Qwen",
+     "type": "not_run",
+     "note": "hidden until shyampatt/frozen.py says frozen"
+    }
+   ]
+  },
+  {
+   "id": "E7b",
+   "title": "The same, paired: reader minus Tesseract",
+   "command": "python eval/run.py",
+   "note": "Same frames and queries for both; 95% range by resampling videos. Labels checked by eye on 30 random words per medium were wrong for 14 whiteboard, 5 blackboard, 5 paper, 0 slide words (whiteboard crops checked by an AI helper, not a person). See the amendment in eval/PREREGISTRATION.md.",
+   "columns": [
+    "",
+    "N of M",
+    "rate",
+    "95% range",
+    "note"
+   ],
+   "rows": [
+    {
+     "label": "Patram and Qwen",
+     "type": "not_run",
+     "note": "hidden until shyampatt/frozen.py says frozen"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nRL circuit: example\n\n\\[\n\\begin{aligned}\n& R_1 = 10 \\Omega \\\\\n& R_2 = 40 \\Omega \\\\\n& L = 0.8 \\text{ H} \\\\\n& t_0 = 0 \\\\\n& t_1 = 0.1 \\text{ s}\n\\end{aligned}\n\\]\n\nFor \\( t_0 < t < t_1 \\), \\( i(t) = 1 - \\exp(-t/\\tau) \\) Amp.\n\nConsider \\( t > t_1 \\).\n\n\\[\ni(t_1^+) = i(t_1^-) = 1 - e^{-1} = 0.632 \\text{ A} \\quad (\\text{Note: } t_1/\\tau = 1).\n\\]\n\n\\[\ni(\\infty) = 0 \\text{ A}.\n\\]\n\nLet \\( i(t) = A \\exp(-t/\\tau) + B \\).\n\nIt is convenient to rewrite \\( i(t) \\) as\n\n\\[\ni(t) = A' \\exp[-(t - t_1)/\\tau] + B.\n\\]\n\nUsing \\( i(t_1^+) \\) and \\( i(\\infty) \\), we get\n\n\\[\ni(t) = 0.632 \\exp[-(t - t_1)/\\tau] \\text{ A}.\n\\]\n\nIn reality, \\( V_s \\) changes at \\( t = t_1 \\), and we need to work out the solution for \\( t > t_1 \\) separately.\n```",
+ "finish": "stop",
+ "seconds": 32.76,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1604,
+  "completion_tokens": 341,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c8d0b63afdbc984f7db82813038258594e7179c386dbf7d7927fe4ca32566b51"
+ ],
+ "at": "2026-12-25T22:17:20+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Integrated nutrient & pest management\"}",
+ "finish": "stop",
+ "seconds": 11.25,
+ "usage": {
+  "prompt_tokens": 2507,
+  "total_tokens": 2523,
+  "completion_tokens": 16,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: why is nutrient management needed in farming and what does it include\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "6acdd5e3b8cbf1e363698e8f88880fb590bd8ec948736cef2bf95f7ede32c6cb"
+ ],
+ "at": "2026-12-26T03:03:18+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0483,
+   "top": [
+    [
+     "{\"",
+     -0.0483
+    ],
+    [
+     "```",
+     -3.2714
+    ],
+    [
+     "{\n",
+     -5.0741
+    ],
+    [
+     "false",
+     -7.1913
+    ],
+    [
+     "null",
+     -7.2538
+    ],
+    [
+     "true",
+     -8.2929
+    ],
+    [
+     "\"",
+     -8.5898
+    ],
+    [
+     "[\"",
+     -8.8007
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.0806
+    ],
+    [
+     "show",
+     -8.4282
+    ],
+    [
+     " shown",
+     -8.522
+    ],
+    [
+     "sh",
+     -10.5376
+    ],
+    [
+     "answer",
+     -10.6626
+    ],
+    [
+     "seen",
+     -10.7798
+    ],
+    [
+     "shows",
+     -11.6548
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.4276
+    ],
+    [
+     ":",
+     -13.6073
+    ],
+    [
+     "\":\"",
+     -14.6073
+    ],
+    [
+     ")\":",
+     -15.037
+    ],
+    [
+     "\\\":",
+     -15.4511
+    ],
+    [
+     "':",
+     -15.7792
+    ],
+    [
+     "\",",
+     -16.2557
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.3837,
+   "top": [
+    [
+     " true",
+     -0.3837
+    ],
+    [
+     " false",
+     -1.1453
+    ],
+    [
+     " \"",
+     -8.0252
+    ],
+    [
+     " null",
+     -9.0252
+    ],
+    [
+     "true",
+     -10.1658
+    ],
+    [
+     "false",
+     -10.6736
+    ],
+    [
+     " True",
+     -11.8767
+    ],
+    [
+     " False",
+     -12.408
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0012,
+   "top": [
+    [
+     ",",
+     -0.0012
+    ],
+    [
+     "}",
+     -6.7573
+    ],
+    [
+     ",\"",
+     -12.1948
+    ],
+    [
+     " \"",
+     -14.6167
+    ],
+    [
+     "}\n",
+     -14.7183
+    ],
+    [
+     "<|im_end|>",
+     -14.8355
+    ],
+    [
+     "}\n\n",
+     -15.4995
+    ],
+    [
+     ".",
+     -15.5308
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.3223
+    ],
+    [
+     " \"(",
+     -14.4785
+    ],
+    [
+     " line",
+     -14.877
+    ],
+    [
+     " \"_",
+     -15.0723
+    ],
+    [
+     "<|im_end|>",
+     -15.0723
+    ],
+    [
+     " \"$",
+     -15.7832
+    ],
+    [
+     " \".",
+     -15.8691
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     " line",
+     -13.4886
+    ],
+    [
+     "label",
+     -13.5042
+    ],
+    [
+     "Line",
+     -13.6527
+    ],
+    [
+     "the",
+     -14.6839
+    ],
+    [
+     "lines",
+     -15.2073
+    ],
+    [
+     "page",
+     -15.512
+    ],
+    [
+     "text",
+     -15.8558
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -15.0781
+    ],
+    [
+     " null",
+     -15.3828
+    ],
+    [
+     ")\":",
+     -15.6797
+    ],
+    [
+     "”:",
+     -16.2344
+    ],
+    [
+     "**:",
+     -16.6172
+    ],
+    [
+     "':",
+     -16.8984
+    ],
+    [
+     "\",",
+     -17.0078
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0191,
+   "top": [
+    [
+     " \"",
+     -0.0191
+    ],
+    [
+     " null",
+     -3.978
+    ],
+    [
+     " [\"",
+     -8.7358
+    ],
+    [
+     " \"(",
+     -11.6733
+    ],
+    [
+     " {\"",
+     -11.6889
+    ],
+    [
+     " \"\"",
+     -11.6889
+    ],
+    [
+     "null",
+     -11.7436
+    ],
+    [
+     " \"-",
+     -12.3608
+    ]
+   ]
+  },
+  {
+   "token": "Integrated",
+   "logprob": -0.0074,
+   "top": [
+    [
+     "Integrated",
+     -0.0074
+    ],
+    [
+     "int",
+     -6.1675
+    ],
+    [
+     "Int",
+     -6.2847
+    ],
+    [
+     "Nut",
+     -6.6207
+    ],
+    [
+     "Consider",
+     -8.0503
+    ],
+    [
+     "nut",
+     -8.4332
+    ],
+    [
+     "Crop",
+     -8.6636
+    ],
+    [
+     " Integrated",
+     -8.6792
+    ]
+   ]
+  },
+  {
+   "token": " nutrient",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " nutrient",
+     -0.0002
+    ],
+    [
+     " nut",
+     -9.4362
+    ],
+    [
+     " ",
+     -10.4206
+    ],
+    [
+     " nutrition",
+     -10.6159
+    ],
+    [
+     " nitrogen",
+     -11.5144
+    ],
+    [
+     " nutrients",
+     -11.8112
+    ],
+    [
+     " nutrit",
+     -12.1003
+    ],
+    [
+     " Nut",
+     -12.2565
+    ]
+   ]
+  },
+  {
+   "token": " &",
+   "logprob": -0.0005,
+   "top": [
+    [
+     " &",
+     -0.0005
+    ],
+    [
+     " ",
+     -8.9596
+    ],
+    [
+     " management",
+     -9.1549
+    ],
+    [
+     " \\",
+     -9.5065
+    ],
+    [
+     " and",
+     -10.694
+    ],
+    [
+     "&",
+     -10.7487
+    ],
+    [
+     " &,",
+     -11.0455
+    ],
+    [
+     " Management",
+     -12.1393
+    ]
+   ]
+  }
+ ]
+}

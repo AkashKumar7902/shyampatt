@@ -1,0 +1,20 @@
+{
+ "text": "```\n\\text{pH} = -\\log[\\mathrm{H}^+]\n(\\text{conc. M})\n\n\\text{Example: pH 4 + pH 10}\n(100ml) + (100ml) = ? = \\text{pH}\n\n\\text{Resultant} = \\left[ \\frac{10^{-10} + 10^{-4}}{2} \\right]\n\n\\text{H}^+ \\text{ conc.} = 0.000001\n\n\\text{pH} = -\\log \\left[ \\frac{10^{-10} + 10^{-4}}{2} \\right]\n\n\\text{pH} = -\\log \\left[ \\frac{10^{-8} + 10^{-9}}{2} \\right]\n\n\\text{pH} = -\\log \\left[ \\frac{10^{-4}(10^{-6} + 1)}{2} \\right]\n\n\\text{pH} = -\\log \\left[ \\frac{10^{-4}(1)}{2} \\right]\n\n\\text{pH} = 4 + \\log 2\n\n\\text{pH} = 4 + 0.30\n\n\\text{pH} = 4.30\n\n\\text{pH} = -\\log [\\mathrm{H}^+]\n\n4 = -\\log [\\mathrm{H}^+]\n\n10^{-4} = [\\mathrm{H}^+]\n\n[\\mathrm{H}^+] = 10^{-4} \\text{M}\n\n10^{-10} \\text{M} = [\\mathrm{H}^+]\n\n\\log \\frac{b}{a} = c \\rightarrow a^c = b\n\n\\text{pH 10}\n\n10 = -\\log [\\mathrm{H}^+]\n\n\\log \\frac{c}{a} = c\n```",
+ "finish": "stop",
+ "seconds": 31.05,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1716,
+  "completion_tokens": 437,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "bcfa736f5d14b3ebdc4c933ccd12e24b55c29d36bc983a52a1d847f2aa14606b"
+ ],
+ "at": "2026-12-26T03:40:30+0000"
+}

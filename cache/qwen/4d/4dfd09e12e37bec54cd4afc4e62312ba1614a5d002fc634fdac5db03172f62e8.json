@@ -1,0 +1,20 @@
+{
+ "text": "Ethernet Frame Format\n- Has addresses to identify the sender and receiver\n- CRC-32 for error detection; no ACKs or retransmission\n- Start of frame identified with physical layer preamble\n\nPacket from Network layer (IP)\n\nPreamble | Destination address | Source address | Type | Data | Pad | Checksum\nBytes    8          6            6           2     0-1500   0-46   4\n\nCSE 461 University of Washington\n20",
+ "finish": "stop",
+ "seconds": 12.38,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 818,
+  "completion_tokens": 110,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2117d8dddfe66865058948323c4151827e5b1de5ed054ce83e583dbfc7f27438"
+ ],
+ "at": "2026-12-25T21:27:04+0000"
+}

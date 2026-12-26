@@ -1,0 +1,20 @@
+{
+ "text": "$$\\frac{2x}{\\partial y} = (2w)$$\n$$\\frac{2x}{\\partial y} = \\frac{4w^2 + v\\theta\\theta}{\\theta^2} + \\frac{4w}{\\theta}\\frac{d\\theta}{dx} = \\frac{2w}{\\theta}\\frac{d\\theta}{dx} + \\frac{2}{\\theta^2}\\frac{d\\theta}{dx}\\left(\\frac{2w}{\\theta}\\right)$$\n\n$$\\left[u\\theta^2 + \\left[\\theta\\right]\\frac{d\\theta}{dx}\\right] - \\left[f\\frac{d\\theta}{dx}\\right] = \\frac{2}{\\theta}\\frac{d\\theta}{dx}\\left(\\frac{2w}{\\theta}\\right) + \\frac{4w}{\\theta}\\frac{d\\theta}{dx}\\left(\\frac{2w}{\\theta}\\right)$$\n$$= \\frac{2}{\\theta}\\frac{d\\theta}{dx}\\left(\\frac{2w}{\\theta}\\right) + \\frac{4w}{\\theta}\\frac{d\\theta}{dx}\\left(\\frac{2w}{\\theta}\\right)$$\n$$\\eta = \\sqrt{v\\theta\\theta}$$\n$$= v\\theta\\sqrt{\\frac{2w}{\\theta}}$$\n$$\\eta = \\frac{2w}{\\theta}$$\n$$\\eta = \\sqrt{v\\theta}$$",
+ "finish": "stop",
+ "seconds": 52.73,
+ "usage": {
+  "prompt_tokens": 823,
+  "total_tokens": 1166,
+  "completion_tokens": 343,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "20f5b186248a2bb6c75132d669c4c98a3b3550b8309a166796f04bdabe7fb6a1"
+ ],
+ "at": "2026-12-25T20:26:05+0000"
+}

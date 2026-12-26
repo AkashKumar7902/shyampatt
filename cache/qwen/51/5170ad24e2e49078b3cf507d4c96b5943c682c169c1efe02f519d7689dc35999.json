@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2025 [EC]\n\n35\n\nA 4-bit weighted-resistor DAC with inputs \\( b_3 \\), \\( b_2 \\), \\( b_1 \\), and \\( b_0 \\) (MSB to LSB) is designed using an ideal opamp, as shown below. The switches are closed when the corresponding input bits are logic '1' and open otherwise. When the input \\( b_3b_2b_1b_0 \\) changes from 1110 to 1101, the magnitude of the change in the output voltage \\( V_o \\) (in mV, rounded off to the nearest integer) is [250]\n\n\\( V_{REF} = 2 \\text{ V} \\)\n\n\\[\n\\begin{array}{c}\nR \\\\\n2R \\\\\n4R \\\\\n8R \\\\\n\\end{array}\n\\]\n\n\\[\n\\begin{array}{c}\nb_3 \\\\\nb_2 \\\\\nb_1 \\\\\nb_0 \\\\\n\\end{array}\n\\]\n\n\\[\n\\begin{array}{c}\nR \\\\\n\\end{array}\n\\]\n\n\\[\n\\begin{array}{c}\nV_O \\\\\n\\end{array}\n\\]\n\nNPTEL Reference:\n\nLec-48 Digital-to-Analog Converter (Part II)\n\nby Prof. Indranil Sengupta, Dept of EE, IIT Kharagpur",
+ "finish": "stop",
+ "seconds": 23.87,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1578,
+  "completion_tokens": 299,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7ffe71a6f0d640f4bbdeab4f167b53e55595a68142b81af2502a949bb27ce772"
+ ],
+ "at": "2026-12-26T02:59:22+0000"
+}

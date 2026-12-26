@@ -1,0 +1,20 @@
+{
+ "text": "Here is the information written on the board in LaTeX format:\n\n```latex\n\\begin{tikzpicture}\n    \\draw (0,0) -- (1,1) node[midway] {$F_{AB}$};\n    \\draw (1,1) -- (2,0) node[midway] {$F_{BC}$};\n    \\draw (2,0) -- (1,-1) node[midway] {$F_{BD}$};\n    \\draw (1,-1) -- (0,0);\n    \n    \\draw (4,0) -- (5,1) node[midway] {$F_{AC}$};\n    \\draw (5,1) -- (6,0) node[midway] {$F_{BC}$};\n    \\draw (6,0) -- (5,-1) node[midway] {$F_{CD}$};\n    \\draw (5,-1) -- (4,0);\n    \n    \\node at (1,1) {B};\n    \\node at (5,1) {C};\n\\end{tikzpicture}\n```\n\nThis LaTeX code represents the force diagrams drawn on the board. The nodes labeled B and C correspond to the points where the forces intersect.",
+ "finish": "stop",
+ "seconds": 19.46,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1522,
+  "completion_tokens": 259,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f37783043e9151e9aa12c1ce202817fd13b172a5d1dbf3c0e5eb998bcdad1d85"
+ ],
+ "at": "2026-12-25T22:14:25+0000"
+}

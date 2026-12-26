@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.18,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2023,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Plot of f (t) = A e −t/τ + B\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "877365af71d764acb7bd3700bb44aad370e78466e1f48e497aa5bb11f6b1fb6a"
+ ],
+ "at": "2026-12-25T23:36:55+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.191,
+   "top": [
+    [
+     "NOT",
+     -0.191
+    ],
+    [
+     "f",
+     -2.2379
+    ],
+    [
+     "φ",
+     -4.4898
+    ],
+    [
+     "A",
+     -5.0055
+    ],
+    [
+     "rel",
+     -5.1383
+    ],
+    [
+     "-",
+     -5.6578
+    ],
+    [
+     "y",
+     -6.0953
+    ],
+    [
+     "e",
+     -6.2887
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.5914
+    ],
+    [
+     " OR",
+     -11.607
+    ],
+    [
+     " on",
+     -11.982
+    ],
+    [
+     " AT",
+     -12.4117
+    ],
+    [
+     " AN",
+     -12.6695
+    ],
+    [
+     " UP",
+     -13.1851
+    ],
+    [
+     " ONE",
+     -13.2867
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.295
+    ],
+    [
+     " This",
+     -11.8262
+    ],
+    [
+     " this",
+     -11.9668
+    ],
+    [
+     " THE",
+     -12.5059
+    ],
+    [
+     "This",
+     -13.5762
+    ],
+    [
+     "_this",
+     -14.1153
+    ],
+    [
+     " NOT",
+     -14.4278
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     " BO",
+     -9.8595
+    ],
+    [
+     "BOARD",
+     -9.922
+    ],
+    [
+     " Board",
+     -12.5626
+    ],
+    [
+     "_BOARD",
+     -12.633
+    ],
+    [
+     "_board",
+     -12.883
+    ],
+    [
+     " board",
+     -13.1486
+    ],
+    [
+     " BOOK",
+     -13.6642
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0003,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0003
+    ],
+    [
+     "\n\n",
+     -8.2353
+    ],
+    [
+     ".",
+     -10.0244
+    ],
+    [
+     "\n",
+     -11.6338
+    ],
+    [
+     " —",
+     -12.0791
+    ],
+    [
+     " (",
+     -12.5869
+    ],
+    [
+     "  \n",
+     -12.9385
+    ],
+    [
+     " -",
+     -13.5713
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$\\delta(u_1)$\n\n$u_1$\n\n$\\delta(u_2)$\n\n$u_2$\n\n$\\delta(u_3)$\n\n$u_3$\n\n$\\delta(v)$\n\n$\\delta(v) \\neq$\n\nWe assume that $G$ has no negative cycles.\n\nIf $G$ has no negative cycles,\n\n1. Contrapositive of Th. 1 is True:\n   $\\nexists (u,v) \\in E$.\n   $\\delta(u) + w(u,v) > \\delta(v)$.\n\nIf $G$ has no negative cycle,\n$\\exists$ an edge $(u,v) \\Rightarrow$\n$\\delta(v) = \\delta(u) + w(u,v)$.\n\nTheorem 3.",
+ "finish": "stop",
+ "seconds": 32.86,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2157,
+  "completion_tokens": 153,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a29185ad97b1fadb71423c95a222d5c1138538923c4c99ae64bc9e0bfa4fdd39"
+ ],
+ "at": "2026-12-26T01:04:29+0000"
+}

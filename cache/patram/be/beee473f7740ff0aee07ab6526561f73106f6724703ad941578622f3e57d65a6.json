@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# BL Energy Equation L8($\\frac{1}{11}$)\n\n$$\n\\rho C_p \\left[ u \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} \\right] = k \\frac{\\partial^2 T}{\\partial y^2} + \\mu \\left( \\frac{\\partial u}{\\partial y} \\right)^2 + u \\frac{dp_\\infty}{dx} + \\dot{Q}_{chem} + \\dot{Q}_{rad} \\quad (1)\n$$\n\n## Source Terms and Boundary Conditions:\n\n- $\\dot{Q}_{chem}$ and $\\dot{Q}_{rad}$ are presently neglected\n- $u \\frac{dp_\\infty}{dx}$ is important only in high-speed gas flows - presently neglected\n- at $y = 0$, $T = T_w(x)$ ( Wall Temperature )\n- as $y \\to \\infty$, $T = T_\\infty$ ( Constant Free Stream Temperature )\n\nMarch 28, 2013 3 / 13\n```",
+ "finish": "stop",
+ "seconds": 39.33,
+ "usage": {
+  "prompt_tokens": 2441,
+  "total_tokens": 2675,
+  "completion_tokens": 234,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "480d04326553216e448dcb52d78c64b82deff810a7c3db81eefbe28db1ac5f57"
+ ],
+ "at": "2026-12-25T20:18:17+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in Markdown:\n\n```\nMore ex...\nDefn: R is said to be a regular expression (in short RE) if R has one of the following forms:\n[unclear] language\nRegexp | L(R) | Comment\n--- | --- | ---\n∅ | { } | \nε | {ε} | \na | {a} | a ∈ Σ\nR₁ ∪ R₂ | L(R₁) ∪ L(R₂) |\nR₁ · R₂ | L(R₁) · L(R₂) |\nR₁* | (L(R₁))* |\n(R₁) | L(R₁) |\n```\n\nThe content is partially obscured, so some parts are marked as `[unclear]`.",
+ "finish": "stop",
+ "seconds": 18.18,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1421,
+  "completion_tokens": 158,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d16e95008ec6b98629be5a7282dad057939dfb7aa2cb37ad27a510a9c004bdef"
+ ],
+ "at": "2026-12-26T02:16:04+0000"
+}

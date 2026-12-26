@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n\\[\nx_1(\\omega) = 3 \\cdot S_a(1.5\\omega)\n\\]\n\n\\[ x_2(t) = 8(t+3) + rect(t/2) + 2\\delta(t-2) \\]\n\n\\[\n\\downarrow \\text{FT}\n\\]\n\n\\[\nx_2(\\omega) = 1e^{3j\\omega} + 2S_a(\\omega) + 2e^{-j2\\omega}\n\\]\n\n\\[ Y(0) = x_1(0) \\cdot x_2(0) \\]\n```",
+ "finish": "stop",
+ "seconds": 22.71,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1410,
+  "completion_tokens": 131,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4c3e4201d6b1af6161f08e706c4b38eae4e530fd9a423af7c97e6fd383ce1619"
+ ],
+ "at": "2026-12-26T03:42:43+0000"
+}

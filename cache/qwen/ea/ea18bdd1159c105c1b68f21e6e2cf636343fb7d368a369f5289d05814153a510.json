@@ -1,0 +1,478 @@
+{
+ "text": "```json\n{\n  \"shown\": true,\n  \"line\": \"Nutrient management is important to- Tackle problems- use of inorganic fertilizers Stop weed growth Avoid crop diseases Improve crop yield Nutrient management includes- Disseminate knowledge of nutrient & its function to plant growth Assessment of nutrient availability Nutrient management - supply deficient nutrient to soil - also avoid excess use -to protect environment\"\n}\n```",
+ "finish": "stop",
+ "seconds": 11.96,
+ "usage": {
+  "prompt_tokens": 1555,
+  "total_tokens": 1639,
+  "completion_tokens": 84,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: why is nutrient management needed in farming and what does it include\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "c7dbc5a9614fd83a38c979d44eda650474c74d94a7b281493856942d374357b3"
+ ],
+ "at": "2026-12-26T03:38:25+0000",
+ "first_tokens": [
+  {
+   "token": "```",
+   "logprob": -0.3263,
+   "top": [
+    [
+     "```",
+     -0.3263
+    ],
+    [
+     "{\"",
+     -1.67
+    ],
+    [
+     "{\n",
+     -2.4513
+    ],
+    [
+     ">{\"",
+     -5.6075
+    ],
+    [
+     "[\n",
+     -8.8106
+    ],
+    [
+     "``",
+     -10.2325
+    ],
+    [
+     "{",
+     -11.8263
+    ],
+    [
+     " {\"",
+     -11.9044
+    ]
+   ]
+  },
+  {
+   "token": "json",
+   "logprob": -0.0,
+   "top": [
+    [
+     "json",
+     -0.0
+    ],
+    [
+     "JSON",
+     -13.0625
+    ],
+    [
+     "javascript",
+     -14.8906
+    ],
+    [
+     "js",
+     -16.25
+    ],
+    [
+     "python",
+     -16.9844
+    ],
+    [
+     "/json",
+     -17.1406
+    ],
+    [
+     " json",
+     -17.3906
+    ],
+    [
+     "-json",
+     -17.4375
+    ]
+   ]
+  },
+  {
+   "token": "\n",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\n",
+     -0.0
+    ],
+    [
+     "\n\n",
+     -13.0156
+    ],
+    [
+     "\n  \n",
+     -15.25
+    ],
+    [
+     " \n",
+     -15.4609
+    ],
+    [
+     "\r\n",
+     -15.7188
+    ],
+    [
+     "[]\n",
+     -15.7734
+    ],
+    [
+     "-l",
+     -16.3984
+    ],
+    [
+     "  \n",
+     -16.625
+    ]
+   ]
+  },
+  {
+   "token": "{\n",
+   "logprob": -0.07,
+   "top": [
+    [
+     "{\n",
+     -0.07
+    ],
+    [
+     "{\"",
+     -2.695
+    ],
+    [
+     ">{\"",
+     -11.82
+    ],
+    [
+     "[\n",
+     -12.0231
+    ],
+    [
+     "{}\n",
+     -12.3512
+    ],
+    [
+     "{",
+     -12.5387
+    ],
+    [
+     " {\n",
+     -13.6012
+    ],
+    [
+     "{\\",
+     -14.9293
+    ]
+   ]
+  },
+  {
+   "token": " ",
+   "logprob": -0.0033,
+   "top": [
+    [
+     " ",
+     -0.0033
+    ],
+    [
+     "   ",
+     -5.722
+    ],
+    [
+     " \"",
+     -11.9408
+    ],
+    [
+     "\"",
+     -13.4252
+    ],
+    [
+     "  ",
+     -13.7533
+    ],
+    [
+     "\t",
+     -13.9564
+    ],
+    [
+     "\"text",
+     -17.5502
+    ],
+    [
+     "\"value",
+     -17.7845
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"_",
+     -15.8438
+    ],
+    [
+     " \\\"",
+     -18.0625
+    ],
+    [
+     " \"__",
+     -18.6875
+    ],
+    [
+     " “",
+     -18.7344
+    ],
+    [
+     " \"$",
+     -19.625
+    ],
+    [
+     " {\"",
+     -19.75
+    ],
+    [
+     " {\n",
+     -20.2656
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "shown",
+     -0.0002
+    ],
+    [
+     "Shown",
+     -9.4533
+    ],
+    [
+     "show",
+     -10.2189
+    ],
+    [
+     "sh",
+     -10.7658
+    ],
+    [
+     " shown",
+     -12.9455
+    ],
+    [
+     "is",
+     -13.1095
+    ],
+    [
+     "true",
+     -13.7502
+    ],
+    [
+     "seen",
+     -14.1173
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\\\":",
+     -16.6953
+    ],
+    [
+     "_in",
+     -16.9219
+    ],
+    [
+     "':",
+     -16.9844
+    ],
+    [
+     "\"",
+     -17.2656
+    ],
+    [
+     "\":\n",
+     -17.5703
+    ],
+    [
+     "):",
+     -17.6641
+    ],
+    [
+     "_true",
+     -17.9141
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0354,
+   "top": [
+    [
+     " true",
+     -0.0354
+    ],
+    [
+     " false",
+     -3.3948
+    ],
+    [
+     " \"",
+     -6.8948
+    ],
+    [
+     " null",
+     -8.8323
+    ],
+    [
+     "true",
+     -10.4729
+    ],
+    [
+     " True",
+     -11.4104
+    ],
+    [
+     "false",
+     -13.9338
+    ],
+    [
+     "\ttrue",
+     -13.9651
+    ]
+   ]
+  },
+  {
+   "token": ",\n",
+   "logprob": -0.0002,
+   "top": [
+    [
+     ",\n",
+     -0.0002
+    ],
+    [
+     "\n",
+     -8.5627
+    ],
+    [
+     ",",
+     -11.719
+    ],
+    [
+     "，\n",
+     -13.3283
+    ],
+    [
+     ",\n\n",
+     -15.7658
+    ],
+    [
+     ",\r\n",
+     -16.1252
+    ],
+    [
+     " ,\n",
+     -17.9143
+    ],
+    [
+     "(),\n",
+     -18.0236
+    ]
+   ]
+  },
+  {
+   "token": " ",
+   "logprob": -0.0,
+   "top": [
+    [
+     " ",
+     -0.0
+    ],
+    [
+     " \"",
+     -16.1562
+    ],
+    [
+     "  ",
+     -16.7656
+    ],
+    [
+     "   ",
+     -17.6875
+    ],
+    [
+     "  \n",
+     -18.2031
+    ],
+    [
+     "\"",
+     -18.3438
+    ],
+    [
+     "\t",
+     -18.6562
+    ],
+    [
+     "<<<<<<<",
+     -19.8438
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"_",
+     -14.9688
+    ],
+    [
+     " {\n",
+     -15.0781
+    ],
+    [
+     " \"-",
+     -15.8516
+    ],
+    [
+     " \"\\\"",
+     -16.1719
+    ],
+    [
+     " \"$",
+     -16.6328
+    ],
+    [
+     " “",
+     -17.0547
+    ],
+    [
+     " \\\"",
+     -17.2891
+    ]
+   ]
+  }
+ ]
+}

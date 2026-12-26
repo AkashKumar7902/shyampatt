@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nτ = \\frac{C_{A0} - C_A}{-λ_A} * \\frac{C_{A0} - C_A}{0.1 C_A C_B}\n\nFor autocatalytic reactions, total concentration is constant.\ni.e., C_{A0} + C_{B0} = C_A + C_B = C [At all times]\n\n1 + 0 = 0.1 + C_B.\n∴ C_B = 1 - 0.1 = 0.9 mol/L.\n\nSubstitute;\nτ = \\frac{C_{A0} - C_A}{0.1 C_A C_B} = \\frac{1 - 0.1}{0.1 * 0.1 * 0.9} = \\frac{0.9}{0.01 * 0.9}\n\n= \\frac{1}{0.01} = 100 seconds\n```",
+ "finish": "stop",
+ "seconds": 27.37,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1479,
+  "completion_tokens": 200,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a83cff23dbc2205b53584d1d723ffc1ae1772ae7d34739509feb06503514b211"
+ ],
+ "at": "2026-12-26T03:14:57+0000"
+}

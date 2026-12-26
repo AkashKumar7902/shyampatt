@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\frac{u_{0}^{x}}{\\sqrt{2x}}\n$$\n\n$$\n\\eta = \\frac{2x}{2}\n$$\n\n$$\n\\text{LHS} \\left[ u_{0}^{x} \\right] \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\cdot \\sqrt{u_{0}^{x}} \\frac{d\\eta}{dx} + f \\frac{d\\eta}{dx} \\right]\n$$\n\n$$\n\\text{LHS} \\left[ u_{0}^{x} \\right] \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\theta \\frac{d\\eta}{dx} + f \\theta \\frac{d\\eta}{dx} \\right]\n$$\n\n$$\n= - f \\theta \\cdot \\sqrt{u_{0}^{x}} \\frac{d\\eta}{dx} + f' u_{0}^{x} \\frac{d\\theta}{dx}\n$$\n\n$$\n= \\alpha \\frac{u_{0}^{x}}{\\sqrt{2x}} \\theta + \\frac{\\gamma}{\\alpha \\left( \\pi - \\omega \\right)} \\frac{u_{0}^{3}}{\\sqrt{2x}} \\left( \\frac{4}{\\pi} \\right)^{2}\n$$\n\n$$\n- f \\theta \\sqrt{\\frac{\\gamma x}{u_{0}}}\n$$",
+ "finish": "stop",
+ "seconds": 53.18,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2817,
+  "completion_tokens": 336,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b024b0e0dadea7500455ea5cfd3055f3f05844823ea8add96e896014b2bea2a0"
+ ],
+ "at": "2026-12-25T19:27:00+0000"
+}

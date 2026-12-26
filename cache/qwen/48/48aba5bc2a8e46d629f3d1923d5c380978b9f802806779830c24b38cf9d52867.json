@@ -1,0 +1,20 @@
+{
+ "text": "Lang\n{w | w has a single 1}\n0*10*\n{w | w has at most a single 1}\n0* + 0*10*\n{w | lw| is div. by 3}",
+ "finish": "stop",
+ "seconds": 6.1,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1275,
+  "completion_tokens": 51,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d91996544f1006744f01013ea725acd6617973708a6ece28d62bb2d97c36d2b4"
+ ],
+ "at": "2026-12-26T02:16:58+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "TCP Tahoe/Reno\n\n• Avoid congestion collapse without changing routers (or even receivers)\n• Idea is to fix timeouts and introduce a <u>congestion window</u> (cwnd) over the sliding window to limit queues/loss\n• TCP Tahoe/Reno implements AIMD by adapting cwnd using packet loss as the network feedback signal\n\n<img alt=\"A man with glasses and a dark shirt speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a dark grey collared shirt. He is looking slightly to the right of the camera with his mouth open as if speaking. The background is a plain, light-colored wall with a white door visible on the left.\n\nCSE 461 University of Washington\n\n6",
+ "finish": "stop",
+ "seconds": 26.49,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1356,
+  "completion_tokens": 151,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "be0549bbea9a1a47def008ad3e8eab717374d8b3665b992cbdb07340d2d02d32"
+ ],
+ "at": "2026-12-25T20:19:20+0000"
+}

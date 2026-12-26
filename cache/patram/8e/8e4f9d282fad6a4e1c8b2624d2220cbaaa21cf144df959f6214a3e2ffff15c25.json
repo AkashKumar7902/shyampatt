@@ -1,0 +1,20 @@
+{
+ "text": "© GET\nLIT. KOP\n\n<math display=\"block\">\\Delta(x) > \\xi</math>\n\n<math>x</math> is assigned\nto <math>G</math>\n\n<math display=\"block\">\\Delta(x) < \\xi</math>\n\n<math>x</math> is assigned to\n<math>C_2</math>.\n\n<img alt=\"Flowchart of a Kirschbaum Ratio Computer and a Comparator.\"/><pre>graph LR; x --> KRC[Kirschbaum Ratio Computer]; KRC -- Δ(x) --> C[Comparator]; C --> x'</math>\n\nThe diagram illustrates a process flow. An input <math>x</math> enters a box labeled \"Kirschbaum Ratio Computer\". An arrow labeled <math>\\Delta(x)</math> exits this box and enters a second box labeled \"Comparator\". An arrow labeled <math>x'</math> exits the \"Comparator\" box. A feedback arrow labeled <math>\\xi</math> points from the \"Comparator\" box back to the \"Kirschbaum Ratio Computer\" box.",
+ "finish": "stop",
+ "seconds": 33.08,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1216,
+  "completion_tokens": 218,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "1d1a0c2c8c89245a98971f8a494cbfab4ad950b25323f5fe5f715e6c8812b41c"
+ ],
+ "at": "2026-12-25T20:07:52+0000"
+}

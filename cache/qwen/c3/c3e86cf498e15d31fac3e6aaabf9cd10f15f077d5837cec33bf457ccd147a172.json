@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n\\[\n\\begin{aligned}\n& \\theta = \\frac{T - T_w}{T_N - T_w} \\\\\n& h_w = \\frac{q_w}{T_N - T_w} = -k \\frac{\\partial T}{\\partial y} |_{y=0} \\\\\n& = -k \\frac{\\partial \\theta}{\\partial y} |_{y=0} \\\\\n& = -k \\frac{\\partial \\theta}{\\partial \\eta} \\cdot \\frac{\\partial \\eta}{\\partial y} |_{y=0} \\\\\n& = -k \\theta' |\n\\end{aligned}\n\\]\n```",
+ "finish": "stop",
+ "seconds": 17.09,
+ "usage": {
+  "prompt_tokens": 2511,
+  "total_tokens": 2650,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ce3b8fa57e4bd56b927210a2b5d3636594135dda166384b6e7b39640eaf9e484"
+ ],
+ "at": "2026-12-25T22:00:20+0000"
+}

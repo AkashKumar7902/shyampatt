@@ -1,0 +1,20 @@
+{
+ "text": "```latex\n\\begin{equation}\n\\eta = \\frac{v}{v_{0}}\n\\end{equation}\n\n\\begin{equation}\n\\left[ u_{0} f' \\right] \\left[ \\theta' \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f' \\sqrt{v u_{0}} \\cdot \\frac{\\partial \\eta}{\\partial x} + f \\frac{\\partial \\eta}{\\partial x} \\right] \\theta' \\sqrt{\\frac{u_{0}}{v x}}\n\\end{equation}\n\n\\begin{equation}\n= \\left[ u_{0} f' \\right] \\left[ \\theta' \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f' u_{0} \\frac{\\partial \\eta}{\\partial x} + f \\theta' \\sqrt{\\frac{u_{0}}{v x}} \\cdot \\frac{d n}{d x} \\right]\n\\end{equation}\n\n\\begin{equation}\n= \\left[ -f \\theta' \\sqrt{\\frac{v x}{u_{0}}} \\frac{d n}{d x} + \\frac{f' v_{0} \\theta}{q} \\frac{d G}{d x} \\right]\n\\end{equation}\n\n\\begin{equation}\n= \\frac{v}{v_{0}} \\cdot \\frac{2}{\\varphi (T_{0} - T)} \\frac{u_{0}^{3}}{v x} (\\pm '')^{2}\n\\end{equation}\n\n\\begin{equation}\n- f \\theta' \\sqrt{\\frac{v x}{u_{0}}}\n\\end{equation}\n```",
+ "finish": "stop",
+ "seconds": 37.46,
+ "usage": {
+  "prompt_tokens": 2611,
+  "total_tokens": 3000,
+  "completion_tokens": 389,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8f8e2884ea7d284a6e691a8167317d97f528a72255daf2bf5f20450b5e07bccd"
+ ],
+ "at": "2026-12-25T21:55:52+0000"
+}

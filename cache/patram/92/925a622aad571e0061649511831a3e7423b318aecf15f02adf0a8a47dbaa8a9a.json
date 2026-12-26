@@ -1,0 +1,20 @@
+{
+ "text": "$$\\gamma = \\frac{v_x}{v_x}$$\n\n$$[u_a f'] [ \\theta' \\frac{dn}{dx} ] - [ f' \\cdot \\sqrt{v u_a} \\frac{dn}{dx} + f \\frac{dn}{dx} ] \\theta' \\frac{u_a}{v_x}$$\n\n$$ds \\left[ \\frac{u_a f'}{v_x} \\left[ \\theta' \\frac{dn}{dx} \\right] - \\left[ f' \\theta' \\frac{u_a}{v_x} \\frac{dn}{dx} + f \\theta' \\sqrt{u_a} \\frac{dn}{dx} \\right] \\right]$$\n\n$$= \\alpha \\frac{u_a}{v_x} \\theta'' + \\frac{\\gamma}{\\varphi (u_a - v)} \\frac{u_a^3}{v_x} (f'')^2$$\n\n$$- f \\theta' \\sqrt{\\frac{v_x}{u_a}} \\frac{dn}{dx} + f'$$",
+ "finish": "stop",
+ "seconds": 31.42,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2720,
+  "completion_tokens": 239,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f64900d7692068fcc6aed29ce8c3cd1436917453f6403b192b5224466be88138"
+ ],
+ "at": "2026-12-25T20:34:24+0000"
+}

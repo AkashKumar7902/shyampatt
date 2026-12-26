@@ -1,0 +1,20 @@
+{
+ "text": "$$U_w = c x^m$$\n\n$$n = \\sqrt{y U_w x}$$\n\n$$= \\sqrt{c y \\cdot x \\cdot \\frac{m+1}{2}}$$\n\n$$= \\sqrt{c y} \\cdot x \\cdot \\frac{m+1}{2}$$\n\n$$\\frac{dn}{dx} = \\sqrt{c y} \\cdot \\left(\\frac{m+1}{2}\\right) \\cdot x \\cdot \\frac{m-1}{2}$$\n\n$$\\frac{m}{2} \\frac{dn}{dx} = \\frac{x}{\\sqrt{c y}} \\cdot \\frac{m+1}{2} \\cdot \\frac{m-1}{2}$$\n\n$$= \\left(\\frac{m+1}{2}\\right) \\left(\\frac{m-1}{2}\\right)$$",
+ "finish": "stop",
+ "seconds": 34.09,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2677,
+  "completion_tokens": 196,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0fff3fdcf5bf5eff06f48749ed6d42ab2d900521521ef872427907b0b353a648"
+ ],
+ "at": "2026-12-25T20:38:31+0000"
+}

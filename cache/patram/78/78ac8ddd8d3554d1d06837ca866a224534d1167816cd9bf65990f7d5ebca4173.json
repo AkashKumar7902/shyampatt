@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.19,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2023,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: how to start differential equation for inductor, capacitor and resistor connected in series\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "7c357d1564b67b680ead63f4c122fd639e6b9df220ae237ae05f3b0ab73e8b77"
+ ],
+ "at": "2026-12-25T23:35:53+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0349,
+   "top": [
+    [
+     "NOT",
+     -0.0349
+    ],
+    [
+     "V",
+     -4.1106
+    ],
+    [
+     "RL",
+     -5.2083
+    ],
+    [
+     "R",
+     -5.7942
+    ],
+    [
+     "i",
+     -6.2356
+    ],
+    [
+     "v",
+     -6.6692
+    ],
+    [
+     "Not",
+     -7.0676
+    ],
+    [
+     "L",
+     -7.2669
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.8409
+    ],
+    [
+     " on",
+     -11.9034
+    ],
+    [
+     " OR",
+     -11.919
+    ],
+    [
+     " AN",
+     -12.6846
+    ],
+    [
+     " ONE",
+     -12.7628
+    ],
+    [
+     " OFF",
+     -13.0831
+    ],
+    [
+     " AT",
+     -13.0987
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -10.9727
+    ],
+    [
+     " this",
+     -11.7618
+    ],
+    [
+     " This",
+     -11.9024
+    ],
+    [
+     " THE",
+     -13.1914
+    ],
+    [
+     "This",
+     -13.3868
+    ],
+    [
+     "_this",
+     -13.9961
+    ],
+    [
+     " THESE",
+     -14.1289
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.4193
+    ],
+    [
+     " BO",
+     -10.56
+    ],
+    [
+     " Board",
+     -11.9115
+    ],
+    [
+     "_BOARD",
+     -12.2709
+    ],
+    [
+     "_board",
+     -12.7553
+    ],
+    [
+     " board",
+     -13.0287
+    ],
+    [
+     " BOOK",
+     -14.0912
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0007,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0007
+    ],
+    [
+     "\n\n",
+     -7.3692
+    ],
+    [
+     ".",
+     -11.7012
+    ],
+    [
+     " —",
+     -12.1153
+    ],
+    [
+     "\n",
+     -12.7168
+    ],
+    [
+     " (",
+     -12.9668
+    ],
+    [
+     "</",
+     -13.67
+    ],
+    [
+     "  \n",
+     -13.9825
+    ]
+   ]
+  }
+ ]
+}

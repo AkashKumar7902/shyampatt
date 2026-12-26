@@ -1,0 +1,20 @@
+{
+ "text": "Output Parameters - II - L8(9/11)\nLocal H T Coef, Nusselt and Stanton Numbers\n\n\\( h_x = \\frac{q_w}{T_w - T_{\\infty}} = -\\frac{k (\\partial T / \\partial y)_{y=0}}{T_w - T_{\\infty}} = -k \\sqrt{\\frac{U_{\\infty}}{\\nu x}} \\theta'(0) \\) (11)\n\n\\( Nu_x = \\frac{h_x x}{k} = -Re_x^{0.5} \\theta'(0) \\) (12)\n\n\\( St_x = \\frac{h_x}{\\rho C_p U_{\\infty}} = \\frac{Nu_x}{Re_x Pr} \\) (13)\n\n\\( Nu_x, St_x = F(m, B_t, Pr, \\gamma, Ec) \\) If \\( Ec \\neq 0 \\), \\( \\gamma = 2m \\)\n\n\\( \\overline{Nu} = \\frac{\\overline{h} x}{k} = \\left(\\frac{2}{m+1}\\right) Nu_L \\quad \\overline{h} = \\frac{1}{L} \\int_0^L h_x dx \\) (14)\n\nMarch 28, 2010\n11 / 13",
+ "finish": "stop",
+ "seconds": 38.24,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 683,
+  "completion_tokens": 298,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "40e68882c4aafe24227c05e797f9cab624aa0fe561735b0c916fe67dfc585838"
+ ],
+ "at": "2026-12-25T22:01:17+0000"
+}

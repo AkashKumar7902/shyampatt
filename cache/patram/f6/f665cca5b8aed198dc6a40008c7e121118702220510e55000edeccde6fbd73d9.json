@@ -1,0 +1,20 @@
+{
+ "text": "$$\\vec{v} = (4x - 1.5y + 2.5z)\\vec{i} + (1.5x - 1.5y)\\vec{j} + (0.7xy)\\vec{k}$$\n\n$$u = 4x - 1.5y + 2.5z$$\n$$v = 1.5x - 1.5y$$\n$$w = 0.7xy$$\n\n$$\\vec{\\omega} = \\text{curl of velocity vector}$$\n$$= \\vec{\\nabla} \\times \\vec{v}$$\n$$= \\begin{vmatrix} \\vec{i} & \\vec{j} & \\vec{k} \\\\ \\frac{\\partial}{\\partial x} & \\frac{\\partial}{\\partial y} & \\frac{\\partial}{\\partial z} \\\\ u & v & w \\end{vmatrix} = \\vec{i}\\left(\\frac{\\partial w}{\\partial y} - \\frac{\\partial v}{\\partial z}\\right) - \\vec{j}\\left(\\frac{\\partial w}{\\partial x} - \\frac{\\partial u}{\\partial z}\\right) + \\vec{k}\\left(\\frac{\\partial v}{\\partial x} - \\frac{\\partial u}{\\partial y}\\right)$$\n$$= \\vec{i}\\left(0.7x - 0\\right) - \\vec{j}\\left(0.7y - 2.5\\right) + \\vec{k}\\left(1.5 + 1.5\\right)$$\n$$\\vec{\\omega}(1,1,1) = 0.7\\vec{i} + 1.8\\vec{j} + 3\\vec{k}$$\n$$\\omega = \\sqrt{0.7^2 + 1.8^2 + 3^2}$$\n$$\\text{Enstrophy} = \\omega^2 = 0.7^2 + 1.8^2 + 3^2 = \\boxed{12.73}$$",
+ "finish": "stop",
+ "seconds": 82.71,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2473,
+  "completion_tokens": 453,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2bade4d2c0b7b4f54ee4e39accc8f3335a989355a9e70739f7b544476b3ebad6"
+ ],
+ "at": "2026-12-26T01:52:27+0000"
+}

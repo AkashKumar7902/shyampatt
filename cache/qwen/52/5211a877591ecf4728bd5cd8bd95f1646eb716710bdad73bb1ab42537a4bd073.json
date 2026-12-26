@@ -1,0 +1,20 @@
+{
+ "text": "Flooding Details\n- Remember message (to stop flood) using source and sequence number\n  - So next message (with higher sequence number) will go through\n\n- To make flooding reliable, use ARQ\n  - So receiver acknowledges, and sender resends if needed\n\nCSE 461 University of Washington\n8",
+ "finish": "stop",
+ "seconds": 6.74,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 776,
+  "completion_tokens": 68,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2f169e8a5d3e9ba5b72fa094178154e00cf27006d452ef0d489a67c8056dbd8c"
+ ],
+ "at": "2026-12-25T21:27:51+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n\\[\n\\text{Res}_{z=i} = \\lim_{z \\to i} (2-i) f(z)\n\\]\n\\[\n= \\lim_{z \\to i} \\frac{1}{z+4i} = \\frac{1}{5i}\n\\]\n\nResidue theorem:\n\\[\n\\oint_C f(z) dz = 2\\pi i (\\text{Res}_{z=i})\n\\]\n\\[\n= 2\\pi i \\left[\\frac{1}{5i}\\right] = \\frac{2}{5}\\pi\n\\]\n\nor\n\\[\n\\frac{1}{2\\pi} \\oint_C \\frac{1}{(z-i)(z+4i)} dz = \\frac{1}{5} = 0.2\n\\]\n```",
+ "finish": "stop",
+ "seconds": 15.06,
+ "usage": {
+  "prompt_tokens": 2157,
+  "total_tokens": 2330,
+  "completion_tokens": 173,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fa8fa6244e8fa1df01211bfdf75271ee256a46a250da295d8740727eebdf80a3"
+ ],
+ "at": "2026-12-26T03:21:50+0000"
+}

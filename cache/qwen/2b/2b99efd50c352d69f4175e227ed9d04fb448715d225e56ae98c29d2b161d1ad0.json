@@ -1,0 +1,20 @@
+{
+ "text": "Properties of the regressive model.\n\n1. \\( E[\\epsilon|\\overline{x}] = 0 \\)\n   Corollary: \\( f(\\overline{x}) = E[D|\\overline{x}] \\)\n\n2. \\( E[\\epsilon f(\\overline{x})] = 0 \\)\n   \\( E[\\epsilon f(\\overline{x})] = E[E[\\epsilon f(\\overline{x})|\\overline{x}]] \\)\n   \\( = E[\\theta f(\\overline{x}) \\cdot E[\\epsilon|\\overline{x}]] \\)\n   \\( = 0 \\)",
+ "finish": "stop",
+ "seconds": 12.89,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 546,
+  "completion_tokens": 127,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "33af4776f421b6481266fd8911ea0d2f464db7c44eb146bbf07138431a3c64ab"
+ ],
+ "at": "2026-12-25T21:26:00+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Defn: R is said to be a regular expression (in short RE) if R has one of the following forms.\nLanguage L(R) Comment\nRegexp\nΦ\nε\na\nR1UR2\nR1*R\n(R1)\nL(R)\n{ }\n{ε}\n{a}\nL(R) U L(R)\nL(R)\nNote:\n- For every regular exp. R there is a unique lang (R) corresponding to it.\n- Precedence\n(High to low)\n( ), *\nΦ*\naεΣ",
+ "finish": "stop",
+ "seconds": 11.64,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1337,
+  "completion_tokens": 113,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "16e6a02dee27aff8a40a13b9f7a8a3ae0828865191e78eae65acb5f5e9251f06"
+ ],
+ "at": "2026-12-26T02:15:46+0000"
+}

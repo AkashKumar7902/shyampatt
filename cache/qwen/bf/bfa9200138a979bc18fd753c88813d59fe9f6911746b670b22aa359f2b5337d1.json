@@ -1,0 +1,20 @@
+{
+ "text": "χ(ω) = ∫₀^∞ dt e^(iωt) φ(t)\n↓\nφ(t) = φ₀ e^(-t/τ) (Debye relaxation)\n↓\nχ(ω) = φ₀τ / 1 - iωτ = φ₀τ [1 / (1 + ω²τ²) + iω / (1 + ω²τ²)]\nNPTEL",
+ "finish": "stop",
+ "seconds": 10.25,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1314,
+  "completion_tokens": 90,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fd1774b3dd1353fc2f36270854dede872501602ce04a8c999cf30fae8ff91632"
+ ],
+ "at": "2026-12-25T22:09:33+0000"
+}

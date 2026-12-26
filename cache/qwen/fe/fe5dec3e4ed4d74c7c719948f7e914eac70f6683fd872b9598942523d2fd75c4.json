@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image, written in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\[\n\\frac{\\partial T}{\\partial x} = \\frac{2}{\\alpha} \\left[ T_0 + \\theta (T_w - T_\\infty) \\right]\n\\]\n\n\\[\n= (T_w - T_\\infty) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{d}{dx}(T_w - T_\\infty)\n\\]\n\n\\[\n\\frac{\\partial T}{\\partial y} = \\frac{\\partial}{\\partial y} \\left[ T_0 + \\theta (T_w - T_\\infty) \\right]\n\\]\n\n\\[\n= (T_w - T_\\infty) \\frac{\\partial \\theta}{\\partial y}\n\\]\n\n\\[\n\\frac{\\partial^2 T}{\\partial z^2} = (T_w - T_\\infty) \\frac{\\partial^2 \\theta}{\\partial z^2}\n\\]\n\n\\[\nu \\frac{\\partial \\theta}{\\partial x} + v \\frac{\\partial \\theta}{\\partial y} + \\frac{40}{\\alpha} \\frac{dG}{dx} = \\lambda \\frac{\\partial \\theta}{\\partial z}\n\\]\n\n\\[\n\\frac{dT_w}{dx} = \\frac{dG}{dx}\n\\]\n\n\\end{document}\n```\n\nThis LaTeX code should produce a document that matches the handwritten content in the image.",
+ "finish": "stop",
+ "seconds": 28.92,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 764,
+  "completion_tokens": 340,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ac5d6ebecaa57a7982336f502320072d7210f0d8975fcaf2659a7ab331473f8f"
+ ],
+ "at": "2026-12-25T21:52:56+0000"
+}

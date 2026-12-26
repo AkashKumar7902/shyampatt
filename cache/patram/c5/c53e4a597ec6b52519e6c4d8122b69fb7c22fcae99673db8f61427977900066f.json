@@ -1,0 +1,20 @@
+{
+ "text": "OCET\nI.I.T. RGP\n\n<img alt=\"Hand-drawn schematic of a Rankine cycle with equations and a temperature-entropy graph.\"/>\n\nThe diagram illustrates a Rankine cycle with the following components and flow paths:\n\n- <b>Boiler:</b> A circular component where heat is added. The inlet flow is labeled <math>Q_L</math> and the outlet flow is labeled <math>Q_N</math>.\n- <b>Feed Pump:</b> A circular component that pumps the liquid from the boiler to the condenser. The inlet flow is labeled <math>N_p</math> and the outlet flow is labeled <math>Q_N</math>.\n- <b>Condenser:</b> A rectangular component where the vapor is condensed. The inlet flow is labeled <math>Q_N</math> and the outlet flow is labeled <math>Q_c</math>. It also has a cooling water inlet and outlet.\n- <b>Turbine:</b> A triangular component where the vapor is expanded. The inlet flow is labeled <math>Q_N</math> and the outlet flow is labeled <math>N_T</math>.\n\nThe equations and relationships shown are:\n\n<math display=\"block\">N_N = N_T - N_p</math>\n\n<math display=\"block\">Q_N = Q_L - Q_c</math>\n\n<math display=\"block\">\\eta = \\frac{N_N}{Q_L}</math>\n\n<math display=\"block\">= 1 - \\frac{Q_c}{Q_L}</math>\n\nThe graph on the right shows the temperature-entropy relationship for the cycle. The vertical axis is labeled <math>T</math> (Temperature) and the horizontal axis is labeled <math>S</math> (Entropy). The cycle is represented by a closed loop with points <math>A</math>, <math>B</math>, <math>C</math>, and <math>D</math>. Point <math>C</math> is the peak of the curve, representing the maximum temperature.",
+ "finish": "stop",
+ "seconds": 43.33,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1418,
+  "completion_tokens": 420,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "47c10282d361465c9d3789c119416d591d6d4ca9a4a6a6c9337320c90b207550"
+ ],
+ "at": "2026-12-25T19:36:16+0000"
+}

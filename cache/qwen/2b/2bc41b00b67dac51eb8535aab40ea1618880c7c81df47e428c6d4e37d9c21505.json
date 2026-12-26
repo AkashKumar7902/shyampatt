@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nother provided $\\exists$ $g \\in G$\ns.t. $gxg^{-1} = y$\n\nclaim: This $xRy$ is an equiv. relation\n\nproof:\n(i) Reflexive: $g \\equiv e \\Rightarrow exe^{-1} = x$\n\n(ii) Symmetry: $gxg^{-1} = y \\Rightarrow g^{-1}yg = x$\nor $(g^{-1})^*y(g^{-1})^{-1} = x$\n\n(iii) Transitivity: $g_1xg_1^{-1} = y$ & $g_2yg_2^{-1} = z$\n```",
+ "finish": "stop",
+ "seconds": 15.67,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1403,
+  "completion_tokens": 140,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0bab4cfe40326bc754806345af33cb8486eba560d6f0dcc7b52affe8fef8dded"
+ ],
+ "at": "2026-12-26T02:06:47+0000"
+}

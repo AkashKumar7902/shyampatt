@@ -1,0 +1,174 @@
+{
+ "text": "Req. Analysis",
+ "finish": "stop",
+ "seconds": 1.58,
+ "usage": {
+  "prompt_tokens": 2862,
+  "total_tokens": 2866,
+  "completion_tokens": 4,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Requirements Analysis (Cont...)\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "a947ea7a64382cde795daf51426131a09d6c8209ce4bd71a240a382f3be6e9e9"
+ ],
+ "at": "2026-12-25T23:42:20+0000",
+ "first_tokens": [
+  {
+   "token": "Req",
+   "logprob": -0.5265,
+   "top": [
+    [
+     "Req",
+     -0.5265
+    ],
+    [
+     "NOT",
+     -1.0295
+    ],
+    [
+     "Not",
+     -3.8224
+    ],
+    [
+     " Req",
+     -4.4963
+    ],
+    [
+     "Reg",
+     -5.7658
+    ],
+    [
+     "REQ",
+     -5.8127
+    ],
+    [
+     "req",
+     -6.3596
+    ],
+    [
+     "Request",
+     -6.9182
+    ]
+   ]
+  },
+  {
+   "token": ".",
+   "logprob": -0.0006,
+   "top": [
+    [
+     ".",
+     -0.0006
+    ],
+    [
+     " Analysis",
+     -7.9298
+    ],
+    [
+     "..",
+     -9.3907
+    ],
+    [
+     " .",
+     -9.8751
+    ],
+    [
+     ".,",
+     -11.6798
+    ],
+    [
+     "Analysis",
+     -11.7892
+    ],
+    [
+     " analysis",
+     -11.8829
+    ],
+    [
+     ",",
+     -12.586
+    ]
+   ]
+  },
+  {
+   "token": " Analysis",
+   "logprob": -0.0088,
+   "top": [
+    [
+     " Analysis",
+     -0.0088
+    ],
+    [
+     " ",
+     -5.013
+    ],
+    [
+     "   ",
+     -7.2357
+    ],
+    [
+     "  ",
+     -7.431
+    ],
+    [
+     "    ",
+     -8.3216
+    ],
+    [
+     "  ",
+     -9.5638
+    ],
+    [
+     " analysis",
+     -9.7435
+    ],
+    [
+     " Analyst",
+     -10.0638
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0005,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0005
+    ],
+    [
+     " (",
+     -8.4318
+    ],
+    [
+     "\n",
+     -8.9474
+    ],
+    [
+     "\n\n",
+     -9.8927
+    ],
+    [
+     "  \n",
+     -10.4005
+    ],
+    [
+     " —",
+     -11.6427
+    ],
+    [
+     ".",
+     -11.9943
+    ],
+    [
+     "</",
+     -12.338
+    ]
+   ]
+  }
+ ]
+}

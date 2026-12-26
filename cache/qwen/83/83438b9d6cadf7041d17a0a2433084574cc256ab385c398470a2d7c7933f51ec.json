@@ -1,0 +1,20 @@
+{
+ "text": "The text on the board reads:\n\n```\nMore e-regular\nRE\nLanguage\n{01}\n{01, 13}\n{01+1}\n{011, 13}\n(01+ε)1\n{ε, 1, 0, 01, 10, 10}\n(0+10)*(ε+1)\n{00, 001, 010, 0101,\n 100, 1001, 1010, ...}\n```",
+ "finish": "stop",
+ "seconds": 16.35,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1349,
+  "completion_tokens": 125,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fdfdc02a3b8affd1b83be60ff2b62205731dbd960965997f7f423c280bae2af4"
+ ],
+ "at": "2026-12-26T02:16:34+0000"
+}

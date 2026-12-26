@@ -1,0 +1,829 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:21.000
+ Let us view A x is equal to b as promised because too long have we dwelt on this A x
+
+00:00:21.000 --> 00:00:26.000
+ is equal to 0. Let us see what is the benefit of looking at this or why did we even focus
+
+00:00:26.000 --> 00:00:32.000
+ on this. How does this help us in figuring out when A x is equal to b has a solution
+
+00:00:32.000 --> 00:00:41.000
+ or not or when it has is the solution unique and so on and so forth those important questions.
+
+00:00:41.000 --> 00:00:50.000
+ So, we know that a recipe for cooking up a simpler looking system of equations is to
+
+00:00:50.000 --> 00:00:59.000
+ get to R x is equal to b hat. Now if you have done again a preliminary course on matrix
+
+00:00:59.000 --> 00:01:04.000
+ theory let us say in your undergrad first year courses or wherever you encountered this
+
+00:01:04.000 --> 00:01:09.000
+ sort of thing. You might recall that somebody gave you a condition like you know you have
+
+00:01:09.000 --> 00:01:14.000
+ already heard of this rank of a matrix probably yeah here we will define more general notions
+
+00:01:14.000 --> 00:01:18.000
+ of rank, but nonetheless. So, you have already heard about this. So,
+
+00:01:18.000 --> 00:01:32.000
+ you might recall that somebody told you to check for the rank of A and the rank of A
+
+00:01:32.000 --> 00:01:38.000
+ augmented with b. Do you recall something like this some condition like this and what
+
+00:01:38.000 --> 00:01:45.000
+ was the assertion there what exactly was the assertion there.
+
+00:01:45.000 --> 00:01:52.000
+ . So, rank of both have to be equal for a solution.
+
+00:01:52.000 --> 00:01:59.000
+ What if the ranks are not equal what do you have multiple solutions no solutions what
+
+00:01:59.000 --> 00:02:00.000
+ what exactly. .
+
+00:02:00.000 --> 00:02:10.000
+ Can it be the case can you have rank of A more than the rank of. So, which one is always
+
+00:02:10.000 --> 00:02:20.000
+ greater than or equal to which one can this be greater than this.
+
+00:02:20.000 --> 00:02:21.000
+ . Rank of A more than this.
+
+00:02:21.000 --> 00:02:25.000
+ . So, this rank is less than this.
+
+00:02:25.000 --> 00:02:29.000
+ . So, then what happens multiple solutions is
+
+00:02:29.000 --> 00:02:34.000
+ that multiple solutions sure yes. .
+
+00:02:34.000 --> 00:02:45.000
+ . No, so then how so then does it does it does
+
+00:02:45.000 --> 00:02:50.000
+ it really fit in with the case when rank of this is less than rank of this. So, I am asking
+
+00:02:50.000 --> 00:02:55.000
+ the question when this rank happens to be less than this rank what is the assertion
+
+00:02:55.000 --> 00:03:01.000
+ multiple solutions no solutions unique solution what is it.
+
+00:03:01.000 --> 00:03:03.000
+ . No solutions right, but let us try to demystify
+
+00:03:03.000 --> 00:03:09.000
+ this now based on what we understand. So, instead of looking at this we have already
+
+00:03:09.000 --> 00:03:15.000
+ convinced ourselves that it suffices to look at the equivalent condition on the equivalent
+
+00:03:15.000 --> 00:03:17.000
+ system of equations. .
+
+00:03:17.000 --> 00:03:25.000
+ So, let us try to reformulate this condition in terms of the row reduced echelon form versions
+
+00:03:25.000 --> 00:03:40.000
+ R and B hat all right. What does it immediately tell you what is the rank of A or the rank
+
+00:03:40.000 --> 00:03:46.000
+ of R they are the same because it is a definition right the rank of A is equal to indeed the
+
+00:03:46.000 --> 00:03:51.000
+ number of nonzero rows in the row reduced echelon form and the rank of R is of course,
+
+00:03:51.000 --> 00:03:57.000
+ it is itself its own row reduced echelon form there is nothing more to do into this
+
+00:03:57.000 --> 00:04:03.000
+ right. So, therefore, the ranks of these two the row ranks at least are the same let us
+
+00:04:03.000 --> 00:04:07.000
+ just say I mean for the time being we will just carry on with this row because we have
+
+00:04:07.000 --> 00:04:11.000
+ not yet proved that row rank and column rank are going to be the same.
+
+00:04:11.000 --> 00:04:15.000
+ So, let us just carry on with this legacy of using the term row rank because we have
+
+00:04:15.000 --> 00:04:21.000
+ defined the row rank in that fashion. Now, what does it mean when you say that the rank
+
+00:04:21.000 --> 00:04:30.000
+ of this fellow got bloated because of the addition of this column? It must mean that
+
+00:04:30.000 --> 00:04:37.000
+ when you had this R here you are a bunch of nonzero rows here and then you had a bunch
+
+00:04:37.000 --> 00:04:47.000
+ of zero rows here. So, this was R and when you augmented it by R and B hat if the rank
+
+00:04:47.000 --> 00:04:56.000
+ has to bloat then indeed what has to happen? You must have at least one more leading one
+
+00:04:56.000 --> 00:05:04.000
+ or one more nonzero row, but where can that come from? That nonzero row cannot come from
+
+00:05:04.000 --> 00:05:07.000
+ any of these entries here that are already there.
+
+00:05:07.000 --> 00:05:17.000
+ So, that must come from this R remaining intact as it is, but that nonzero row must be perhaps
+
+00:05:18.000 --> 00:05:23.000
+ some singleton here. The moment you have that what sort of a condition are you trying to
+
+00:05:23.000 --> 00:05:30.000
+ meet? You are trying to meet something times 0 is equal to something that is nonzero, an
+
+00:05:30.000 --> 00:05:36.000
+ absurd proposition is it not? You follow the argument? What I am saying is that when you
+
+00:05:36.000 --> 00:05:40.000
+ bloat it when you augmented it by B hat the only way the rank of this fellow increases
+
+00:05:40.000 --> 00:05:46.000
+ from this is when the number of nonzero rows of this fellow exceeds that of this. The only
+
+00:05:46.000 --> 00:05:51.000
+ way the number of nonzero rows of this fellow increases from this is if there is a nonzero
+
+00:05:51.000 --> 00:05:58.000
+ B here B hat entry here corresponding to which all the other preceding entries are 0. That
+
+00:05:58.000 --> 00:06:03.000
+ is the only way to generate a new row in this augmented matrix which happened to be a 0
+
+00:06:03.000 --> 00:06:09.000
+ in the preceding matrix, but that essentially means that you are asking for a condition
+
+00:06:09.000 --> 00:06:14.000
+ where something times all the X's and that something is 0 precisely.
+
+00:06:14.000 --> 00:06:21.000
+ So, 0 times all the X's is equal to something nonzero. You can never meet such a condition.
+
+00:06:21.000 --> 00:06:38.000
+ So therefore, of course, no solution unless the ranks are equal. It is very transparent
+
+00:06:38.000 --> 00:06:42.000
+ once you look at the row reduced echelon form. It might not have been so when you look at
+
+00:06:42.000 --> 00:06:48.000
+ this might have been something mystifying or what is this check and all right. What
+
+00:06:48.000 --> 00:06:58.000
+ is more you now notice this is not contingent upon having a square matrix A because everything
+
+00:06:58.000 --> 00:07:01.000
+ we have done up until this point this row reduced echelon form we have not gone via
+
+00:07:01.000 --> 00:07:06.000
+ the root of taking an inverse or a determinant or anything of the sort.
+
+00:07:06.000 --> 00:07:12.000
+ We have dealt with the general m cross n matrix. So, m equations and n variables. So, this
+
+00:07:12.000 --> 00:07:20.000
+ idea of checking for whether a solution exists or not through this test holds even for rectangular
+
+00:07:20.000 --> 00:07:27.000
+ systems and now you know why because it is explicit here in this particular form right.
+
+00:07:27.000 --> 00:07:33.000
+ So, this is an important observation that is immediately apparent from what we have
+
+00:07:33.000 --> 00:07:48.000
+ claimed so far right. Next, when you have an under determined system if a solution exists
+
+00:07:48.000 --> 00:07:57.000
+ can it ever be unique? When I say under determined systems fewer number of equations greater
+
+00:07:57.000 --> 00:08:04.000
+ number of variables resulting in an A matrix that is fat. What have you just seen about
+
+00:08:04.000 --> 00:08:12.000
+ under determined systems? There will be free variables and therefore, the equation A x
+
+00:08:12.000 --> 00:08:18.000
+ is equal to 0 will always have a nonzero solution right.
+
+00:08:18.000 --> 00:08:40.000
+ So, suppose for A in m cross n with m being less than n we have zeta in R n such that
+
+00:08:40.000 --> 00:09:04.000
+ A zeta is equal to b ok. Now, look for xi not equal to 0 such that A xi is equal to
+
+00:09:04.000 --> 00:09:12.000
+ 0 clearly be very doubtful when you say clearly as I always said, but I hope you are not very
+
+00:09:12.000 --> 00:09:23.000
+ suspicious of this because we have explained clearly what such a xi exists why we have
+
+00:09:23.000 --> 00:09:29.000
+ proved it. It is already a fat matrix. So, you will have free variables and therefore,
+
+00:09:29.000 --> 00:09:41.000
+ you will have nonzero vectors xi of course, in R n such that A xi is equal to 0. Now,
+
+00:09:41.000 --> 00:09:53.000
+ what happens if you for instance take A of zeta plus alpha times xi what is this going
+
+00:09:53.000 --> 00:10:06.000
+ to be equal to A zeta plus alpha times where of course, let us say alpha is just a scalar
+
+00:10:06.000 --> 00:10:19.000
+ alpha times A xi what is this? This is equal to b because this part is just 0. So, therefore,
+
+00:10:19.000 --> 00:10:27.000
+ this is b. Then what can we say about under determined systems of equations? If a solution
+
+00:10:27.000 --> 00:10:33.000
+ exists that solution can never be unique either the solution does not exist because of the
+
+00:10:33.000 --> 00:10:39.000
+ inconsistency the possibility that we have seen, but if the solution does exist you can give up
+
+00:10:39.000 --> 00:10:44.000
+ all hopes of having a unique solution that is not necessarily bad because often times when you
+
+00:10:44.000 --> 00:10:49.000
+ conduct fewer experiments than the number of variables you want to determine for whatever be
+
+00:10:49.000 --> 00:10:55.000
+ the reasons may be the cost of the experiment is prohibitive. You want to determine say a million
+
+00:10:55.000 --> 00:10:59.000
+ parameters by performing a hundred experiments. So, you will come up with probably hundred
+
+00:10:59.000 --> 00:11:05.000
+ equations in a million parameters and you still want to better get a best idea best case idea
+
+00:11:05.000 --> 00:11:10.000
+ about what these parameters ought to be like you do not want to conduct a million or more experiments
+
+00:11:10.000 --> 00:11:17.000
+ right because they may be very costly. So, you might have a whole plethora of solutions
+
+00:11:17.000 --> 00:11:23.000
+ out of them which is your best possible solution. When I say best possible there may be different
+
+00:11:23.000 --> 00:11:29.000
+ ways of describing what a best possible solution is. If it is a if it is an optimal path that you
+
+00:11:29.000 --> 00:11:33.000
+ are trying to figure out yeah based on some polynomials you might want to optimize certain
+
+00:11:33.000 --> 00:11:39.000
+ things and choose the best possible set of solutions from all these infinite solutions
+
+00:11:39.000 --> 00:11:47.000
+ that you have yeah. If it is some error that you want to minimize again some sort of an
+
+00:11:47.000 --> 00:11:52.000
+ optimization problem can be cast or posed in that manner. So, it is not a bad thing at all having
+
+00:11:52.000 --> 00:11:57.000
+ non unique solutions in case of these fat matrices is not a bad thing it is actually a blessing yeah
+
+00:11:57.000 --> 00:12:02.000
+ unlike what we have been taught to think about like in mathematics oh it is a unique solution
+
+00:12:02.000 --> 00:12:07.000
+ it exists it is unique that is the best thing no in many applications these things may be more
+
+00:12:07.000 --> 00:12:12.000
+ desirable because it gives you more room to play around with and figure out what is best for your
+
+00:12:12.000 --> 00:12:17.000
+ particular application. Maybe what is best for one particular metric may not be the best from
+
+00:12:17.000 --> 00:12:23.000
+ another particular metric right. So, you get a whole playing field to tinker around with these
+
+00:12:23.000 --> 00:12:29.000
+ right. So, that is an important observation from this that the solution if it exists is definitely
+
+00:12:29.000 --> 00:12:36.000
+ not unique. So, next we will try to understand this solution and all this in a bit of a from
+
+00:12:36.000 --> 00:12:41.000
+ a bit of a geometric perspective although we will not take it too far because this is this
+
+00:12:41.000 --> 00:12:46.000
+ is slightly you know on slippery slope when you are on this geometric thing and you try to build
+
+00:12:46.000 --> 00:12:53.000
+ things on intuition often you run into trouble and that also I will illustrate. But in 2D at least in
+
+00:12:53.000 --> 00:12:59.000
+ our plane at least with two variables we understand the geometry of when solutions exist when they
+
+00:12:59.000 --> 00:13:07.000
+ do not and so on and so forth. So, there are different ways of viewing this one is of course,
+
+00:13:07.000 --> 00:13:22.000
+ you have Ax plus By is equal to alpha Cx plus Dy is equal to beta right. So, when you take this
+
+00:13:22.000 --> 00:13:33.000
+ Ax plus By is equal to alpha and you want to sketch this for instance let us say it is a point
+
+00:13:33.000 --> 00:13:43.000
+ it is a straight line like this. So, you take any two points on this take any two points on this
+
+00:13:43.000 --> 00:13:57.000
+ suppose this is x1 y1 and this is x2 y2 right. So, you have Ax1 plus By1 is equal to alpha,
+
+00:13:57.000 --> 00:14:11.000
+ Ax2 plus By2 is equal to alpha and you subtract them and what you end up with is A B the vector
+
+00:14:11.000 --> 00:14:26.000
+ times x1 minus x2 y1 minus y2 is equal to alpha minus alpha which is 0. Even without going into
+
+00:14:26.000 --> 00:14:29.000
+ things like inner products and all in two dimensions you understand what this is right
+
+00:14:29.000 --> 00:14:38.000
+ what is this it is a dot product a dot product being 0 means they are orthogonal which means
+
+00:14:39.000 --> 00:14:46.000
+ that what is this point x1 minus x2 and y1 minus y2 is it not the vector that you have drawn like
+
+00:14:46.000 --> 00:14:59.000
+ so yeah let me use a different color. So, one of those vectors is this x1 minus x2 y1 minus y2.
+
+00:14:59.000 --> 00:15:05.000
+ If I am saying that this A B vector is orthogonal to this vector what must be its direction
+
+00:15:05.000 --> 00:15:17.000
+ perpendicular to that line right. So, this is the direction A B maybe not I should write it like
+
+00:15:17.000 --> 00:15:25.000
+ this. In other words the coefficients are always giving me the normals and what is that right hand
+
+00:15:25.000 --> 00:15:33.000
+ side giving me this alpha it is a bias. I mean if I play around with this alpha I will be moving
+
+00:15:34.000 --> 00:15:39.000
+ this line parallel to this existing line. So, in other words every equation can be viewed as
+
+00:15:39.000 --> 00:15:47.000
+ a bunch of numbers which constitute the normal and a bias. So, these are all so called hyper
+
+00:15:47.000 --> 00:15:58.000
+ planes right every equation corresponds to a hyper plane and every hyper plane let us give
+
+00:15:58.000 --> 00:16:19.000
+ it this name is described by a normal and a bias that is it. So, essentially every constraint being
+
+00:16:19.000 --> 00:16:25.000
+ imposed on your system of linear equations if you view it in the Euclidean space it is basically
+
+00:16:25.000 --> 00:16:31.000
+ every time I am giving you a new set of normal and bias and saying that you have to adhere to
+
+00:16:31.000 --> 00:16:36.000
+ this you have to meet this constraint that whatever points you are giving me they must
+
+00:16:36.000 --> 00:16:42.000
+ satisfy this normal bias constraint right every time I am giving you a new hi. So,
+
+00:16:42.000 --> 00:16:51.000
+ essentially the solution must be in the intersection of all these hi s yeah that
+
+00:16:51.000 --> 00:16:59.000
+ is the solution for you that is a geometric interpretation there is a risk of going too
+
+00:16:59.000 --> 00:17:04.000
+ far with this you see in 2d you might think oh hang on I know exactly when the solution
+
+00:17:04.000 --> 00:17:10.000
+ does not exist when you have the same normal, but different biases in two equations the train
+
+00:17:10.000 --> 00:17:19.000
+ shall never meet and therefore, you have no solution right. So, you might think in 3d it
+
+00:17:19.000 --> 00:17:23.000
+ is the same thing this does not look like a plane we call it a hyper plane, but in 3d it actually
+
+00:17:23.000 --> 00:17:29.000
+ looks like a plane. So, let us say you have a plane like so and you cook up another plane
+
+00:17:29.000 --> 00:17:35.000
+ which is parallel to it and you might think yeah I know I know exactly that is the. So,
+
+00:17:35.000 --> 00:17:39.000
+ that must be it that is the reason why I do not have a solution when I have three equations in
+
+00:17:39.000 --> 00:17:45.000
+ three variables must be those two planes they have messed up they have different biases,
+
+00:17:45.000 --> 00:17:53.000
+ but hang on let us look at a situation like this ok. Let me not draw the thing let me just try to
+
+00:17:53.000 --> 00:18:11.000
+ draw the figure again suppose you have something like this yeah ok again yeah.
+
+00:18:15.000 --> 00:18:24.000
+ It is like putting three cards together you see three planes no two of them are parallel to each
+
+00:18:24.000 --> 00:18:30.000
+ other do you think this is going to have a solution pair wise there is always a line over
+
+00:18:30.000 --> 00:18:36.000
+ which you can have a solution, but when you put them like that together there is no one single
+
+00:18:36.000 --> 00:18:41.000
+ point in this whole space which satisfies all three of them together. So, do not get too carried
+
+00:18:41.000 --> 00:18:46.000
+ with intuitions that you build in lower dimensional spaces I know this goes counter to what I said
+
+00:18:46.000 --> 00:18:52.000
+ when we talked about that ant problem right, but you should also know that that is the reason why
+
+00:18:52.000 --> 00:18:58.000
+ we try to do a bit of algebra we do not always want to rely on things you see already in 3d this is
+
+00:18:58.000 --> 00:19:03.000
+ messing up and 4d we cannot even visualize right. So, that is why we want an algebraic structure. So,
+
+00:19:03.000 --> 00:19:08.000
+ although it is good to have a geometric inside every once in a while let us not be over reliant
+
+00:19:08.000 --> 00:19:14.000
+ on that geometry, but rather trust what we do algebraically right which is why we need to
+
+00:19:14.000 --> 00:19:19.000
+ understand things like dimensions and other things other notions which we use so freely and so loosely
+
+00:19:19.000 --> 00:19:27.000
+ speaking in a much more formal structure right. So, therefore, what we are now going to start what
+
+00:19:27.000 --> 00:19:33.000
+ we have done up until now is rather you know free-flowing maybe you figured that this is just
+
+00:19:33.000 --> 00:19:38.000
+ viewing the usual things in new light which may be interesting, but it is ok it is it is kind of like
+
+00:19:39.000 --> 00:19:46.000
+ I mean something that everyone understands. Now, what we are going to try and see is a little
+
+00:19:46.000 --> 00:19:56.000
+ more formalism introduced. We have already seen how to go about the business of finding solutions
+
+00:19:56.000 --> 00:20:03.000
+ using this row reduced echelon form. We would like to know the limitations of that method any half
+
+00:20:03.000 --> 00:20:13.000
+ decent scientific method should tell you not just its merits, but also the limits of its usage. If
+
+00:20:13.000 --> 00:20:18.000
+ you do not do that do not trust it is proselytizing it is not science. So, when we are doing this row
+
+00:20:18.000 --> 00:20:26.000
+ reduced echelon form we should also know where we cannot push it beyond a certain point. What are
+
+00:20:26.000 --> 00:20:30.000
+ the operations that we carried out when getting to this row reduced echelon form of course you
+
+00:20:30.000 --> 00:20:37.000
+ will say matrix multiplications. What do those matrix multiplications imply? See we had to divide
+
+00:20:37.000 --> 00:20:44.000
+ numbers we had to add numbers we had to multiply numbers, but these operations do not necessarily
+
+00:20:44.000 --> 00:20:51.000
+ have to be the way we have viewed them since our childhood. For instance and this is where algebra
+
+00:20:51.000 --> 00:20:59.000
+ comes in when I say root 3 what do you think 1.732 and some nasty decimals thereafter which
+
+00:20:59.000 --> 00:21:06.000
+ are non-recurring right. But now let us say I define the operations in a different way.
+
+00:21:06.000 --> 00:21:12.000
+ Suppose I have a set of numbers instead of giving you all the numbers to play around with I give you
+
+00:21:12.000 --> 00:21:24.000
+ the following 1 2 so 0 1 2 3 4 5 6 suppose this is a set of numbers that is all you have you
+
+00:21:24.000 --> 00:21:27.000
+ actually done something similar when you dealt with binary arithmetic you just had zeros and
+
+00:21:27.000 --> 00:21:33.000
+ ones. But I am giving you something more I am giving you 7 of these objects and I am defining
+
+00:21:33.000 --> 00:21:43.000
+ the addition operation in a special manner. I am saying that for a b belonging to S I define a
+
+00:21:44.000 --> 00:21:58.000
+ plus b this is my addition now as a plus b modulo 7. How many of you have heard of modulo operations?
+
+00:21:58.000 --> 00:22:04.000
+ Okay most of you but still I will then repeat it for those who are not familiar. Modulo essentially
+
+00:22:04.000 --> 00:22:11.000
+ means you add them divide them by the number 7 here in this case take the remainder. So of
+
+00:22:11.000 --> 00:22:14.000
+ course if you take any two numbers here there is a chance that the number might be more than 7.
+
+00:22:14.000 --> 00:22:21.000
+ If you take 1 and 2 it is just 3 you divide 3 by 7 it is 0 times 7 plus 3 so 3 is the remainder.
+
+00:22:21.000 --> 00:22:30.000
+ But if you are if you take 5 and 6 it is 5 plus 6 that is 11 divided by 7 that is 7 times 1 plus 4
+
+00:22:30.000 --> 00:22:35.000
+ so 4 is the answer because 4 is the remainder right that is how it is defined. And by the
+
+00:22:35.000 --> 00:22:49.000
+ same token we define the multiplication also in this manner a multiplied by b modulo 7 okay.
+
+00:22:49.000 --> 00:22:57.000
+ Now what do you think does root 3 mean in this case? Is it 1.73 does not make sense 1.732
+
+00:22:57.000 --> 00:23:03.000
+ whatever real number you have in mind is not even part of this number system. Does it mean
+
+00:23:03.000 --> 00:23:10.000
+ root 3 does not exist? Maybe I do not know I have not checked but if it does exist what is it?
+
+00:23:10.000 --> 00:23:19.000
+ What should I be looking for if I want to solve for root 3? I should be looking for a number which
+
+00:23:19.000 --> 00:23:25.000
+ when multiplied by itself in the sense of this operation that I have now defined not the
+
+00:23:25.000 --> 00:23:29.000
+ conventional get everything you have learnt. So the way to learn about this is unlearn everything
+
+00:23:29.000 --> 00:23:35.000
+ you have learnt up until this point just focus on the operations that I have defined. Do not
+
+00:23:35.000 --> 00:23:41.000
+ have any baggage carried from the past just go for these operations and figure out if any of
+
+00:23:41.000 --> 00:23:50.000
+ these numbers multiplied by itself leads to 3 then that is a square root of 3 right. So let us
+
+00:23:50.000 --> 00:23:57.000
+ check 1 squared is 1, 2 squared is 4 yeah 3 squared is 9, 9 modulo 7 is 2, 4 squared is 16,
+
+00:23:57.000 --> 00:24:05.000
+ 16 modulo 7 is again 2, 5 squared is 25, 25 modulo 7 is 4, 6 squared is 36 that is 1.
+
+00:24:05.000 --> 00:24:13.000
+ So in this number system unfortunately however you might have already noticed if I had set instead to
+
+00:24:13.000 --> 00:24:22.000
+ find out square root of 2 did I have anything there what was it? Right so when you see weird
+
+00:24:22.000 --> 00:24:29.000
+ things like square root of 2 is equal to 3 be not alarmed because it might be that the operations
+
+00:24:29.000 --> 00:24:36.000
+ have been cooked up in a wicked fashion to trick you. So you have to keep your minds open to these
+
+00:24:36.000 --> 00:24:41.000
+ possibilities that is why we do algebra because the trick that you have learnt incidentally of
+
+00:24:41.000 --> 00:24:46.000
+ taking inverses and all are not just applicable for the conventional number system where you
+
+00:24:46.000 --> 00:24:54.000
+ real numbers but also for other different types of number systems which together constitute what we
+
+00:24:54.000 --> 00:25:02.000
+ define as fields okay. So we need to understand what are fields in order to understand where we
+
+00:25:02.000 --> 00:25:06.000
+ can apply those tricks and techniques that we have learnt about row reduced echelon forms and where
+
+00:25:06.000 --> 00:25:29.000
+ we cannot okay. So let us, yes. So this was what we call we will see later what we call a finite
+
+00:25:29.000 --> 00:25:33.000
+ field so you can keep checking over this. So yeah it is not necessarily an easy problem.
+
+00:25:33.000 --> 00:25:41.000
+ Yeah yeah yeah yeah it is not easy I never said it is easy I just told you what the principle
+
+00:25:41.000 --> 00:25:46.000
+ should be what you should be actually looking for. So you should not by default assume the point I
+
+00:25:46.000 --> 00:25:52.000
+ made was you should not by default assume that square root of 3 is 1.732 square root of 2 is 1.414
+
+00:25:52.000 --> 00:25:59.000
+ and so on. So we will not get into that here those will be like you know getting into efficient
+
+00:25:59.000 --> 00:26:04.000
+ algorithms to do that those are not those are not part of this sort of a course. Yeah I am
+
+00:26:04.000 --> 00:26:09.000
+ just trying to get you introduced to the idea of doing abstract abstract kind of operations here
+
+00:26:09.000 --> 00:26:15.000
+ yeah and what those symbols mean so that square root symbol what it means is that you have a
+
+00:26:15.000 --> 00:26:20.000
+ number multiplied a certain number of times twice precisely with itself to yield another number
+
+00:26:20.000 --> 00:26:26.000
+ subject to the operation that has been defined. So for that first we have to understand maybe
+
+00:26:26.000 --> 00:26:36.000
+ it is better if you understand what is a group okay. So again I am going to keep it semi-formal
+
+00:26:36.000 --> 00:26:45.000
+ if there is something like that. So we have a set S yeah with some operation how should I denote it
+
+00:26:45.000 --> 00:26:51.000
+ let us call it just a plus it is not just an addition okay it is just any operation. So this
+
+00:26:51.000 --> 00:26:59.000
+ is a set and this is a binary operation binary operation means I take two elements from the set
+
+00:26:59.000 --> 00:27:10.000
+ at a time and I get them to operate under this okay. So binary operation okay so there is a set
+
+00:27:10.000 --> 00:27:16.000
+ this is a binary operation this is said to be a group if it satisfies the following. What is
+
+00:27:16.000 --> 00:27:26.000
+ the first thing it has got a name it is called closure which means for all a b belonging to S
+
+00:27:26.000 --> 00:27:35.000
+ a plus b also belongs to S. If I pluck out any two members from that set and pass them through
+
+00:27:35.000 --> 00:27:46.000
+ that operation what results yeah should also belong to that set yeah. Second is a property
+
+00:27:46.000 --> 00:27:59.000
+ again you are familiar with is associativity which is when we say that fall a b c coming from the set
+
+00:27:59.000 --> 00:28:06.000
+ S it does not matter in which order you do the operation it is all the same so that actually
+
+00:28:06.000 --> 00:28:14.000
+ you can get rid of the bracket and be unambiguous about it okay. So you have the property of closure
+
+00:28:14.000 --> 00:28:28.000
+ you have the property of associativity. Third you have the property of existence of unique
+
+00:28:28.000 --> 00:28:42.000
+ identity okay what it means is there exists a unique this is the symbol there exists a unique.
+
+00:28:42.000 --> 00:28:52.000
+ So remember I am just using the symbol 0 as a placeholder this is not the number 0 yeah
+
+00:28:52.000 --> 00:28:58.000
+ unfortunately we ran out of better symbols so we call it 0 but it is the identity element
+
+00:28:58.000 --> 00:29:03.000
+ because I have denoted the symbol as addition so I have used the additive identity as we understand
+
+00:29:03.000 --> 00:29:13.000
+ in case of numbers but this is just the identity element such that for all a in this set S we have
+
+00:29:13.000 --> 00:29:24.000
+ a plus 0 is equal to a. So when you take this identity element get it to act or perform the
+
+00:29:24.000 --> 00:29:30.000
+ binary operation with any number of that set what you get back is the original number okay.
+
+00:29:30.000 --> 00:29:35.000
+ Operation with the identity has no effect no change it remains identical with what it was.
+
+00:29:35.000 --> 00:30:00.000
+ The fourth existence of an inverse what it means is for all a belonging to S there exists a unique
+
+00:30:00.000 --> 00:30:09.000
+ minus a again this minus should not be read as the negative of the number essentially it is just
+
+00:30:09.000 --> 00:30:21.000
+ a placeholder a symbol such that a plus minus a gives you back the additive identity or in this
+
+00:30:21.000 --> 00:30:29.000
+ case of course we have not said addition yet the identity okay. If these four properties are held
+
+00:30:29.000 --> 00:30:37.000
+ together we call such a set with this operation to form a group in fact there are things called
+
+00:30:37.000 --> 00:30:45.000
+ Cayley tables if you are interested you can look them up maybe we will have the occasion to drop
+
+00:30:45.000 --> 00:30:51.000
+ one or two in this course Cayley tables which basically describe for finite number of elements
+
+00:30:51.000 --> 00:30:57.000
+ in a set with an operation they actually tell you what happens when you take them two at a time and
+
+00:30:57.000 --> 00:31:23.000
+ what the resultant is. I we have not talked about commutativity yet you have to impose that
+
+00:31:24.000 --> 00:31:33.000
+ condition yeah yeah same for inverse you will have to impose it a priority because you have not yet
+
+00:31:33.000 --> 00:31:36.000
+ talked about commutativity I will come to commutativity and then I will use it with a
+
+00:31:36.000 --> 00:31:43.000
+ different color and talk about this so that is the reason why I held it back yes we will revisit it
+
+00:31:43.000 --> 00:31:47.000
+ with the white chalk again but before that we will just write something else with the yellow chalk
+
+00:31:47.000 --> 00:32:04.000
+ and it gets a different name yes yes this is the same yeah but this inverse is not the same for
+
+00:32:04.000 --> 00:32:09.000
+ every element for given element the inverse is unique yeah so do not go about thinking
+
+00:32:09.000 --> 00:32:14.000
+ oh every element will have the same inverse no of course not but given that you have one element
+
+00:32:14.000 --> 00:32:17.000
+ then there is a unique inverse you cannot have multiple elements which serve as the inverse of
+
+00:32:18.000 --> 00:32:23.000
+ that is what this uniqueness means so there is uniqueness in both the cases but this is one size
+
+00:32:23.000 --> 00:32:28.000
+ that fits all this is the identity that works for everyone but the inverse does not work for
+
+00:32:28.000 --> 00:32:36.000
+ everyone for everyone there is one inverse this uniqueness just means that in addition if you have
+
+00:32:36.000 --> 00:32:50.000
+ a fifth property fifth property that for all a b belonging to this set a s sorry a plus b is equal
+
+00:32:50.000 --> 00:33:04.000
+ to b plus a which is the property of commutativity all right then it is not just a group but what we
+
+00:33:04.000 --> 00:33:13.000
+ call an abelian group and then as your friend has just pointed out because this commutativity
+
+00:33:13.000 --> 00:33:20.000
+ is something that has to be imposed so in order to have it in the definition itself here we will
+
+00:33:20.000 --> 00:33:36.000
+ have to impose this here and okay if we do not impose it in the definition it is not implied
+
+00:33:36.000 --> 00:33:41.000
+ automatically unless it is an abelian group in which case it does not matter in which order you
+
+00:33:41.000 --> 00:33:46.000
+ are carrying out the operation so this is an abelian group with respect to one operation in
+
+00:33:46.000 --> 00:33:54.000
+ the next lecture we shall build on this and we shall see that instead of considering a set with
+
+00:33:54.000 --> 00:34:01.000
+ just one operation we will consider a set with two operations and we will see what sort of structures
+
+00:34:01.000 --> 00:34:06.000
+ we impose based on these two operations and in combination with these two operations we will
+
+00:34:06.000 --> 00:34:10.000
+ have other properties such as distributivity pop-up when we consider both of those operations
+
+00:34:10.000 --> 00:34:17.000
+ together yeah and we will have structures that we call as rings with identity and subsequently
+
+00:34:17.000 --> 00:34:22.000
+ integral domains and fields and so on and so forth and then we shall see the fields are exactly the
+
+00:34:22.000 --> 00:34:27.000
+ objects we want to concern ourselves with because it is exactly when you are dealing with fields
+
+00:34:27.000 --> 00:34:33.000
+ that everything we have carried out in total for solving the system of equations ax is equal to b
+
+00:34:33.000 --> 00:34:38.000
+ can be replicated we will also see some interesting features and properties of fields maybe
+
+00:34:38.000 --> 00:34:44.000
+ particularly with finite fields but we shall not go into full detail of an algebra course
+
+00:34:44.000 --> 00:34:48.000
+ which if you are interested you can go through a preliminary book by I mean preliminary course
+
+00:34:48.000 --> 00:34:53.000
+ based on a book by Michael Artin on algebra okay thank you
+

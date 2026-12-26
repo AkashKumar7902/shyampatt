@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"polynomial function defined by the polynomial F\"}",
+ "finish": "stop",
+ "seconds": 3.29,
+ "usage": {
+  "prompt_tokens": 2033,
+  "total_tokens": 2052,
+  "completion_tokens": 19,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: polynomial se field ka khud pe function kaise banta hai evaluation se\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "bafe675db6743d455367d6309183617a109b9c5f112ce07f43f5c8b12788c53a"
+ ],
+ "at": "2026-12-25T23:44:12+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0946,
+   "top": [
+    [
+     "{\"",
+     -0.0946
+    ],
+    [
+     "```",
+     -2.6927
+    ],
+    [
+     "{\n",
+     -4.0092
+    ],
+    [
+     "false",
+     -6.4701
+    ],
+    [
+     "null",
+     -7.392
+    ],
+    [
+     "true",
+     -7.5482
+    ],
+    [
+     "\"",
+     -8.4467
+    ],
+    [
+     "Looking",
+     -8.5404
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.2543
+    ],
+    [
+     " shown",
+     -8.3715
+    ],
+    [
+     "show",
+     -8.4106
+    ],
+    [
+     "answer",
+     -10.4653
+    ],
+    [
+     "seen",
+     -10.559
+    ],
+    [
+     "sh",
+     -10.7778
+    ],
+    [
+     "shows",
+     -11.5278
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.1394
+    ],
+    [
+     " false",
+     -14.5769
+    ],
+    [
+     ")\":",
+     -15.2175
+    ],
+    [
+     "\":\"",
+     -15.241
+    ],
+    [
+     "\\\":",
+     -15.741
+    ],
+    [
+     "':",
+     -16.1941
+    ],
+    [
+     "**:",
+     -16.7566
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.327,
+   "top": [
+    [
+     " true",
+     -0.327
+    ],
+    [
+     " false",
+     -1.2779
+    ],
+    [
+     " \"",
+     -8.8804
+    ],
+    [
+     " null",
+     -9.9273
+    ],
+    [
+     "true",
+     -10.3883
+    ],
+    [
+     "false",
+     -10.9664
+    ],
+    [
+     " True",
+     -12.0523
+    ],
+    [
+     " False",
+     -12.8101
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0005,
+   "top": [
+    [
+     ",",
+     -0.0005
+    ],
+    [
+     "}",
+     -7.6408
+    ],
+    [
+     ",\"",
+     -12.3478
+    ],
+    [
+     "}\n",
+     -13.7775
+    ],
+    [
+     " \"",
+     -14.7463
+    ],
+    [
+     "}\n\n",
+     -15.2307
+    ],
+    [
+     "<|im_end|>",
+     -15.2385
+    ],
+    [
+     " (\"",
+     -15.5119
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.3398
+    ],
+    [
+     " line",
+     -14.5273
+    ],
+    [
+     " null",
+     -14.668
+    ],
+    [
+     "<|im_end|>",
+     -14.9336
+    ],
+    [
+     " \"_",
+     -14.9727
+    ],
+    [
+     " \"$",
+     -15.6445
+    ],
+    [
+     " \".",
+     -15.7148
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.6094
+    ],
+    [
+     " line",
+     -13.8672
+    ],
+    [
+     "Line",
+     -13.9922
+    ],
+    [
+     "the",
+     -14.0313
+    ],
+    [
+     "lines",
+     -15.0391
+    ],
+    [
+     "page",
+     -15.1172
+    ],
+    [
+     "row",
+     -15.6797
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.2634
+    ],
+    [
+     ")\":",
+     -15.99
+    ],
+    [
+     "”:",
+     -16.4978
+    ],
+    [
+     " \":",
+     -16.6853
+    ],
+    [
+     "**:",
+     -16.7478
+    ],
+    [
+     "':",
+     -16.9353
+    ],
+    [
+     "\\\":",
+     -17.1384
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0583,
+   "top": [
+    [
+     " \"",
+     -0.0583
+    ],
+    [
+     " null",
+     -2.9123
+    ],
+    [
+     " [\"",
+     -7.4142
+    ],
+    [
+     " \"\\",
+     -8.0158
+    ],
+    [
+     " \"\\\"",
+     -8.3244
+    ],
+    [
+     " \"$",
+     -8.7541
+    ],
+    [
+     " \"\\\\",
+     -9.0119
+    ],
+    [
+     " \"(",
+     -9.3166
+    ]
+   ]
+  },
+  {
+   "token": "pol",
+   "logprob": -0.9287,
+   "top": [
+    [
+     "pol",
+     -0.9287
+    ],
+    [
+     "F",
+     -1.6689
+    ],
+    [
+     "Pol",
+     -2.2722
+    ],
+    [
+     "by",
+     -2.2734
+    ],
+    [
+     "t",
+     -2.7937
+    ],
+    [
+     "a",
+     -3.6206
+    ],
+    [
+     "n",
+     -3.9717
+    ],
+    [
+     "poly",
+     -4.3691
+    ]
+   ]
+  },
+  {
+   "token": "ynomial",
+   "logprob": -0.0057,
+   "top": [
+    [
+     "ynomial",
+     -0.0057
+    ],
+    [
+     "yn",
+     -5.5321
+    ],
+    [
+     "ynom",
+     -7.2235
+    ],
+    [
+     "ynomials",
+     -8.2274
+    ],
+    [
+     "ym",
+     -8.2587
+    ],
+    [
+     "in",
+     -9.1415
+    ],
+    [
+     "ynam",
+     -9.6962
+    ],
+    [
+     "omial",
+     -10.2118
+    ]
+   ]
+  },
+  {
+   "token": " function",
+   "logprob": -0.0058,
+   "top": [
+    [
+     " function",
+     -0.0058
+    ],
+    [
+     " f",
+     -6.2714
+    ],
+    [
+     " functions",
+     -7.1152
+    ],
+    [
+     " func",
+     -7.7988
+    ],
+    [
+     " defined",
+     -8.1425
+    ],
+    [
+     " fun",
+     -8.1699
+    ],
+    [
+     "/function",
+     -8.541
+    ],
+    [
+     " se",
+     -9.1386
+    ]
+   ]
+  }
+ ]
+}

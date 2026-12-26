@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in Markdown:\n\n```\n\\{013\\}\n\\{01, 13\\}\n\\{011, 13\\}\n\\{\\epsilon, 1, 0, 01, 10, 101\\}\n\\{00, 001, 010, 0101\\}\n\\{100, 1001, 1010, 10101\\}\n[unclear]\n\\{w | w has a single 1\\}\nhas at most one 1\n\\{0* + 0*10*\\}\n((0+1)(0+1)(0+1))\n1((0+1)1)*\n```",
+ "finish": "stop",
+ "seconds": 17.77,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1435,
+  "completion_tokens": 172,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a1dce3ee1d80ccb38571778f1e9c01f113db170ad8836aae511aed787af1869d"
+ ],
+ "at": "2026-12-26T02:19:37+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Examine alternate solution strategies in terms of:\"}",
+ "finish": "stop",
+ "seconds": 8.64,
+ "usage": {
+  "prompt_tokens": 2888,
+  "total_tokens": 2908,
+  "completion_tokens": 20,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: feasibility study me alternate solutions ko kis basis par compare karte hain\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "467e0ad7fd0ce32f8fc435dc493080626e302efc07284f58f83b82f8156b79c9"
+ ],
+ "at": "2026-12-25T23:29:44+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0525,
+   "top": [
+    [
+     "{\"",
+     -0.0525
+    ],
+    [
+     "```",
+     -3.1477
+    ],
+    [
+     "{\n",
+     -4.9211
+    ],
+    [
+     "true",
+     -8.3586
+    ],
+    [
+     "[\"",
+     -9.1008
+    ],
+    [
+     "{",
+     -9.8977
+    ],
+    [
+     "The",
+     -10.0852
+    ],
+    [
+     "\"",
+     -10.1868
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -6.8805
+    ],
+    [
+     "show",
+     -8.443
+    ],
+    [
+     " shown",
+     -8.5134
+    ],
+    [
+     "sh",
+     -10.4118
+    ],
+    [
+     "seen",
+     -10.6071
+    ],
+    [
+     "answer",
+     -10.8649
+    ],
+    [
+     "shows",
+     -11.779
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.5737
+    ],
+    [
+     ")\":",
+     -15.3003
+    ],
+    [
+     "\":\"",
+     -15.8003
+    ],
+    [
+     "\\\":",
+     -15.8081
+    ],
+    [
+     "':",
+     -16.2222
+    ],
+    [
+     "”:",
+     -16.7534
+    ],
+    [
+     " true",
+     -16.8159
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0086,
+   "top": [
+    [
+     " true",
+     -0.0086
+    ],
+    [
+     " false",
+     -4.7708
+    ],
+    [
+     " \"",
+     -9.763
+    ],
+    [
+     "true",
+     -10.5677
+    ],
+    [
+     " null",
+     -12.4505
+    ],
+    [
+     " True",
+     -12.8802
+    ],
+    [
+     " yes",
+     -14.3099
+    ],
+    [
+     "false",
+     -14.3255
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0002,
+   "top": [
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     "}",
+     -8.4181
+    ],
+    [
+     ",\"",
+     -12.3869
+    ],
+    [
+     "}\n",
+     -14.6525
+    ],
+    [
+     " \"",
+     -15.0744
+    ],
+    [
+     ".",
+     -15.9963
+    ],
+    [
+     "<|im_end|>",
+     -16.0744
+    ],
+    [
+     "}\n\n",
+     -16.1838
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.8718
+    ],
+    [
+     " line",
+     -15.0671
+    ],
+    [
+     " \"_",
+     -15.4656
+    ],
+    [
+     "<|im_end|>",
+     -15.5593
+    ],
+    [
+     " null",
+     -16.1296
+    ],
+    [
+     " \"$",
+     -16.1296
+    ],
+    [
+     " \".",
+     -16.1453
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     " line",
+     -13.723
+    ],
+    [
+     "label",
+     -13.8949
+    ],
+    [
+     "Line",
+     -13.9965
+    ],
+    [
+     "the",
+     -14.6058
+    ],
+    [
+     "lines",
+     -15.098
+    ],
+    [
+     "page",
+     -15.6762
+    ],
+    [
+     "text",
+     -15.809
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.6133
+    ],
+    [
+     ")\":",
+     -16.0664
+    ],
+    [
+     "”:",
+     -16.8242
+    ],
+    [
+     "**:",
+     -16.9961
+    ],
+    [
+     " \":",
+     -17.0273
+    ],
+    [
+     "':",
+     -17.0742
+    ],
+    [
+     "\">",
+     -17.2305
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0031,
+   "top": [
+    [
+     " \"",
+     -0.0031
+    ],
+    [
+     " null",
+     -5.9992
+    ],
+    [
+     " [\"",
+     -8.5812
+    ],
+    [
+     " \"-",
+     -8.6671
+    ],
+    [
+     " \"\\\"",
+     -10.2218
+    ],
+    [
+     " \"\"",
+     -10.7453
+    ],
+    [
+     " \"(",
+     -10.7609
+    ],
+    [
+     " ",
+     -10.8234
+    ]
+   ]
+  },
+  {
+   "token": "Ex",
+   "logprob": -0.1527,
+   "top": [
+    [
+     "Ex",
+     -0.1527
+    ],
+    [
+     "resources",
+     -3.2006
+    ],
+    [
+     "•",
+     -3.6996
+    ],
+    [
+     "Exam",
+     -3.8119
+    ],
+    [
+     "cost",
+     -3.8593
+    ],
+    [
+     "ex",
+     -4.2426
+    ],
+    [
+     "resource",
+     -5.7855
+    ],
+    [
+     "development",
+     -6.1703
+    ]
+   ]
+  },
+  {
+   "token": "amine",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "amine",
+     -0.0001
+    ],
+    [
+     "plain",
+     -10.3516
+    ],
+    [
+     "amination",
+     -11.3048
+    ],
+    [
+     " am",
+     -11.711
+    ],
+    [
+     "mine",
+     -12.8985
+    ],
+    [
+     "aminer",
+     -13.8438
+    ],
+    [
+     " examine",
+     -14.1251
+    ],
+    [
+     ".",
+     -14.2501
+    ]
+   ]
+  },
+  {
+   "token": " alternate",
+   "logprob": -0.0014,
+   "top": [
+    [
+     " alternate",
+     -0.0014
+    ],
+    [
+     " alternative",
+     -6.7289
+    ],
+    [
+     " alter",
+     -9.8852
+    ],
+    [
+     "alternate",
+     -10.3305
+    ],
+    [
+     " a",
+     -10.8773
+    ],
+    [
+     " Alternate",
+     -11.8617
+    ],
+    [
+     "Alternate",
+     -12.1039
+    ],
+    [
+     " al",
+     -12.4633
+    ]
+   ]
+  }
+ ]
+}

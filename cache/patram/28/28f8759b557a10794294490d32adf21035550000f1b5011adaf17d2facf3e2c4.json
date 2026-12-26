@@ -1,0 +1,20 @@
+{
+ "text": "LCR series circuit\n\n$$- \\frac{dI}{dt} + RI + \\frac{1}{C} \\int_{-\\infty}^{t} dt' I(t') = V(t)$$\n\n$$\\left( -i\\omega L + R - \\frac{1}{i\\omega C} \\right) \\widetilde{I}(\\omega) = \\widetilde{Y}(\\omega)$$\n\n$$\\widetilde{Y}(\\omega) = \\frac{Y(\\omega)}{i\\omega}$$",
+ "finish": "stop",
+ "seconds": 25.77,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2140,
+  "completion_tokens": 120,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a4c9c76fa9012f60bf9642f13965d6d259f0d06d0ff377512a2cbdf590d109d3"
+ ],
+ "at": "2026-12-25T21:04:43+0000"
+}

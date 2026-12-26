@@ -1,0 +1,20 @@
+{
+ "text": "# Output Parameters - II - L8(9/11)\n\n## Local H T Coef, Nusselt and Stanton Numbers\n\n$$h_x = \\frac{q_w}{T_w - T_\\infty} = -\\frac{k \\left( \\partial T / \\partial y \\right)_{y=0}}{T_w - T_\\infty} = -k \\sqrt{\\frac{U_\\infty}{\\nu x}} \\, \\theta'(0) \\quad (11)$$\n\n$$Nu_x = \\frac{h_x x}{k} = -Re_x^{0.5} \\, \\theta'(0) \\quad (12)$$\n\n$$St_x = \\frac{h_x}{\\rho C_p U_\\infty} = \\frac{Nu_x}{Re_x Pr} \\quad (13)$$\n\n$$Nu_x, St_x = F(m, B_r, Pr, \\gamma, Ec) \\quad \\text{If } Ec \\neq 0, \\quad \\gamma = 2m$$\n\n$$\\overline{Nu} = \\frac{\\bar{h} x}{k} = \\left( \\frac{2}{m+1} \\right) Nu_L \\quad \\bar{h} = \\frac{1}{L} \\int_0^L h_x \\, dx \\quad (14)$$\n\n0 March 28, 2010 11 / 13",
+ "finish": "stop",
+ "seconds": 47.51,
+ "usage": {
+  "prompt_tokens": 2497,
+  "total_tokens": 2806,
+  "completion_tokens": 309,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9b8082e90de50e6f04d433aff7fdd1c1e0479b3734a823a39101dee4a15ed5d7"
+ ],
+ "at": "2026-12-25T20:47:52+0000"
+}

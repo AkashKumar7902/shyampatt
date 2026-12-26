@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in LaTeX:\n\n```latex\n\\textbf{Group}\n\\begin{equation}\n(S, +)\n\\end{equation}\n\n\\textbf{Cayley Table}\n\\begin{equation}\n\\begin{array}{c|cccc}\n & a & b & c & d \\\\\n\\hline\na & a & b & c & d \\\\\nb & b & a & d & c \\\\\nc & c & d & a & b \\\\\nd & d & c & b & a \\\\\n\\end{array}\n\\end{equation}\n\n\\textbf{(i) (Closure)}\n\\begin{equation}\n\\forall a, b \\in S, \\quad a + b \\in S\n\\end{equation}\n\n\\textbf{(ii) (Associativity)}\n\\begin{equation}\n\\forall a, b, c \\in S, \\quad (a + b) + c = a + (b + c)\n\\end{equation}\n\n\\textbf{(iii) (Existence of unique identity)}\n\\begin{equation}\n\\exists ! 0 \\in S, \\quad \\forall a \\in S, \\quad a + 0 = 0 + a = a\n\\end{equation}\n\n\\textbf{(iv) (Existence of an inverse)}\n\\begin{equation}\n\\forall a \\in S, \\exists ! -a \\in S, \\quad a + (-a) = (-a) + a = 0\n\\end{equation}\n```\n\nThis LaTeX code captures the mathematical content visible on the board, including the group definition, Cayley table, and the four axioms of a group.",
+ "finish": "stop",
+ "seconds": 26.07,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1624,
+  "completion_tokens": 361,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ec6bc1f1faf441b756606a63a5b911a4e806bfad6fb5202a2164664267340c82"
+ ],
+ "at": "2026-12-26T02:10:43+0000"
+}

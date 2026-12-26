@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\frac{dx}{\\sqrt{u_0}} = \\frac{dx}{\\sqrt{u_0}}\n$$\n\n$$\n\\gamma = \\frac{2x}{\\sqrt{u_0}}\n$$\n\n$$\n\\left[ u_0 \\frac{dx}{dx} \\right] \\left[ \\theta \\frac{dx}{dx} \\right] - \\left[ f \\cdot \\sqrt{u_0} \\frac{dx}{dx} \\right] + \\left[ f \\cdot \\frac{dx}{dx} \\right] \\theta \\frac{dx}{dx}\n$$\n\n$$\n- \\left[ u_0 \\frac{dx}{dx} \\right] \\left[ \\theta \\frac{dx}{dx} \\right] - \\left[ f \\cdot \\frac{dx}{dx} \\right] \\theta \\frac{dx}{dx}\n$$\n\n$$\n- f \\theta \\cdot \\sqrt{u_0} \\frac{dx}{dx} + \\frac{f \\cdot u_0}{\\theta} \\frac{dx}{dx}\n$$\n\n$$\n= \\frac{u_0}{\\theta}\n$$",
+ "finish": "stop",
+ "seconds": 40.49,
+ "usage": {
+  "prompt_tokens": 823,
+  "total_tokens": 1079,
+  "completion_tokens": 256,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fb9af4a18cddb3fe00862e18164a88374ec8a8006992779fe4135a4730667455"
+ ],
+ "at": "2026-12-25T20:27:40+0000"
+}

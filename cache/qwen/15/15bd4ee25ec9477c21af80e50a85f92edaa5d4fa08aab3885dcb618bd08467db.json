@@ -1,0 +1,20 @@
+{
+ "text": "```\nProb (N = n) = P(n, m) - P(n+1, m)\n             = (1/2)^n (n-1 choose m-1)\n             n = 0, 1, 2, .....\nNegative binomial distribution.\n\nK failures preceding rth success.\nLong, repeated Bernoulli's trials\nLet p and q be the probabilities of success and failure\np + q = 1.\n```",
+ "finish": "stop",
+ "seconds": 9.08,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 514,
+  "completion_tokens": 95,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a037bda6e8392ecabc7cfbe1ab51bb78bff055bb465208f3e24c26ee00106629"
+ ],
+ "at": "2026-12-25T21:24:53+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Typical thrust variation at constant air mass flow\"}",
+ "finish": "stop",
+ "seconds": 8.67,
+ "usage": {
+  "prompt_tokens": 2500,
+  "total_tokens": 2520,
+  "completion_tokens": 20,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: jet engine thrust characteristics curves\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "eacbb45156eb7bda200084da67b7efca01f1e00088bcdb93cd15bd83adebd413"
+ ],
+ "at": "2026-12-26T03:16:53+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0398,
+   "top": [
+    [
+     "{\"",
+     -0.0398
+    ],
+    [
+     "```",
+     -3.4813
+    ],
+    [
+     "{\n",
+     -4.9832
+    ],
+    [
+     "true",
+     -7.8309
+    ],
+    [
+     "[\"",
+     -8.8035
+    ],
+    [
+     "false",
+     -9.0223
+    ],
+    [
+     "\"",
+     -9.0848
+    ],
+    [
+     "null",
+     -9.1473
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.1724
+    ],
+    [
+     " shown",
+     -8.2505
+    ],
+    [
+     "show",
+     -8.3442
+    ],
+    [
+     "sh",
+     -10.4692
+    ],
+    [
+     "seen",
+     -10.4927
+    ],
+    [
+     "answer",
+     -11.5942
+    ],
+    [
+     "shows",
+     -11.8911
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.7643
+    ],
+    [
+     ")\":",
+     -15.1627
+    ],
+    [
+     "\":\"",
+     -15.2252
+    ],
+    [
+     "\\\":",
+     -15.9127
+    ],
+    [
+     " false",
+     -16.2408
+    ],
+    [
+     "':",
+     -16.2565
+    ],
+    [
+     " true",
+     -16.5221
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0252,
+   "top": [
+    [
+     " true",
+     -0.0252
+    ],
+    [
+     " false",
+     -3.6995
+    ],
+    [
+     " \"",
+     -9.4066
+    ],
+    [
+     "true",
+     -10.1019
+    ],
+    [
+     " null",
+     -11.2425
+    ],
+    [
+     " True",
+     -12.2972
+    ],
+    [
+     "false",
+     -13.0941
+    ],
+    [
+     " yes",
+     -13.3831
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0046,
+   "top": [
+    [
+     ",",
+     -0.0046
+    ],
+    [
+     "}",
+     -5.3834
+    ],
+    [
+     ",\"",
+     -11.7779
+    ],
+    [
+     "}\n",
+     -13.1139
+    ],
+    [
+     "<|im_end|>",
+     -13.7545
+    ],
+    [
+     "}\n\n",
+     -13.8248
+    ],
+    [
+     " \"",
+     -14.5748
+    ],
+    [
+     "},",
+     -14.8795
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.3389
+    ],
+    [
+     " \"_",
+     -13.5108
+    ],
+    [
+     "<|im_end|>",
+     -13.6201
+    ],
+    [
+     " \"(",
+     -13.6201
+    ],
+    [
+     " line",
+     -14.3779
+    ],
+    [
+     " ",
+     -14.792
+    ],
+    [
+     " \".",
+     -14.7998
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -11.045
+    ],
+    [
+     "the",
+     -12.8496
+    ],
+    [
+     "Line",
+     -13.0918
+    ],
+    [
+     " line",
+     -13.3496
+    ],
+    [
+     "l",
+     -14.6621
+    ],
+    [
+     "lines",
+     -14.834
+    ],
+    [
+     "text",
+     -14.8887
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -12.2139
+    ],
+    [
+     " null",
+     -12.8233
+    ],
+    [
+     "_or",
+     -14.6514
+    ],
+    [
+     "null",
+     -14.7529
+    ],
+    [
+     ")\":",
+     -14.9092
+    ],
+    [
+     "\",",
+     -15.0029
+    ],
+    [
+     "_label",
+     -15.0889
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.1709,
+   "top": [
+    [
+     " \"",
+     -0.1709
+    ],
+    [
+     " null",
+     -1.86
+    ],
+    [
+     " [\"",
+     -6.9752
+    ],
+    [
+     " {\"",
+     -9.5494
+    ],
+    [
+     " \"\\\"",
+     -9.7213
+    ],
+    [
+     " \"(",
+     -9.9635
+    ],
+    [
+     "null",
+     -9.9713
+    ],
+    [
+     " none",
+     -10.5494
+    ]
+   ]
+  },
+  {
+   "token": "Typ",
+   "logprob": -0.7686,
+   "top": [
+    [
+     "Typ",
+     -0.7686
+    ],
+    [
+     "Pressure",
+     -1.1026
+    ],
+    [
+     "G",
+     -1.9995
+    ],
+    [
+     "M",
+     -3.7315
+    ],
+    [
+     "Total",
+     -5.1387
+    ],
+    [
+     "The",
+     -5.543
+    ],
+    [
+     "Press",
+     -5.5528
+    ],
+    [
+     "Th",
+     -6.0176
+    ]
+   ]
+  },
+  {
+   "token": "ical",
+   "logprob": -0.0,
+   "top": [
+    [
+     "ical",
+     -0.0
+    ],
+    [
+     "i",
+     -11.7178
+    ],
+    [
+     "ICAL",
+     -11.7959
+    ],
+    [
+     "ically",
+     -11.9678
+    ],
+    [
+     "cal",
+     -12.3428
+    ],
+    [
+     "cial",
+     -12.9991
+    ],
+    [
+     "ic",
+     -13.1788
+    ],
+    [
+     "ial",
+     -13.3506
+    ]
+   ]
+  },
+  {
+   "token": " thrust",
+   "logprob": -0.0003,
+   "top": [
+    [
+     " thrust",
+     -0.0003
+    ],
+    [
+     " Thr",
+     -8.8864
+    ],
+    [
+     " thr",
+     -9.3708
+    ],
+    [
+     " throttle",
+     -10.4411
+    ],
+    [
+     " throat",
+     -10.8786
+    ],
+    [
+     " th",
+     -11.5661
+    ],
+    [
+     " ",
+     -11.7223
+    ],
+    [
+     " thrift",
+     -12.0114
+    ]
+   ]
+  }
+ ]
+}

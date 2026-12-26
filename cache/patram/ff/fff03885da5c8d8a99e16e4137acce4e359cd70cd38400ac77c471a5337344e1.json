@@ -1,0 +1,98 @@
+{
+ "text": "Fi",
+ "finish": "stop",
+ "seconds": 3.48,
+ "usage": {
+  "prompt_tokens": 2016,
+  "total_tokens": 2018,
+  "completion_tokens": 2,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: support reaction components at pinned left end of truss free body diagram\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "0e9ac9a6595416b8e9073ec40b06c1869b9bfecbda6dc86f41d60a5cd29d080b"
+ ],
+ "at": "2026-12-25T23:23:40+0000",
+ "first_tokens": [
+  {
+   "token": "Fi",
+   "logprob": -0.3782,
+   "top": [
+    [
+     "Fi",
+     -0.3782
+    ],
+    [
+     "F",
+     -1.5257
+    ],
+    [
+     "NOT",
+     -3.8665
+    ],
+    [
+     "R",
+     -4.6184
+    ],
+    [
+     "Fl",
+     -5.3645
+    ],
+    [
+     "Not",
+     -5.427
+    ],
+    [
+     "",
+     -5.4446
+    ],
+    [
+     "FI",
+     -5.6575
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.3853,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.3853
+    ],
+    [
+     "↓",
+     -1.7103
+    ],
+    [
+     " ↓",
+     -2.8028
+    ],
+    [
+     "",
+     -3.9234
+    ],
+    [
+     "↑",
+     -4.3423
+    ],
+    [
+     " →",
+     -4.6705
+    ],
+    [
+     " ↑",
+     -5.5123
+    ],
+    [
+     " (",
+     -5.9283
+    ]
+   ]
+  }
+ ]
+}

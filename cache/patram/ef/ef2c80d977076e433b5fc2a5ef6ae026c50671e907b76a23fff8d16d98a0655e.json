@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# RL circuit: example\n\n[Figure: Circuit diagram showing a voltage source Vs connected in series with a resistor R1, an inductor L, and a resistor R2.]\n\n[Figure: Graph of V_s versus time t showing a step function at t_0 = 0 and t_1 = 0.1s, with a value of 10 V.]\n\nR1 = 10 Ω\nR2 = 40 Ω\nL = 0.8 H\nt0 = 0\nt1 = 0.1 s\n\n[Figure: Graph of current i (Amp) versus time (sec) showing a curve rising from 0 to 1, with a dashed line indicating the asymptotic behavior.]\n\nFor t0 < t < t1, i(t) = 1 - exp(-t/τ) Amp.\nConsider t > t1.\n\nIn reality, Vs changes at t = t1,\nand we need to work out the\nsolution for t > t1 separately.\n```",
+ "finish": "stop",
+ "seconds": 42.5,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2178,
+  "completion_tokens": 214,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "bfe195bcb22af24817d04b3f94ac4de8d1bc5485f0206a713d0d75328f64e7a2"
+ ],
+ "at": "2026-12-25T21:38:12+0000"
+}

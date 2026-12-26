@@ -1,0 +1,20 @@
+{
+ "text": "Error-correction learning\nn: discrete time-step\n\ne_k(n) = d_k(n) - y_k(n)\n\nMinimization of\nE(n) = 1/2 Σ e_k^2(n)\n\nΔ w_kj(n) = η e_k(n) x_j(n)\nDelta-rule or Widrow-Hoff rule.\n\nw_kj(n+1) = w_kj(n) + Δ w_kj(n)\nUpdated synaptic weight.\n",
+ "finish": "stop",
+ "seconds": 8.41,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 515,
+  "completion_tokens": 96,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "53733c89e39441851b5803bf67450a44fd6ee77fde5e78ebf8d64d60d451d7fe"
+ ],
+ "at": "2026-12-25T21:25:38+0000"
+}

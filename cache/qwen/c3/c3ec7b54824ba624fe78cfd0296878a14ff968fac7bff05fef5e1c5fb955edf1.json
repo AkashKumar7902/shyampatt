@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image in LaTeX:\n\n```latex\n\\[\n\\eta = \\sqrt{\\gamma U_{\\infty} x}\n\\]\n\\[\n= \\sqrt{cV \\cdot x^{m+1}}\n\\]\n\\[\n= \\sqrt{cV} \\cdot x^{\\frac{m+1}{2}}\n\\]\n\\[\n\\frac{d\\eta}{dx} = \\sqrt{cV} \\cdot (m+1) \\cdot x^{\\frac{m-1}{2}}\n\\]\n\\[\nx \\frac{d\\eta}{dx} = \\frac{x}{\\sqrt{cV}} \\cdot (m+1) \\cdot x^{\\frac{m+1}{2}}\n\\]\n```\n\nThe text on the board appears to be related to fluid dynamics or aerodynamics, specifically dealing with the velocity profile of a boundary layer over a flat plate. The variables \\( \\eta \\), \\( U_{\\infty} \\), \\( c \\), \\( V \\), and \\( m \\) are likely parameters used in the analysis.",
+ "finish": "stop",
+ "seconds": 29.72,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1759,
+  "completion_tokens": 230,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "46a4766453217468a2e969fdc9e1b16646d9821072c0f46c4885d0c2f9248e81"
+ ],
+ "at": "2026-12-25T21:56:45+0000"
+}

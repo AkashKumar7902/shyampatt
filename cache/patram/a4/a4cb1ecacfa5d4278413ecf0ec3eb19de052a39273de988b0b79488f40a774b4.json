@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nNPTEL\n\n$$X(\\omega) = \\int_{0}^{\\infty} dt \\ e^{i\\omega t} \\phi(t)$$\n\n$$u, \\text{Im } X = v$$\n\n$$\\frac{1}{4}$$\n\n$$\\phi(t) = \\int_{t_{\\min}}^{t_{\\max}} dt \\ e^{-t/\\tau} \\sigma(t)$$\n\n$$X = \\frac{\\phi}{\\tau}$$\n\n$$\\text{Re } X = \\int_{t_{\\min}}^{t_{\\max}} dt \\ \\frac{\\sigma(t)}{1 + \\omega^2 t^2}$$\n\nrelaxation\ntime\n```",
+ "finish": "stop",
+ "seconds": 32.06,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2122,
+  "completion_tokens": 158,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "86fdd4cee893a23c60ef128d81aefed1783137b3ba3e519ac10c1442a70b72a0"
+ ],
+ "at": "2026-12-25T21:25:31+0000"
+}

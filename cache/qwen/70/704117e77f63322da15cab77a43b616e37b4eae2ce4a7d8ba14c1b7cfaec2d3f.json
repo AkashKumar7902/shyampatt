@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"final_answer\": {\n    \"value\": \"2\",\n    \"unit\": \"days\"\n  }\n}\n```",
+ "finish": "stop",
+ "seconds": 12.63,
+ "usage": {
+  "prompt_tokens": 1240,
+  "total_tokens": 1269,
+  "completion_tokens": 29,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract the following fields as JSON: {\"final_answer\": \"the last result written by hand, with its unit\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "decaba3055bcd1366e967fe6ff4a628d9aecf73dd84f01768bb1665a0dd8b2d5"
+ ],
+ "at": "2026-12-26T05:25:15+0000"
+}

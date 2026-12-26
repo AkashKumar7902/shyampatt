@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.2,
+ "usage": {
+  "prompt_tokens": 2017,
+  "total_tokens": 2022,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: when are two polynomials equal if they agree at n+1 points\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "c1d6c8c7e1f641acb759b3dd083444fb24af6dc8dd1ff2e0e3d9e30847b51a96"
+ ],
+ "at": "2026-12-25T23:44:41+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0927,
+   "top": [
+    [
+     "NOT",
+     -0.0927
+    ],
+    [
+     "IF",
+     -3.1274
+    ],
+    [
+     "If",
+     -3.4555
+    ],
+    [
+     "Not",
+     -5.3696
+    ],
+    [
+     "The",
+     -6.7797
+    ],
+    [
+     "7",
+     -7.1274
+    ],
+    [
+     "not",
+     -7.8969
+    ],
+    [
+     "NT",
+     -7.9907
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.5479
+    ],
+    [
+     " on",
+     -11.8213
+    ],
+    [
+     " OR",
+     -12.3135
+    ],
+    [
+     " AN",
+     -12.5635
+    ],
+    [
+     " AT",
+     -12.6338
+    ],
+    [
+     "<|im_end|>",
+     -13.1104
+    ],
+    [
+     "ON",
+     -13.3682
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.0723
+    ],
+    [
+     " this",
+     -11.4239
+    ],
+    [
+     " This",
+     -11.6426
+    ],
+    [
+     " THE",
+     -13.0489
+    ],
+    [
+     "This",
+     -13.3614
+    ],
+    [
+     "_this",
+     -13.877
+    ],
+    [
+     " THESE",
+     -14.7754
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.7726
+    ],
+    [
+     " BO",
+     -9.8429
+    ],
+    [
+     " Board",
+     -11.9445
+    ],
+    [
+     "_BOARD",
+     -12.4914
+    ],
+    [
+     "_board",
+     -12.796
+    ],
+    [
+     " board",
+     -13.171
+    ],
+    [
+     " BOOK",
+     -13.8195
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0007,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0007
+    ],
+    [
+     "\n\n",
+     -7.4553
+    ],
+    [
+     ".",
+     -9.6701
+    ],
+    [
+     " —",
+     -11.1858
+    ],
+    [
+     "\n",
+     -11.6076
+    ],
+    [
+     " (",
+     -12.0373
+    ],
+    [
+     "  \n",
+     -12.0998
+    ],
+    [
+     " -",
+     -13.1154
+    ]
+   ]
+  }
+ ]
+}

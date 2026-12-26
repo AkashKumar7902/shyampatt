@@ -1,0 +1,20 @@
+{
+ "text": "## Dispatching Rules.\n\n## Jobshop sched\n\nRule:\n- $n$ jobs\n- $m$ machines\n\nChoose job with smallest processing time\n\nJ1\nJ2\nSPT\nJ3\n\nDo not keep a mlc idle\nwhen there are\nJobs Waiting\n\n| | | |\n|---|---|---|\n| M1(7) | M3(8) | M2(10) |\n| M2(6) | M1(4) | M3(6) |\n| M1(8) | M2(8) | M3 |\n\nNon delay\nSchedules\n\n(71)",
+ "finish": "stop",
+ "seconds": 16.12,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 940,
+  "completion_tokens": 133,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f537537d80b4070f01c120f03dd4b6ea1e3a6d9f17bbc672ae7cbec344870d62"
+ ],
+ "at": "2026-12-25T19:32:46+0000"
+}

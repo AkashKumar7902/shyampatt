@@ -1,0 +1,20 @@
+{
+ "text": "## More examples\n\n| RE | Language |\n|---|---|\n| $01$ | $\\{01\\}$ |\n| $01+1$ | $\\{01, 13\\}$ |\n| $(01+e)1$ | $\\{011, 13\\}$ |\n| $(01+10)^*(e+1)$ | $\\{e, 1, 0, 01, 10, 101, 00, 001, 010, 0101, 100, 1001, 1010, 1010, \\ldots\\}$ |\n\n## Examples (Lang $\\rightarrow$ RE)\n\n| Lang | RE |\n|---|---|\n| $\\{w \\mid w \\text{ has a single } \\}$ | |\n\n## Note:\n\n- For cre\n- there\n- $L(R)$\n- convers\n- We of\n- the +\n- the",
+ "finish": "stop",
+ "seconds": 38.05,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2194,
+  "completion_tokens": 190,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "35eea199725fe7af8090b5857d365ba211977a4781ec8af7c9a952d3c19d13b2"
+ ],
+ "at": "2026-12-26T01:33:35+0000"
+}

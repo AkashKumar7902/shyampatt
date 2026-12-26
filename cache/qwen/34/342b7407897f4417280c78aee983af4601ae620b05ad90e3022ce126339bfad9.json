@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\[\nS = \\bigcap H_i\n\\]\n\n\\[\na x + b y = \\alpha\n\\]\n\n\\[\nc x + d y = \\beta\n\\]\n\n\\[\na x_1 + b y_1 = \\alpha\n\\]\n\n\\[\na x_2 + b y_2 = \\alpha\n\\]\n\n\\[\n\\frac{a}{b} \\left[ \\begin{array}{cc}\nx - x_2 \\\\\ny - y_2\n\\end{array} \\right] = 0\n\\]\n\n\\end{document}\n```\n\nThis LaTeX code should produce a document that matches the mathematical content visible on the board.",
+ "finish": "stop",
+ "seconds": 15.68,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1438,
+  "completion_tokens": 175,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7e835395aa9eccf49885356416d9b04d7eeff1c92e5a2229226ee8bd72e7ec2c"
+ ],
+ "at": "2026-12-26T02:09:40+0000"
+}

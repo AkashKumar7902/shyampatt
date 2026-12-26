@@ -1,0 +1,20 @@
+{
+ "text": "Fast Retransmit\n\n• Treat three duplicate ACKs as a loss\n\t– Retransmit next expected segment\n\t– Some repetition allows for reordering, but still detects loss quickly\n\n<img alt=\"Diagram illustrating Fast Retransmit. A sequence of 10 segments is shown. The first 7 segments are pink, and the last 3 are grey. Below the segments, the labels 'Ack 1 2 3 4 5 5 5 5 5 5' are shown. Two grey boxes represent routers, one on the left and one on the right, with arrows indicating the flow of data between them.\"/>\n\nThe diagram illustrates the Fast Retransmit mechanism. It shows a sequence of 10 segments being transmitted from a source router to a destination router. The first 7 segments are colored pink, and the last 3 are colored grey. Below the segments, the labels 'Ack 1 2 3 4 5 5 5 5 5 5' are shown, indicating the acknowledgments received. Two grey boxes represent routers, one on the left and one on the right, with arrows indicating the flow of data between them.\n\n<img alt=\"A small video frame showing a man with glasses and a dark shirt, likely the instructor, speaking.\"/>\n\nA small video frame showing a man with glasses and a dark shirt, likely the instructor, speaking.\n\nCSE 461 University of Washington\n\n5",
+ "finish": "stop",
+ "seconds": 46.74,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1503,
+  "completion_tokens": 298,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "eafa4168407da19019f2faa51b0eb24570ce232a2e5778ee655adeb67cdd13d3"
+ ],
+ "at": "2026-12-25T20:19:47+0000"
+}

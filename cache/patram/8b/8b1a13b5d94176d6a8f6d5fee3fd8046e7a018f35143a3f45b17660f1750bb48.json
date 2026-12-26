@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nI.I.T. KGP\n\n2. <u>Uniqueness</u> For any pair of input vectors <math>\\vec{x}, \\vec{t} \\in H</math> we have <math>f(\\vec{x}) = f(\\vec{t})</math> if and only if <math>\\vec{x} = \\vec{t}</math>\n\n<img alt=\"Diagram illustrating the uniqueness of the function f. It shows two circles representing input vectors. The left circle contains the vectors \\vec{x} and \\vec{t} with a dot between them, and the label H above it. The right circle contains the vector f(\\vec{x}) with a dot below it. A curved arrow points from the left circle to the right circle, indicating that f(\\vec{x}) is the same as f(\\vec{t}) when \\vec{x} = \\vec{t}.\"/>\n\n3. <u>Continuity</u> For any <math>\\epsilon > 0</math>, there exists <math>\\delta = \\delta(\\epsilon)</math>, such that the condition <math>p_z(\\vec{x}, \\vec{t}) < \\delta \\Rightarrow p_y(f(\\vec{x}), f(\\vec{t})) < \\epsilon</math>",
+ "finish": "stop",
+ "seconds": 28.05,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 1036,
+  "completion_tokens": 268,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4ed1a1296ef71bb8caa611037a5dc39fbe0010fdd72bea7b5845cb704f0724a1"
+ ],
+ "at": "2026-12-25T20:08:51+0000"
+}

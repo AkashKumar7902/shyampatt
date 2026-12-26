@@ -1,0 +1,718 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:13.400 --> 00:00:24.570
+Since we will be using the using the permutation
+group extensively; it is useful to define
+
+00:00:24.570 --> 00:00:31.340
+something from within permutation group first;
+which is called cycle structures. So, we are
+
+00:00:31.340 --> 00:00:37.870
+going towards refining Conjugacy Classes maybe
+we write it down first and then no, but it
+
+00:00:37.870 --> 00:00:43.690
+requires the proving and so on. So, we can
+do it in either order; let us do the conjugacy
+
+00:00:43.690 --> 00:00:48.879
+classes first; it is a very general idea and
+it requires some proving.
+
+00:00:48.879 --> 00:00:56.440
+If you find this discussion to abstract then;
+we will immediately be seeing examples of
+
+00:00:56.440 --> 00:01:07.750
+this in terms of the permutation group. We
+can also motivate it in another way; so one
+
+00:01:07.750 --> 00:01:18.600
+motivation was 
+like the which one did we say not ammonia
+
+00:01:18.600 --> 00:01:33.150
+methane ammonia has similar thing, but it
+has different structure ok. So methane molecule,
+
+00:01:33.150 --> 00:01:52.740
+there are 4 equivalent axes joining H and
+C.
+
+00:01:52.740 --> 00:02:01.720
+The other way of thinking of conjugacy classes
+is what we call similarity transformation
+
+00:02:01.720 --> 00:02:24.540
+in linear algebra. Well, I apologize the bit
+here because, I am talking almost like a mathematicians.
+
+00:02:24.540 --> 00:02:29.560
+For mathematicians examples are more things
+from within mathematics. Ideally we should
+
+00:02:29.560 --> 00:02:36.279
+have some you know concrete thing to give
+in terms of, but let me say I am drawing on
+
+00:02:36.279 --> 00:02:42.870
+what you may be already familiar with or what
+is little more familiar to us already; which
+
+00:02:42.870 --> 00:03:01.579
+is where a linear transformation X on a vector
+matrix X on a vector. So action of a matrix
+
+00:03:01.579 --> 00:03:09.870
+on a vector which is a linear transformation
+on, so, suppose we have M times X equal to
+
+00:03:09.870 --> 00:03:20.389
+Y and now we if we think of this geometrically
+then X has the notion of a vector which we
+
+00:03:20.389 --> 00:03:26.640
+can assign a physical meaning as like a position
+space and M is some kind of a rearrangement
+
+00:03:26.640 --> 00:03:34.469
+of it is components, but if it has to have
+a independent meaning then we can think in
+
+00:03:34.469 --> 00:03:42.859
+terms of the basis and a the action is like
+changing the basis, changing the basis in
+
+00:03:42.859 --> 00:03:48.029
+terms of which we were expressing this. So,
+to cut long story short let me just tell you
+
+00:03:48.029 --> 00:03:57.840
+what I have in mind; suppose we multiply it
+on the left by some transformation S which
+
+00:03:57.840 --> 00:04:14.139
+is also a matrix 
+and we will say non degenerate invertible
+
+00:04:14.139 --> 00:04:31.210
+matrix; one that has an inverse.
+Now, what we can do is we can rewrite this
+
+00:04:31.210 --> 00:04:47.050
+as S M S inverse on S X equal to S Y ok. So,
+if the vector space is transformed using S
+
+00:04:47.050 --> 00:04:53.720
+into from v to v; I mean it is an it is a
+internal transformation automorphism sometimes
+
+00:04:53.720 --> 00:05:26.690
+called; then correspondingly the matrices
+have to be transformed by S M S inverse ok.
+
+00:05:26.690 --> 00:05:49.419
+So, transforms as S M S inverse that is the
+statement. Then the geometric meaning is preserved,
+
+00:05:49.419 --> 00:05:55.069
+it just that you went to some other frame
+which was S times the original, but physically
+
+00:05:55.069 --> 00:06:00.970
+what is happening is the same.
+So, this is meant by a conjugacy relation.
+
+00:06:00.970 --> 00:06:07.250
+So, this is exactly what we are going to propose
+for group elements because group elements
+
+00:06:07.250 --> 00:06:12.120
+although we are writing them as if there an
+independent algebra; we know that secretly
+
+00:06:12.120 --> 00:06:17.550
+they are always going to be realized as operations
+on something. So, they are actually in the
+
+00:06:17.550 --> 00:06:29.330
+class M group elements. So, we proposed for
+group elements conjugacy relation.
+
+00:06:29.330 --> 00:06:54.610
+We say that x and y belonging to G; I jump
+to some other symbols are related are conjugate
+
+00:06:54.610 --> 00:07:23.120
+to each other provided; there exist a g belonging
+to G such that g x g inverse is equal to y
+
+00:07:23.120 --> 00:07:51.389
+and we can check that this requirement is
+a equivalence relation 
+
+00:07:51.389 --> 00:07:58.969
+and I am sure you already started doing it
+in your head checking why this is true, can
+
+00:07:58.969 --> 00:08:06.900
+you write it down what are the things to be
+checked? So, we can check that Reflexivity
+
+00:08:06.900 --> 00:09:07.870
+holds g equal to e. Symmetry, so g inverse
+is the required element and for Transitivity
+
+00:09:07.870 --> 00:09:23.260
+suppose g 1 x g 1 inverse equal to y and g
+2 y g 2 inverse equal to z; then we can see
+
+00:09:23.260 --> 00:09:44.350
+immediately that g 2 g 1 x g 1 inverse g 2
+inverse is equal to nothing but g 2 y g 2
+
+00:09:44.350 --> 00:09:53.150
+inverse is equal to z right because I this
+is nothing but y.
+
+00:09:53.150 --> 00:10:03.760
+But then I rearrange this to write it as g
+2 g 1 on x and g 1 inverse g 2 inverse on
+
+00:10:03.760 --> 00:10:20.600
+x g 2 x inverse equal to z; that is to say
+g 2 g 1 x g 2 g 1 inverse because g 1 inverse
+
+00:10:20.600 --> 00:10:27.570
+g 2 g 1 inverse will be equal to g 1 inverse
+g 2 inverse and that is equal to z. So, that
+
+00:10:27.570 --> 00:10:36.390
+is verifies transitivity. The beauty of this
+proof is that it uses up all the properties
+
+00:10:36.390 --> 00:10:50.650
+of the group G; group G has to have the identity
+element ok, it has to have inverse. So, that
+
+00:10:50.650 --> 00:10:58.460
+inverse of inverse is itself and associativity
+is very crucially used here, if I have g 2
+
+00:10:58.460 --> 00:11:07.680
+times this then it becomes g 2 g 1.
+So, all the closure associativity, identity
+
+00:11:07.680 --> 00:11:18.050
+and inverse are all used for proving this
+equivalence relation. The result therefore,
+
+00:11:18.050 --> 00:11:25.200
+is what you would have expected; this conjugacy
+relation is an equivalence relation and therefore,
+
+00:11:25.200 --> 00:11:43.800
+it divides the group G into conjugacy classes.
+
+00:11:43.800 --> 00:12:28.630
+Now note that the conjugacy classes are not
+of the same size; they are all different,
+
+00:12:28.630 --> 00:12:33.640
+but of course you can recover the whole of
+group G as union of the conjugacy classes.
+
+00:12:33.640 --> 00:12:41.980
+The element identity is in it is own equivalence
+class, is it is own conjugacy class because
+
+00:12:41.980 --> 00:12:48.731
+it is it will never get related to anything
+else, e will always related to itself; if
+
+00:12:48.731 --> 00:12:56.160
+you put g e g inverse you will get back e
+regardless of what g you used.
+
+00:12:56.160 --> 00:13:03.220
+So, e can never be converted into anything
+else by this kind of transformation and so
+
+00:13:03.220 --> 00:13:16.730
+e will always constitutes it is own. So, size
+of conjugacy classes 
+
+00:13:16.730 --> 00:13:25.540
+need not be same; size is what is what I mean.
+Sizes of the different conjugacy classes need
+
+00:13:25.540 --> 00:13:37.750
+not be the same, identity element remains
+in it is own equivalence class a conjugacy
+
+00:13:37.750 --> 00:14:09.720
+class.
+More generally if you have an abelian group
+
+00:14:09.720 --> 00:14:15.780
+then an in an abelian group every element
+remains it is in it is own conjugacy class,
+
+00:14:15.780 --> 00:14:22.980
+because in an abelian group any operation
+like this everything commutes. So, x will
+
+00:14:22.980 --> 00:14:29.220
+remain x regardless of what g you use. So,
+in an abelian group every element is in is
+
+00:14:29.220 --> 00:15:07.990
+in it is own conjugacy class.
+
+00:15:07.990 --> 00:15:14.430
+But we will see that; for the non abelian
+groups the conjugacy class proves to be a
+
+00:15:14.430 --> 00:15:20.161
+very powerful idea because you can in fact,
+think of only the members from each. So, you
+
+00:15:20.161 --> 00:15:25.010
+can think of much fewer elements instead of
+having to think of all the elements, all the
+
+00:15:25.010 --> 00:15:30.090
+elements belonging to the same conjugacy class
+you can treat as essentially 1. 1 representative
+
+00:15:30.090 --> 00:15:36.490
+from it will be enough for thinking whatever
+you are trying to think; also we will see
+
+00:15:36.490 --> 00:15:42.490
+some very useful technical things which have
+to do with the representation; when they get
+
+00:15:42.490 --> 00:15:46.520
+represented also there is a uniformity in
+the representation.
+
+00:15:46.520 --> 00:15:54.970
+So, now we will see an example. Unfortunately
+as I say a technical example of conjugacy
+
+00:15:54.970 --> 00:16:03.260
+classes in the case of permutation group.
+So, let us return to the symmetric groups;
+
+00:16:03.260 --> 00:16:24.270
+for this purpose we first develop the idea
+of cycles in a permutation group. Quite simply
+
+00:16:24.270 --> 00:17:00.190
+put we let us start with an example. Suppose
+we have S 8 and I pick 3 5 7 1 2 8 4 6. So,
+
+00:17:00.190 --> 00:17:09.890
+this is some element of S 8; it says the original
+order is permitted into this order.
+
+00:17:09.890 --> 00:17:28.230
+Now, we see what happens here is that 1 goes
+into 3, but 3 goes into 7 and 7 goes into
+
+00:17:28.230 --> 00:17:41.930
+4 and 4 goes into 1. So, we have this sequence
+1 goes to 3 goes to 7 goes to 4 and goes back
+
+00:17:41.930 --> 00:17:52.310
+to 1. So, this is like a sub permutation;
+permutation on a subset and this thing did
+
+00:17:52.310 --> 00:18:02.040
+not involve any of the other elements. What
+you can see is that if you square this element,
+
+00:18:02.040 --> 00:18:07.940
+take square of this element multiplied by
+itself all it will do is it at slided 1 to
+
+00:18:07.940 --> 00:18:16.930
+3 first, now it will slide 1 to 7 and it will
+slide 3 to 4 ok, but it will basically slide
+
+00:18:16.930 --> 00:18:24.840
+these among themselves. If you take higher
+powers of this particular element of S 8 all
+
+00:18:24.840 --> 00:18:32.240
+that will happen to this cycle is that the
+cycle will continue within itself ok. It did
+
+00:18:32.240 --> 00:18:37.650
+not touch any of the other element so, let
+us see the fate of the others, so 2 went to
+
+00:18:37.650 --> 00:18:46.030
+5 and 5 went to 2, I am sorry to color it
+all up ok.
+
+00:18:46.030 --> 00:18:56.200
+So, 2 goes to 5, but 5 goes back to 2. So,
+that is another cycle and now we have covered
+
+00:18:56.200 --> 00:19:04.900
+1 2 3 4 5 and only 6 and 8 are remaining and
+obligingly they are going into each other.
+
+00:19:04.900 --> 00:19:16.410
+So, 6 goes to 8 and 8 goes into 6. So, we
+have one more cycle which is 6 goes into 8
+
+00:19:16.410 --> 00:19:23.210
+and 8 goes into 6.
+So, we write the cycle notation then is to
+
+00:19:23.210 --> 00:19:51.120
+identify such cycles and then only write 1
+3 7 4 2 5 and 6 8. This is what we write;
+
+00:19:51.120 --> 00:20:01.900
+so the same element if you want to call it
+let us call this pi 1, we call pi 1 equal
+
+00:20:01.900 --> 00:20:10.721
+to this. So, pi 1 of course, the standard
+way of writing is this long way, but we can
+
+00:20:10.721 --> 00:20:16.640
+also write it out simply by its cycle structure.
+It is the element that is going to send 1
+
+00:20:16.640 --> 00:20:21.260
+into 3, 3 into 7 and other ok. So, this is
+another way of writing it.
+
+00:20:21.260 --> 00:20:26.710
+And you can see that if I square this element
+what will happen? It will just slide this
+
+00:20:26.710 --> 00:20:33.100
+among themselves again; 2 has gone to 5, 5
+will go to 2, again 2 will go to 5, 5 will
+
+00:20:33.100 --> 00:20:39.490
+go to 2. So, higher powers of this will maintain
+the cycle structure, it will not alter the
+
+00:20:39.490 --> 00:20:48.260
+cycle structure. So in fact, that is the I
+mean I wrote is an example, but the more formal
+
+00:20:48.260 --> 00:20:52.970
+way of defining cycle structure is to define
+it like this.
+
+00:20:52.970 --> 00:21:02.320
+You say that take an element pi of the permutation
+group and if you find that a pi to the power
+
+00:21:02.320 --> 00:21:09.160
+some pi and look at one of the objects it
+is action on one of the objects and then look
+
+00:21:09.160 --> 00:21:17.300
+at the action of higher powers of pi on that
+same object, because the whole set as is exhaustible
+
+00:21:17.300 --> 00:21:25.220
+it is finite, at some point pi to the power
+r must return that element to itself; that
+
+00:21:25.220 --> 00:21:32.950
+is called the size of the cycle. This is called
+cycle of the pi then has a contains 1 cycle
+
+00:21:32.950 --> 00:21:39.940
+of size r and then you take another element
+which is not in any in your first cycle, again
+
+00:21:39.940 --> 00:21:44.680
+take higher powers of pi in it will find a
+shorter or longer another cycle.
+
+00:21:44.680 --> 00:21:51.860
+So, the more formal way of defining actually
+relays on the fact that; the same element
+
+00:21:51.860 --> 00:21:57.640
+pi raised to higher power is going to only
+cycle the elements of 1 cycle among themselves
+
+00:21:57.640 --> 00:22:03.410
+and therefore, bring them back to original
+order at some at some power r and that power
+
+00:22:03.410 --> 00:22:10.820
+r is actually the size of the cycle.
+So, if you do pi 1 squared; it is going to
+
+00:22:10.820 --> 00:22:19.200
+bring 2 5 back to 2 5 5 to back to 2 5. So,
+this is cycle of size 2 because pi 1 raised
+
+00:22:19.200 --> 00:22:26.270
+to power 2 returns this pair or this list
+of elements to itself. This is cycle of size
+
+00:22:26.270 --> 00:22:32.720
+2 because, pi square is going to do this is
+cycle of size 4 because you will have to raise
+
+00:22:32.720 --> 00:22:38.970
+pi to power 4 to restore this set of elements
+to their original order. So, this is how actually
+
+00:22:38.970 --> 00:22:46.480
+the a cycle is formally defined.
+
+00:22:46.480 --> 00:23:06.050
+So, we already have an intuitive idea what
+a cycle is, but what we say is that given
+
+00:23:06.050 --> 00:23:32.093
+pi consider its effect on a specific 
+member of the what is the space; the base
+
+00:23:32.093 --> 00:23:36.260
+space not the base space of the; what is it
+called?
+
+00:23:36.260 --> 00:23:39.690
+Student: Carrier space.
+Carrier space thank you of the carrier space
+
+00:23:39.690 --> 00:24:12.670
+pi of let us say 1 for example pi of 1. Then
+if r is the smallest number; such that pi
+
+00:24:12.670 --> 00:24:42.840
+to the power r of 1 is equal to 1 then 1 is
+said to belong to a cycle of size r. So, in
+
+00:24:42.840 --> 00:25:03.290
+general pi will split up into 
+contain several cycles 
+
+00:25:03.290 --> 00:25:25.080
+of sizes r 1, r 2 etc.
+Starting with distinct members of the carrier
+
+00:25:25.080 --> 00:25:49.000
+space; so the important fact we are moving
+towards proving is that, once you represent
+
+00:25:49.000 --> 00:25:56.040
+elements of the permutation group as in the
+cycle notation what you will find is that
+
+00:25:56.040 --> 00:26:03.900
+under conjugate transformation the cycle structure
+does not change. So, let me write it ok; so
+
+00:26:03.900 --> 00:26:13.020
+we shall see that.
+
+00:26:13.020 --> 00:26:34.270
+Conjugacy classes 
+in S n are subsets with same cycle structure
+
+00:26:34.270 --> 00:26:57.720
+for its elements. So, to begin with and just
+to get a little familiar with this whole thing;
+
+00:26:57.720 --> 00:27:15.309
+let us take an example where we are not actually
+going to do conjugacy relation, but just multiplication.
+
+00:27:15.309 --> 00:27:37.260
+So, the our example is S 8. pi 1 as before
+maybe I should try to be a little compact
+
+00:27:37.260 --> 00:28:02.270
+so that I can fit over here pi 2; so 1 4 should
+be reached here so 2 3 4 5 6 7 8 1 and so
+
+00:28:02.270 --> 00:28:17.970
+here what we what I have written on the previous
+page which is 3 5 7 1 2 8 4 6 and pi 2 has
+
+00:28:17.970 --> 00:28:31.870
+2 5 6 8 1 7 4 3.
+So, first what are the cycle structures? So
+
+00:28:31.870 --> 00:29:15.960
+rewrite the elements in cycle notation, sorry
+8 (3 6 7 4 8 ) in fact, this is the long cycle
+
+00:29:15.960 --> 00:29:24.820
+and 8 goes back to 3 so that is what. So,
+it this is a element with 3 cycles and this
+
+00:29:24.820 --> 00:29:32.040
+has only 2 cycles; there is 1 long cycle in
+that. Now suppose we take pi 1 o pi 2 sorry
+
+00:29:32.040 --> 00:29:51.280
+pi 2 o pi 1 first; how do we do this? We want
+to be able to cancel 
+
+00:29:51.280 --> 00:30:13.460
+this with this. So, pi 1 I write over here;
+now pi 2 is here what I do is I write out
+
+00:30:13.460 --> 00:30:22.350
+pi 2 in such a way that the top row is exactly
+in same order as this row and transposing
+
+00:30:22.350 --> 00:30:32.101
+the corresponding bottom element with it.
+So, I need 3 first 3 has 6 below it, then
+
+00:30:32.101 --> 00:30:53.880
+I need 2; 2 has 5 below it, then I have sorry
+3 5 so 5 so 1 let me write it out here 1 2
+
+00:30:53.880 --> 00:31:01.450
+8 4 6 ok. So I so I write this row exactly
+over here and then here I pick the corresponding
+
+00:31:01.450 --> 00:31:16.919
+columns. So, 3 goes to 6, 5 goes to 1, 7 goes
+to 4, 1 goes to 2, 2 goes to 5, 8 goes to
+
+00:31:16.919 --> 00:31:30.679
+3, 4 goes to 8 and 6 goes to 7 right. Now
+we can cancel out the upper row here with
+
+00:31:30.679 --> 00:31:49.990
+the bottom row here and it produces the equivalent
+permutation which is 1 2 3 4 5 6 7 8 6 1 4
+
+00:31:49.990 --> 00:32:03.160
+2 5 3 8 7.
+Now what is this in cycle notation? Well it
+
+00:32:03.160 --> 00:32:21.559
+is 1 6, 6 goes to 3, 3 goes to 4, 4 goes to
+2 and 2 goes to 1. So, that is 1 cycle and
+
+00:32:21.559 --> 00:32:35.810
+now 1 2 3 4 have been exhausted so 5, 5 remains
+5 then 6 is already used up and 7 and 8 get
+
+00:32:35.810 --> 00:32:42.120
+exchanged. Sometimes in cycle notation this
+5 is not written, what is not been changed
+
+00:32:42.120 --> 00:32:58.120
+is sometimes not written. So 
+in fact often not written 
+
+00:32:58.120 --> 00:33:09.990
+in cycle notation; so they will write only
+the nontrivial cycles whatever is not in the
+
+00:33:09.990 --> 00:33:18.990
+list of listed cycles is not changing that
+is all it means I also wanted to make a comment
+
+00:33:18.990 --> 00:33:25.480
+here that I introduce transpositions by just
+saying you exchange pair wise I have to do
+
+00:33:25.480 --> 00:33:29.500
+lot of things like this.
+Now, that we have different cycles a little
+
+00:33:29.500 --> 00:33:37.090
+more formally I can tell you that, transposition
+is essentially cycle of size 2 ok. So, it
+
+00:33:37.090 --> 00:33:42.440
+makes it a little more rigorous what we meant
+by transposition and we can check that every
+
+00:33:42.440 --> 00:33:49.760
+possible cycle of any size can be written
+as a product of transposition; say products
+
+00:33:49.760 --> 00:33:56.270
+of 2 cycles. So, those things tie up with
+what we have been talking about earlier. Now
+
+00:33:56.270 --> 00:34:02.410
+well if we spend a few minutes more then we
+will see something useful which is do the
+
+00:34:02.410 --> 00:34:05.010
+multiplication in reverse order.
+
+00:34:05.010 --> 00:34:29.859
+So, next consider pi 1 o pi 2 so I am I hope
+you are enjoying this game. So, pi 2 we write
+
+00:34:29.859 --> 00:34:44.479
+out as is 
+
+00:34:44.479 --> 00:34:57.479
+now pi 1 has to be written, but before writing
+it I put this at the top and then from pi
+
+00:34:57.479 --> 00:35:15.039
+1 read off the corresponding columns. So 5,
+5 goes to 2, 6 goes to 8, 8 goes to 6, 1 goes
+
+00:35:15.039 --> 00:35:29.730
+to 3, 7 goes 4, 4 goes to 1, 3 goes to 7.
+Now, we cancel out the commons layout of the
+
+00:35:29.730 --> 00:35:41.710
+permutation and so we get the answer (1 2
+3 4 5 6 7 8) actually the 8 is pitch so that
+
+00:35:41.710 --> 00:35:48.059
+it does not if you take smaller I mean you
+can work with 5 also, but sometimes it looks
+
+00:35:48.059 --> 00:35:55.489
+like accidental and you begin to repeat things.
+So, it is better to have lot of elements around.
+
+00:35:55.489 --> 00:36:18.650
+So it becomes (5 2 8 6 3 4 1 7) and what does
+that become in cycle notation? (1 5 3 8 7)
+
+00:36:18.650 --> 00:36:29.289
+that is 1 cycle 2 goes to 2 and 3 4, 4 goes
+to 6 and 6 goes to 4.
+
+00:36:29.289 --> 00:36:38.660
+Now, what we observe is that of course, pi
+2 pi 1 is not same as pi 1 pi 2 they are different
+
+00:36:38.660 --> 00:36:46.789
+elements, but the cycle structures are identical.
+So, the order of multiplication produce the
+
+00:36:46.789 --> 00:36:53.180
+same cycle structure. So, this is going to
+be useful for proving that conjugacy classes
+
+00:36:53.180 --> 00:36:57.450
+all have exactly same cycle structure ok.
+So, we will continue next time.
+

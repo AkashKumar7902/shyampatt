@@ -1,0 +1,20 @@
+{
+ "text": "At any point in the material\n\n<math display=\"block\">\\frac{g\\mu_n n\\mathcal{E}}{g} + \\frac{gD_n}{g} \\frac{dn}{dx} = 0</math>\n\nFor non-degenerate semiconductor\n\n<math display=\"block\">n = N_c \\exp\\left(\\frac{E_c - G_F}{kT}\\right)</math>\n\n<math display=\"block\">\\mathcal{E} = \\frac{1}{g} \\frac{dE_c}{dx}</math>\n\n<math display=\"block\">g\\mu_n n \\cdot \\frac{1}{g} \\frac{dE_c}{dx} = -g \\frac{D_n}{kT} \\frac{dn}{dx}</math>\n\n<math display=\"block\">\\frac{\\mu_n}{D_n} = -\\frac{g}{kT}</math>\n\n<math display=\"block\">\\mu_n = 1360 \\text{ cm}^2/\\text{V}\\cdot\\text{s}</math>\n\nat RT; <math>\\frac{kT}{g} = .026\\text{V}</math>\n\n<math display=\"block\">D_n = \\frac{\\mu_n}{(g/kT)} = 1360 \\times .026 = 35 \\text{ cm}^2/\\text{sec}</math>\n\n7 / 20",
+ "finish": "stop",
+ "seconds": 81.26,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3117,
+  "completion_tokens": 297,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cbdc62a660455f6032e258f56c88f61163d6a79e1e2a77070998c95602f4a11d"
+ ],
+ "at": "2026-12-25T20:42:19+0000"
+}

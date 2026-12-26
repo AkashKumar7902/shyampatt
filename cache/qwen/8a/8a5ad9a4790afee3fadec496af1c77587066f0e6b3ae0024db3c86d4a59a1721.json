@@ -1,0 +1,20 @@
+{
+ "text": "DNS Resource Records\n- A zone is comprised of DNS resource records that give information for its domain names\n\n| Type | Meaning |\n|------|---------|\n| SOA  | Start of authority, has key zone parameters |\n| A    | IPv4 address of a host |\n| AAAA (\"quad A\") | IPv6 address of a host |\n| CNAME | Canonical name for an alias |\n| MX   | Mail exchanger for the domain |\n| NS   | Nameserver of domain or delegated subdomain |\n\nCSE 461 University of Washington\n10",
+ "finish": "stop",
+ "seconds": 12.62,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 826,
+  "completion_tokens": 118,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "bd70287786bbea75040e03e7a49b9ae64bb2b203fbd3b7314632a0b98ed6fd9b"
+ ],
+ "at": "2026-12-25T21:29:15+0000"
+}

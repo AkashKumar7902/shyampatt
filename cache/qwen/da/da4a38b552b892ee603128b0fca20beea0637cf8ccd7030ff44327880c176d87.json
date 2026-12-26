@@ -1,0 +1,20 @@
+{
+ "text": "Complication: Spoofing\n\n- Attackers can falsify their IP address\n  - Put fake source address on packets\n  - Historically network doesn’t check\n  - Hides location of the attackers\n  - Called IP address spoofing\n\nFrom: \"Bob\"\nHa ha!\nTrudy\n\nI hate that Bob!\n\nAlice",
+ "finish": "stop",
+ "seconds": 8.36,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 778,
+  "completion_tokens": 70,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "37307930ba4a8b03c12fd23552617e42e81963af982fe74e318f30d845ed90f0"
+ ],
+ "at": "2026-12-25T21:30:41+0000"
+}

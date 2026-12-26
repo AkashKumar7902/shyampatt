@@ -1,0 +1,136 @@
+{
+ "text": "Truss",
+ "finish": "stop",
+ "seconds": 0.99,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2021,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: why are truss members assumed to be two force members carrying only axial load\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "d389c05cf23180236c0eefd8b3f30a23aa10bc7ba19ea54e3682b99c8a1bf071"
+ ],
+ "at": "2026-12-25T23:46:59+0000",
+ "first_tokens": [
+  {
+   "token": "Tr",
+   "logprob": -0.912,
+   "top": [
+    [
+     "Tr",
+     -0.912
+    ],
+    [
+     "NOT",
+     -0.9491
+    ],
+    [
+     "T",
+     -3.0751
+    ],
+    [
+     "Ax",
+     -3.2536
+    ],
+    [
+     "Two",
+     -3.4154
+    ],
+    [
+     "=",
+     -4.3705
+    ],
+    [
+     "A",
+     -4.3983
+    ],
+    [
+     "Not",
+     -4.4081
+    ]
+   ]
+  },
+  {
+   "token": "uss",
+   "logprob": -0.0119,
+   "top": [
+    [
+     "uss",
+     -0.0119
+    ],
+    [
+     "ust",
+     -6.2072
+    ],
+    [
+     "us",
+     -6.4728
+    ],
+    [
+     "act",
+     -7.2501
+    ],
+    [
+     "out",
+     -7.3048
+    ],
+    [
+     "unt",
+     -7.3712
+    ],
+    [
+     "usses",
+     -7.4298
+    ],
+    [
+     "int",
+     -7.4689
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0056,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0056
+    ],
+    [
+     " member",
+     -6.8147
+    ],
+    [
+     " =",
+     -7.135
+    ],
+    [
+     " members",
+     -7.1858
+    ],
+    [
+     "\n",
+     -7.6389
+    ],
+    [
+     " Member",
+     -7.6858
+    ],
+    [
+     "  \n",
+     -8.1897
+    ],
+    [
+     "\n\n",
+     -8.8382
+    ]
+   ]
+  }
+ ]
+}

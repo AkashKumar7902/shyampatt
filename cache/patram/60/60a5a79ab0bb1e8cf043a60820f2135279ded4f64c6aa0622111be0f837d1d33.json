@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\n\\frac{\\partial T}{\\partial x} &= \\frac{2}{\\partial x} \\left[ T_0 + \\theta (T_W - T_A) \\right] \\\\\n&= (T_W - T_A) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{d}{dx} T_W \\\\\n\\frac{\\partial T}{\\partial y} &= \\frac{\\partial}{\\partial y} \\left[ T_0 + \\theta (T_W - T_A) \\right] \\\\\n&= (T_W - T_A) \\frac{\\partial \\theta}{\\partial y} \\\\\n\\frac{\\partial^2 T}{\\partial y^2} &= (T_W - T_A) \\frac{\\partial^2 \\theta}{\\partial y^2}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\n\\mu \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} &= \\kappa \\frac{\\partial^2 T}{\\partial y^2} \\\\\n&+ \\frac{\\mu}{\\rho g} \\left( \\frac{\\partial^2 T}{\\partial y^2} \\right)^2 \\\\\n(T_W - T_A) \\left[ \\mu \\frac{\\partial^2 \\theta}{\\partial x^2} + v \\frac{\\partial \\theta}{\\partial y} \\right] \\\\\n&+ \\theta \\mu \\frac{d}{dx} T_W = \\kappa (T_W - T_A) \\\\\n&+ \\frac{v}{g} \\left( \\frac{\\partial^2 \\theta}{\\partial y^2} \\right)^2 \\\\\n\\frac{d T_W}{d x} &= \\frac{d g}{d x}\n\\end{aligned}\n$$\n\n$$\n\\mu \\frac{\\partial^2 \\theta}{\\partial x^2} + v \\frac{\\partial \\theta}{\\partial y} +\n$$\n```",
+ "finish": "stop",
+ "seconds": 64.83,
+ "usage": {
+  "prompt_tokens": 2441,
+  "total_tokens": 2878,
+  "completion_tokens": 437,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8bbc8f7b7eb0d98aac4bce4d053f59366960f196e6d3e7c5e5f148cdd779ba19"
+ ],
+ "at": "2026-12-25T20:18:54+0000"
+}

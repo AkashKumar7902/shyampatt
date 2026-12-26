@@ -1,0 +1,20 @@
+{
+ "text": "Computer Science and Information Technology (CS1)\nSubject: Programming and Data Structure\nTopic: C programming\n\nQ.63\n2 marks\n\nConsider the following C program:\n\n#include <stdio.h>\nint gate (int n) {\nint d, t, newnum, turn;\nnewnum = turn = 0; t=1;\nwhile (n>t) t *= 10;\nt /= 10;\nwhile (t>0) {\nd = n/t;\nn = n/t;\nt /= 10;\nif (turn) newnum = 10*newnum + d;\nturn = (turn + 1) % 2;\nreturn newnum;\n}\nint main () {\nprintf (\"%d\", gate(14362));\nreturn 0;\n}\n\nThe value printed by the given C program is ______. (Answer in integer)\n\nd\nt\nnewnum\nturn\nn\n1\n4\n2\n0\n14362\n4\n0\n4362\n0\n362\n100\n46\n40+6\n46",
+ "finish": "stop",
+ "seconds": 28.05,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2234,
+  "completion_tokens": 214,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2c151f2471e78fea0378e042a497bb774b00e43238276eb3bcf0eb9c7981c253"
+ ],
+ "at": "2026-12-26T02:40:08+0000"
+}

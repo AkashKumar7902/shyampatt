@@ -1,0 +1,250 @@
+{
+ "text": "T1, T2",
+ "finish": "stop",
+ "seconds": 1.41,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2021,
+  "completion_tokens": 6,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Identify intervals in which the source voltages/currents are constant.\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "af2bf8d759390cebfeceb5aae816fceb5304cd8752d4f95c178f3121e89a1aeb"
+ ],
+ "at": "2026-12-25T23:42:59+0000",
+ "first_tokens": [
+  {
+   "token": "T",
+   "logprob": -0.7076,
+   "top": [
+    [
+     "T",
+     -0.7076
+    ],
+    [
+     "NOT",
+     -1.2443
+    ],
+    [
+     "V",
+     -2.4147
+    ],
+    [
+     "i",
+     -3.9503
+    ],
+    [
+     "+",
+     -4.0734
+    ],
+    [
+     "The",
+     -4.6652
+    ],
+    [
+     "±",
+     -4.798
+    ],
+    [
+     "I",
+     -4.8761
+    ]
+   ]
+  },
+  {
+   "token": "1",
+   "logprob": -0.7223,
+   "top": [
+    [
+     "1",
+     -0.7223
+    ],
+    [
+     "_",
+     -1.2242
+    ],
+    [
+     "₁",
+     -1.568
+    ],
+    [
+     "2",
+     -6.0133
+    ],
+    [
+     " ",
+     -6.1031
+    ],
+    [
+     "<|im_end|>",
+     -6.3062
+    ],
+    [
+     "₂",
+     -6.3687
+    ],
+    [
+     "_{",
+     -7.0641
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.8933,
+   "top": [
+    [
+     ",",
+     -0.8933
+    ],
+    [
+     " T",
+     -1.0809
+    ],
+    [
+     "<|im_end|>",
+     -2.0477
+    ],
+    [
+     "\n",
+     -3.199
+    ],
+    [
+     " and",
+     -3.5096
+    ],
+    [
+     " ",
+     -3.5701
+    ],
+    [
+     "  ",
+     -5.3709
+    ],
+    [
+     "  \n",
+     -5.9295
+    ]
+   ]
+  },
+  {
+   "token": " T",
+   "logprob": -0.0054,
+   "top": [
+    [
+     " T",
+     -0.0054
+    ],
+    [
+     " ",
+     -5.3619
+    ],
+    [
+     "  ",
+     -8.5455
+    ],
+    [
+     "   ",
+     -9.4048
+    ],
+    [
+     " Ts",
+     -9.983
+    ],
+    [
+     " and",
+     -10.483
+    ],
+    [
+     "    ",
+     -10.5142
+    ],
+    [
+     " -",
+     -10.6236
+    ]
+   ]
+  },
+  {
+   "token": "2",
+   "logprob": -0.0007,
+   "top": [
+    [
+     "2",
+     -0.0007
+    ],
+    [
+     "1",
+     -7.8781
+    ],
+    [
+     "_",
+     -9.007
+    ],
+    [
+     "₂",
+     -9.8195
+    ],
+    [
+     " ",
+     -10.6867
+    ],
+    [
+     "3",
+     -10.8899
+    ],
+    [
+     "<|im_end|>",
+     -10.9836
+    ],
+    [
+     "0",
+     -10.9992
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0057,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0057
+    ],
+    [
+     ",",
+     -5.4979
+    ],
+    [
+     "\n",
+     -7.787
+    ],
+    [
+     " (",
+     -8.3222
+    ],
+    [
+     "\n\n",
+     -8.8768
+    ],
+    [
+     " —",
+     -8.9237
+    ],
+    [
+     "  \n",
+     -9.2675
+    ],
+    [
+     " +",
+     -9.6112
+    ]
+   ]
+  }
+ ]
+}

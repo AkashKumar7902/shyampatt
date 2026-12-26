@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a chalkboard with the following elements:\n\n1. A horizontal line.\n2. A vertical line intersecting the horizontal line at the center.\n3. A circle with a letter \"w\" inside it.\n4. Some mathematical symbols and numbers that are partially visible.\n\nHere is the content written on the board in LaTeX format:\n\n```latex\n\\begin{tikzpicture}\n    \\draw (0,0) -- (6,0); % Horizontal line\n    \\draw (3,-6) -- (3,6); % Vertical line\n    \\draw (3,0) circle (0.5); % Circle with radius 0.5 centered at (3,0)\n    \\node at (3,0) {$w$}; % Letter 'w' inside the circle\n    \\node at (8,0) {$2$};\n    \\node at (9,0) {$\\sqrt{2}$};\n    \\node at (10,0) {$\\sqrt{2}$};\n\\end{tikzpicture}\n```\n\nThis LaTeX code should produce a diagram similar to the one shown in the image.",
+ "finish": "stop",
+ "seconds": 30.92,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1502,
+  "completion_tokens": 239,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d9777dead5d0b057dbb3a9df86f59646d8ff4de4fca7f759c333b71d7039ac87"
+ ],
+ "at": "2026-12-25T22:07:09+0000"
+}

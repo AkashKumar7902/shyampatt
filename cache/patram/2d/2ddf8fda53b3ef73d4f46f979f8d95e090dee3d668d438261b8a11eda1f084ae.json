@@ -1,0 +1,20 @@
+{
+ "text": "OCET\nI.I.T. KGP\n\nAvailability / Available energy / Exergy\nof a closed system\n\n<math>W_{max} = ?</math>\n\n<math display=\"block\">\\alpha = \\Delta U + W</math>\n\n<math display=\"block\">\\alpha = U_0 - U_1 + W</math>\n\n<math display=\"block\">(S_0 - S_1) - \\frac{\\alpha}{T_0} \\geq 0</math>\n\n<math display=\"block\">\\alpha \\leq T_0 (S_0 - S_1)</math>\n\n<math display=\"block\">W \\leq U_1 - U_0 + T_0 (S_0 - S_1)</math>\n\n<math display=\"block\">\\leq (U_1 - T_0 S_1) - U_0 - T_0 S_0</math>\n\n<img alt=\"Diagram of a closed system showing energy and entropy changes.\"/>\n\nThe diagram illustrates a closed system with the following components and relationships:\n\n- <b>Left Circle:</b> Contains the variables <math>P_1, T_1, V_1, S_1, U_1</math>. An arrow labeled <math>W</math> points from this circle to the right.\n- <b>Right Circle:</b> Contains the variables <math>P_0, T_0, S_0, V_0, U_0</math>. An arrow labeled <math>\\alpha</math> points from this circle to the left.\n- <b>Bottom:</b> A horizontal line labeled <math>T_0</math> connects the two circles.\n- <b>Bottom Left:</b> The text <math>P_0 T_0</math> is written below the left circle.\n- <b>Bottom Right:</b> The text <math>U_0 - T_0 S_0</math> is written below the right circle.\n\nA hand holding a pen is visible at the bottom right, pointing towards the equations.",
+ "finish": "stop",
+ "seconds": 47.17,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1433,
+  "completion_tokens": 435,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d8b44b40ccbf7b9bda5e6bc19a81d3f99ba52983097a84ca5c8ab94a8eb8556b"
+ ],
+ "at": "2026-12-25T19:36:12+0000"
+}

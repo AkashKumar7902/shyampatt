@@ -1,0 +1,20 @@
+{
+ "text": "Distance Vector Algorithm\n\nEach node maintains a vector of distances (and next hops) to all destinations\n\n1. Initialize vector with 0 (zero) cost to self, <math>\\infty</math> (infinity) to other destinations\n2. Periodically send vector to neighbors\n3. Update vector for each destination by selecting the shortest distance heard, after adding cost of neighbor link\n\t– Use the best neighbor for forwarding\n\n<img alt=\"A man with glasses and a purple shirt speaking.\"/>A photograph of a man with short, light-colored hair and glasses, wearing a purple collared shirt. He is looking directly at the camera with a neutral expression. The background is a plain, light-colored wall with a white door frame visible on the left.\n\nCSE 461 University of Washington\n\n5",
+ "finish": "stop",
+ "seconds": 24.7,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1369,
+  "completion_tokens": 164,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d4f26a105a8ce6b7f32f9b44182654007155d75545c86addb67e910a17afca7f"
+ ],
+ "at": "2026-12-25T20:16:23+0000"
+}

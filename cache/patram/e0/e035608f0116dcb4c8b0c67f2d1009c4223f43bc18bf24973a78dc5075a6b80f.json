@@ -1,0 +1,20 @@
+{
+ "text": "Backward Learning\n\n• Switch forwards frames with a port/address table as follows:\n\t1. To fill the table, it looks at the source address of input frames\n\t2. To forward, it sends to the port, or else broadcasts to all ports\n\n<img alt=\"A man with glasses and a dark jacket speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a dark jacket over a light-colored shirt. He is speaking and looking towards the camera. The background is a plain, light-colored wall.\n\nCSE 461 University of Washington\n\n12",
+ "finish": "stop",
+ "seconds": 15.57,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1323,
+  "completion_tokens": 118,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "822ec46f913ed1a698653f113113cd0833bbfcde81e640fdc2b4582313159ce6"
+ ],
+ "at": "2026-12-25T20:14:14+0000"
+}

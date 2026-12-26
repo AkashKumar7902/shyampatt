@@ -1,0 +1,20 @@
+{
+ "text": "DV/LS Comparison\n\n<table><tr><th>Goal</th><th>Distance Vector</th><th>Link-State</th></tr><tr><td>Correctness</td><td>Distributed Bellman-Ford</td><td>Replicated Dijkstra</td></tr><tr><td>Efficient paths</td><td>Approx. with shortest paths</td><td>Approx. with shortest paths</td></tr><tr><td>Fair paths</td><td>Approx. with shortest paths</td><td>Approx. with shortest paths</td></tr><tr><td>Fast convergence</td><td>Slow – many exchanges</td><td>Fast – flood and compute</td></tr><tr><td>Scalability</td><td>Excellent – storage/compute</td><td>Moderate – storage/compute</td></tr></table>\n\nCSE 461 University of Washington\n\n13",
+ "finish": "stop",
+ "seconds": 37.0,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1404,
+  "completion_tokens": 199,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "700d80bb09302e5b250c0a8ee950fba78939703e4b8fa9a0fb4bc0aad0c91dca"
+ ],
+ "at": "2026-12-25T20:17:13+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"In fact, at a Mach number well above 3.0, due to enormous ram effect it is economical to dispense with the compressor, and hence, also the turbine.\"}",
+ "finish": "stop",
+ "seconds": 17.44,
+ "usage": {
+  "prompt_tokens": 2512,
+  "total_tokens": 2559,
+  "completion_tokens": 47,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: high mach number pe ramjet me compressor aur turbine ki zarurat kyun nahi\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "2ccdc5047857f0e34ce1b5f6bb362758bf1cc8d37c798d2983c1651082dd1c0f"
+ ],
+ "at": "2026-12-26T02:57:46+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0643,
+   "top": [
+    [
+     "{\"",
+     -0.0643
+    ],
+    [
+     "```",
+     -2.9945
+    ],
+    [
+     "{\n",
+     -4.5121
+    ],
+    [
+     "true",
+     -7.8168
+    ],
+    [
+     "[\"",
+     -9.1136
+    ],
+    [
+     "false",
+     -9.2464
+    ],
+    [
+     "{",
+     -9.5355
+    ],
+    [
+     "\"",
+     -9.7933
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.0171
+    ],
+    [
+     " shown",
+     -8.3687
+    ],
+    [
+     "show",
+     -8.4312
+    ],
+    [
+     "seen",
+     -10.7593
+    ],
+    [
+     "sh",
+     -10.8531
+    ],
+    [
+     "answer",
+     -11.0953
+    ],
+    [
+     "shows",
+     -11.8062
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.3624
+    ],
+    [
+     ")\":",
+     -15.1593
+    ],
+    [
+     "\":\"",
+     -15.2531
+    ],
+    [
+     "\\\":",
+     -15.7921
+    ],
+    [
+     "':",
+     -16.2452
+    ],
+    [
+     " true",
+     -16.7296
+    ],
+    [
+     "”:",
+     -16.7609
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0197,
+   "top": [
+    [
+     " true",
+     -0.0197
+    ],
+    [
+     " false",
+     -3.9416
+    ],
+    [
+     " \"",
+     -9.5783
+    ],
+    [
+     "true",
+     -10.2033
+    ],
+    [
+     " null",
+     -12.008
+    ],
+    [
+     " True",
+     -12.7033
+    ],
+    [
+     "false",
+     -13.2736
+    ],
+    [
+     " yes",
+     -14.4455
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0004,
+   "top": [
+    [
+     ",",
+     -0.0004
+    ],
+    [
+     "}",
+     -7.7309
+    ],
+    [
+     ",\"",
+     -12.0747
+    ],
+    [
+     "}\n",
+     -14.0278
+    ],
+    [
+     " \"",
+     -14.77
+    ],
+    [
+     "<|im_end|>",
+     -15.5981
+    ],
+    [
+     "}\n\n",
+     -15.5981
+    ],
+    [
+     ".",
+     -15.6216
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.2212
+    ],
+    [
+     " line",
+     -14.7134
+    ],
+    [
+     " \"_",
+     -14.729
+    ],
+    [
+     " null",
+     -14.8149
+    ],
+    [
+     "<|im_end|>",
+     -15.1665
+    ],
+    [
+     " \".",
+     -15.4712
+    ],
+    [
+     " \"$",
+     -15.6899
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.374
+    ],
+    [
+     " line",
+     -13.8584
+    ],
+    [
+     "Line",
+     -14.0772
+    ],
+    [
+     "the",
+     -15.0537
+    ],
+    [
+     "lines",
+     -15.1709
+    ],
+    [
+     "page",
+     -15.6162
+    ],
+    [
+     "text",
+     -15.749
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.272
+    ],
+    [
+     ")\":",
+     -15.897
+    ],
+    [
+     "”:",
+     -16.6079
+    ],
+    [
+     "**:",
+     -16.7173
+    ],
+    [
+     " \":",
+     -16.7485
+    ],
+    [
+     "':",
+     -16.9985
+    ],
+    [
+     "\">",
+     -17.1392
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0113,
+   "top": [
+    [
+     " \"",
+     -0.0113
+    ],
+    [
+     " null",
+     -4.523
+    ],
+    [
+     " [\"",
+     -8.8336
+    ],
+    [
+     " \"\\\"",
+     -9.2555
+    ],
+    [
+     " \"-",
+     -10.6227
+    ],
+    [
+     " \"\"",
+     -10.8961
+    ],
+    [
+     " \"(",
+     -10.9117
+    ],
+    [
+     " \"...",
+     -11.3883
+    ]
+   ]
+  },
+  {
+   "token": "In",
+   "logprob": -0.2332,
+   "top": [
+    [
+     "In",
+     -0.2332
+    ],
+    [
+     "due",
+     -2.5965
+    ],
+    [
+     "at",
+     -3.409
+    ],
+    [
+     "with",
+     -3.994
+    ],
+    [
+     "it",
+     -4.0008
+    ],
+    [
+     "At",
+     -4.3055
+    ],
+    [
+     "en",
+     -4.701
+    ],
+    [
+     "It",
+     -4.7674
+    ]
+   ]
+  },
+  {
+   "token": " fact",
+   "logprob": -0.0004,
+   "top": [
+    [
+     " fact",
+     -0.0004
+    ],
+    [
+     " the",
+     -9.3652
+    ],
+    [
+     " actual",
+     -10.4823
+    ],
+    [
+     " this",
+     -10.5527
+    ],
+    [
+     " a",
+     -10.8808
+    ],
+    [
+     " effect",
+     -10.9589
+    ],
+    [
+     "fact",
+     -11.2714
+    ],
+    [
+     " facts",
+     -11.4667
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0003,
+   "top": [
+    [
+     ",",
+     -0.0003
+    ],
+    [
+     " ,",
+     -8.4328
+    ],
+    [
+     ".",
+     -11.1828
+    ],
+    [
+     ",\\",
+     -12.1203
+    ],
+    [
+     ",,",
+     -12.5578
+    ],
+    [
+     ";",
+     -12.5578
+    ],
+    [
+     " at",
+     -12.5812
+    ],
+    [
+     ".,",
+     -12.7374
+    ]
+   ]
+  }
+ ]
+}

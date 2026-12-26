@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": true,\n  \"line\": \"Vc\"\n}\n```",
+ "finish": "stop",
+ "seconds": 1.95,
+ "usage": {
+  "prompt_tokens": 1288,
+  "total_tokens": 1309,
+  "completion_tokens": 21,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: RC circuits: Can Vc change “suddenly?”\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "f5253e81482154d941865dd21460bf8dc4f32c6ff86693eb24b86a5560687660"
+ ],
+ "at": "2026-12-25T23:10:26+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Jet Engine Thrust Characteristics\"}",
+ "finish": "stop",
+ "seconds": 10.52,
+ "usage": {
+  "prompt_tokens": 2504,
+  "total_tokens": 2520,
+  "completion_tokens": 16,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: introduction lecture on jet engine thrust and performance parameters\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "490284cdcc0e522bb6dcf0c8cc690fbb994a41d88b76e4d264f4a6399b6809af"
+ ],
+ "at": "2026-12-26T02:59:54+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0362,
+   "top": [
+    [
+     "{\"",
+     -0.0362
+    ],
+    [
+     "```",
+     -3.6513
+    ],
+    [
+     "{\n",
+     -4.9111
+    ],
+    [
+     "true",
+     -7.4345
+    ],
+    [
+     "false",
+     -7.7626
+    ],
+    [
+     "null",
+     -8.2939
+    ],
+    [
+     "\"",
+     -8.7392
+    ],
+    [
+     "[\"",
+     -8.872
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.1694
+    ],
+    [
+     " shown",
+     -8.3413
+    ],
+    [
+     "show",
+     -8.4194
+    ],
+    [
+     "seen",
+     -10.1382
+    ],
+    [
+     "sh",
+     -10.4272
+    ],
+    [
+     "answer",
+     -10.9116
+    ],
+    [
+     "shows",
+     -11.9585
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.6669
+    ],
+    [
+     ")\":",
+     -14.8309
+    ],
+    [
+     "\":\"",
+     -15.0966
+    ],
+    [
+     " false",
+     -15.3544
+    ],
+    [
+     "\\\":",
+     -15.8856
+    ],
+    [
+     "':",
+     -16.2137
+    ],
+    [
+     " true",
+     -16.2606
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0862,
+   "top": [
+    [
+     " true",
+     -0.0862
+    ],
+    [
+     " false",
+     -2.4979
+    ],
+    [
+     " \"",
+     -8.3035
+    ],
+    [
+     "true",
+     -9.9559
+    ],
+    [
+     " null",
+     -10.3543
+    ],
+    [
+     " True",
+     -11.909
+    ],
+    [
+     "false",
+     -11.9168
+    ],
+    [
+     " yes",
+     -12.6121
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0021,
+   "top": [
+    [
+     ",",
+     -0.0021
+    ],
+    [
+     "}",
+     -6.1771
+    ],
+    [
+     ",\"",
+     -12.2045
+    ],
+    [
+     "}\n",
+     -13.4232
+    ],
+    [
+     "}\n\n",
+     -14.3685
+    ],
+    [
+     "<|im_end|>",
+     -14.3998
+    ],
+    [
+     " \"",
+     -14.5795
+    ],
+    [
+     " (\"",
+     -15.3217
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"_",
+     -13.6785
+    ],
+    [
+     " \"(",
+     -13.9128
+    ],
+    [
+     " line",
+     -14.116
+    ],
+    [
+     " null",
+     -14.1785
+    ],
+    [
+     "<|im_end|>",
+     -14.2566
+    ],
+    [
+     " \"\\\"",
+     -14.9363
+    ],
+    [
+     " \".",
+     -14.9988
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -11.6106
+    ],
+    [
+     "Line",
+     -13.095
+    ],
+    [
+     "the",
+     -13.2278
+    ],
+    [
+     " line",
+     -13.3528
+    ],
+    [
+     "l",
+     -14.8216
+    ],
+    [
+     "text",
+     -14.9153
+    ],
+    [
+     "lines",
+     -14.9778
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -12.2682
+    ],
+    [
+     "_or",
+     -14.565
+    ],
+    [
+     " null",
+     -14.565
+    ],
+    [
+     "_label",
+     -14.9557
+    ],
+    [
+     ")\":",
+     -15.0104
+    ],
+    [
+     "**:",
+     -15.2525
+    ],
+    [
+     " \":",
+     -15.2994
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0402,
+   "top": [
+    [
+     " \"",
+     -0.0402
+    ],
+    [
+     " null",
+     -3.2505
+    ],
+    [
+     " [\"",
+     -7.6899
+    ],
+    [
+     " \"\\\"",
+     -9.9048
+    ],
+    [
+     " {\"",
+     -10.2954
+    ],
+    [
+     " \"(",
+     -10.8813
+    ],
+    [
+     " \"\"",
+     -10.9751
+    ],
+    [
+     "null",
+     -11.1704
+    ]
+   ]
+  },
+  {
+   "token": "Jet",
+   "logprob": -0.0969,
+   "top": [
+    [
+     "Jet",
+     -0.0969
+    ],
+    [
+     "Take",
+     -3.5481
+    ],
+    [
+     "L",
+     -3.6536
+    ],
+    [
+     "J",
+     -4.1868
+    ],
+    [
+     "Sea",
+     -5.22
+    ],
+    [
+     "The",
+     -6.1731
+    ],
+    [
+     "the",
+     -6.7708
+    ],
+    [
+     "take",
+     -6.9231
+    ]
+   ]
+  },
+  {
+   "token": " Engine",
+   "logprob": -0.0107,
+   "top": [
+    [
+     " Engine",
+     -0.0107
+    ],
+    [
+     " Aircraft",
+     -4.8905
+    ],
+    [
+     " Prop",
+     -7.123
+    ],
+    [
+     " engine",
+     -7.2284
+    ],
+    [
+     " Air",
+     -8.1308
+    ],
+    [
+     " aircraft",
+     -8.7714
+    ],
+    [
+     " Engines",
+     -9.3144
+    ],
+    [
+     " ENGINE",
+     -9.3612
+    ]
+   ]
+  },
+  {
+   "token": " Thr",
+   "logprob": -0.0006,
+   "top": [
+    [
+     " Thr",
+     -0.0006
+    ],
+    [
+     " Th",
+     -7.6344
+    ],
+    [
+     " thrust",
+     -9.275
+    ],
+    [
+     " THR",
+     -12.5094
+    ],
+    [
+     " Threat",
+     -12.775
+    ],
+    [
+     " Trust",
+     -13.1344
+    ],
+    [
+     " ",
+     -13.361
+    ],
+    [
+     " Threshold",
+     -13.3688
+    ]
+   ]
+  }
+ ]
+}

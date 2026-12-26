@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nI.I.T. KGP\n\nGeneralized Hebbian Algorithm (<u>GHA</u>).\n\n<math display=\"block\">\\Delta w_{ji}(n) = \\eta y_j(n) \\left[ x_i(n) - \\sum_{k=1}^j w_{ki}(n) y_k(n) \\right] \\dots (2)</math>\n\n<math display=\"block\">i = 1, 2, \\dots, m</math>\n\n<math display=\"block\">j = 1, 2, \\dots, \\ell</math>\n\n<math display=\"block\">\\Delta w_{ji}(n) = \\eta y_j(n) \\left[ x'_i(n) - w_{ji}(n) y_j(n) \\right] \\quad i = 1, 2, \\dots, m \\quad j = 1, 2, \\dots, \\ell \\quad \\dots (3)</math>\n\n<math display=\"block\">x'_i(n) = x_i(n) - \\sum_{k=1}^{j-1} w_{ki}(n) y_k(n)</math>\n\n<math display=\"block\">\\Delta w_{ji}(n) = \\eta y_j(n) x''_i(n) \\quad x''_i(n) = x'_i(n) - w_{ji}(n) y_j(n)</math>",
+ "finish": "stop",
+ "seconds": 39.52,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1297,
+  "completion_tokens": 299,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "51d3de0a1452869eca6596d26a7aa9980a27eab78023e3753424371e4678f6ab"
+ ],
+ "at": "2026-12-25T20:10:14+0000"
+}

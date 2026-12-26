@@ -1,0 +1,20 @@
+{
+ "text": "Wiener solution\n\n\\[\n\\vec{w}_0 = \\lim_{n \\to \\infty} \\vec{w}(n+1)\n\\]\n\n\\[\n= \\lim_{n \\to \\infty} \\left( \\vec{x}^T(n) \\vec{x}(n) \\right)^{-1} \\vec{x}^T(n) \\vec{d}(n)\n\\]\n\n\\[\n= \\lim_{n \\to \\infty} \\frac{1}{n} \\left( \\vec{x}^T(n) \\vec{x}(n) \\right)^{-1} \\lim_{n \\to \\infty} \\frac{1}{n} \\vec{x}^T(n) \\vec{d}(n)\n\\]\n\n\\[\n= \\rho_x^{-1} \\int \\vec{x} d\\vec{x}\n\\]\n\n\\[\nR_x^{-1} = \\lim_{n \\to \\infty} \\left[ \\frac{1}{n} \\vec{x}^T(n) \\vec{x}(n) \\right]^{-1}\n\\]",
+ "finish": "stop",
+ "seconds": 19.21,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 656,
+  "completion_tokens": 237,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3d31e058c1d404922dbed564845490eaed1c649fc2b2239777cfc89df7b0b47c"
+ ],
+ "at": "2026-12-25T21:24:25+0000"
+}

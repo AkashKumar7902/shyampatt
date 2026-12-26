@@ -1,0 +1,20 @@
+{
+ "text": "A thick steel plate containing 0.1 wt.% C is carburized at 950 °C. The plate's surface carbon concentration is maintained at 1.1 wt.% C. After 9 hours, the depth (in mm) below the surface at which the carbon concentration is 0.6 wt.% C will be: 0.42 (round off to 2 decimal places).\n\nGiven: Diffusivity of carbon in γ-Fe at 950 °C = 1.6 x 10⁻¹¹ m² s⁻¹\n\nError function table:\n\n| z | 0.35 | 0.40 | 0.45 | 0.50 | 0.55 | 0.60 |\n|---|---|---|---|---|---|---|\n| erf(z) | 0.3794 | 0.4284 | 0.4755 | 0.5205 | 0.5633 | 0.6039 |\n\n[Figure: A hand-drawn diagram of a rectangular plate. The left edge is labeled $x=0$. A horizontal line at the top is labeled $C_s$ (surface concentration). A horizontal line at the right edge is labeled $C_0$ (bulk concentration). A curve starts at $C_s$ and decreases to $C_0$ as it moves right. An arrow points from the right edge to the text \"tve'x'\"]\n\nReference:\nPrinciples of Physical Metallurgy, Mod-01 Lecture-37, by Prof. R.N. Ghosh\n\n$$C(x,t) = A + B \\operatorname{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$$\n\n9 hours $\\Rightarrow$ 9 x 60 x 60 seconds\n\n$$C(x,t) = C_0 - (C_0 - C_s) \\operatorname{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$$\n\n$\\Rightarrow$ 0.6 = 0.1 - (0.1 - 1.1) $\\operatorname{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$\n\n$\\Rightarrow$ (0.6 - 0.1) = +1.0 $\\operatorname{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$\n\n$\\Rightarrow$ 0.5 = $\\operatorname{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$\n\n$\\Rightarrow$ $\\frac{x}{2\\sqrt{Dt}}$ = 0.5\n\n$\\Rightarrow$ $x = \\sqrt{Dt}$\n\n$\\Rightarrow$ $x = \\sqrt{1.6 \\times 10^{-11} \\times 9 \\times 3600}$\n\n$\\Rightarrow$ $7.2 \\times 10^{-5}$ m\n\n$\\Rightarrow$ 0.42 mm",
+ "finish": "stop",
+ "seconds": 98.9,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2642,
+  "completion_tokens": 622,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "77b3427b5a6b4ee9557a27d1666a5d80d7f8f22f4336ea93381240a93f8d0eb9"
+ ],
+ "at": "2026-12-26T00:48:15+0000"
+}

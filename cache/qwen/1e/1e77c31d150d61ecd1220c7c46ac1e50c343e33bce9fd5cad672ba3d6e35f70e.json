@@ -1,0 +1,20 @@
+{
+ "text": "RL circuit: example\n\nR1 = 10 Ω\nR2 = 40 Ω\nL = 0.8 H\nt0 = 0\nt1 = 0.1 s\n\ni(t) = 0.632 exp[-(t - t1)/τ] A.\n\nCombining the solutions for t0 < t < t1 and t > t1, we get\n\ni (Amp)\n1\n0.5\n0\n-0.5\n-1\n0   0.2   0.4   0.6   0.8\ntime (sec)\n\ni (Amp)\n1\n0.5\n0\n-0.5\n-1\n0   0.2   0.4   0.6   0.8\ntime (sec)\n\n(SEQUEL file: ee101_rl1.sqproj)\n\nM. B. Patil, IIT Bombay",
+ "finish": "stop",
+ "seconds": 20.98,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1433,
+  "completion_tokens": 209,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "27b0940439dfcd4beb5bd40e53da10e94f3229eaed614af3c8cd3bd50bc8ad83"
+ ],
+ "at": "2026-12-25T22:17:17+0000"
+}

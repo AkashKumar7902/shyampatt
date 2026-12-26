@@ -1,0 +1,20 @@
+{
+ "text": "```latex\n\\begin{align*}\n\\frac{\\partial^2 \\tau}{\\partial y^2} &= C_{TW} \\\\\n\\frac{u \\frac{\\partial \\theta}{\\partial x} + v \\frac{\\partial \\theta}{\\partial y} + \\frac{u_0}{G} \\frac{dG}{dx}}{u \\frac{\\partial u}{\\partial x} + v \\frac{\\partial u}{\\partial y} + \\frac{u_0}{G} \\frac{dG}{dx}} &= \\left( \\frac{\\partial \\theta}{\\partial y} \\right)^2 \\\\\n&+ \\frac{v}{c_p (\\tau_w - \\tau)} \\left( \\frac{\\partial u}{\\partial y} \\right)\n\\end{align*}\n\n\\begin{align*}\n[u_0 f'] \\left[ \\theta' \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f' \\eta \\frac{\\partial \\eta}{\\partial x} + f \\frac{d \\eta}{dx} \\right] \\theta' \\sqrt{\\frac{u_0}{v_x}} + \\frac{u_0 f' \\theta}{G} \\frac{dG}{dx} \\\\\n= \\alpha \\cdot \\frac{u_0}{v_x} \\cdot \\theta'' + \\frac{v}{c_p (\\tau_w - \\tau)} \\cdot \\frac{u_0^3}{v_x^3} (f'')^2\n\\end{align*}\n\n\\begin{align*}\n\\eta = \\sqrt{\\nu u_{\\infty x}} &\\quad u_{\\infty} = c x^m \\quad \\eta = \\sqrt{\\frac{u_{\\infty}}{v_x}} \\\\\n\\nu x \\cdot \\eta &\\quad \\eta = \\frac{\\eta}{v_x} = \\sqrt{u_{\\infty}}\n\\end{align*}\n```",
+ "finish": "stop",
+ "seconds": 35.55,
+ "usage": {
+  "prompt_tokens": 2927,
+  "total_tokens": 3363,
+  "completion_tokens": 436,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3476ec96518f30380fa642ad0ff18f2e1ed2f81d70e30b6a8214e592a45e7eb8"
+ ],
+ "at": "2026-12-25T21:54:08+0000"
+}

@@ -1,0 +1,326 @@
+{
+ "text": "L dI/dt + RI",
+ "finish": "stop",
+ "seconds": 1.69,
+ "usage": {
+  "prompt_tokens": 2017,
+  "total_tokens": 2025,
+  "completion_tokens": 8,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: how to join rising and decaying current parts for full RL pulse response\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "8c721e2bd2481bfee474b257ca6cc8786801710bce7d4e22407ee4f14981ab08"
+ ],
+ "at": "2026-12-25T23:37:53+0000",
+ "first_tokens": [
+  {
+   "token": "L",
+   "logprob": -0.0928,
+   "top": [
+    [
+     "L",
+     -0.0928
+    ],
+    [
+     "NOT",
+     -2.7178
+    ],
+    [
+     "LC",
+     -4.8672
+    ],
+    [
+     "LR",
+     -5.2696
+    ],
+    [
+     "LTR",
+     -7.0078
+    ],
+    [
+     "I",
+     -7.25
+    ],
+    [
+     "V",
+     -7.336
+    ],
+    [
+     "Not",
+     -7.8907
+    ]
+   ]
+  },
+  {
+   "token": " d",
+   "logprob": -0.1406,
+   "top": [
+    [
+     " d",
+     -0.1406
+    ],
+    [
+     " (",
+     -2.8115
+    ],
+    [
+     " di",
+     -3.166
+    ],
+    [
+     " *",
+     -5.0488
+    ],
+    [
+     "d",
+     -5.6543
+    ],
+    [
+     " DI",
+     -5.8652
+    ],
+    [
+     "",
+     -6.3457
+    ],
+    [
+     "(d",
+     -6.5722
+    ]
+   ]
+  },
+  {
+   "token": "I",
+   "logprob": -0.0012,
+   "top": [
+    [
+     "I",
+     -0.0012
+    ],
+    [
+     " I",
+     -7.1712
+    ],
+    [
+     "/d",
+     -9.1516
+    ],
+    [
+     "",
+     -10.1126
+    ],
+    [
+     "İ",
+     -10.7063
+    ],
+    [
+     "\\",
+     -10.7844
+    ],
+    [
+     "L",
+     -11.1282
+    ],
+    [
+     "",
+     -11.261
+    ]
+   ]
+  },
+  {
+   "token": "/d",
+   "logprob": -0.0774,
+   "top": [
+    [
+     "/d",
+     -0.0774
+    ],
+    [
+     " /",
+     -3.3233
+    ],
+    [
+     " dt",
+     -3.7198
+    ],
+    [
+     "\n",
+     -5.0225
+    ],
+    [
+     "/",
+     -5.253
+    ],
+    [
+     "/t",
+     -8.1788
+    ],
+    [
+     "dt",
+     -8.5381
+    ],
+    [
+     " over",
+     -8.5772
+    ]
+   ]
+  },
+  {
+   "token": "t",
+   "logprob": -0.0004,
+   "top": [
+    [
+     "t",
+     -0.0004
+    ],
+    [
+     "T",
+     -8.0141
+    ],
+    [
+     " t",
+     -9.6626
+    ],
+    [
+     "x",
+     -12.2329
+    ],
+    [
+     "tt",
+     -12.3344
+    ],
+    [
+     "τ",
+     -12.3735
+    ],
+    [
+     "т",
+     -12.561
+    ],
+    [
+     "td",
+     -12.561
+    ]
+   ]
+  },
+  {
+   "token": " +",
+   "logprob": -0.0019,
+   "top": [
+    [
+     " +",
+     -0.0019
+    ],
+    [
+     "+",
+     -7.4189
+    ],
+    [
+     " ",
+     -8.0752
+    ],
+    [
+     " RT",
+     -8.5127
+    ],
+    [
+     " =",
+     -8.6611
+    ],
+    [
+     " R",
+     -8.747
+    ],
+    [
+     "<|im_end|>",
+     -8.8486
+    ],
+    [
+     "\n",
+     -10.0439
+    ]
+   ]
+  },
+  {
+   "token": " RI",
+   "logprob": -0.291,
+   "top": [
+    [
+     " RI",
+     -0.291
+    ],
+    [
+     " R",
+     -1.4384
+    ],
+    [
+     " Ri",
+     -5.3271
+    ],
+    [
+     " RL",
+     -5.7177
+    ],
+    [
+     " IR",
+     -5.8466
+    ],
+    [
+     " RE",
+     -7.3427
+    ],
+    [
+     " I",
+     -7.7763
+    ],
+    [
+     "RI",
+     -7.7958
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0049,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0049
+    ],
+    [
+     " =",
+     -5.5057
+    ],
+    [
+     " +",
+     -7.9783
+    ],
+    [
+     "\n\n",
+     -9.6736
+    ],
+    [
+     "=",
+     -10.0877
+    ],
+    [
+     "\n",
+     -10.2986
+    ],
+    [
+     " (",
+     -10.3768
+    ],
+    [
+     " ",
+     -10.4393
+    ]
+   ]
+  }
+ ]
+}

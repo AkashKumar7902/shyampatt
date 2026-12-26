@@ -1,0 +1,20 @@
+{
+ "text": "We know that for standard Brownian motion\ni) $E(W(t)) = 0$\nii) $Var(W(t)) = t$\niii) $E[W(s)W(t)] = \\min(s,t)$\n$Var(X) = E[X^2] - [E(X)]^2$\n$Var[W(2)] = E[(W(2))^2] - (E(W(2)))^2$\n$\\Rightarrow E[(W(2))^2] = Var[W(2)] = 2$\nSimilarly, $E[(W(3))^2] = Var[W(3)] = 3$\nAlso $E[W(2)W(3)] = \\min(2,3) = 2$",
+ "finish": "stop",
+ "seconds": 57.34,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2175,
+  "completion_tokens": 155,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "56ebbb9130eaa7c9dd282d2f9736f40bc6faf6e368d5e777e296341fc2232682"
+ ],
+ "at": "2026-12-26T02:33:02+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "The image contains handwritten mathematical expressions and equations. Here is the extracted text:\n\n\\[\n\\begin{aligned}\n& \\eta = \\sqrt{\\frac{u_0}{2x}} \\\\\n& \\left[ u_0 x^{\\frac{1}{2}} \\right] \\left[ \\theta \\cdot \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ \\frac{1}{2} \\sqrt{u_0 x} \\cdot \\frac{\\partial \\eta}{\\partial x} + \\frac{\\partial \\eta}{\\partial x} \\cdot \\theta \\sqrt{\\frac{u_0}{2x}} \\cdot \\frac{\\partial \\eta}{\\partial x} \\right] \\\\\n& = \\left[ u_0 x^{\\frac{1}{2}} \\right] \\left[ \\theta \\cdot \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ \\theta \\cdot u_0 \\cdot \\frac{\\partial \\eta}{\\partial x} + \\frac{\\partial \\eta}{\\partial x} \\cdot \\theta \\cdot \\frac{\\partial g}{\\partial x} \\right] \\\\\n& = - \\theta \\cdot \\sqrt{\\frac{u_0}{2x}} \\cdot \\frac{\\partial h}{\\partial x} + \\frac{\\partial \\eta}{\\partial x} \\cdot \\frac{\\partial g}{\\partial x} + \\frac{2}{9} \\cdot \\frac{u_0^{\\frac{3}{2}}}{4} \\cdot \\left( \\frac{\\partial f}{\\partial x} \\right)^2 \\\\\n& = - \\theta \\cdot \\sqrt{\\frac{u_0}{2x}} \\cdot \\frac{\\partial h}{\\partial x} + \\frac{\\partial \\eta}{\\partial x} \\cdot \\frac{\\partial g}{\\partial x} + \\frac{2}{9} \\cdot \\frac{u_0^{\\frac{3}{2}}}{4} \\cdot \\left( \\frac{\\partial f}{\\partial x} \\right)^2\n\\end{aligned}\n\\]",
+ "finish": "stop",
+ "seconds": 42.7,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 850,
+  "completion_tokens": 465,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6ee9b98bfb92f40e268f8db45ebee56aeb2de40c9a8f5fbf835e8c53b3547b7e"
+ ],
+ "at": "2026-12-25T21:56:02+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image, written in LaTeX:\n\n```latex\n\\begin{align*}\n\\frac{\\partial T}{\\partial x} &= \\frac{2}{\\Delta x} \\left[ T_0 + \\theta (T_w - T_0) \\right] \\\\\n&= (T_w - T_0) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{d}{dx}(T_w - T_{\\infty}) \\\\\n\\frac{\\partial T}{\\partial y} &= \\frac{2}{\\Delta y} \\left[ T_0 + \\theta (T_w - T_0) \\right] \\\\\n&= (T_w - T_0) \\frac{\\partial \\theta}{\\partial y} + \\theta \\frac{d}{dy}(T_w - T_{\\infty}) \\\\\n\\frac{\\partial^2 T}{\\partial y^2} &= (T_w - T_0) \\frac{\\partial^2 \\theta}{\\partial y^2} + \\theta \\frac{\\partial}{\\partial y}\\left( \\frac{\\partial T_w}{\\partial y} \\right) \\\\\n\\frac{dT_w}{dx} &= \\frac{d\\theta}{dx}\n\\end{align*}\n```\n\nThis LaTeX code should render the mathematical expressions shown in the image.",
+ "finish": "stop",
+ "seconds": 28.83,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 716,
+  "completion_tokens": 292,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "624ef167efbbd92b905eae431ac38949818ed1ae6e6659e0bed4e249af3ada12"
+ ],
+ "at": "2026-12-25T21:52:41+0000"
+}

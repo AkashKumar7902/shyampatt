@@ -1,0 +1,20 @@
+{
+ "text": "Solution :-\n\n$\\sigma_{xx} = 110 \\text{ MPa}$\n\n$\\sigma_{yy} = 30 \\text{ MPa}$\n\n$\\tau_{xy} = \\sigma_{xy} = 90 \\text{ MPa}$\n\n$\\theta = 45^{\\circ}$\n\n$c = \\cos \\theta = \\sqrt{2}$\n\n$s = \\sin \\theta = \\sqrt{2}$\n\n$\\sigma_y = c^2 \\sigma_{xx} + s^2 \\sigma_{yy} + 2cs \\sigma_{xy}$\n\n$= \\frac{1}{2} \\times 110 + \\frac{1}{2} \\times 30 + 2 \\times \\frac{1}{\\sqrt{2}} \\times \\frac{1}{\\sqrt{2}} \\times 90$\n\nQ33 AE 2022\n\n3",
+ "finish": "stop",
+ "seconds": 42.11,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2207,
+  "completion_tokens": 187,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2ffa1e22133a2ffc74659d45e044d917d21caa79b154508dc6d611bc2c75a286"
+ ],
+ "at": "2026-12-26T01:09:41+0000"
+}

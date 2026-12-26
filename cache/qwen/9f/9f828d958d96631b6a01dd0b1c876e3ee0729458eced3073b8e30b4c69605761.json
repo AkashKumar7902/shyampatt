@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a blackboard with some mathematical expressions written on it. Here is the content of the board in LaTeX:\n\n\\[\n\\int_{0}^{\\infty} dt \\ e^{i \\omega t} \\phi(t) \\quad \\text{relaxation time}\n\\]\n\nThe expression \\(\\phi(t)\\) is written next to the integral, and \"relaxation time\" is written to the right of the equation. The variable \\(t\\) is divided by \\(\\tau\\), which is unclear in the image.\n\nThe rest of the content on the board is not clearly visible due to blurriness or obfuscation.",
+ "finish": "stop",
+ "seconds": 13.41,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1398,
+  "completion_tokens": 135,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "877365af71d764acb7bd3700bb44aad370e78466e1f48e497aa5bb11f6b1fb6a"
+ ],
+ "at": "2026-12-25T22:07:18+0000"
+}

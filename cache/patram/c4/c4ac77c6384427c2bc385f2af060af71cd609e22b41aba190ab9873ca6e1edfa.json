@@ -1,0 +1,20 @@
+{
+ "text": "NPTEL Course on Operations Management By Prof. Inderdeep Singh\n\nQ.59 The product structure diagram shows the number of different components required at each level to produce one unit of the final product P. If there are 50 units of on-hand inventory of component A, the number of additional units of component A needed to produce 10 units of product P is 110 (in integer).\n\nP (1) Level 0\nA (4) B (2) Level 1\nC (1) D (3) Level 2\nA (2) Level 3\n\n$\\eta^P(10) = P 10$\n\n$\\eta^A(10 \\times 4) = 40$\n\n$\\eta^B(10 \\times 2) = 20$\n\n$\\eta^C(20 \\times 1) = 20$\n\n$\\eta^D(20 \\times 3) = 60$\n\n$\\eta^A(60 \\times 2) = 120$\n\nTotal $\\eta(A) = 40 + 120 = 160$  $160 - 50 = 110$",
+ "finish": "stop",
+ "seconds": 43.8,
+ "usage": {
+  "prompt_tokens": 2875,
+  "total_tokens": 3107,
+  "completion_tokens": 232,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "63358f13d8ac7feffd997ef398c8a36a656c4a5a6aedf2d2dbd34bb002139c71"
+ ],
+ "at": "2026-12-26T01:04:06+0000"
+}

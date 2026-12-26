@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"The thrust specific fuel consumption varies with engine rpm, Mach number and altitude generally a minimum at the tropopause at 80-90 % rated rpm.\"}",
+ "finish": "stop",
+ "seconds": 6.99,
+ "usage": {
+  "prompt_tokens": 2559,
+  "total_tokens": 2600,
+  "completion_tokens": 41,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: हाई मैक नंबर पर रैमजेट में कंप्रेसर और टरबाइन की जरूरत क्यों नहीं\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "b7989976b5a5a7f8508b0fc40aa758bb58542b78511f8aff8051f025ee680914"
+ ],
+ "at": "2026-12-26T03:11:59+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0772,
+   "top": [
+    [
+     "{\"",
+     -0.0772
+    ],
+    [
+     "```",
+     -2.8387
+    ],
+    [
+     "{\n",
+     -4.3563
+    ],
+    [
+     "null",
+     -7.0516
+    ],
+    [
+     "false",
+     -7.1063
+    ],
+    [
+     "true",
+     -9.0633
+    ],
+    [
+     "{",
+     -9.1336
+    ],
+    [
+     "[\"",
+     -9.2274
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.102
+    ],
+    [
+     " shown",
+     -8.5473
+    ],
+    [
+     "show",
+     -8.6098
+    ],
+    [
+     "seen",
+     -10.6176
+    ],
+    [
+     "sh",
+     -11.0629
+    ],
+    [
+     "answer",
+     -11.477
+    ],
+    [
+     "shows",
+     -11.8363
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.9982
+    ],
+    [
+     ":",
+     -14.1622
+    ],
+    [
+     ")\":",
+     -15.2638
+    ],
+    [
+     "\":\"",
+     -15.4357
+    ],
+    [
+     "\\\":",
+     -15.9044
+    ],
+    [
+     "':",
+     -15.9825
+    ],
+    [
+     "”:",
+     -16.67
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.6365,
+   "top": [
+    [
+     " true",
+     -0.6365
+    ],
+    [
+     " false",
+     -0.7541
+    ],
+    [
+     " \"",
+     -8.4648
+    ],
+    [
+     " null",
+     -9.1211
+    ],
+    [
+     "false",
+     -10.3711
+    ],
+    [
+     "true",
+     -10.5039
+    ],
+    [
+     " False",
+     -12.293
+    ],
+    [
+     " True",
+     -12.4805
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0008,
+   "top": [
+    [
+     ",",
+     -0.0008
+    ],
+    [
+     "}",
+     -7.1987
+    ],
+    [
+     ",\"",
+     -12.4526
+    ],
+    [
+     "}\n",
+     -14.2651
+    ],
+    [
+     " \"",
+     -14.6167
+    ],
+    [
+     "<|im_end|>",
+     -15.1245
+    ],
+    [
+     " (\"",
+     -15.5073
+    ],
+    [
+     ".",
+     -15.5151
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.4238
+    ],
+    [
+     " \"_",
+     -13.8145
+    ],
+    [
+     " \"(",
+     -13.8535
+    ],
+    [
+     " line",
+     -14.291
+    ],
+    [
+     " \".",
+     -15.1035
+    ],
+    [
+     " \"$",
+     -15.1973
+    ],
+    [
+     "<|im_end|>",
+     -15.3926
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.7903
+    ],
+    [
+     " line",
+     -13.2747
+    ],
+    [
+     "Line",
+     -13.8684
+    ],
+    [
+     "the",
+     -14.1887
+    ],
+    [
+     "lines",
+     -14.9856
+    ],
+    [
+     "page",
+     -15.2044
+    ],
+    [
+     "text",
+     -15.22
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.7681
+    ],
+    [
+     ")\":",
+     -15.7134
+    ],
+    [
+     " null",
+     -16.0337
+    ],
+    [
+     "”:",
+     -16.479
+    ],
+    [
+     "**:",
+     -16.6353
+    ],
+    [
+     " \":",
+     -16.8696
+    ],
+    [
+     "\">",
+     -16.9478
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0507,
+   "top": [
+    [
+     " \"",
+     -0.0507
+    ],
+    [
+     " null",
+     -3.0183
+    ],
+    [
+     " [\"",
+     -8.7077
+    ],
+    [
+     " \"(",
+     -9.614
+    ],
+    [
+     " \"-",
+     -9.8405
+    ],
+    [
+     " ",
+     -10.0202
+    ],
+    [
+     " \"\\\"",
+     -10.4577
+    ],
+    [
+     " \"\"",
+     -10.489
+    ]
+   ]
+  },
+  {
+   "token": "The",
+   "logprob": -0.4393,
+   "top": [
+    [
+     "The",
+     -0.4393
+    ],
+    [
+     "minimum",
+     -2.2489
+    ],
+    [
+     "engine",
+     -2.2523
+    ],
+    [
+     "gener",
+     -2.6181
+    ],
+    [
+     "min",
+     -4.1737
+    ],
+    [
+     "the",
+     -5.0702
+    ],
+    [
+     "general",
+     -6.0428
+    ],
+    [
+     "For",
+     -6.1209
+    ]
+   ]
+  },
+  {
+   "token": " thrust",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " thrust",
+     -0.0001
+    ],
+    [
+     " thrift",
+     -10.7569
+    ],
+    [
+     " throttle",
+     -10.9757
+    ],
+    [
+     " thr",
+     -11.0382
+    ],
+    [
+     " ",
+     -11.9835
+    ],
+    [
+     " throat",
+     -12.2023
+    ],
+    [
+     " thrill",
+     -12.2257
+    ],
+    [
+     " trust",
+     -12.3507
+    ]
+   ]
+  },
+  {
+   "token": " specific",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " specific",
+     -0.0001
+    ],
+    [
+     "specific",
+     -10.8867
+    ],
+    [
+     "-specific",
+     -10.9804
+    ],
+    [
+     " spec",
+     -11.6054
+    ],
+    [
+     "Specific",
+     -12.207
+    ],
+    [
+     " ",
+     -12.2148
+    ],
+    [
+     " Specific",
+     -12.4414
+    ],
+    [
+     " specified",
+     -12.5585
+    ]
+   ]
+  }
+ ]
+}

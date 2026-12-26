@@ -1,0 +1,20 @@
+{
+ "text": "Solution:\n\nGiven\n\n- Fiber volume fraction $V_f = 0.7$ – matrix $V_m = 1 - 0.7 = 0.3$.\n- $E_f = 90$ GPa $= 90 \\times 10^9$ Pa.\n- $E_m = 9$ GPa $= 9 \\times 10^9$ Pa.\n- Strain $\\varepsilon = 0.5\\% = 0.005$.\n- Cross-section: breadth $= 4$ mm, thickness $= 1$ mm $- A = 4 \\times 1 = 4$ mm$^2 = 4 \\times 10^{-6}$ m$^2$.\n\nComposite modulus (rule of mixtures, longitudinal loading):\n\n$$E_c = V_f E_f + V_m E_m = 0.7 \\times 90 + 0.3 \\times 9 \\text{ GPa} = 63 + 2.7 = 65.7 \\times 10^9 \\text{ Pa}$$\n\n$\\sigma$",
+ "finish": "stop",
+ "seconds": 57.93,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2255,
+  "completion_tokens": 235,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "593ad5a2c0e16647f6fe4b84f6c1a9c866c83688cd1a7fe6bd2bf1bef9c33fae"
+ ],
+ "at": "2026-12-26T01:40:05+0000"
+}

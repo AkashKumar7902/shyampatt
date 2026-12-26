@@ -1,0 +1,20 @@
+{
+ "text": "# JET AIRCRAFT PROPULSION\n\nLect-3\n\nThe propulsive efficiency $\\eta_p$ can be written as\n\n$$\\eta_p = \\frac{\\dot{m} \\cdot V_a \\cdot (V_e - V_a)}{\\dot{m} \\cdot \\left[ V_a \\cdot (V_e - V_a) + \\frac{(V_e - V_a)^2}{2} \\right]} = \\frac{2}{1 + \\frac{V_e}{V_a}}$$\n\n$\\eta_p$ is also known as *Froude efficiency*.\n\nFrom the above equations it is evident that :\n\n- $F_n$ is maximum when $V_a = 0$, (Take off) but $\\eta_p = 0$\n- $\\eta_p$ is maximum when $V_e/V_a = 1$, when thrust is zero.\n\nNPTEL\n\nProf. Bhaskar Roy, Prof. A M Pradeep, Department of Aerospace, IIT Bombay",
+ "finish": "stop",
+ "seconds": 43.28,
+ "usage": {
+  "prompt_tokens": 823,
+  "total_tokens": 1032,
+  "completion_tokens": 209,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "04ba8f8d1dda496df754dc00adedf123b91d2847e0146e542b368c15c2b7aead"
+ ],
+ "at": "2026-12-26T00:48:45+0000"
+}

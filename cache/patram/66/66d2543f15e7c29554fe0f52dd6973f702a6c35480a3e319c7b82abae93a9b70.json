@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nNPTEL\n\n$$X(\\omega) = \\int_0^\\infty dt \\, e^{i\\omega t} \\phi(t)$$\n\nrelaxation\n\n$$\\phi(t) = \\phi_0 e^{-t/\\tau}$$\n\n$$X(\\omega) = \\frac{1}{\\phi_0 \\tau} = \\left[ \\frac{1}{1 - i\\omega\\tau} \\right]^+$$\n```",
+ "finish": "stop",
+ "seconds": 23.18,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2064,
+  "completion_tokens": 100,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8e95ba43aa67391e1a55457ed0b83645cc3f364757f5fa95a2ecb494f2691c0b"
+ ],
+ "at": "2026-12-25T21:16:39+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\nPage Width\n\nB I\n\n<img alt=\"Hand-drawn diagram of a rectangular slab with thickness d. The left face is labeled I_0 and the right face is labeled I = I_0 exp(-αd).\"/>\n\n<math display=\"block\">I = I_0 \\exp(-\\alpha d)</math>\n\n- photons absorbed\n\n<img alt=\"Graph of intensity I versus distance x. The curve starts at I_0 at x=0 and decreases exponentially. A vertical dashed line at x=d marks the thickness of the slab. The intensity at x=d is labeled I. The distance from x=0 to x=d is labeled dx.\"/>\n\nabsorption of photons is not uniform\n\n<math display=\"block\">\\frac{\\# \\text{ of photons}}{\\text{cm}^{-2} \\cdot \\text{sec}} \\leftarrow I</math>\n\n<math display=\"block\">\\text{No of photons absorbed in the slice } dx \\text{ per unit volume} = \\frac{I(x+dx) - I(x)}{dx} = \\frac{dI}{dx}</math>\n\n<math display=\"block\">G_{ph}(x) = \\text{No of e- h+ pairs generated} = -\\frac{dI}{dx} = \\alpha I_0 \\exp(-\\alpha x)</math>\n\n<math display=\"block\">I = I_0 \\exp(-\\alpha x)</math>\n\n7 / 20\n\n7",
+ "finish": "stop",
+ "seconds": 56.17,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3134,
+  "completion_tokens": 314,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "247c4e58c68b55487b2fbaa36cba08cea9967976c4a4efe73644f81dfeedfb36"
+ ],
+ "at": "2026-12-25T20:30:34+0000"
+}

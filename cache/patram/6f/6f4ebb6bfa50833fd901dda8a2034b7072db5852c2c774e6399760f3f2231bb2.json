@@ -1,0 +1,20 @@
+{
+ "text": "Modern Internet Architecture\n\n• Complex business arrangements affect connectivity\n\t– Still decentralized, other than registering identifiers\n\n<img alt=\"Diagram of Modern Internet Architecture showing a hierarchical network structure with Content Providers, Transit ISPs, Regional ISPs, and Customers, connected via IXP facilities.\"/>\n\nThe diagram illustrates the Modern Internet Architecture as a hierarchical network structure. At the top, two <b>Content Provider</b> ovals are connected to two <b>Transit ISP</b> ovals. These <b>Transit ISP</b> ovals are further connected to three <b>Regional ISP</b> ovals. Each <b>Regional ISP</b> oval is connected to two <b>Customer</b> ovals. The <b>Transit ISP</b> ovals are connected to three <b>IXP</b> boxes. A pink arrow points from a <b>IXP</b> box to a text box that reads \"Facility at which networks connect\". The <b>IXP</b> boxes are connected to the <b>Transit ISP</b> ovals. The <b>Regional ISP</b> ovals are connected to the <b>Transit ISP</b> ovals. The <b>Customer</b> ovals are connected to the <b>Regional ISP</b> ovals.\n\nCSE 461 University of Washington\n\n8",
+ "finish": "stop",
+ "seconds": 44.9,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1498,
+  "completion_tokens": 293,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "edcf5cc8491a00a62decee8fbd8bada45aeb42f2e613e74ce67eb60b8ad6edb0"
+ ],
+ "at": "2026-12-25T20:22:44+0000"
+}

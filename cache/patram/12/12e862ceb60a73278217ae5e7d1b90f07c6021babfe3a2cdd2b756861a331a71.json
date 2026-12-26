@@ -1,0 +1,20 @@
+{
+ "text": "Partitioning three-address instructions into basic blocks.\n\nINPUT: A sequence of three-address instructions.\n\nOUTPUT: A list of the basic blocks for that sequence in which each instruction is assigned to exactly one basic block.\n\nMETHOD: First, we determine those instructions in the intermediate code that are leaders.\n\nThe rules for finding leaders are:\n\n1. The first three-address instruction in the intermediate code is a leader.\n2. Any instruction that is the target of a conditional or unconditional jump is a leader.\n3. Any instruction that immediately follows a conditional or unconditional jump is a leader.\n\nThen, for each leader, its basic block consists of itself and all instructions up to but not including the next leader or the end of the intermediate program.\n\n$B1$\n$B2$\n$B3$\n$B4$\n$B5$\n$B6$\n\n```\n1001: i = 1\n1002: j = 1\n1003: t1 = 10*i\n1004: t2 = t1+j\n1005: t3 = 8*t2\n1006: t4 = t3-88\n1007: a[t4] = 0.0\n1008: j = j+1\n1009: if i <= 10 goto 1003\n1010: i = i+1\n1011: if i <= 10 goto 1002\n1012: i = 1\n1013: t5 = i-1\n1014: t6 = 88*t5\n1015: a[t6] = 1.0\n1016: i = i+1\n1017: if i <= 10 goto 1013\n```",
+ "finish": "stop",
+ "seconds": 78.74,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2371,
+  "completion_tokens": 351,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "891a5c71966bbbad6bbf5e2f1d3854099934cd58e5769a287bf31e16ccef023e"
+ ],
+ "at": "2026-12-26T01:25:02+0000"
+}

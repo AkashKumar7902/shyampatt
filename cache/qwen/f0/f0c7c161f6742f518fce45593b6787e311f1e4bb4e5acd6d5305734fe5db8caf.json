@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image, written in Markdown with LaTeX for the formulas:\n\n```markdown\n\\[\n\\theta = \\frac{T - T_w}{T_N - T_w}\n\\]\n\n\\[\nh_x = \\frac{q_w}{T_N - T_w} = -k \\frac{\\partial T}{\\partial y} \\bigg|_{y=0}\n\\]\n\n\\[\n= -k \\frac{\\partial \\theta}{\\partial y} \\bigg|_{y=0}\n\\]\n\n\\[\n\\eta = y \\sqrt{\\frac{u_0}{v}}\n\\]\n```\n\nThe graph on the left side of the image appears to show a curve labeled \\( T_w \\) and \\( T_N \\), but the exact details of the curve are not clear enough to include in the LaTeX code.",
+ "finish": "stop",
+ "seconds": 27.81,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 598,
+  "completion_tokens": 174,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "67525f14d97d9917bf02220b1c96af6b0175493ee69d642a8bb8eccf5a4af39e"
+ ],
+ "at": "2026-12-25T22:00:25+0000"
+}

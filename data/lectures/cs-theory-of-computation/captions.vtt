@@ -1,0 +1,952 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:14.000 --> 00:00:16.640
+Welcome to the 8th lecture of this course.
+
+00:00:17.200 --> 00:00:24.300
+Today, we will discuss another way of representing languages namely that of a regular expression.
+
+00:00:25.220 --> 00:00:32.600
+So, regular expressions are an algebraic way to represent languages; and as we shall see
+
+00:00:32.610 --> 00:00:42.129
+that the classes of languages that can be
+expressed via regular expressions those are
+
+00:00:42.129 --> 00:00:49.280
+exactly the class of regular languages, so
+that gives the name regular expressions.
+
+00:00:49.280 --> 00:00:59.609
+So, before I formally define what is a regular
+expression, we will try to understand what
+
+00:00:59.609 --> 00:01:05.991
+kind of strings are accepted by a regular
+expression, we look at some examples, and
+
+00:01:06.000 --> 00:01:09.280
+then we will look at the formal definition.
+
+00:01:10.080 --> 00:01:36.820
+So, as I said regular expressions are an algebraic
+representation of languages.
+
+00:01:36.820 --> 00:01:54.240
+And in the real world, in practical cases,
+so they have any applications, so they have
+
+00:01:54.240 --> 00:02:06.670
+applications in your favorite - text editor,
+for example, if you are using a text editor
+
+00:02:06.670 --> 00:02:12.940
+like word or any other text editor and you
+want to search for a word.
+
+00:02:13.660 --> 00:02:21.560
+So, the way the word application or the software goes about searching for a word in your document
+
+00:02:21.560 --> 00:02:24.480
+is basically by using regular expression.
+
+00:02:25.060 --> 00:02:29.840
+If you want to search for a word, it tries
+to match whatever word that you are searching
+
+00:02:29.840 --> 00:02:36.549
+for in your entire document; and if it finds
+instances of that particular string that you
+
+00:02:36.549 --> 00:02:43.269
+are searching for, it will immediately tell
+you how many such instances are there and
+
+00:02:43.269 --> 00:02:56.740
+where they are present, so that is one application, in text editor to find strings.
+
+00:02:57.840 --> 00:03:06.240
+Also another example is in compiler design.
+
+00:03:08.780 --> 00:03:17.140
+So, for example, when you write a C program, we put comments in our C program.
+
+00:03:17.150 --> 00:03:26.099
+And we know that comments are basically pieces of text, which are not necessary to compile
+
+00:03:26.099 --> 00:03:32.530
+the program; they are not directly useful
+in compiling and executing your program, but
+
+00:03:32.530 --> 00:03:37.659
+they are there basically to help the user
+understand what the programming is doing.
+
+00:03:37.659 --> 00:03:45.230
+So, how does the C compiler know which part
+of the text is a comment and how does it remove
+
+00:03:45.230 --> 00:03:49.709
+the comment from the mean program during compilation.
+
+00:03:49.709 --> 00:03:57.579
+So, again there basically what is used is
+regular expressions.
+
+00:03:57.579 --> 00:04:07.489
+So, recall that in C program one way of putting
+comment is by giving the slash star string.
+
+00:04:07.489 --> 00:04:15.849
+So, if you write anything between a slash
+if front slash star, and star front slash
+
+00:04:15.849 --> 00:04:17.400
+that is treated as the comment.
+
+00:04:17.400 --> 00:04:24.889
+So, what your compiler does is before it compiles
+your program, it searches your entire program
+
+00:04:24.889 --> 00:04:31.560
+again it does sort of a string matching, and
+it tries to find occurrences of front slash
+
+00:04:31.560 --> 00:04:34.890
+star and star front slash.
+
+00:04:34.890 --> 00:04:39.970
+And then whenever it finds such a pair, it
+just removes everything that is there between
+
+00:04:39.970 --> 00:04:41.490
+it.
+
+00:04:41.490 --> 00:04:48.750
+And does this for every such pairing of a
+front slash star and star front slash this
+
+00:04:48.750 --> 00:04:51.590
+is how comments are eradicated.
+
+00:04:51.590 --> 00:04:56.870
+So, these are two very common examples of
+regular expressions there are other places
+
+00:04:56.870 --> 00:05:00.100
+also in which regular expressions are used.
+
+00:05:00.100 --> 00:05:06.800
+But for this course, we will not be interested
+in the application side we will try to see
+
+00:05:06.800 --> 00:05:12.460
+what is the power of these expressions; in
+the sense that how are they I mean how do
+
+00:05:12.460 --> 00:05:15.510
+regular expressions define languages.
+
+00:05:15.510 --> 00:05:22.570
+And what are these class of language, I mean
+we will prove that they are actually exactly
+
+00:05:22.570 --> 00:05:27.400
+equal to the class regular languages which
+shows that anything that can be accepted by
+
+00:05:27.400 --> 00:05:33.870
+a DFA or an NFA does have a regular expression
+for it and vice versa.
+
+00:05:33.870 --> 00:05:51.930
+So, before again I look at the formal definition,
+let us look at some examples of regular expression.
+
+00:05:51.930 --> 00:06:10.190
+So let us look at some 
+regular expressions, and their corresponding
+
+00:06:10.190 --> 00:06:14.350
+languages.
+
+00:06:14.350 --> 00:06:26.960
+So, if I take the regular expression let say
+0, so this is basically just the language
+
+00:06:26.960 --> 00:06:31.330
+consisting of the singleton string 0.
+
+00:06:32.320 --> 00:06:38.560
+Similarly, if we have the regular expression
+may be epsilon, so this is again the language
+
+00:06:38.570 --> 00:06:46.060
+consisting of the singleton string - the empty
+string or epsilon - the regular expression
+
+00:06:46.060 --> 00:06:50.320
+0 union 0 1.
+
+00:06:50.320 --> 00:06:56.060
+So, union is symbols that are used in regular
+expressions.
+
+00:06:56.060 --> 00:07:05.520
+So, this consists of, so this is the language
+consisting of the strings 0 and 0 1.
+
+00:07:05.520 --> 00:07:15.890
+Another way of writing regular expression
+is using the star operator, so 1 star corresponds
+
+00:07:15.890 --> 00:07:25.940
+to the language which is basically consist
+of all strings which have k occurrences of
+
+00:07:25.940 --> 00:07:27.962
+1s, where k is greater than or equal to 0.
+
+00:07:27.962 --> 00:07:34.880
+So, if it is 0 occurrence that gives the string
+epsilon for a single occurrence we have 1
+
+00:07:34.880 --> 00:07:39.390
+then 1 1 then 1 1 1 and so on.
+
+00:07:39.720 --> 00:07:41.940
+So, it is an infinite language.
+
+00:07:42.520 --> 00:07:49.420
+And let us look at one more example, if we
+have a regular expression of the form let
+
+00:07:49.430 --> 00:08:02.560
+say 0 union 0 1 concatenated with 1 star,
+it basically consist of all strings that I
+
+00:08:02.560 --> 00:08:11.060
+can form by first taking either 0 or 0 1 and
+taking a string from 1 star and concatenating
+
+00:08:11.060 --> 00:08:12.060
+them.
+
+00:08:12.060 --> 00:08:13.630
+And I just write out all those strings.
+
+00:08:13.630 --> 00:08:20.840
+So, basically first I will have 0 concatenated
+with epsilon that will give me the string
+
+00:08:20.840 --> 00:08:29.270
+0, then I will have 0 1 concatenated with
+epsilon that will give me the string 0 1,
+
+00:08:29.270 --> 00:08:33.620
+then I will have 0 concatenated with 1 that
+will give me the string.
+
+00:08:33.620 --> 00:08:37.279
+So, 0 concatenated with 1 is again 0 1.
+
+00:08:37.279 --> 00:08:44.250
+So, I do not write it again then I will have
+0 1 concatenated with 1 that will give me
+
+00:08:44.250 --> 00:08:48.840
+the string 0 1 1.
+
+00:08:49.320 --> 00:08:55.240
+Next I have 0 concatenated with 1 1 which
+again gives me the string 0 1 1 which I do
+
+00:08:55.250 --> 00:09:05.740
+not write, then I will have 0 1 concatenated
+with 1 1 which will give me 0 1 1 1 - three
+
+00:09:05.740 --> 00:09:07.780
+1s and so on.
+
+00:09:08.300 --> 00:09:15.120
+So, these are the ways in which we can form languages out of regular expression.
+
+00:09:15.120 --> 00:09:20.120
+And observe that regular expression is just
+a finite expression; in the sense that it
+
+00:09:20.120 --> 00:09:26.990
+consist of a finite number of symbols, but
+it is capable of generating even infinite
+
+00:09:26.990 --> 00:09:28.320
+languages.
+
+00:09:30.040 --> 00:09:37.760
+Now let us look at the formal definition of
+our regular expression.
+
+00:09:37.779 --> 00:09:46.980
+So, the way regular expression is defined
+is in an inductive manner.
+
+00:09:46.980 --> 00:09:53.790
+So, we will have some base cases, some base
+regular expressions, and then we will form
+
+00:09:53.790 --> 00:09:58.400
+regular expressions inductively using these
+base cases.
+
+00:10:01.560 --> 00:10:34.740
+So, R is said to be a regular expression,
+in short we write it as R E.
+
+00:10:34.750 --> 00:10:55.580
+If R has one of the following forms, so if it has one
+
+00:10:55.580 --> 00:10:59.710
+of the following seven forms that I am going to describe here.
+
+00:11:00.480 --> 00:11:12.300
+So, the first is it is so again I am going
+to describe it as I said inductively.
+
+00:11:12.300 --> 00:11:30.610
+Let me write it here; regular expression,
+the corresponding language and just let me
+
+00:11:30.610 --> 00:11:33.860
+keep this for comment.
+
+00:11:56.980 --> 00:12:08.100
+So, if the regular expression is phi, so that
+corresponds to the empty language; the language
+
+00:12:08.100 --> 00:12:15.000
+which does not contain any string, so this
+is the first one.
+
+00:12:15.000 --> 00:12:23.730
+If the regular expression is epsilon, this
+corresponds to the language that contains
+
+00:12:23.730 --> 00:12:25.240
+only epsilon.
+
+00:12:25.240 --> 00:12:31.100
+So, an important point is that these two languages are different.
+
+00:12:31.100 --> 00:12:36.050
+The first language is the empty set or the
+empty language, which does not contain any
+
+00:12:36.050 --> 00:12:41.310
+string; the second language is the language
+which contains the empty strings, so it is
+
+00:12:41.310 --> 00:12:46.779
+the language which contains a single string
+the empty string epsilon.
+
+00:12:46.779 --> 00:12:56.360
+The third is a regular expression ‘a’,
+where ‘a’ is any symbol in epsilon, so
+
+00:12:56.360 --> 00:13:03.740
+the corresponding language is the language
+which contains only one string that is the
+
+00:13:03.740 --> 00:13:08.779
+symbol ‘a’, for every symbol ‘a’ belonging
+to sigma.
+
+00:13:08.779 --> 00:13:14.860
+So, these are three base cases, now we will
+have the inductive cases.
+
+00:13:14.860 --> 00:13:38.580
+Now for two regular expressions R 1 and R
+2, R 1 union R 2 is a regular expression;
+
+00:13:38.580 --> 00:13:51.600
+and the corresponding language is L of R 1
+n union with L of R 2.
+
+00:13:51.600 --> 00:14:07.110
+We have R 1 dot R 2, which is L of R 1 concatenated
+with L of R 2.
+
+00:14:07.110 --> 00:14:23.260
+We have R 1 star, which is basically L of
+R 1 whole star.
+
+00:14:23.260 --> 00:14:31.790
+So, these are the basic, so I mean these are
+the main three inductive cases.
+
+00:14:31.790 --> 00:14:35.560
+And the last one is just to introduce bracket.
+
+00:14:35.560 --> 00:14:41.230
+So, we have R 1 with round brackets surrounded.
+
+00:14:41.230 --> 00:14:47.790
+So, this is nothing but same as the language
+L of R 1.
+
+00:14:47.790 --> 00:14:52.290
+So, what do we mean by L of R 1.
+
+00:14:52.290 --> 00:14:57.870
+Basically this is the language of the regular
+expression R 1 and same for L of R 2.
+
+00:14:57.870 --> 00:15:00.750
+So, to be more precise, let me write it here.
+
+00:15:00.750 --> 00:15:04.680
+So, R is said to be a regular expression,
+if R has one of the following from, so this
+
+00:15:04.680 --> 00:15:07.500
+language that I wrote here.
+
+00:15:09.900 --> 00:15:12.720
+Let me just rewrite this.
+
+00:15:15.160 --> 00:15:17.060
+I will just give a name to this.
+
+00:15:20.460 --> 00:15:30.860
+So, this is my L of R. So, whatever regular
+expression R that we consider, this is the
+
+00:15:30.870 --> 00:15:33.290
+language L of R, and this is how it is defined.
+
+00:15:33.290 --> 00:15:40.800
+So, if we look at the example here for example,
+when we have 0 union 0 1 this consist of the
+
+00:15:40.800 --> 00:15:48.740
+language which has the string 0 together with
+union with the language which has the string
+
+00:15:48.740 --> 00:15:55.190
+0 1, so 0 and 0 1.
+
+00:15:55.190 --> 00:15:58.000
+So, this is the formal definition.
+
+00:15:58.000 --> 00:16:07.630
+Now let us look at some properties and conventions
+of regular expressions that we often use.
+
+00:16:07.630 --> 00:16:17.390
+So, the first one is similar to what we said
+in the context of automaton that when we are
+
+00:16:17.390 --> 00:16:21.769
+given an automaton, there is a unique language
+that corresponds to that automaton, whether
+
+00:16:21.769 --> 00:16:25.459
+it is deterministic automaton or a nondeterministic.
+
+00:16:25.459 --> 00:16:31.630
+The same thing is true for regular expression
+as well.
+
+00:16:31.630 --> 00:16:52.920
+So, for every 
+regular expression R, there is a unique language
+
+00:16:55.700 --> 00:17:10.540
+L of R 
+corresponding to it, but the converse need
+
+00:17:10.560 --> 00:17:11.860
+not be true.
+
+00:17:21.000 --> 00:17:27.780
+What do I mean by that that if you fix a language, you can have many regular expressions for
+
+00:17:27.780 --> 00:17:28.780
+that language.
+
+00:17:28.780 --> 00:17:35.520
+In fact, you can even have exponentially many or infinitely many regular expressions for
+
+00:17:35.520 --> 00:17:47.240
+a given language, it just depends how you
+decide to form your regular expression. So, often we
+
+00:17:51.300 --> 00:18:31.600
+replace union with the plus symbol and drop the dot symbol.
+
+00:18:34.960 --> 00:18:40.140
+So, just to give it more algebraic feeling,
+when we are actually working with regular
+
+00:18:40.140 --> 00:18:45.140
+expressions, we replace the union symbol with the plus symbol.
+
+00:18:45.140 --> 00:18:57.320
+And wherever it is sufficient clear, we do
+not use the dot symbol we just ignore it.
+
+00:18:57.320 --> 00:19:03.700
+The next point is very important; this is
+regarding the precedence
+
+00:19:07.940 --> 00:19:12.520
+of the symbol.
+
+00:19:16.860 --> 00:19:22.600
+Again like in algebra or arithmetic, when
+you are working with operators like plus,
+
+00:19:22.600 --> 00:19:28.620
+multiplication, division or other operators,
+and you form expressions using them, it is
+
+00:19:28.620 --> 00:19:30.799
+important that you have precedence law.
+
+00:19:30.799 --> 00:19:36.780
+So, you know that which operation you need
+to perform first, and which operation you
+
+00:19:36.780 --> 00:19:42.070
+need to perform after that, so it is between
+any two operators you need precedence.
+
+00:19:42.070 --> 00:19:45.590
+So, the same thing exists here as well.
+
+00:19:45.590 --> 00:19:58.210
+So, the precedence of the symbols or maybe
+I should say precedence of the
+
+00:19:58.210 --> 00:20:07.790
+operators from high to low is as follows.
+
+00:20:07.790 --> 00:20:11.200
+First we have the bracket operator.
+
+00:20:11.200 --> 00:20:19.290
+So, whenever we have something in brackets
+that needs to get executed first.
+
+00:20:19.290 --> 00:20:25.270
+Then we have the star operator; the star symbol.
+
+00:20:25.270 --> 00:20:35.530
+Then we have dot and finally, we have the
+union, so brackets, star, concatenation and
+
+00:20:35.530 --> 00:20:42.510
+then union.
+
+00:20:42.510 --> 00:20:52.130
+And the last point that I want to make here
+is what is the language corresponding to the
+
+00:20:52.130 --> 00:20:55.420
+regular expression phi star.
+
+00:20:55.420 --> 00:20:59.549
+So, this is very important point.
+
+00:20:59.549 --> 00:21:00.870
+So, what is phi star?
+
+00:21:00.870 --> 00:21:08.330
+So, if we look at the definition, so when
+we have star of a regular expression, so this
+
+00:21:08.330 --> 00:21:18.230
+basically is all strings that I can form by
+taking 0 or more strings from the language
+
+00:21:18.230 --> 00:21:20.240
+L of R 1.
+
+00:21:20.240 --> 00:21:28.130
+In this case, L of phi is phi, so if I take
+0 or more strings from L of phi, so if I take
+
+00:21:28.130 --> 00:21:36.160
+0 string that basically gives me so that gives
+me only one string which is that is the empty
+
+00:21:36.160 --> 00:21:40.240
+string, because the empty string is a string
+which has 0 symbols in it.
+
+00:21:40.240 --> 00:21:44.350
+So, that is the only string that can be formed
+by taking 0 star.
+
+00:21:44.350 --> 00:21:48.070
+The language of 0 star is the language which
+contains epsilon.
+
+00:21:48.070 --> 00:21:56.600
+So, it is not the empty language, it is just
+the language which has the string epsilon.
+
+00:21:56.600 --> 00:22:03.980
+So, this very important and this you should
+always keep in mind.
+
+00:22:03.980 --> 00:22:07.860
+Now let us look at more examples.
+
+00:22:07.860 --> 00:22:12.060
+So, I look at some more examples.
+
+00:22:24.080 --> 00:22:35.940
+So, we will have regular expressions on one
+side, and we will look at the corresponding language.
+
+00:22:44.120 --> 00:22:49.740
+So, the first one is let say the regular expression 0 1.
+
+00:22:49.750 --> 00:22:52.960
+So, we saw something similar earlier.
+
+00:22:52.960 --> 00:22:59.440
+This basically is the language which has only one string 0 1.
+
+00:22:59.440 --> 00:23:12.560
+Next let us take 0 1 plus 1, this has the
+strings 0 1 and the string 1.
+
+00:23:14.480 --> 00:23:24.300
+The third one is 0 1 plus epsilon concatenated
+with 1.
+
+00:23:24.310 --> 00:23:29.010
+So, how many strings are there in this language,
+and what are the strings.
+
+00:23:29.010 --> 00:23:38.330
+So, again first I take one string from this
+regular expression, and one string from this
+
+00:23:38.330 --> 00:23:41.210
+regular expression, and I concatenate them.
+
+00:23:41.210 --> 00:23:49.040
+If I take 0 1, and if I take 1 here, so the
+concatenation of 0 1 and 1 gives me 0 1 1;
+
+00:23:49.040 --> 00:23:53.280
+and the concatenation of epsilon and 1 gives
+me 1.
+
+00:23:53.280 --> 00:23:59.059
+This is the language that is then these are
+the only two strings that are there in the
+
+00:23:59.059 --> 00:24:01.500
+language.
+
+00:24:01.500 --> 00:24:05.590
+The last example is the following.
+
+00:24:05.590 --> 00:24:25.880
+Let say we have a regular expression 0 plus
+1 0 whole star concatenated with epsilon plus
+
+00:24:25.880 --> 00:24:26.990
+1.
+
+00:24:26.990 --> 00:24:31.580
+So, what is the regular expression in this
+case let us try to form.
+
+00:24:31.580 --> 00:24:36.309
+So, once again we will take one string from
+the regular expression on the left hand side
+
+00:24:36.309 --> 00:24:40.140
+and one from the regular expression on the
+right hand side and concatenate them.
+
+00:24:40.140 --> 00:24:44.530
+If I take so we have star here, so epsilon
+is a string.
+
+00:24:44.530 --> 00:24:52.510
+So, epsilon concatenated with epsilon gives
+me epsilon, epsilon concatenated with 1 will
+
+00:24:52.510 --> 00:24:55.700
+give me 1.
+
+00:24:55.700 --> 00:24:59.600
+Next if I take strings, which have only one
+string from this set.
+
+00:24:59.600 --> 00:25:06.850
+So, if I take 0, 0 concatenated with epsilon
+gives me 0; 0 concatenated with 1 gives me
+
+00:25:06.850 --> 00:25:08.940
+0 1.
+
+00:25:09.080 --> 00:25:15.660
+Similarly, if I take 1 0 from the left hand
+side, 1 0 concatenated with epsilon will give
+
+00:25:15.669 --> 00:25:24.460
+me just 1 0; and 1 0 concatenated with 1 will
+give me 1 0 1.
+
+00:25:24.460 --> 00:25:26.250
+Now let us take two strings.
+
+00:25:26.250 --> 00:25:30.419
+So, how many ways can I form two strings from the left hand side.
+
+00:25:30.419 --> 00:25:39.960
+So, I can have 0 0; so 0 0 will give me 0
+0 and 0 0 1.
+
+00:25:39.960 --> 00:25:52.370
+I can have 0 1 0 that will give me 0 1 0 and
+0 1 0 1.
+
+00:25:52.370 --> 00:26:01.730
+I can have 1 0 0 that will give me 1 0 0,
+and 1 0 0 1.
+
+00:26:01.730 --> 00:26:13.960
+And the fourth is I can have 1 0 1 0 which
+will give me 1 0 1 0 and 1 0 1 0 1 and so
+
+00:26:13.960 --> 00:26:20.970
+on I mean now I will take three strings from
+this set, four strings and so on.
+
+00:26:20.970 --> 00:26:28.031
+So, this is infinite language, but the basically
+the idea is that we whatever regular expression
+
+00:26:28.031 --> 00:26:35.750
+that is given to us, we try to break it down
+into parts that we can solve in an easier
+
+00:26:35.750 --> 00:26:39.630
+way or for which we can construct the language
+in an easier way.
+
+00:26:39.630 --> 00:26:43.980
+And then using whatever operators are there,
+whether it is a concatenation operators, or
+
+00:26:43.980 --> 00:26:50.400
+union operator, or star operator, we form
+the higher language that that is needed.
+
+00:26:53.320 --> 00:27:06.040
+Now, let us look at some examples 
+from the other side that is, if we are given
+
+00:27:06.049 --> 00:27:15.950
+a language, how can we form a regular expression
+out of it.
+
+00:27:15.950 --> 00:27:40.260
+Let say we are given a language and we want
+to construct a regular expression out of it.
+
+00:27:40.600 --> 00:27:42.420
+So, how can we do that?
+
+00:27:44.220 --> 00:27:55.140
+Let me define languages over here, and we
+will have the corresponding regular expressions
+
+00:27:55.160 --> 00:27:56.460
+on the right.
+
+00:27:57.560 --> 00:28:03.420
+Let say we have a language, so all our languages will be strings over 0 1.
+
+00:28:03.420 --> 00:28:17.780
+So, will suppose we have a language consisting of strings w such that w has a single 1.
+
+00:28:19.220 --> 00:28:22.400
+What is the regular expression corresponding to this?
+
+00:28:22.860 --> 00:28:29.860
+So, if w has a single 1, the way to think
+the way to think how you will construct a
+
+00:28:29.860 --> 00:28:34.600
+regular expression out this is what will be
+the form of these strings, how will these
+
+00:28:34.600 --> 00:28:35.960
+strings look like?
+
+00:28:35.960 --> 00:28:44.510
+So, if w has a single 1, the string will basically
+be a sequence of 0s followed by the 1, and
+
+00:28:44.510 --> 00:28:47.640
+then followed by another sequence of 0s.
+
+00:28:47.640 --> 00:28:53.669
+And the sequence of 0 in the beginning and
+the sequence of 0 in the end can either be
+
+00:28:53.669 --> 00:28:58.830
+an empty m, I mean 0 number of 0s or there
+can be anything that is higher than.
+
+00:28:58.830 --> 00:29:03.159
+So, the corresponding regular expression in
+this case will be 0 star.
+
+00:29:03.159 --> 00:29:10.700
+The first sequence of 0s followed by a single
+1 followed by 0 star.
+
+00:29:10.700 --> 00:29:15.940
+So, this is the language or this is the regular
+expression for this language.
+
+00:29:17.290 --> 00:29:24.540
+The next is suppose we have I just look at
+a generalized version of this language or
+
+00:29:24.540 --> 00:29:27.850
+a slightly general version.
+
+00:29:27.850 --> 00:29:42.640
+So, w has at most a single 1.
+
+00:29:42.860 --> 00:29:47.820
+So, all those strings which are at most a
+single 1, what does that mean that w can have
+
+00:29:47.820 --> 00:29:51.730
+either no 1s or it has the single 1.
+
+00:29:51.730 --> 00:29:58.230
+If it has no 1s it basically means it is just
+a string of 0s; or it has a single 1, in which
+
+00:29:58.230 --> 00:30:00.710
+case we know that this is the regular expression.
+
+00:30:00.710 --> 00:30:07.940
+So, because we have this or that is separating
+the two cases we write this as when w has
+
+00:30:07.940 --> 00:30:17.179
+no 1s, it is basically consists only of 0s;
+or it has a single 1, in which case the regular
+
+00:30:17.179 --> 00:30:21.539
+expression will be the following.
+
+00:30:21.539 --> 00:30:39.909
+The third is when w is a string such that
+length of w is divisible by 3, so all strings
+
+00:30:39.909 --> 00:30:42.270
+whose length is divisible by 3.
+
+00:30:42.270 --> 00:30:44.909
+So, basically how do these strings look like.
+
+00:30:44.909 --> 00:30:51.290
+So, I will have a sequence of three symbols
+then I have another sequence of three symbols
+
+00:30:51.290 --> 00:30:55.690
+then I have another sequence of three symbols
+and so on, and these symbols can be anything.
+
+00:30:55.690 --> 00:30:57.500
+So, the way to write them is.
+
+00:30:57.500 --> 00:31:04.860
+So, the first sequence of three symbol can,
+so the first symbol can be anything between
+
+00:31:04.860 --> 00:31:11.360
+0 or 1, the second symbol again can be anything
+between 0 or 1, and the third symbol is once
+
+00:31:11.360 --> 00:31:17.539
+again anything between 0 or 1 and this sequence
+keeps on repeating arbitrary number of times.
+
+00:31:17.539 --> 00:31:22.100
+So, I have a star around it.
+
+00:31:22.100 --> 00:31:31.490
+So, we have a sequence of three symbols followed
+by another sequence of three symbols and so
+
+00:31:31.490 --> 00:31:35.850
+on for as many numbers as we want.
+
+00:31:35.850 --> 00:31:44.210
+Now let us look at slightly more complicated
+example.
+
+00:31:44.210 --> 00:32:19.110
+Let say all strings w such that 
+w has a 1 at every odd position, and let us
+
+00:32:19.110 --> 00:32:23.820
+say length of w is odd.
+
+00:32:24.260 --> 00:32:27.180
+So, I want to look at all strings which have
+in this form.
+
+00:32:27.190 --> 00:32:29.870
+So, how do we go about?
+
+00:32:29.870 --> 00:32:33.270
+So, it has 1 at every odd position and the
+length is odd.
+
+00:32:33.270 --> 00:32:38.929
+So, basically the first symbol is necessarily
+a 1, because it is an odd position.
+
+00:32:38.929 --> 00:32:48.870
+And then for every pair after that I can write
+the pair as the first symbol of that pair
+
+00:32:48.870 --> 00:32:58.460
+is a 0 or 1, and the second symbol is necessarily
+a 1, and this pattern keeps on repeating.
+
+00:32:58.460 --> 00:33:03.549
+So, I have either - a 0 or a 1, then I have
+a 1 and this keeps on repeating.
+
+00:33:03.549 --> 00:33:08.960
+So, this enforces that at every odd position,
+because this is odd, this is even and this
+
+00:33:08.960 --> 00:33:14.559
+is odd, I will have a 1 and the length is
+always odd.
+
+00:33:15.600 --> 00:33:19.300
+So, I will stop here today. Thank you.
+

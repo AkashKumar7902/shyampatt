@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n\\[\n\\begin{aligned}\n&= -K \\frac{\\partial}{\\partial t} \\\\\n&= -K \\theta'(0) \\cdot \\frac{\\sqrt{u_{x}}}{v_{x}}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n\\sqrt{u_{x}} &= \\frac{h_{x} \\cdot x}{k} \\\\\n&= -\\frac{x}{K} \\cdot K \\theta'(0) \\sqrt{\\frac{u_{x}}{v_{x}}} \\\\\n&= -\\theta'(0) \\sqrt{\\frac{u_{x} x}{v}}\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n-\\gamma_{2} &= -\\theta'(0) R_{2}^{1/2} \\\\\n\\therefore N u_{x} R_{2} &= -\\theta'(0)\n\\end{aligned}\n\\]\n```",
+ "finish": "stop",
+ "seconds": 18.17,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 626,
+  "completion_tokens": 202,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9378ad58139d08471293fc20bffb5b3fd620c3439031e37deae51e9faf22c987"
+ ],
+ "at": "2026-12-25T22:00:38+0000"
+}

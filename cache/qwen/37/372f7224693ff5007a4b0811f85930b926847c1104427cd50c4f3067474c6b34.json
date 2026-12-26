@@ -1,0 +1,20 @@
+{
+ "text": "```\nQ = Q_s = 2 Cu x (T x D) x L\n(Q_singu)_16 = (0.8 x 50 x 11 x 0.5 x 20) x 16\n= 20106 kN\n\n[τ_f = c + σ_f tan φ]\n[τ_f = Cu]\n\nCu = q_u / 2\n= 50\n\nτ_max = (σ_1 - σ_3) / 2\nkN/m^2\n\nQ_block = Cu x 4(3S + d) x 20\n= 50 x 4(3S + 0.5) x 20\nQ_block = 4000(3S + 0.5)\n\n20106 = 4000 x (3S + 0.5)\nS = 1.51 m\n\nσ_3 = 0\nτ_max = σ_1 / 2 = q_u / 2\n\n[q_u = 2 τ_max]\nCu = q_u / 2\n```",
+ "finish": "stop",
+ "seconds": 26.27,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1522,
+  "completion_tokens": 243,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f301654fd041ac4cc6242bafed7f521e18b94de36cb5eaded822334b55a3f357"
+ ],
+ "at": "2026-12-26T03:38:52+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content visible on the blackboard in LaTeX format:\n\n\\[\nX(\\omega) = \\int_{0}^{\\infty} dt \\ e^{i \\omega t} \\ \\phi(t)\n\\]\n\n\\[\n\\phi(t) = \\sum_{n=1}^{N} \\phi_n(t)\n\\]\n\n\\[\n\\chi = \\frac{X}{\\phi}\n\\]\n\n\\[\n\\text{Re} \\chi\n\\]\n\n\\[\n\\text{Im} \\chi\n\\]\n\n\\[\n\\text{relaxation}\n\\]\n\n\\[\n\\text{Cole-Cole}\n\\]",
+ "finish": "stop",
+ "seconds": 14.52,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1395,
+  "completion_tokens": 132,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c5b63f5dd043186c98fbf61fb2eb7f4594aeef6879082e9e02b42dec7e5519fc"
+ ],
+ "at": "2026-12-25T22:10:53+0000"
+}

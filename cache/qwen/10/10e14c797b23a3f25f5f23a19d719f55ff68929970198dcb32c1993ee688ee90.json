@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"final_answer\": \"FM = (ΣCumulative % retained)/100\"\n}\n```",
+ "finish": "stop",
+ "seconds": 20.48,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1305,
+  "completion_tokens": 26,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract the final_answer as JSON: {\"final_answer\": \"...\"}. The final answer is the number written by hand as the result of the solution on this page. Copy it exactly as written, with its unit if there is one. If no final result is written by hand on this page, use null.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8b4f4d95a0e39cadc93a4fc703334907bd17cab75862d1b38fc97a8f2db0e70e"
+ ],
+ "at": "2026-12-26T08:25:07+0000"
+}

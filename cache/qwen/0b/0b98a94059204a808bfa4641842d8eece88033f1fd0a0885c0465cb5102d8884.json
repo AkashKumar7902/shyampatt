@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# JET AIRCRAFT PROPULSION\n\n## Typical thrust variation at constant air mass flow\n\n### Pressure thrust versus flight speed at 9 km\n\\[\n\\text{Pressure thrust (kN)} = \\begin{cases} \n42 & \\text{for } 0 \\leq \\text{Flight speed (km/h)} \\leq 6000 \n\\end{cases}\n\\]\n\n### Momentum thrust versus flight speed at 9 km\n\\[\n\\text{Momentum thrust (kN)} = \\begin{cases} \n25 & \\text{for } 0 \\leq \\text{Flight speed (km/h)} \\leq 6000 \n\\end{cases}\n\\]\n\n### Ram Drag versus flight speed at 9 km\n\\[\n\\text{Ram drag (kN)} = \\begin{cases} \n0 & \\text{for } 0 \\leq \\text{Flight speed (km/h)} < 1000 \\\\\n\\frac{\\text{Flight speed (km/h)}}{1000} & \\text{for } 1000 \\leq \\text{Flight speed (km/h)} \\leq 6000 \n\\end{cases}\n\\]\n\n### Gross thrust versus flight speed at 9 km\n\\[\n\\text{Gross thrust (kN)} = \\begin{cases} \n67 & \\text{for } 0 \\leq \\text{Flight speed (km/h)} \\leq 3000 \\\\\n68 & \\text{for } 3000 < \\text{Flight speed (km/h)} \\leq 6000 \n\\end{cases}\n\\]\n```",
+ "finish": "stop",
+ "seconds": 32.33,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 797,
+  "completion_tokens": 373,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f1015f1ec942a6b98a60429d414cd4cc491b583e31e614451102fc4e39afd10d"
+ ],
+ "at": "2026-12-26T01:52:17+0000"
+}

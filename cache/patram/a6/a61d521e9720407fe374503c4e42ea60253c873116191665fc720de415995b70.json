@@ -1,0 +1,20 @@
+{
+ "text": "<img alt=\"A hand-drawn diagram on a chalkboard showing the relationship between Code, DP, IP, State, and Memory. The diagram includes labels for ADDR, DATA, ADDR, and INSTRN.\"/>\n\nA hand-drawn diagram on a chalkboard illustrating the relationship between Code, DP, IP, State, and Memory. The diagram is structured as follows:\n\n- <b>Code</b> is at the top, with an arrow pointing to the <b>DP</b> (Data Pointer) circle.\n- <b>DP</b> is a circle on the left, with an arrow pointing to the <b>State</b> oval.\n- <b>State</b> is an oval in the center, with an arrow pointing to the <b>IP</b> (Instruction Pointer) circle.\n- <b>IP</b> is a circle on the right, with an arrow pointing to the <b>ADDR</b> (Address) label.\n- <b>ADDR</b> is a label on the right, with an arrow pointing to the <b>INSTRN.</b> (Instruction) label.\n- <b>ADDR</b> is also a label on the left, with an arrow pointing to the <b>DATA</b> (Data) label.\n- <b>DATA</b> is a label in the middle, with an arrow pointing to the <b>ADDR</b> (Address) label.\n- <b>ADDR</b> is also a label on the right, with an arrow pointing to the <b>INSTRN.</b> (Instruction) label.\n- <b>INSTRN.</b> is a label on the far right.\n- <b>MEM</b> is a large rectangle at the bottom, with arrows pointing from the <b>ADDR</b> (Address) labels to it.\n\nThe diagram shows the flow of data and instructions between the CPU registers (DP, IP, State) and the Memory (MEM), with labels for Address (ADDR), Data (DATA), and Instruction (INSTRN).\n\nIIT\nMADRAS",
+ "finish": "stop",
+ "seconds": 50.36,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 872,
+  "completion_tokens": 446,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8ab83901b821f487df4b87c775bfc343e6ed7ea678258024deefbef5cd2c1134"
+ ],
+ "at": "2026-12-25T19:58:49+0000"
+}

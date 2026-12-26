@@ -1,0 +1,20 @@
+{
+ "text": "```\n\\(\\theta = 0.5\\) (50%)\n\\(k_d = 0.25 \\times 10^{-7}\\)\n\n\\(\\theta = \\frac{[L]}{[L] + [L]}\\)\n\n0.5 \\((0.25 \\times 10^{-7} + [L]) = [L]\\)\n\n0.125 \\(\\times 10^{-7} + 0.5[L] = [L]\\)\n\n10 \\(\\times\\) 0.125 = 0.5 [L]\n\n[L] = \\(\\frac{0.125 \\times 10^{-7}}{0.5}\\) M\n\n0.25 \\(\\times 10^{-7}\\) M\n\n25 nM\n```",
+ "finish": "stop",
+ "seconds": 25.9,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1456,
+  "completion_tokens": 177,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5629fd5bd2ac267accf960e294240dc972bbf3645a78841ce0eec6c438854ea5"
+ ],
+ "at": "2026-12-26T03:06:42+0000"
+}

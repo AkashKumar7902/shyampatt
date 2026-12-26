@@ -1,0 +1,20 @@
+{
+ "text": "Video Solution\n\n\\[\n\\text{Not Horz. force} = f_{H}\n\\]\n\n\\[\n= f_{H_1} - f_{H_2}\n\\]\n\n\\[\n= \\rho_w \\cdot g \\cdot h_1 \\cdot A r_1 - \\rho_{oil} \\cdot g \\cdot h_2 \\cdot A r_2\n\\]\n\n\\[\n= 1000 \\times 9.81 \\times (1 + \\frac{2}{2}) \\cdot (2 \\times 3)\n\\]\n\n\\[\n- 800 \\times 9.81 \\times (\\frac{1}{2}) \\cdot (1 \\times 3)\n\\]\n\n\\[\nf_H = 105.948 kN (\\rightarrow)\n\\]\n\n\\[\nf_V = f_{V_1} + f_{V_2} - S \\cdot W\n\\]\n\n\\[\n= \\rho_w \\times g \\times V_1 + \\rho_{oil} \\times g \\times V_2 - 25 kN\n\\]\n\n\\[\n= 1000 \\times 9.81 \\times \\left(\\frac{\\pi (1)^2}{2} \\times 3\\right) + 800 \\times (9.81) \\times \\left(\\frac{\\pi \\times 1^2}{4} \\times 3\\right) - 25 kN\n\\]\n\n\\[\nf_V = 39.719 kN \\uparrow\n\\]\n\nLength of cylinder \\( = 3 m \\)\n\n\\(\\beta_w = 1000 kg/m^3\\)\n\n\\(L_1 = \\frac{\\rho_{oil}}{\\rho_w}\\)\n\n\\(\\rho_{oil} = 0.8 \\times 1000\\)\n\n\\(\\rho_{oil} = 800 kg/m^3\\)\n\nWater\n\n\\(f_{H_1}\\)\n\n\\(2 m\\)\n\n\\(f_{H_2}\\)\n\n\\(1 m\\) Oil of sp gr 0.8\n\n\\(V_1\\)\n\n\\(25 cm\\)\n\n\\(V_2\\)\n\n\\(\\frac{f_r}{f_H} = \\frac{89.719}{105.948}\\)\n\n\\(\\frac{f_r}{f_H} = 0.8574\\)",
+ "finish": "stop",
+ "seconds": 46.58,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1803,
+  "completion_tokens": 524,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15088dfabdbf8bc3d78fac1c12f81dd64fcaebe28bde99ccb050a680e73235f9"
+ ],
+ "at": "2026-12-26T03:40:24+0000"
+}

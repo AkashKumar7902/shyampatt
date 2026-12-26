@@ -1,0 +1,20 @@
+{
+ "text": "$$\\gamma = \\frac{v_x}{v_x}$$\n\n$$\\frac{v_x}{v_x} \\cdot \\frac{v_x}{v_x}$$\n\n$$\\frac{v_x}{v_x} \\left[ u_a f' \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\cdot \\sqrt{u_a} \\frac{d\\eta}{dx} + f \\frac{d\\eta}{dx} \\right] \\theta' \\sqrt{u_a} \\frac{d\\eta}{dx} \\right]$$\n\n$$\\frac{v_x}{v_x} \\left[ u_a f' \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\cdot \\sqrt{u_a} \\frac{d\\eta}{dx} + f \\frac{d\\eta}{dx} \\right] \\theta' \\sqrt{u_a} \\frac{d\\eta}{dx} \\right]$$\n\n$$- f \\theta' \\cdot \\sqrt{u_a} \\frac{d\\eta}{dx} + f' u_a \\theta \\frac{dG}{dx}$$\n\n$$= \\alpha \\frac{u_a}{v_x} \\theta'' + \\frac{\\gamma}{\\alpha} \\frac{u_a^3}{v_x} (f'')^2$$",
+ "finish": "stop",
+ "seconds": 40.21,
+ "usage": {
+  "prompt_tokens": 2497,
+  "total_tokens": 2807,
+  "completion_tokens": 310,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "950bb96d1957b34980252e7d74b96a2aff7129b35286411ed81aed32c88693b0"
+ ],
+ "at": "2026-12-25T20:29:46+0000"
+}

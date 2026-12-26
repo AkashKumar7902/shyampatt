@@ -1,0 +1,20 @@
+{
+ "text": "IPv4 Fragmentation Procedure\n\n• Routers split a packet that is too large:\n\t– Typically break into <u>large pieces</u>\n\t– Copy IP header to pieces\n\t– Adjust length on pieces\n\t– Set offset to indicate position\n\t– Set MF (More Fragments) on all pieces except last\n• Receiving hosts reassembles the pieces:\n\t– Identification field links pieces together, MF tells receiver when it has all pieces\n\n<img alt=\"A photograph of a man with glasses and a dark jacket, likely the instructor, speaking during a presentation.\"/>A photograph of a man with short, light-colored hair and glasses, wearing a dark jacket over a light-colored shirt. He is looking directly at the camera with a neutral expression. The background is a plain, light-colored wall with a white door frame visible on the left.\n\nCSE 461 University of Washington\n\n7",
+ "finish": "stop",
+ "seconds": 29.44,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1390,
+  "completion_tokens": 185,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "bcb3b34822f74a9698011b18775d0362f6b3021e437ea55b4b6a6338369ee0dc"
+ ],
+ "at": "2026-12-25T20:15:44+0000"
+}

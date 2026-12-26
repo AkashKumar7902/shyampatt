@@ -1,0 +1,20 @@
+{
+ "text": "Given\n• Specific rotation of pure (S)-2-butanol = +14°\n• Observed rotation of mixture = +7°\nSince (S) is dextrorotatory (+), the (R) enantiomer will be -14°.\nNPTEL Video Ref :\nhttps://www.youtube.com/watch?v=1_fupHXgQMI\n\nStep 1: Calculation of enantiomeric excess (ee)\n$$ee = \\frac{\\alpha_{obs}}{\\alpha_{pure}} \\times 100 = \\frac{7}{14} \\times 100 = 50\\%.$$\nSo the mixture has 50% excess of (S) over (R).\n\nStep 2: Convert ee to % composition\n100%.\n50% ee\n50% Racemic mixture\n25% each R&S isomer\nS → 50 + 25 = 75%.\nR → 25%.\nAny 25\n•(S)-2-butanol = 75%\n•(R)-2-butanol = 25%",
+ "finish": "stop",
+ "seconds": 43.36,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2239,
+  "completion_tokens": 219,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7e75ef1f1958137d4f46c55734ccb6e8fc16b3a3bdea7c24b24360116cc9c01d"
+ ],
+ "at": "2026-12-26T02:44:20+0000"
+}

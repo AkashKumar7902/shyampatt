@@ -1,0 +1,20 @@
+{
+ "text": "32-bit 32 16 3 2 1\n\n<img alt=\"A diagram of a 32-bit word. It is divided into four 8-bit segments. The first segment is labeled 'Addr.' and has a double-headed arrow pointing to it from the left. The second segment is labeled '16'. The third segment is labeled '14 bits'. The fourth segment is labeled '1 bit'. The entire word is labeled 'Byte'.\"/>\n\nAddr. <math>\\xleftarrow{16}</math> <math>\\xrightarrow{14 \\text{ bits}}</math> <math>\\xrightarrow{1 \\text{ bit}}</math> Byte\n\none of\n<math>2^{14}</math> Blocks\n\n<u>BLOCK OFFSET</u>\n\nIIT\nMADRAS",
+ "finish": "stop",
+ "seconds": 18.6,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 591,
+  "completion_tokens": 165,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "949f60b3debaf1d73ff85b43c5ed7a4d116e6a108d87500239ee9728c303abf6"
+ ],
+ "at": "2026-12-25T19:57:04+0000"
+}

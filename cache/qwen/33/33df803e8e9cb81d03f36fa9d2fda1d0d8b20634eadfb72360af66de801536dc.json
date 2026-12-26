@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nTABLE 3-2 Chain composition of the five immunoglobulin classes\n\n| Class* | Heavy chain | Number of C Ig domains | Subclasses | Light chain | J chain | Molecular formula |\n|--------|-------------|-----------------------|------------|-------------|---------|-------------------|\n| IgG    | $\\gamma$    | 3                     | $\\gamma1$, $\\gamma2$, $\\gamma3$, $\\gamma4$ (human) | $\\kappa$ or $\\lambda$ | None | $\\gamma_2\\kappa_2$ |\n|        |             |                       | $\\gamma1$, $\\gamma2a$, $\\gamma2b$, $\\gamma3$ (mouse) |             |         | $\\gamma_2\\lambda_2$ |\n| IgM    | $\\mu$       | 4                     | None       | $\\kappa$ or $\\lambda$ | Yes     | $(\\mu_2\\kappa_2)_n$ |\n|        |             |                       |            |             |         | $(\\mu_2\\lambda_2)_n$ |\n|        |             |                       |            |             |         | $n=1$ or $5$      |\n| IgA    | $\\alpha$    | 3                     | $\\alpha1$, $\\alpha2$ | $\\kappa$ or $\\lambda$ | Yes     | $(\\alpha_2\\kappa_2)_n$ |\n|        |             |                       |            |             |         | $(\\alpha_2\\lambda_2)_n$ |\n|        |             |                       |            |             |         | $n=1$, $2$, $3$, or $4$ |\n| IgE    | $\\epsilon$  | 4                     | None       | $\\kappa$ or $\\lambda$ | None    | $\\epsilon_2\\kappa_2$ |\n| IgD    | $\\delta$    | 3                     | None       | $\\kappa$ or $\\lambda$ | None    | $\\delta_2\\kappa_2$ |\n|        |             |                       |            |             |         | $\\delta_2\\lambda_2$ |\n\n*See Figure 3-22 for general structures of the five antibody classes.\n```",
+ "finish": "stop",
+ "seconds": 38.87,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1757,
+  "completion_tokens": 478,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5ce58025b1b87207cc30f4244d5d1d7cfb4e69ff3496be5e8740e77cf97412f4"
+ ],
+ "at": "2026-12-26T03:14:30+0000"
+}

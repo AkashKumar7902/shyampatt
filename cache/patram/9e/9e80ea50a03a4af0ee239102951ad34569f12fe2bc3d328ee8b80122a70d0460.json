@@ -1,0 +1,20 @@
+{
+ "text": "<math display=\"block\">\\gamma = \\frac{v_x}{\\sqrt{u_0}} \\quad \\frac{v_x}{\\sqrt{u_0}}</math>\n\n<math display=\"block\">\\int \\frac{d\\gamma}{\\sqrt{u_0}} \\left[ \\theta \\frac{d\\gamma}{dx} \\right] - \\left[ f' \\sqrt{u_0} \\frac{d\\gamma}{dx} + f \\theta' \\frac{d\\gamma}{dx} \\right]</math>\n\n<math display=\"block\">\\int \\frac{d\\gamma}{\\sqrt{u_0}} \\left[ \\theta \\frac{d\\gamma}{dx} \\right] - \\left[ f' \\theta' \\frac{d\\gamma}{dx} + f \\theta' \\frac{d\\gamma}{dx} \\right]</math>\n\n<math display=\"block\">\\begin{aligned} &= -f \\theta' \\sqrt{u_0} \\frac{d\\gamma}{dx} + f' \\frac{u_0}{\\sqrt{u_0}} \\frac{d\\gamma}{dx} \\\\ &= x \\frac{u_0}{\\sqrt{u_0}} \\theta'' + \\frac{2}{\\sqrt{u_0}} \\frac{u_0^3}{\\sqrt{u_0}} (f'')^2 \\end{aligned}</math>\n\n<math display=\"block\">-f \\theta' \\sqrt{\\frac{v_x}{u_0}}</math>\n\n<img alt=\"A hand holding a blue pen, writing on a piece of paper with mathematical equations.\"/>A close-up photograph of a hand holding a blue pen, writing on a piece of paper. The paper contains several lines of handwritten mathematical equations in blue ink. The equations involve integrals, derivatives, and fractions. The hand is positioned at the bottom center of the frame, with the pen tip pointing towards the bottom left. The background is a light-colored surface, possibly a desk or table.",
+ "finish": "stop",
+ "seconds": 64.34,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 1206,
+  "completion_tokens": 438,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "593e19feb0c3c94a8cd637ba6e8494f2e82353a1db1442c2b4d9511dd699204e"
+ ],
+ "at": "2026-12-25T19:27:11+0000"
+}

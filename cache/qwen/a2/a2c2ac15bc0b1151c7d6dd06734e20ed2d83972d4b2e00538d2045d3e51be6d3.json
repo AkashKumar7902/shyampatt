@@ -1,0 +1,20 @@
+{
+ "text": "```\nP(T > 1) = P(T > 1 | P_1) · P(P_1) + P(T > 1 | P_2) · P(P_2)\nSince,\nP(P_1) = 1/2, P(P_2) = 1/2.\nP(T > 1 | P_2) = P(T_2 > 1)\nAlso, P(T > 1 | P_1) = P(T_1 > 1) because if\ncustomer choose P_1, then the service time follows\nP_1 distribution.\nSimilarly, P(T > 1 | P_2) = P(T_2 > 1)\n∴ P(T > 1) = 1/2 P(T_1 > 1) + 1/2 P(T_2 > 1)\n```",
+ "finish": "stop",
+ "seconds": 13.29,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1461,
+  "completion_tokens": 182,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d746c3a2a6566b93ef55bfd867d20e942a21a3143cb006c79de080db7383f66d"
+ ],
+ "at": "2026-12-26T03:27:47+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\begin{aligned}\n\\int_{-\\infty}^{t} dt' \\, I(t') &= \\\\\n\\widetilde{I}(w) &= Y(w) \\, \\widetilde{V}(w) \\\\\n&\\xrightarrow{iw} \\\\\n&\\frac{iw}{L(w^2 + R i w - \\frac{1}{L C})}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\nY(w) &= \\frac{iw}{L(w^2 + i w a)} \\\\\n&\\xrightarrow{\\text{poles at } w =} \\\\\n&\\frac{iw}{L(w^2 + i w a)} \\\\\n&\\xrightarrow{\\text{poles at } w =} \\\\\n&\\frac{iw}{L(w^2 + i w a)}\n\\end{aligned}\n$$",
+ "finish": "stop",
+ "seconds": 28.64,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2187,
+  "completion_tokens": 183,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "dc1c9deeb15d91eff1fb62dd410f05de7e0ce9b608a3f8d4cbb7714e07fb1b78"
+ ],
+ "at": "2026-12-25T21:06:49+0000"
+}

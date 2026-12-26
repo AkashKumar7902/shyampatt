@@ -1,0 +1,20 @@
+{
+ "text": "Computer Science and Information Technology (CS1)\nSubject: Operating System\nTopic: Process Scheduling\n\nQ.29\n1 mark\n\nSuppose in a multiprogramming environment, the following C program segment is executed. A process goes into I/O queue whenever an I/O related operation is performed. Assume that there will always be a context switch whenever a process requests for an I/O, and also whenever the process returns from an I/O. The number of times the process will enter the ready queue during its lifetime (not counting the time the process enters the ready queue when it is run initially) is 21. (Answer in integer)\n\nAssume\nReady\nRunning\nI/O Queue\nI/O operation\n\nint main()\n{\nint x=0,i=0;\nscanf(\"%d\",&x);\nfor(i=0; i<20; i++)\n{\nx = x+20;\nprintf(\"%d\\n\",x);\n}\nreturn 0;\n}",
+ "finish": "stop",
+ "seconds": 40.72,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2214,
+  "completion_tokens": 194,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e19d36f292bd3da05a465ecaed6a886f6e2c1c0f4d1a6fdc5c3c05d85143a0e6"
+ ],
+ "at": "2026-12-26T02:48:14+0000"
+}

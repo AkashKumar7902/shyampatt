@@ -1,0 +1,20 @@
+{
+ "text": "More examples\n\n| RE | Language |\n| --- | --- |\n| $01$ | $\\{01, 13\\}$ |\n| $01 + 1$ | $\\{01, 13\\}$ |\n| $(01 + \\epsilon)1$ | $\\{01, 13\\}$ |\n| $0 + 10$ | |\n\nDefn. $R$ is said to be a regular expression (in sl RE) if $R$ has one of the following forms.\n\n| Regexp | $L(R)$ | Comm |\n| --- | --- | --- |\n| $\\phi$ | $\\{\\}$ | |\n| $\\epsilon$ | $\\{\\epsilon\\}$ | $a \\in \\Sigma$ |\n| $a$ | $\\{a\\}$ | |\n| $R_1 R_2$ | $L(R_1) \\cup L(R_2)$ | |\n| $R_1 \\cdot R_2$ | $L(R_1) \\cdot L(R_2)$ | |\n| $R_1^*$ | $(L(R_1))^*$ | |\n| $(R_1)$ | $L(R_1)$ | |",
+ "finish": "stop",
+ "seconds": 35.32,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2249,
+  "completion_tokens": 245,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fecb71c702cb75222c077eefc6e098eca5fecf985de29a797d7ac82065943de3"
+ ],
+ "at": "2026-12-26T01:32:07+0000"
+}

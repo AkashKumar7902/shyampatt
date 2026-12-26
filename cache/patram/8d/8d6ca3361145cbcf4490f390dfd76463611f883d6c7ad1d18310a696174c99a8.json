@@ -1,0 +1,20 @@
+{
+ "text": "Proof of Correctness of Euclid.\n\nFact: If <math>m</math> divides <math>n</math>, then\n<math>\\text{GCD}(m, n) = m</math>, if not then\n<math>\\text{GCD}(m, n) = \\text{GCD}(n \\bmod m, m)</math>\n\nProof: Exercise: Suppose <math>g</math> is GCD.\n<math>m = ag</math>, <math>n = bg</math> where <math>a, b</math>\nare relatively prime.",
+ "finish": "stop",
+ "seconds": 15.4,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 548,
+  "completion_tokens": 122,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "19612392385c0292d050863843fbd1ba85b0c1d0d34e0fceb4dd704b16a8c5e8"
+ ],
+ "at": "2026-12-25T19:58:14+0000"
+}

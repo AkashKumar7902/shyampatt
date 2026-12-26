@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\begin{aligned}\n\\frac{\\partial T}{\\partial x} &= \\frac{2}{\\partial x} \\left[ T_0 + \\theta (T_W - T_A) \\right] \\\\\n&= (T_W - T_A) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{d T_W}{d x}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\n\\frac{\\partial T}{\\partial y} &= \\frac{\\partial}{\\partial y} \\left[ T_0 + \\theta (T_W - T_A) \\right] \\\\\n&= (T_W - T_A) \\frac{\\partial \\theta}{\\partial y}\n\\end{aligned}\n$$\n\n$$\n\\frac{\\partial^2 T}{\\partial y^2} = (T_W - T_A) \\frac{\\partial^2 \\theta}{\\partial y^2}\n$$\n\n$$\n\\mu \\frac{\\partial^2}{\\partial x^2} + \\nu \\frac{\\partial^2}{\\partial y^2} + \\frac{\\mu}{\\rho g} \\left( \\frac{\\partial^2}{\\partial y^2} \\right)^2\n$$\n\n$$\n(T_W - T_A) \\left[ \\mu \\frac{\\partial^2}{\\partial x^2} + \\nu \\frac{\\partial^2}{\\partial y^2} \\right]\n$$\n\n$$\n+ \\theta \\mu \\frac{d T_W}{d x} = \\lambda (T_W - T_A) \\frac{\\partial^2 \\theta}{\\partial y^2}\n$$\n\n$$\n+ \\frac{\\nu}{\\rho g} \\left( \\frac{\\partial^2}{\\partial y^2} \\right)^2\n$$\n\n$$\n\\frac{d T_W}{d x} = \\frac{d g}{d x}\n$$",
+ "finish": "stop",
+ "seconds": 60.32,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2899,
+  "completion_tokens": 418,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8bbc8f7b7eb0d98aac4bce4d053f59366960f196e6d3e7c5e5f148cdd779ba19"
+ ],
+ "at": "2026-12-25T20:19:13+0000"
+}

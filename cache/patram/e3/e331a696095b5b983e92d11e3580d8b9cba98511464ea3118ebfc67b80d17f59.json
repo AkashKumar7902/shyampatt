@@ -1,0 +1,20 @@
+{
+ "text": "Intuition for Error Correcting Code\n\n• Suppose we construct a code with a Hamming distance of at least 3\n\t– Need <math>\\geq 3</math> bit errors to change one valid codeword into another\n\t– Single bit errors will be closest to a unique valid codeword\n• If we assume errors are only 1 bit, we can correct them by mapping an error to the closest valid codeword\n\t– Works for <math>d</math> errors if <math>HD \\geq 2d + 1</math>\n\n<img alt=\"A man with glasses and a dark shirt speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a dark-colored shirt. He is looking directly at the camera with a neutral expression. The background is a plain, light-colored wall.\n\nCSE 461 University of Washington\n\n4",
+ "finish": "stop",
+ "seconds": 31.57,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1390,
+  "completion_tokens": 185,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "517673424338d93fd54588affe66321bd7a1dfcd19a08bd95ae31f7e97a49d7f"
+ ],
+ "at": "2026-12-25T20:13:28+0000"
+}

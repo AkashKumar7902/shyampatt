@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in Markdown:\n\n```\n\\textbf{More examples}\n\\begin{tabular}{|c|c|}\n\\hline\nRE & Language \\\\\n\\hline\n01 & \\{01, 13\\} \\\\\n01 + 1 & \\{01, 13\\} \\\\\n(01 + \\epsilon)1 & \\{011, 13\\} \\\\\n0 + 10 & [unclear] \\\\\n\\hline\n\\end{tabular}\n\n\\textbf{Definition:} R is said to be a regular expression (in sh RE) if R has one of the following forms.\n\\begin{tabular}{|c|c|c|}\n\\hline\nRegexp & L(R) & Common \\\\\n\\hline\n\\emptyset & \\{\\} & [unclear] \\\\\n\\epsilon & \\{\\epsilon\\} & [unclear] \\\\\na & \\{a\\} & a \\in \\Sigma \\\\\nR_1 R_2 & L(R_1) U L(R_2) & [unclear] \\\\\nR_1 . R_2 & L(R_1) \\cdot L(R_2) & [unclear] \\\\\nR_1^* & (L(R_1))^* & [unclear] \\\\\n(R_1) & L(R_1) & [unclear] \\\\\n\\hline\n\\end{tabular}\n```",
+ "finish": "stop",
+ "seconds": 25.57,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1576,
+  "completion_tokens": 313,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fecb71c702cb75222c077eefc6e098eca5fecf985de29a797d7ac82065943de3"
+ ],
+ "at": "2026-12-26T02:16:18+0000"
+}

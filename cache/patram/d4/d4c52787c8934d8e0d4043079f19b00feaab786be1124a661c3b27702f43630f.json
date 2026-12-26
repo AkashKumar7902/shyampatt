@@ -1,0 +1,20 @@
+{
+ "text": "More examples\n\n| RE | Language |\n|---|---|\n| $01$ | $\\{01\\}$ |\n| $01+1$ | $\\{01, 13\\}$ |\n| $(01+\\epsilon)1$ | $\\{011, 13\\}$ |\n| $(0+10)^*(\\epsilon+1)$ | $\\{\\epsilon, 1, 0, 01, 10, 101, 00, 001, 010, 0101, 100, 1001, 1010, 10101, \\ldots\\}$ |\n\nExamples (Lang $\\rightarrow$ RE)\n\n| Lang | RE |\n|---|---|\n| $\\{w \\mid w \\text{ has a single } 1\\}$ | $0^*10^*$ |\n| $\\{w \\mid w \\text{ has at most a single } 1\\}$ | $0^* + 0^*10^*$ |\n| $\\{w \\mid w \\text{ has a } 1 \\text{ at every odd position}\\}$ | $(0+1)(0+1)^*(0+1)$ |",
+ "finish": "stop",
+ "seconds": 50.82,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2248,
+  "completion_tokens": 244,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "06488eef97dae42eb7f3e09ad3a81cdfa19c33be0f1dcd140934cc4ea97115a8"
+ ],
+ "at": "2026-12-26T01:39:23+0000"
+}

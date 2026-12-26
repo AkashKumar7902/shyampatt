@@ -1,0 +1,20 @@
+{
+ "text": "ARQ\n- ARQ often used when errors are common or must be corrected\n  - E.g., WiFi, and TCP (later)\n- Rules at sender and receiver:\n  - Receiver automatically acknowledges correct frames with an ACK\n  - Sender automatically resends after a timeout, until an ACK is received\n\nCSE 461 University of Washington\n5",
+ "finish": "stop",
+ "seconds": 10.06,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 783,
+  "completion_tokens": 75,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "593f4d909ceba16d9ee14eeaea862fd568ed94e68f35ec2b2334386571f18507"
+ ],
+ "at": "2026-12-25T21:26:54+0000"
+}

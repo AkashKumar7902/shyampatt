@@ -1,0 +1,20 @@
+{
+ "text": "ending $I_1$ $I_2$ $\\cdot$ $I_3$ $I_{12}$\n\nBeg $X_1$ $I_1+X_2$ $I_2+X_3$ $I_{11}+X_{12}$\n\n$\\frac{X_1+I_1}{2}$ $\\frac{I_1+X_2+I_2}{2}$ $\\frac{I_2+X_3+I_3}{2}$ $\\frac{I_{11}+X_{12}+I_{12}}{2}$\n\n$I_1+I_2+\\cdots+I_{11}+I_{12}+\\frac{(X_1+X_2+\\cdots+X_{12})}{2}$\n\n$I_{12}=X_1+X_2+\\cdots+X_{12}-(D_1+D_2+\\cdots+D_{12})$\n\n$\\frac{I_{12}}{2}=\\frac{\\sum X}{2}-\\frac{\\sum D}{2}$\n\nAvgInv $=I_1+I_2+\\cdots+I_{11}$",
+ "finish": "stop",
+ "seconds": 27.27,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1061,
+  "completion_tokens": 254,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a6d3da2103ae9af992385967d073e5b0ebdab55ca222befb1197ddb6a20abdb5"
+ ],
+ "at": "2026-12-25T19:32:15+0000"
+}

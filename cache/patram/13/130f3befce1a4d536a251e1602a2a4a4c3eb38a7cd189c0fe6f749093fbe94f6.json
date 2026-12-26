@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nNPTEL\n\n$$\n\\begin{aligned}\n\\Phi(\\omega) &= \\int_{0}^{\\infty} dt \\, e^{-t} \\, \\Phi(t) \\\\\n\\Phi(t) &= \\int_{t_{\\min}}^{t_{\\max}} d\\tau \\, e^{-t/\\tau} \\, \\sigma(\\tau) \\\\\n\\text{relaxation time} &= -t/\\tau \\\\\n\\text{Re} \\, X &= \\int_{t_{\\min}}^{t_{\\max}} d\\tau \\, \\sigma(\\tau) \\, \\frac{1}{1 + \\omega^2 \\tau^2}\n\\end{aligned}\n$$\n```",
+ "finish": "stop",
+ "seconds": 34.17,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2119,
+  "completion_tokens": 155,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b10ed023e21b383f1a373722f5d69e5737ff3fcdbfa2e897f0a705047cf41fed"
+ ],
+ "at": "2026-12-25T21:25:13+0000"
+}

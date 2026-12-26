@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\n<img alt=\"Hand-drawn circuit diagram of a capacitor with a voltage source V*.\"/>\n\nA hand-drawn circuit diagram showing a capacitor symbol (two parallel plates) with a voltage source <math>V^*</math> connected across it. The capacitor is oriented horizontally.\n\nwhat we have assumed is that dielectric is ideal (non leaky)\n\n<u>phaser notation</u>\n\n<math display=\"block\">\\text{suppose } V^* = V^\\circ e^{j\\omega t}</math>\n\n<math display=\"block\">V = \\text{Re}[V^*] \\quad j = \\sqrt{-1}</math>\n\n<math display=\"block\">\\text{if } V_0 \\text{ real, then}</math>\n\n<math display=\"block\">V = \\text{Re}[V^\\circ \\cos \\omega t + V^\\circ j \\sin \\omega t]</math>\n\n<math display=\"block\">V = V^\\circ \\cos \\omega t</math>\n\n<math display=\"block\">I_{chg} = \\frac{dq}{dt} = \\frac{dC}{dt}</math>\n\n4 / 15",
+ "finish": "stop",
+ "seconds": 30.96,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1248,
+  "completion_tokens": 250,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cfbfb9b48afb227293523d131c083e89805561ca3ccfcd4702261bd7b3ff0682"
+ ],
+ "at": "2026-12-25T20:28:33+0000"
+}

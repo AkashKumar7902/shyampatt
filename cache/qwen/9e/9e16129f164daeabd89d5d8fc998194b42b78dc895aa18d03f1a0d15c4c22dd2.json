@@ -1,0 +1,20 @@
+{
+ "text": "i) PROGRAMMED I/O\n\nWAIT: MOV A, DEVSTAT\nBPL WAIT\nMOV A, DEVBUFF",
+ "finish": "stop",
+ "seconds": 2.94,
+ "usage": {
+  "prompt_tokens": 127,
+  "total_tokens": 153,
+  "completion_tokens": 26,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "faf11948345384263f112b3d208538962d42feaaa9cf26519caae6d85c2d2d0b"
+ ],
+ "at": "2026-12-25T21:22:48+0000"
+}

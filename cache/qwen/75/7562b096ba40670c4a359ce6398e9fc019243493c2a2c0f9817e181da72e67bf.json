@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2025 - Statistics (ST) - Q28 - 1Marks\n\nQ.28 Let X be a random variable with distribution function F, such that\n\n\\[\n\\lim_{h \\to 0^-} F(3 + h) = \\frac{1}{4} \\text{ and } F(3) = \\frac{3}{4}.\n\\]\n\nThen \\( 16 \\Pr(X = 3) \\) equals \\(\\boxed{8}\\) (answer in integer).\n\n\\[\n\\Pr(X = 3) = ?\n\\]\n\nWe know that\n\n\\[\n\\Pr(X = x) = F(x) - \\lim_{h \\to 0^-} F(x + h)\n\\]\n\n\\[\n\\therefore \\Pr(X = 3) = F(3) - \\lim_{h \\to 0^-} F(3 + h)\n\\]",
+ "finish": "stop",
+ "seconds": 21.93,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1474,
+  "completion_tokens": 195,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c0e8a5853031e45467361735406a0f297b74b488edcb04c2a682305e654064d8"
+ ],
+ "at": "2026-12-26T03:04:03+0000"
+}

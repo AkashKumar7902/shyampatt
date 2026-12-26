@@ -1,0 +1,546 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:01.280 --> 00:00:06.200
+We have been looking at the properties&nbsp;
+specifically the mathematical properties&nbsp;&nbsp;
+
+00:00:06.200 --> 00:00:17.400
+of the shortest path distances. Let G is&nbsp;
+a graph with vertex set E, edge set E,&nbsp;&nbsp;
+
+00:00:17.400 --> 00:00:26.760
+weight function w and a source vertex s. 
+Let us assume that this is the instance of&nbsp;&nbsp;
+
+00:00:26.760 --> 00:00:46.720
+a single source shortest path problem and let&nbsp;
+delta (v) is the weight of shortest path from&nbsp;&nbsp;
+
+00:00:46.720 --> 00:01:00.240
+s to v. These notations we have introduced&nbsp;
+already. And suppose we have an edge (u,&nbsp;&nbsp;
+
+00:01:00.240 --> 00:01:12.280
+v) you have the value delta (u) associated with&nbsp;
+this and a delta (v) associated with this. 
+&nbsp;
+
+00:01:12.280 --> 00:01:24.840
+We have seen that, if delta (u) plus&nbsp;
+weight of (u, v) is less than delta (v), 
+&nbsp;
+
+00:01:24.840 --> 00:01:46.120
+if this is the case then G has a negative cycle.&nbsp;
+If delta (u) plus w(u, v) is less than delta (v)&nbsp;&nbsp;
+
+00:01:46.120 --> 00:01:54.960
+then G has negative cycle. We are going to&nbsp;
+look into a kind of a converse for this,&nbsp;&nbsp;
+
+00:01:54.960 --> 00:02:15.400
+which will be our next theorem.
+If G has a negative cycle then,&nbsp;&nbsp;
+
+00:02:15.400 --> 00:02:35.440
+G has an edge (u, v) such that delta (u) plus&nbsp;
+weight of (u, v) is less than delta (v). 
+&nbsp;
+
+00:02:35.440 --> 00:02:42.560
+So if the graph has a negative cycle then&nbsp;
+there is an edge satisfying this property,&nbsp;&nbsp;
+
+00:02:42.560 --> 00:02:49.240
+if there is an edge satisfying this&nbsp;
+property then G has a negative cycle. So,&nbsp;&nbsp;
+
+00:02:49.240 --> 00:02:55.880
+this is a kind of a characterization, okay.
+So, how do we prove this? It is a kind of a&nbsp;&nbsp;
+
+00:02:55.880 --> 00:03:07.200
+converse, this is an important theorem and the&nbsp;
+proof technique is also pretty canonical in the&nbsp;&nbsp;
+
+00:03:07.200 --> 00:03:14.760
+sense these kind of arguments we will use often in&nbsp;
+the course of our discussion of proofs for other&nbsp;&nbsp;
+
+00:03:14.760 --> 00:03:37.520
+theorems, okay. The proof is by contradiction,&nbsp;
+this is by contradiction. Suppose for all edges,&nbsp;&nbsp;
+
+00:03:37.520 --> 00:03:43.160
+right, what is the negative of there exist&nbsp;
+an edge? It is a negative is for all edge,&nbsp;&nbsp;
+
+00:03:43.160 --> 00:03:59.840
+proof by contradiction, suppose for all edge (u,&nbsp;
+v) we have the following delta (u) plus weight of&nbsp;&nbsp;
+
+00:03:59.840 --> 00:04:08.320
+(u, v) is greater than or equal to delta (v). 
+I am assuming this for the sake of contradiction,&nbsp;&nbsp;
+
+00:04:08.320 --> 00:04:26.280
+you will see that. Since G has a negative&nbsp;
+cycle let C be a negative cycle of size k,&nbsp;&nbsp;
+
+00:04:26.280 --> 00:04:43.920
+so let us say it starts with v0, v1, v2and so on,&nbsp;
+vk, where vk equal to v0, it is a negative cycle.
+&nbsp;
+
+00:04:43.920 --> 00:04:59.640
+I have given the list of&nbsp;
+vertices of the cycle v0, v1, v2,&nbsp;&nbsp;
+
+00:05:07.160 --> 00:05:24.440
+vk-2, vk-1, next is vk the same thing is&nbsp;
+vk it is a cycle, end to end connection 
+&nbsp;
+
+00:05:24.440 --> 00:05:29.640
+So the same vertex has got 2 notations v0&nbsp;
+and vk because it is an end to end connection&nbsp;&nbsp;
+
+00:05:30.520 --> 00:05:41.480
+we have vk is same as v0. If it is&nbsp;
+an open path the starting vertex and&nbsp;&nbsp;
+
+00:05:41.480 --> 00:05:48.440
+ending vertex would be different, because&nbsp;
+it is a cycle by our notation we said vk&nbsp;&nbsp;
+
+00:05:48.440 --> 00:05:59.640
+equal to v0 and this is how the scenario&nbsp;
+is. Note that this is a negative cycle.&nbsp;&nbsp;
+
+00:06:04.600 --> 00:06:10.640
+Since G has a negative cycle, we have taken a&nbsp;
+negative cycle c and these are the edges of the&nbsp;&nbsp;
+
+00:06:10.640 --> 00:06:21.040
+cycle. We know that for each edge, the condition&nbsp;
+that we have stated, look at the condition,&nbsp;&nbsp;
+
+00:06:24.600 --> 00:06:32.120
+delta (u) plus w(u, v) is greater than or&nbsp;
+equal to delta (v) for an edge (u, v).
+&nbsp;
+
+00:06:32.120 --> 00:06:49.200
+So, for (v0, v1), delta (v0) plus weight of (v0&nbsp;
+v1) is greater than or equal to delta (v1). 
+&nbsp;
+
+00:06:49.200 --> 00:06:55.160
+For the edge (v0 v1) this is&nbsp;
+true. For the edge (v1 v2),&nbsp;&nbsp;
+
+00:06:55.160 --> 00:07:09.040
+delta (v1) plus w(v1 v2) is greater&nbsp;
+than or equal to delta (v2) and so on. 
+&nbsp;
+
+00:07:09.040 --> 00:07:26.320
+Finally the last one delta (vk-1) plus w(vk-1&nbsp;
+vk) is greater than or equal to delta (vk)
+&nbsp;
+
+00:07:26.320 --> 00:07:34.040
+Because for each edge this is true, for the&nbsp;
+edges in the cycle this is true. So, we have&nbsp;&nbsp;
+
+00:07:34.040 --> 00:07:52.480
+k inequalities, adding all these inequalities&nbsp;
+we get the following, this is sigma i equal to&nbsp;&nbsp;
+
+00:07:52.480 --> 00:08:06.040
+0 to k-1 because v0, v1 is there, delta (vi)&nbsp;
+plus, (v0, vi) is an edge of the cycle, (v1,&nbsp;&nbsp;
+
+00:08:06.040 --> 00:08:14.840
+v2) is an edge of the cycle. So these are all the&nbsp;
+k edges of the cycle, the cycle has got k edges&nbsp;&nbsp;
+
+00:08:14.840 --> 00:08:24.640
+and the weights of this, therefore this is weight&nbsp;
+of the cycle c. This is greater than or equal to&nbsp;&nbsp;
+
+00:08:24.640 --> 00:08:39.520
+sigma i equal to 1 to k of delta (vi) because&nbsp;
+here you have v1, v2, vk, i goes from 1 to k.
+&nbsp;
+
+00:08:39.520 --> 00:08:50.600
+So adding all these inequalities we get another&nbsp;
+inequality. Since vk equal to v0, these two&nbsp;&nbsp;
+
+00:08:50.600 --> 00:08:59.440
+are equal, actually this expression and this&nbsp;
+expression are equal, okay. Why? Let us see. 
+&nbsp;
+
+00:09:01.000 --> 00:09:18.080
+delta (v0) plus delta (v1) plus delta (vk-1)  
+is equal, to v0 is same as vk, therefore this&nbsp;&nbsp;
+
+00:09:18.080 --> 00:09:27.524
+is delta (vk) plus delta (v1) plus delta (vk-1),&nbsp;
+delta (v0) plus delta (v1) plus plus delta (vk-1)
+&nbsp;
+
+00:09:27.524 --> 00:09:30.360
+Since, v0 is equal to vk delta (vk) plus delta&nbsp;
+(v1) plus plus delta (vk-1), move the vk term&nbsp;&nbsp;
+
+00:09:30.360 --> 00:09:47.560
+to the end, you will see that this is delta (v1)&nbsp;
+plus delta (v2) plus delta (vk-1) plus delta (vk),&nbsp;&nbsp;
+
+00:09:47.560 --> 00:09:48.640
+alright. delta (v1) plus delta (v2)&nbsp;
+plus plus delta (vk-1) plus delta (vk)
+&nbsp;
+
+00:09:48.640 --> 00:10:06.400
+Therefore, these two sums are equal, alright, this&nbsp;
+implies sigma i equal to 0 to k-1 of delta (vi) is&nbsp;&nbsp;
+
+00:10:06.400 --> 00:10:17.720
+same as sigma i equal to 1 to k of delta (vi) , 
+Summation i is equal to 0 to k-1 delat vi is equal&nbsp;&nbsp;
+
+00:10:17.720 --> 00:10:21.120
+to summation i is equal to k delta (vi)
+because these two are equal we cancel this.&nbsp;&nbsp;
+
+00:10:21.120 --> 00:10:32.400
+Equal terms can be cancelled and you get this&nbsp;
+implies w(c) is greater than or equal to 0, 
+&nbsp;
+
+00:10:32.400 --> 00:10:39.960
+Why this is greater than or equal to&nbsp;
+0? I cancel these two equal terms okay,&nbsp;&nbsp;
+
+00:10:39.960 --> 00:10:48.840
+so this term, the term on the left and the&nbsp;
+term on the right are cancelled. But this&nbsp;&nbsp;
+
+00:10:48.840 --> 00:10:59.400
+is a contradiction weight of the c is greater&nbsp;
+than or equal to 0 is a contradiction. This&nbsp;&nbsp;
+
+00:10:59.400 --> 00:11:29.240
+contradicts the fact that c is a negative cycle,&nbsp;
+c is a negative cycle. This implies not all edges&nbsp;&nbsp;
+
+00:11:29.800 --> 00:11:40.360
+will have this property, it is negation,&nbsp;
+this implies there exist an edge (u v)&nbsp;&nbsp;
+
+00:11:40.360 --> 00:11:50.240
+such that delta (u) plus weight&nbsp;
+of (u v) is less than delta (v). 
+&nbsp;
+
+00:11:50.240 --> 00:11:58.960
+We have proved by contradiction the statement of&nbsp;
+the theorem, okay, very clean and simple proof.
+&nbsp;
+
+00:11:58.960 --> 00:12:29.160
+So theorem 1 and 2 imply the following:
+G has a negative cycle if and only if&nbsp;&nbsp;
+
+00:12:31.920 --> 00:12:47.640
+there exist an edge (u, v) such that delta (u)&nbsp;
+plus weight of (u, v) is less than delta (v). 
+&nbsp;
+
+00:12:47.640 --> 00:12:58.400
+This is the first mathematical property and what&nbsp;
+is the implication of this mathematical property?&nbsp;&nbsp;
+
+00:12:58.400 --> 00:13:08.960
+If G has a negative cycle then the delta (u) and&nbsp;
+delta (v) and all are not related by any equation,&nbsp;&nbsp;
+
+00:13:08.960 --> 00:13:17.400
+okay. There is no specific relation, one&nbsp;
+as an upper bound, some of the neighbors&nbsp;&nbsp;
+
+00:13:17.400 --> 00:13:21.840
+may have larger value, some of them have&nbsp;
+a smaller value and it could be anything.
+&nbsp;
+
+00:13:21.840 --> 00:13:32.920
+So we are not able to say precisely anything&nbsp;
+about the values delta (v). What would you&nbsp;&nbsp;
+
+00:13:32.920 --> 00:13:44.480
+generally expect? Just a common sense&nbsp;
+requirement. If (u v) is an edge,&nbsp;&nbsp;
+
+00:13:44.480 --> 00:13:57.600
+if s is a vertex suppose this is a shortest path.
+If this is a shortest path and if this is a last&nbsp;&nbsp;
+
+00:13:57.600 --> 00:14:08.160
+edge how would you have reached u. Just a&nbsp;
+common sense thinking, you will not wander&nbsp;&nbsp;
+
+00:14:08.160 --> 00:14:17.240
+around and reach u. The way in which you&nbsp;
+would reach u from s must be a shortest one,&nbsp;&nbsp;
+
+00:14:17.240 --> 00:14:25.400
+ideally this is what you would expect, so&nbsp;
+you would expect a kind of a relation where&nbsp;&nbsp;
+
+00:14:25.400 --> 00:14:40.760
+you have something like delta (u) plus weight of&nbsp;
+(u, v) is equal to delta (v) kind of a relation.
+&nbsp;
+
+00:14:40.760 --> 00:14:50.440
+And if this is a shortest one if you&nbsp;
+reach any other way, right, suppose&nbsp;&nbsp;
+
+00:14:50.440 --> 00:15:03.680
+you reach from some other vertex, some u dash, 
+even if you have taken a shortest path to u dash,&nbsp;&nbsp;
+
+00:15:03.680 --> 00:15:10.400
+that path is not shortest path, it&nbsp;
+is longer than that, therefore you&nbsp;&nbsp;
+
+00:15:10.400 --> 00:15:28.480
+would expect delta (u dash) plus w (u, v) is&nbsp;
+greater than or equal to delta (v), right. 
+&nbsp;
+
+00:15:28.480 --> 00:15:39.160
+If you reach v in any other way that will define&nbsp;
+a longer path, but if you reach via u that is&nbsp;&nbsp;
+
+00:15:39.160 --> 00:15:44.160
+going to define the shortest path.&nbsp;
+Any other way is going to be longer,&nbsp;&nbsp;
+
+00:15:44.160 --> 00:15:55.680
+therefore this will be the shortest. It is a&nbsp;
+kind of intuition. This is what we would want,&nbsp;&nbsp;
+
+00:15:55.680 --> 00:16:17.800
+right. In other words we would want something&nbsp;
+like, intuitively we want something like delta&nbsp;&nbsp;
+
+00:16:17.800 --> 00:16:40.320
+(u) plus weight of (u, v) is greater than or equal&nbsp;
+to delta (v) for all (u, v) in , any last edge. 
+&nbsp;
+
+00:16:40.320 --> 00:16:52.600
+for all (u,v) belongs to E
+And there exist an edge (u, v) such that 
+&nbsp;
+
+00:16:52.600 --> 00:17:02.880
+delta (u) plus weight of (u,&nbsp;
+v) is exactly delta (v), 
+&nbsp;
+
+00:17:02.880 --> 00:17:16.360
+This what we would intuitively want. If this is&nbsp;
+the case then we can write something like delta&nbsp;&nbsp;
+
+00:17:16.360 --> 00:17:32.800
+(v) equal to minimum over (u, v) belong to E&nbsp;
+such that delta (u) plus weight of (u, v). 
+&nbsp;
+
+00:17:32.800 --> 00:17:38.720
+Calculate all these values, take the&nbsp;
+minimum you will get delta (v). 
+&nbsp;
+
+00:17:38.720 --> 00:17:45.880
+Pictorially suppose this is v and&nbsp;
+from u1 there is an edge, from u2&nbsp;&nbsp;
+
+00:17:45.880 --> 00:17:52.520
+there is an edge, from u3 there is an edge.
+For u1 calculate this, for u2 you calculate&nbsp;&nbsp;
+
+00:17:52.520 --> 00:18:03.440
+this and for u3 you, for every incoming edge.&nbsp;
+Assuming that I have the information related to&nbsp;&nbsp;
+
+00:18:03.440 --> 00:18:12.080
+the shortest path, the distance to the neighbors,&nbsp;
+then I can find the distance, the shortest,&nbsp;&nbsp;
+
+00:18:12.080 --> 00:18:22.720
+weight of the shortest path to v because it is&nbsp;
+just going to be the minimum. This is intuition,&nbsp;&nbsp;
+
+00:18:22.720 --> 00:18:30.000
+right. This is what ideally we would like to&nbsp;
+have. I mean if it is there then we can kind&nbsp;&nbsp;
+
+00:18:30.000 --> 00:18:40.240
+of proceed but that is not going to happen if&nbsp;
+G a negative cycle. If G has a negative cycle&nbsp;&nbsp;
+
+00:18:40.240 --> 00:18:50.160
+you can see that there are edges for which this&nbsp;
+kind of inequalities do not hold good, right.
+&nbsp;
+
+00:18:50.160 --> 00:18:58.720
+Therefore, we are going to work only with&nbsp;
+graph that do not have negative cycle,&nbsp;&nbsp;
+
+00:18:59.800 --> 00:19:10.120
+okay. If G has a negative cycle then even if&nbsp;
+I have the information about all the shortest&nbsp;&nbsp;
+
+00:19:10.120 --> 00:19:20.560
+paths to the neighbor, that is not enough to find&nbsp;
+the shortest path to v. In other words I have v,&nbsp;&nbsp;
+
+00:19:20.560 --> 00:19:34.120
+I have some u1, I have information delta (u1), I&nbsp;
+have u2 and I have delta (u2) this information.
+&nbsp;
+
+00:19:34.120 --> 00:19:48.320
+Like this I may have several neighbors and I&nbsp;
+may have information about them still that is&nbsp;&nbsp;
+
+00:19:48.320 --> 00:20:05.920
+not enough to find delta (v). A shortest path&nbsp;
+from s to v must have a last edge ending in v,&nbsp;&nbsp;
+
+00:20:05.920 --> 00:20:12.480
+it should be one of these edges (u1, v) or (u2,&nbsp;
+v) or (u3,v) one of the edges must be there the&nbsp;&nbsp;
+
+00:20:12.480 --> 00:20:25.240
+last edge. However, none of these edges are&nbsp;
+helpful in finding the shortest path. Because&nbsp;&nbsp;
+
+00:20:25.240 --> 00:20:37.160
+if G has a negative edge we do not have any&nbsp;
+inequalities, we do not have a specific relation,&nbsp;&nbsp;
+
+00:20:37.160 --> 00:20:49.680
+okay. Therefore, if G has a negative cycle&nbsp;
+we are unable to determine the weight of&nbsp;&nbsp;
+
+00:20:49.680 --> 00:20:58.600
+the shortest path in terms of the weight of&nbsp;
+the shortest path of its neighbors, okay.&nbsp;&nbsp;
+
+00:20:59.600 --> 00:21:26.720
+So, we assume that G has no negative cycles. In&nbsp;
+fact, we can show that no efficient algorithm is&nbsp;&nbsp;
+
+00:21:26.720 --> 00:21:35.680
+likely to exist if G has a negative cycle. If&nbsp;
+G has negative cycle then finding the shortest&nbsp;&nbsp;
+
+00:21:35.680 --> 00:21:46.440
+paths and shortest path distances is NP complete,&nbsp;
+it is a very hard problem alright. We have no way&nbsp;&nbsp;
+
+00:21:46.440 --> 00:21:59.320
+of solving them efficiently. NP complete means&nbsp;
+there is no hope that we will be able to find&nbsp;&nbsp;
+
+00:21:59.320 --> 00:22:06.240
+a polynomial time algorithm for it.
+Therefore the assumption that G has no&nbsp;&nbsp;
+
+00:22:06.240 --> 00:22:21.120
+negative cycle is becoming important even from&nbsp;
+the complexity theory point of view, okay. So,&nbsp;&nbsp;
+
+00:22:21.120 --> 00:22:28.520
+what are the immediate consequences of&nbsp;
+assuming that G has no negative cycle?&nbsp;&nbsp;
+
+00:22:29.640 --> 00:22:58.440
+If G has no negative cycles, one,&nbsp;
+contrapositive of theorem 1 is true. That means&nbsp;&nbsp;
+
+00:23:02.480 --> 00:23:16.960
+for every edge, for all (u v) in&nbsp;
+E, delta (u), plus weight of (u&nbsp;&nbsp;
+
+00:23:16.960 --> 00:23:28.440
+v) is greater than or equal to delta (v). 
+A property that we were looking for is true,&nbsp;&nbsp;
+
+00:23:29.240 --> 00:23:58.640
+okay. The second most important property that, if&nbsp;
+G has no negative cycle, there exists an edge (u&nbsp;&nbsp;
+
+00:23:58.640 --> 00:24:12.440
+v) such that delta (v) is in fact equal&nbsp;
+to delta (u) plus weight of (u v). 
+&nbsp;
+
+00:24:12.440 --> 00:24:19.280
+This property alone is not enough, they all&nbsp;
+provide the upper bound, delta (v) is smaller&nbsp;&nbsp;
+
+00:24:19.280 --> 00:24:25.920
+than these quantities, but what is the exact&nbsp;
+one? It is smaller than all these quantities,&nbsp;&nbsp;
+
+00:24:25.920 --> 00:24:33.640
+one of them is equal, therefore it is&nbsp;
+the minimum of these kind of quantities,&nbsp;&nbsp;
+
+00:24:33.640 --> 00:24:46.320
+right. That is the conclusion we get the moment we&nbsp;
+prove this. So this is the next important theorem,&nbsp;&nbsp;
+
+00:24:46.320 --> 00:24:53.200
+if G has no negative cycles then&nbsp;
+there exist an edge (u v) such that,&nbsp;&nbsp;
+
+00:24:53.200 --> 00:24:58.320
+delta (v) equal to delta (u) plus,&nbsp;
+is a statement of the theorem. 
+&nbsp;
+
+00:25:00.000 --> 00:25:09.000
+So if G has no negative cycles, the contrapositive&nbsp;
+implies these inequalities but they provide only&nbsp;&nbsp;
+
+00:25:09.000 --> 00:25:16.120
+an upper bound, this does not give still&nbsp;
+a formula. In order to have a formula we&nbsp;&nbsp;
+
+00:25:16.120 --> 00:25:23.320
+need one more result. In other words if&nbsp;
+G has no negative cycle we are going to&nbsp;&nbsp;
+
+00:25:23.320 --> 00:25:32.560
+show that there exist an edge (u v) such that&nbsp;
+delta (v) equal to delta (u) plus w (u v). 
+&nbsp;
+
+00:25:32.560 --> 00:25:39.680
+We will see the proof of this theorem&nbsp;
+in our next session thank you.
+

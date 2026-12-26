@@ -1,0 +1,20 @@
+{
+ "text": "The grain size (X) of annealed specimens follows a symmetric distribution with a mean (\\(\\mu\\)) of 5 \\(\\mu\\)m and a standard deviation (\\(\\sigma\\)) of 0.5 \\(\\mu\\)m. The percentage of specimens with grain size in the range 5 to 6 \\(\\mu\\)m is expected to be: 48% (round off to nearest integer).\n\nGiven: For the symmetric distribution: Probability P(X ≤ \\(\\mu\\) + 2\\(\\sigma\\)) = 0.98\n\n\\[\n\\begin{aligned}\n&\\mu = 5 \\mu \\mathrm{m} \\\\\n&\\sigma = 0.5 \\mu \\mathrm{m} \\\\\n&6 \\Rightarrow 5+1 \\\\\n&\\Rightarrow \\mu + 2\\sigma\n\\end{aligned}\n\\]\n\n\\[\n\\begin{aligned}\n&\\Rightarrow \\mu + \\sigma = 68.3\\% \\\\\n&\\Rightarrow \\mu + 2\\sigma = 95.5\\% \\\\\n&\\Rightarrow \\mu + 3\\sigma = 99.7\\% \\\\\n&\\Rightarrow [\\mu, \\mu + 2\\sigma] \\Rightarrow (5, 6) \\\\\n&\\Rightarrow 47.85\\% \\\\\n&\\Rightarrow 48\\%\n\\end{aligned}\n\\]\n\nReference:\n\nNormal Distribution, Biostatistics and Design of experiments, by Mukesh Doble",
+ "finish": "stop",
+ "seconds": 43.13,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1591,
+  "completion_tokens": 312,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7fe3971e1f7778c836b3a60b119b73123dba6f27b12c8963861912b74132afa6"
+ ],
+ "at": "2026-12-26T03:40:01+0000"
+}

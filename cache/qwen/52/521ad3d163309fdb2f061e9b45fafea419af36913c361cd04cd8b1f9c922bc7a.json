@@ -1,0 +1,20 @@
+{
+ "text": "Solution\n\n(1) \\( u[n] \\xrightarrow{Z} U(z) = \\frac{x}{z-1} \\)\n\\( y[n] \\xrightarrow{Z} Y(z) = 2z + 1 + z^{-1} \\)\n\n\\( H(z) = \\left(\\frac{2z+1+z^{-1}}{z}\\right)(z-1) = \\frac{(2z^2 + 2 + 1)(z-1)}{z^2} \\)\n\\( = \\frac{2z^3 + 2z + z - 2z^2 - 2 - 1}{z^2} \\)\n\\( = \\frac{2z^2 - 1 - z^{-2}}{z^2} \\)\n\n\\[ h[n] = 2\\delta[n+1] - \\delta[n] - \\delta[n-2] \\]\n\n(2) \\( h[n] = s[n] - s[n-1] = (2\\delta[n+1] + \\delta[n] + \\delta[n-1]) - (\\delta[n] + \\delta[n-1]) \\)\n\\[ h[n] = 2\\delta[n+1] - \\delta[n] - \\delta[n-2] \\]",
+ "finish": "stop",
+ "seconds": 24.99,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1553,
+  "completion_tokens": 274,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "45f682c2d3d1523d5337df0669928a0426e0633c74666a8c07c60748bf86a1d4"
+ ],
+ "at": "2026-12-26T03:02:15+0000"
+}

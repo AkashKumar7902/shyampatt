@@ -1,0 +1,20 @@
+{
+ "text": "Solution\n\nNet flux = $\\oint \\vec{D} \\cdot d\\vec{A} = \\iint \\vec{D} \\cdot d\\vec{A}$\n\n$= \\iint \\left[ f \\cos^2 \\phi \\, \\hat{a}_\\phi + z^2 \\sin^2 \\phi \\, \\hat{a}_z \\right] \\cdot (f \\, d\\phi \\, dz) \\, \\hat{a}_z$\n\n$= \\iint (f \\cos^2 \\phi) \\cdot (f \\, d\\phi \\, dz)$\n\n$= \\iint f^2 \\cos^2 \\phi \\, d\\phi \\, dz \\quad [f = 3] = 9 \\iint \\cos^2 \\phi \\, d\\phi \\, dz$\n\n$= 9 \\left( \\int_{\\phi=0}^{2\\pi} \\cos^2 \\phi \\, d\\phi \\right) \\left( \\int_{z=0}^{2} dz \\right) = 9 \\times \\int_{z=0}^{2\\pi} \\left( \\frac{1 - \\cos 2\\phi}{2} \\right) d\\phi \\cdot \\int_{z=0}^{2} dz$\n\n$= 9 \\times \\frac{1}{2} \\int_{0}^{2\\pi} (1 - \\cos 2\\phi) \\, d\\phi \\cdot \\int_{0}^{2} dz = 9 \\times \\frac{1}{2} \\times 2\\pi \\times 2 = 18\\pi = 56.54 \\text{ Net flux}$",
+ "finish": "stop",
+ "seconds": 46.09,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2397,
+  "completion_tokens": 377,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b182d57947d795e0f2faf81cfa6b191ab55f3cc757349443ac52445f00d94f07"
+ ],
+ "at": "2026-12-26T01:38:40+0000"
+}

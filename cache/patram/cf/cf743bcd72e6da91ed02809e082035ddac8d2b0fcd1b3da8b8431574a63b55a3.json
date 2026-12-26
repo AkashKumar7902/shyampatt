@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\begin{aligned}\n& \\frac{1}{2} \\sqrt{\\frac{u_0}{v_x}} \\\\\n& v_x \\cdot \\frac{3}{2} \\\\\n& \\left[ u_0 f' \\right] \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f' \\cdot \\sqrt{u_0} \\frac{2\\eta}{\\theta x} + f \\frac{d\\eta}{dx} \\theta \\sqrt{\\frac{u_0}{v_x}} \\frac{d\\eta}{dx} \\right] \\\\\n& \\left[ u_0 f' \\right] \\left[ \\theta \\frac{d\\eta}{dx} \\right] - \\left[ f \\theta \\frac{d\\eta}{dx} + f' u_0 \\frac{d\\eta}{dx} \\theta \\frac{dG}{dx} \\right] \\\\\n& - f \\theta \\cdot \\sqrt{\\frac{u_0}{v_x}} \\frac{d\\eta}{dx} + f' u_0 \\frac{d\\eta}{dx} \\theta \\frac{dG}{dx} \\\\\n& = \\frac{1}{2} \\frac{u_0}{v_x} \\theta \\frac{2}{\\theta} \\frac{u_0^3}{v_x^3} (4'')^2\n\\end{aligned}\n$$",
+ "finish": "stop",
+ "seconds": 45.71,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2800,
+  "completion_tokens": 319,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "97d4f3cecbf34c9fb7f29f5ddeeef305dd7ebdcc5d12aee8288132c50ee34cd3"
+ ],
+ "at": "2026-12-25T20:28:26+0000"
+}

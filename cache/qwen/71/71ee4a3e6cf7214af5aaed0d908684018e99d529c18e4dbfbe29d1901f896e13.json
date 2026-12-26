@@ -1,0 +1,20 @@
+{
+ "text": "BL Energy Equation L8 (1/11)\n\nρCp [u(∂T/∂x) + v(∂T/∂y)] = k(∂²T/∂y²) + μ(∂u/∂y)² + u(dp∞/dx) + Q̇_chem + Q̇_rad (1)\n\nSource Terms and Boundary Conditions:\n• Q̇_chem and Q̇_rad are presently neglected\n• u dp∞/dx is important only in high-speed gas flows - presently neglected\n• at y = 0, T = Tw(x) (Wall Temperature)\n• as y → ∞, T = T∞ (Constant Free Stream Temperature)\n\nMarch 26, 2010\nSlide 3 of 13",
+ "finish": "stop",
+ "seconds": 23.18,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 552,
+  "completion_tokens": 167,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8a94b8a1012dc42f584932ec403e6b08ef1ee37e7bd464b66802f2238a4ebd13"
+ ],
+ "at": "2026-12-25T21:52:27+0000"
+}

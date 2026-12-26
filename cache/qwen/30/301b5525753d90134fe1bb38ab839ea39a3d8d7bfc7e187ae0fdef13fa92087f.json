@@ -1,0 +1,20 @@
+{
+ "text": "\\begin{align*}\n&[PL] \\rightleftharpoons [P]_f + [L] \\\\\n&\\text{bound} \\\\\n&K_d = \\frac{[P]_f[L]}{[PL]} \\\\\n&K_d = \\frac{[P]_f[L] - [PL] \\times [L]}{[PL]} \\\\\n&\\theta = \\frac{[PL]}{[P]_t} \\\\\n&\\% \\text{Sat Ligand} = \\frac{\\text{bound}}{\\text{Total prot}} \\\\\n&\\text{Total protein} = \\text{Free} + \\text{Occupied by ligand (bound)} \\\\\n&[P]_t = [P]_f + [PL] \\\\\n&[P]_f = [P]_t - [PL] \\\\\n&K_d = \\frac{[P]_f - [PL] \\times [L]}{[PL]} \\\\\n&K_d [PL] = ([P]_t - [PL]) [L] \\\\\n&K_d [PL] = [P]_t [L] - [PL] [L] \\\\\n&K_d [PL] + [PL] [L] = K [P]_t [L] \\\\\n&[PL] \\left( \\frac{K_d + [L]}{[L]} \\right) = [P]_t \\\\\n&\\theta = \\frac{[L]}{K_d + [L]}\n\\end{align*}",
+ "finish": "stop",
+ "seconds": 44.88,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1609,
+  "completion_tokens": 330,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0427a585ffc7f2e73b9243bc08dd1799f10f5235681fa38ca288470a56c70c93"
+ ],
+ "at": "2026-12-26T03:07:01+0000"
+}

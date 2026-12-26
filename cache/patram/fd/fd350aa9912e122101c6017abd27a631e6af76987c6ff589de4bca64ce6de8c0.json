@@ -1,0 +1,20 @@
+{
+ "text": "$$\\tau = \\frac{C_{A0} - C_A}{-k_A} = \\frac{C_{A0} - C_A}{0.1 \\, C_A \\, C_B}$$\n\nFor autocatalytic reaction, total concentration is constant.\n\ni.e. $C_{A0} + C_{B0} = C_A + C_B = C$ [At all times]\n\n$1 + 0 = 0.1 + C_B$\n\n$\\therefore C_B = 1 - 0.1 = \\underline{0.9}$ mol l$^{-1}$.\n\nSubstitute; $\\tau = \\frac{C_{A0} - C_A}{0.1 \\, C_A \\, C_B} = \\frac{1 - 0.1}{0.1 \\times 0.1 \\times 0.9} = \\frac{0.9}{0.01 \\times 0.9}$\n\n$= \\frac{1}{0.01} = \\underline{100 \\text{ seconds}}$",
+ "finish": "stop",
+ "seconds": 64.96,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2248,
+  "completion_tokens": 228,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a83cff23dbc2205b53584d1d723ffc1ae1772ae7d34739509feb06503514b211"
+ ],
+ "at": "2026-12-26T01:41:45+0000"
+}

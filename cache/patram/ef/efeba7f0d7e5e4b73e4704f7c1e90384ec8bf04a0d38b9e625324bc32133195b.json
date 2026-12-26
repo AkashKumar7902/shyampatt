@@ -1,0 +1,212 @@
+{
+ "text": "RL circuit: example",
+ "finish": "stop",
+ "seconds": 1.06,
+ "usage": {
+  "prompt_tokens": 2010,
+  "total_tokens": 2015,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: RC circuits with DC sources (continued)\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "7c357d1564b67b680ead63f4c122fd639e6b9df220ae237ae05f3b0ab73e8b77"
+ ],
+ "at": "2026-12-25T23:36:05+0000",
+ "first_tokens": [
+  {
+   "token": "RL",
+   "logprob": -0.1498,
+   "top": [
+    [
+     "RL",
+     -0.1498
+    ],
+    [
+     "NOT",
+     -2.0306
+    ],
+    [
+     "RC",
+     -6.8304
+    ],
+    [
+     "R",
+     -6.8656
+    ],
+    [
+     "Not",
+     -7.1859
+    ],
+    [
+     "V",
+     -7.8031
+    ],
+    [
+     " RL",
+     -8.0765
+    ],
+    [
+     "L",
+     -8.4554
+    ]
+   ]
+  },
+  {
+   "token": " circuit",
+   "logprob": -0.0097,
+   "top": [
+    [
+     " circuit",
+     -0.0097
+    ],
+    [
+     "<|im_end|>",
+     -4.6897
+    ],
+    [
+     " circ",
+     -9.6779
+    ],
+    [
+     " =",
+     -9.8811
+    ],
+    [
+     " ",
+     -10.3342
+    ],
+    [
+     " circuits",
+     -10.3654
+    ],
+    [
+     " Circuit",
+     -10.592
+    ],
+    [
+     ":",
+     -10.9904
+    ]
+   ]
+  },
+  {
+   "token": ":",
+   "logprob": -0.0007,
+   "top": [
+    [
+     ":",
+     -0.0007
+    ],
+    [
+     "<|im_end|>",
+     -8.0622
+    ],
+    [
+     " example",
+     -8.3591
+    ],
+    [
+     " :",
+     -8.9372
+    ],
+    [
+     ";",
+     -10.9451
+    ],
+    [
+     ",",
+     -11.5779
+    ],
+    [
+     " (",
+     -12.5779
+    ],
+    [
+     " examples",
+     -12.9451
+    ]
+   ]
+  },
+  {
+   "token": " example",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " example",
+     -0.0001
+    ],
+    [
+     " ",
+     -9.7848
+    ],
+    [
+     "example",
+     -10.8082
+    ],
+    [
+     " exam",
+     -11.2301
+    ],
+    [
+     " examples",
+     -11.5661
+    ],
+    [
+     " ex",
+     -11.8942
+    ],
+    [
+     " Example",
+     -12.2536
+    ],
+    [
+     " sample",
+     -12.8629
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0001
+    ],
+    [
+     "\n",
+     -10.2901
+    ],
+    [
+     "\n\n",
+     -10.3683
+    ],
+    [
+     " NOT",
+     -11.3683
+    ],
+    [
+     "  \n",
+     -12.0011
+    ],
+    [
+     ".",
+     -12.8761
+    ],
+    [
+     " (",
+     -13.5636
+    ],
+    [
+     "</",
+     -13.6495
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "## Cayley table\n\ngroup\n\n$$\n\\begin{aligned}\n& S \\\\\n& \\begin{pmatrix} & + \\\\ & \\end{pmatrix} \\\\\n& \\text{set} \\\\\n& \\forall a, b \\in S \\\\\n& a + b = b + a \\\\\n& \\text{mutativity}\n\\end{aligned}\n$$\n\nbinary operation\n\n(i) (Closure) $\\forall a, b \\in S$\n$$a + b \\in S$$\n\n(ii) (Associativity) $\\forall a, b, c \\in S$\n$$ (a + b) + c = a + (b + c) $$\n\n(iii) (Existence of identity)\n$$ \\exists ! \\, 0 $$\n\n(iv) (Existence of inverse)\n$$ \\forall a \\in S $$\n$$ a + 0 = a $$\n$$ a + a = 0 $$\n$$ a + (-a) = 0 $$",
+ "finish": "stop",
+ "seconds": 36.35,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2205,
+  "completion_tokens": 201,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "00e88f982e239a6509e292ca1dd8cde6ff0206e10bcde84e32060c9d9a752d46"
+ ],
+ "at": "2026-12-26T01:21:27+0000"
+}

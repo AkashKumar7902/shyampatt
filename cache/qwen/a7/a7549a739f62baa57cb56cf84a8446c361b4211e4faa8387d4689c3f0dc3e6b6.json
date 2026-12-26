@@ -1,0 +1,20 @@
+{
+ "text": "```\nT\n↑\nT2\n2\n3\n1\n4\nS1\nS2\nS\n←→\n\nHigh temperature reservoir (TH) (T2)\nHeat supplied (QH) (Q2)\nHeat engine\nWork done (Wout)\nHeat rejected (QL) (Q1)\nLow temperature reservoir (TL) (T1)\n\nQ1 = T1(S2 - S1)\nQ2 = T2(S2 - S1)\nor (S3 - S2)\n= 1 - T1/T2\n∴ η = 1 - T1/T2(S2 - S1)\nSince, T1 = 200K\nT2 = 600K\n∴ η = 1 - 200/600 = 0.66\nηKE = 66.6%\n```",
+ "finish": "stop",
+ "seconds": 19.93,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1464,
+  "completion_tokens": 185,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d0831576647a3c6746443b81c9afa31cb396e15ae3efb400734802154a8b8fb9"
+ ],
+ "at": "2026-12-26T02:54:46+0000"
+}

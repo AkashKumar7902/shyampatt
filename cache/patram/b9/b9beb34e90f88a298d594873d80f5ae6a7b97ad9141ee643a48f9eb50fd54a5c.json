@@ -1,0 +1,440 @@
+{
+ "text": "{\"shown\": false, \"line\": null}",
+ "finish": "stop",
+ "seconds": 6.28,
+ "usage": {
+  "prompt_tokens": 2030,
+  "total_tokens": 2041,
+  "completion_tokens": 11,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: prove that size of conjugacy class divides order of the group\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "9a529e1099b329bc2a3e9ad971b2fd62a86652888ddba97e23e3585fcd0e7bbb"
+ ],
+ "at": "2026-12-26T03:07:17+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.1006,
+   "top": [
+    [
+     "{\"",
+     -0.1006
+    ],
+    [
+     "```",
+     -2.7773
+    ],
+    [
+     "{\n",
+     -3.7851
+    ],
+    [
+     "false",
+     -5.1504
+    ],
+    [
+     "null",
+     -5.8808
+    ],
+    [
+     "Looking",
+     -8.3769
+    ],
+    [
+     "\"",
+     -8.4551
+    ],
+    [
+     " false",
+     -8.6582
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.1825
+    ],
+    [
+     " shown",
+     -8.3778
+    ],
+    [
+     "show",
+     -8.5966
+    ],
+    [
+     "seen",
+     -10.3466
+    ],
+    [
+     "sh",
+     -10.7919
+    ],
+    [
+     "answer",
+     -11.2841
+    ],
+    [
+     "shows",
+     -11.62
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.1968
+    ],
+    [
+     ":",
+     -13.7046
+    ],
+    [
+     "\":\"",
+     -14.8296
+    ],
+    [
+     ")\":",
+     -15.103
+    ],
+    [
+     "\\\":",
+     -15.7046
+    ],
+    [
+     "':",
+     -16.0483
+    ],
+    [
+     "**:",
+     -16.4546
+    ]
+   ]
+  },
+  {
+   "token": " false",
+   "logprob": -0.1409,
+   "top": [
+    [
+     " false",
+     -0.1409
+    ],
+    [
+     " true",
+     -2.0337
+    ],
+    [
+     " null",
+     -8.3706
+    ],
+    [
+     " \"",
+     -8.6128
+    ],
+    [
+     "false",
+     -9.5659
+    ],
+    [
+     " False",
+     -11.2925
+    ],
+    [
+     "true",
+     -11.5737
+    ],
+    [
+     " True",
+     -13.2222
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0099,
+   "top": [
+    [
+     ",",
+     -0.0099
+    ],
+    [
+     "}",
+     -4.6222
+    ],
+    [
+     "<|im_end|>",
+     -11.6554
+    ],
+    [
+     ",\"",
+     -11.7648
+    ],
+    [
+     "}\n",
+     -12.5617
+    ],
+    [
+     "}\n\n",
+     -12.7726
+    ],
+    [
+     " null",
+     -13.7257
+    ],
+    [
+     "null",
+     -14.2023
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -11.3577
+    ],
+    [
+     "<|im_end|>",
+     -13.1858
+    ],
+    [
+     " line",
+     -13.6389
+    ],
+    [
+     " \"(",
+     -13.8186
+    ],
+    [
+     " ",
+     -15.0139
+    ],
+    [
+     " \"_",
+     -15.0921
+    ],
+    [
+     " \".",
+     -15.2796
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.5591
+    ],
+    [
+     " line",
+     -13.6138
+    ],
+    [
+     "Line",
+     -13.8403
+    ],
+    [
+     "the",
+     -14.4575
+    ],
+    [
+     "lines",
+     -14.8325
+    ],
+    [
+     "page",
+     -15.2232
+    ],
+    [
+     "row",
+     -15.8013
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " null",
+     -13.2466
+    ],
+    [
+     "\":\"",
+     -14.7388
+    ],
+    [
+     ")\":",
+     -15.1997
+    ],
+    [
+     "”:",
+     -15.7075
+    ],
+    [
+     "null",
+     -15.8716
+    ],
+    [
+     "**:",
+     -16.4575
+    ],
+    [
+     "\\\":",
+     -16.4888
+    ]
+   ]
+  },
+  {
+   "token": " null",
+   "logprob": -0.0031,
+   "top": [
+    [
+     " null",
+     -0.0031
+    ],
+    [
+     " \"",
+     -5.8189
+    ],
+    [
+     "null",
+     -10.4283
+    ],
+    [
+     " \"(",
+     -11.897
+    ],
+    [
+     " ",
+     -12.1158
+    ],
+    [
+     " none",
+     -12.1158
+    ],
+    [
+     " [\"",
+     -12.5142
+    ],
+    [
+     " false",
+     -12.9595
+    ]
+   ]
+  },
+  {
+   "token": "}",
+   "logprob": -0.0005,
+   "top": [
+    [
+     "}",
+     -0.0005
+    ],
+    [
+     "}\n\n",
+     -8.1821
+    ],
+    [
+     ",",
+     -8.8852
+    ],
+    [
+     "\"}",
+     -11.0727
+    ],
+    [
+     "<|im_end|>",
+     -11.5415
+    ],
+    [
+     "}\n",
+     -11.768
+    ],
+    [
+     " }",
+     -12.8305
+    ],
+    [
+     "}</",
+     -13.3384
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0
+    ],
+    [
+     " \n\n",
+     -14.8262
+    ],
+    [
+     "  \n",
+     -17.6543
+    ],
+    [
+     "<illegible_partial>",
+     -17.9043
+    ],
+    [
+     "  \n\n",
+     -18.248
+    ],
+    [
+     " —",
+     -18.4668
+    ],
+    [
+     "<illegible_complete>",
+     -18.9355
+    ],
+    [
+     " ",
+     -18.9668
+    ]
+   ]
+  }
+ ]
+}

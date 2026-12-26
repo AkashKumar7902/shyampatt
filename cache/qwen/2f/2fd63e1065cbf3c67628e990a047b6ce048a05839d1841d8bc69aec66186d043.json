@@ -1,0 +1,20 @@
+{
+ "text": "Claim: This xRy is an equivalence relation.\nProof:\n(i) Reflexive: g ≡ e ⇒ exe⁻¹ = x\n(ii) Symmetry: gxg⁻¹ = y ⇒ g⁻¹yg = x\nor (g⁻¹)y(g⁻¹)⁻¹ = x\n(iii) Transitivity: g₁xg₂⁻¹ = y & g₂yg₂⁻¹ = z\n\ng₂(g₁xg₂⁻¹)g₂⁻¹ = g₂yg₂⁻¹ = z\n(g₂g₁)x(g₁⁻¹g₂⁻¹) = z\ni.e. (g₂g₁)x(g₂g₁)⁻¹ = z\n\nCDEEP\nIIT Bombay\nPH 520 L___ / Slide 9\nNPTEL",
+ "finish": "stop",
+ "seconds": 19.35,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1396,
+  "completion_tokens": 172,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c10de2d7bbeb005e7c7b29dc2e90abe2d6aff6d3c7d24576f8dc5a9fb8d48a46"
+ ],
+ "at": "2026-12-26T02:06:37+0000"
+}

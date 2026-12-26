@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Examine alternate solution strategies in terms of:\"}",
+ "finish": "stop",
+ "seconds": 2.2,
+ "usage": {
+  "prompt_tokens": 2890,
+  "total_tokens": 2910,
+  "completion_tokens": 20,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: feasibility study project start karne ko justify karne me kaise help karti hai\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "467e0ad7fd0ce32f8fc435dc493080626e302efc07284f58f83b82f8156b79c9"
+ ],
+ "at": "2026-12-25T23:29:36+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0582,
+   "top": [
+    [
+     "{\"",
+     -0.0582
+    ],
+    [
+     "```",
+     -3.0985
+    ],
+    [
+     "{\n",
+     -4.8075
+    ],
+    [
+     "null",
+     -7.081
+    ],
+    [
+     "false",
+     -7.1669
+    ],
+    [
+     "true",
+     -7.8856
+    ],
+    [
+     "[\"",
+     -8.745
+    ],
+    [
+     "\"",
+     -8.87
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -7.0162
+    ],
+    [
+     " shown",
+     -8.4381
+    ],
+    [
+     "show",
+     -8.4459
+    ],
+    [
+     "seen",
+     -10.1334
+    ],
+    [
+     "sh",
+     -10.3522
+    ],
+    [
+     "answer",
+     -10.9225
+    ],
+    [
+     "shows",
+     -11.7584
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.1428
+    ],
+    [
+     " false",
+     -14.5413
+    ],
+    [
+     "\":\"",
+     -15.1194
+    ],
+    [
+     ")\":",
+     -15.1741
+    ],
+    [
+     "\\\":",
+     -15.6897
+    ],
+    [
+     "':",
+     -16.0256
+    ],
+    [
+     "”:",
+     -16.5413
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.2505,
+   "top": [
+    [
+     " true",
+     -0.2505
+    ],
+    [
+     " false",
+     -1.5088
+    ],
+    [
+     " \"",
+     -8.1768
+    ],
+    [
+     " null",
+     -9.462
+    ],
+    [
+     "true",
+     -10.2276
+    ],
+    [
+     "false",
+     -11.1338
+    ],
+    [
+     " True",
+     -12.0792
+    ],
+    [
+     " False",
+     -13.0479
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.001,
+   "top": [
+    [
+     ",",
+     -0.001
+    ],
+    [
+     "}",
+     -6.9356
+    ],
+    [
+     ",\"",
+     -12.2715
+    ],
+    [
+     "}\n",
+     -14.1387
+    ],
+    [
+     " \"",
+     -14.7637
+    ],
+    [
+     "<|im_end|>",
+     -14.9434
+    ],
+    [
+     "}\n\n",
+     -15.3965
+    ],
+    [
+     ".",
+     -15.6309
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -14.5654
+    ],
+    [
+     " line",
+     -14.5967
+    ],
+    [
+     " \"(",
+     -14.7607
+    ],
+    [
+     "<|im_end|>",
+     -14.8545
+    ],
+    [
+     " \"_",
+     -15.0186
+    ],
+    [
+     " \".",
+     -15.9795
+    ],
+    [
+     " \"$",
+     -16.1045
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.2845
+    ],
+    [
+     " line",
+     -13.4954
+    ],
+    [
+     "Line",
+     -13.8782
+    ],
+    [
+     "the",
+     -14.1829
+    ],
+    [
+     "lines",
+     -15.0032
+    ],
+    [
+     "page",
+     -15.4486
+    ],
+    [
+     "text",
+     -15.4876
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.7446
+    ],
+    [
+     " null",
+     -15.0337
+    ],
+    [
+     ")\":",
+     -15.8228
+    ],
+    [
+     "**:",
+     -16.3696
+    ],
+    [
+     "”:",
+     -16.4087
+    ],
+    [
+     "\">",
+     -16.8149
+    ],
+    [
+     " \":",
+     -16.9399
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.1204,
+   "top": [
+    [
+     " \"",
+     -0.1204
+    ],
+    [
+     " null",
+     -2.1848
+    ],
+    [
+     " [\"",
+     -7.9709
+    ],
+    [
+     " \"-",
+     -9.3694
+    ],
+    [
+     " \"\"",
+     -9.6584
+    ],
+    [
+     " \"(",
+     -9.8069
+    ],
+    [
+     " \"\\\"",
+     -10.2756
+    ],
+    [
+     " {\"",
+     -10.4163
+    ]
+   ]
+  },
+  {
+   "token": "Ex",
+   "logprob": -0.8387,
+   "top": [
+    [
+     "Ex",
+     -0.8387
+    ],
+    [
+     "Work",
+     -1.4471
+    ],
+    [
+     "Form",
+     -2.4834
+    ],
+    [
+     "cost",
+     -2.8723
+    ],
+    [
+     "Exam",
+     -2.9114
+    ],
+    [
+     "Activities",
+     -3.7205
+    ],
+    [
+     "form",
+     -4.4031
+    ],
+    [
+     "•",
+     -4.5086
+    ]
+   ]
+  },
+  {
+   "token": "amine",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "amine",
+     -0.0001
+    ],
+    [
+     "plain",
+     -9.4891
+    ],
+    [
+     "amination",
+     -10.7313
+    ],
+    [
+     " am",
+     -12.2938
+    ],
+    [
+     "aminer",
+     -13.0985
+    ],
+    [
+     "mine",
+     -13.3798
+    ],
+    [
+     " examine",
+     -14.036
+    ],
+    [
+     "amin",
+     -14.1376
+    ]
+   ]
+  },
+  {
+   "token": " alternate",
+   "logprob": -0.0022,
+   "top": [
+    [
+     " alternate",
+     -0.0022
+    ],
+    [
+     " alternative",
+     -6.1663
+    ],
+    [
+     "alternate",
+     -9.9788
+    ],
+    [
+     " alter",
+     -11.2522
+    ],
+    [
+     "Alternate",
+     -11.7991
+    ],
+    [
+     " the",
+     -11.9632
+    ],
+    [
+     " Alternate",
+     -11.9788
+    ],
+    [
+     " alternating",
+     -12.4632
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "HTTP Protocol (4)\n- Many header fields specify capabilities and content\n  - E.g., Content-Type: text/html, Cookie: lect=8-4-http\n\n| Function | Example Headers |\n|----------|----------------|\n| Browser capabilities (client → server) | User-Agent, Accept, Accept-Charset, Accept-Encoding, Accept-Language |\n| Caching related (mixed directions) | If-Modified-Since, If-None-Match, Date, Last-Modified, Expires, Cache-Control, ETag |\n| Browser context (client → server) | Cookie, Referer, Authorization, Host |\n| Content delivery (server → client) | Content-Encoding, Content-Length, Content-Type, Content-Language, Content-Range, Set-Cookie |\n\nCSE 461 University of Washington\n12",
+ "finish": "stop",
+ "seconds": 15.2,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 872,
+  "completion_tokens": 164,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3d0a10ff0c358613e0dc3c20de77aaf89979958ad138a4a271844e84bba1baa0"
+ ],
+ "at": "2026-12-25T21:29:25+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"To increase land productivity\"}",
+ "finish": "stop",
+ "seconds": 8.81,
+ "usage": {
+  "prompt_tokens": 2509,
+  "total_tokens": 2524,
+  "completion_tokens": 15,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: crop husbandry kya hai aur crop production badhane ki techniques\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "ab6fa94b0f5793a875004ce90571d751b2c45ebeb4fac5f465f30a9ad719c7c6"
+ ],
+ "at": "2026-12-26T03:09:41+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0501,
+   "top": [
+    [
+     "{\"",
+     -0.0501
+    ],
+    [
+     "```",
+     -3.2708
+    ],
+    [
+     "{\n",
+     -4.8685
+    ],
+    [
+     "false",
+     -7.1341
+    ],
+    [
+     "null",
+     -7.2552
+    ],
+    [
+     "true",
+     -8.0013
+    ],
+    [
+     "[\"",
+     -8.4856
+    ],
+    [
+     "\"",
+     -8.9544
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.1288
+    ],
+    [
+     "show",
+     -8.5546
+    ],
+    [
+     " shown",
+     -8.5702
+    ],
+    [
+     "sh",
+     -10.5312
+    ],
+    [
+     "seen",
+     -10.5468
+    ],
+    [
+     "answer",
+     -11.4296
+    ],
+    [
+     "shows",
+     -11.8358
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.4863
+    ],
+    [
+     " false",
+     -14.1269
+    ],
+    [
+     "\":\"",
+     -15.1035
+    ],
+    [
+     ")\":",
+     -15.4628
+    ],
+    [
+     "\\\":",
+     -15.7128
+    ],
+    [
+     "':",
+     -15.8535
+    ],
+    [
+     "”:",
+     -16.3847
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.2374,
+   "top": [
+    [
+     " true",
+     -0.2374
+    ],
+    [
+     " false",
+     -1.5565
+    ],
+    [
+     " \"",
+     -8.3348
+    ],
+    [
+     " null",
+     -9.3778
+    ],
+    [
+     "true",
+     -10.1043
+    ],
+    [
+     "false",
+     -11.0887
+    ],
+    [
+     " True",
+     -11.8465
+    ],
+    [
+     " yes",
+     -12.7215
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0006,
+   "top": [
+    [
+     ",",
+     -0.0006
+    ],
+    [
+     "}",
+     -7.3664
+    ],
+    [
+     ",\"",
+     -12.2843
+    ],
+    [
+     "}\n",
+     -14.3625
+    ],
+    [
+     " \"",
+     -14.7218
+    ],
+    [
+     "<|im_end|>",
+     -14.8937
+    ],
+    [
+     ".",
+     -15.5031
+    ],
+    [
+     "}\n\n",
+     -15.6125
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.1421
+    ],
+    [
+     " \"(",
+     -14.4155
+    ],
+    [
+     " line",
+     -14.5952
+    ],
+    [
+     " \"_",
+     -14.6577
+    ],
+    [
+     "<|im_end|>",
+     -14.7046
+    ],
+    [
+     " \"$",
+     -15.5796
+    ],
+    [
+     " \".",
+     -15.6655
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.4874
+    ],
+    [
+     " line",
+     -13.5109
+    ],
+    [
+     "Line",
+     -13.6671
+    ],
+    [
+     "the",
+     -14.2296
+    ],
+    [
+     "lines",
+     -14.8546
+    ],
+    [
+     "page",
+     -15.5499
+    ],
+    [
+     "text",
+     -15.6749
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.1689
+    ],
+    [
+     " null",
+     -15.5127
+    ],
+    [
+     ")\":",
+     -15.6611
+    ],
+    [
+     "”:",
+     -16.2549
+    ],
+    [
+     "**:",
+     -16.3018
+    ],
+    [
+     " \":",
+     -16.5205
+    ],
+    [
+     "':",
+     -16.708
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0706,
+   "top": [
+    [
+     " \"",
+     -0.0706
+    ],
+    [
+     " null",
+     -3.1322
+    ],
+    [
+     " \"-",
+     -3.7493
+    ],
+    [
+     " [\"",
+     -7.6673
+    ],
+    [
+     " -",
+     -8.8665
+    ],
+    [
+     " \"\"",
+     -9.8353
+    ],
+    [
+     " {\"",
+     -10.2259
+    ],
+    [
+     " \"(",
+     -10.2572
+    ]
+   ]
+  },
+  {
+   "token": "To",
+   "logprob": -0.5644,
+   "top": [
+    [
+     "To",
+     -0.5644
+    ],
+    [
+     "Maint",
+     -1.1511
+    ],
+    [
+     "Re",
+     -3.1235
+    ],
+    [
+     "Use",
+     -3.6675
+    ],
+    [
+     "–",
+     -4.1733
+    ],
+    [
+     "Plant",
+     -5.4565
+    ],
+    [
+     "TO",
+     -6.1636
+    ],
+    [
+     "Rep",
+     -6.3198
+    ]
+   ]
+  },
+  {
+   "token": " increase",
+   "logprob": -0.0488,
+   "top": [
+    [
+     " increase",
+     -0.0488
+    ],
+    [
+     " provide",
+     -3.2309
+    ],
+    [
+     " maintain",
+     -5.2231
+    ],
+    [
+     " decrease",
+     -7.9927
+    ],
+    [
+     " produce",
+     -8.2778
+    ],
+    [
+     " improve",
+     -8.3598
+    ],
+    [
+     " replen",
+     -8.9653
+    ],
+    [
+     " Increase",
+     -8.9887
+    ]
+   ]
+  },
+  {
+   "token": " land",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " land",
+     -0.0001
+    ],
+    [
+     " ",
+     -9.9703
+    ],
+    [
+     " Land",
+     -12.3453
+    ],
+    [
+     "land",
+     -12.7672
+    ],
+    [
+     " landmark",
+     -13.4468
+    ],
+    [
+     " productivity",
+     -13.7125
+    ],
+    [
+     " the",
+     -13.7984
+    ],
+    [
+     " and",
+     -14.1187
+    ]
+   ]
+  }
+ ]
+}

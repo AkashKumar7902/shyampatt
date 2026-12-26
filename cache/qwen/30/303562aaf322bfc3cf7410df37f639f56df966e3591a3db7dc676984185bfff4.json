@@ -1,0 +1,20 @@
+{
+ "text": "The image shows a blackboard with mathematical expressions written on it. Here is the content of the board in LaTeX:\n\n```latex\n\\begin{equation}\n\\text{Re}X(\\omega) = \\frac{P}{2} \\int_{0}^{\\infty} d\\omega' \\frac{\\omega' \\text{Im} X(\\omega')}{\\omega'^2 - \\omega^2}\n\\end{equation}\n\n\\begin{equation}\n\\frac{1}{\\pi} \\rightarrow \\infty\n\\end{equation}\n\n\\begin{equation}\n\\frac{1}{\\omega - \\omega'}\n\\end{equation}\n```\n\nThe expressions are:\n\n1. \\(\\text{Re}X(\\omega) = \\frac{P}{2} \\int_{0}^{\\infty} d\\omega' \\frac{\\omega' \\text{Im} X(\\omega')}{\\omega'^2 - \\omega^2}\\)\n2. \\(\\frac{1}{\\pi} \\rightarrow \\infty\\)\n3. \\(\\frac{1}{\\omega - \\omega'}\\)",
+ "finish": "stop",
+ "seconds": 30.89,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1506,
+  "completion_tokens": 243,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2ad94898d0ee73fd5e092e596c4bb74540d55f2f2beb171de64ea978553cc07a"
+ ],
+ "at": "2026-12-25T22:04:52+0000"
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "t0": 0.0,
+  "t1": 30.44,
+  "text": "welcome to this lecture in the last lecture we had discussed about some basic concepts about the life cycle models and now we look at some of the"
+ },
+ {
+  "t0": 30.45,
+  "t1": 59.42,
+  "text": "well accepted life cycle models many life cycle models have been proposed the popular ones a waterfall V model evolutionary model the prototyping model and spiral model these have existed for quite some time and we'll call this as the traditional models in the recent"
+ },
+ {
+  "t0": 59.43,
+  "t1": 84.2,
+  "text": "years last one or two decades we have the agile models that have come into being we will see the the difference between the traditional model and the agile model why this came into being why these are become suitable for modern"
+ },
+ {
+  "t0": 84.21,
+  "t1": 109.26,
+  "text": "projects and so on as we proceed we have already seen that a software lifecycle is also called as a software process it is a series of identifier stages of a software product undergoes"
+ },
+ {
+  "t0": 109.27,
+  "t1": 139.71,
+  "text": "during its lifetime so if anybody asks that what do you mean by a software process need to answer that it is a series of identifiable stages that a software product undergoes during its lifetime but then what are the stages the stages typically or most intuitively"
+ },
+ {
+  "t0": 139.72,
+  "t1": 168.69,
+  "text": "are the feasibility study finding out whether the work needs to be taken up requirements analysis and specification design coding testing and maintenance I think this is one of the very basic questions that can be asked on a software lifecycle that what exactly is"
+ },
+ {
+  "t0": 168.7,
+  "t1": 194.88,
+  "text": "a software lifecycle and what are the stages in the software lifecycle the most intuitive lifecycle model is called as the classical waterfall model it matches very closely to the model that we had discussed in the last"
+ },
+ {
+  "t0": 194.89,
+  "t1": 226.11,
+  "text": "lecture that intuitively if you ask somebody that how exactly software's have developed say that need to first specify we need to design based on the specification need to code based on the design then we need to test and after"
+ },
+ {
+  "t0": 226.12,
+  "t1": 255.42,
+  "text": "testing is complete we install it and then if there are any difficulties problems or there enhancements are required then we maintain and finally retire the classical waterfall model matches closely to this intuitive development style let us look at the phases here in the classical waterfall"
+ },
+ {
+  "t0": 255.43,
+  "t1": 286.71,
+  "text": "model feasibility study requirements analysis and specification design coding unit testing integration and system testing and maintenance matches very closely to the intuitive development how the development should proceed initially do the feasibility study then the requirements analysis and specification then based on the requirement do the"
+ },
+ {
+  "t0": 286.72,
+  "t1": 317.34,
+  "text": "design then code it and unit tests and then the next stage is the integration and system testing and then it's delivered maintenance so this matches very closely to the intuitive model that we had discussed if we represent the classical waterfall model in a diagram form we will have feasibility study this is"
+ },
+ {
+  "t0": 317.35,
+  "t1": 348.26,
+  "text": "followed by requirements analysis that is followed by design coding and once coding is complete do the testing and maintenance it's the simplest and the most intuitive development style but then as you will see that even though this model is very easy to understand and all other models are basically if we understand this model it becomes easy to"
+ },
+ {
+  "t0": 348.27,
+  "t1": 377.76,
+  "text": "understand the other models but still this model is more of a idealistic model it is not really used in real projects we will investigate the reason why in the classical waterfall model we saw that there are many phases but then in"
+ },
+ {
+  "t0": 377.77,
+  "t1": 406.08,
+  "text": "which wedge requires maximum effort and what are the relative efforts for different phases among all lifecycle phases the maintenance phase is actually the maximum effort because remember that the development may complete couple of months are so on in the maintenance goes"
+ },
+ {
+  "t0": 406.09,
+  "t1": 433.47,
+  "text": "on for years together and for almost every software the maintenance requires much more effort then the development effort itself but among the development phases the testing phase typically consumes the maximum effort if you plot"
+ },
+ {
+  "t0": 433.48,
+  "t1": 463.38,
+  "text": "the effort for a typical project see that maintenance requires much more effort than any other phase because it's undertaken for a long time the lifetime of the software if we look at it a very small time of the lifetime is actually the development time and it is used for much longer time and therefore maintenance requires much higher effort"
+ },
+ {
+  "t0": 463.39,
+  "t1": 493.33,
+  "text": "and among the development phases testing requires the largest effort coding design and possibly less effort requirement comparatively less effort on requirements specification the classical waterfall model or any other model that is used to document such a model must not only have the"
+ },
+ {
+  "t0": 493.34,
+  "t1": 522.16,
+  "text": "diagrammatic representation but have the entry and exit criteria what are the methodologies that are used in different phases that is how the activities are carried out specification design testing what are the activities in that and how they are carried out and also what are the output that is produced in every"
+ },
+ {
+  "t0": 522.17,
+  "t1": 549.16,
+  "text": "phase so that we call as the process model and the process model we said that every dove good organization documents its process model and gives it to all the developers and the new developers need to master the development process before they can start developing"
+ },
+ {
+  "t0": 549.17,
+  "t1": 576.61,
+  "text": "software let us look at the different stages very briefly what sort of activities take place just to understand the activities the first activity in the classical waterfall model is the feasibility study in the feasibility study there are three main aspects that"
+ },
+ {
+  "t0": 576.62,
+  "t1": 606.64,
+  "text": "are determined that whether the software that will be developed is economically feasible that is whether the development effort and the cost that will be spent and developing the software is it worth it it is also called as the cost-benefit analysis technical feasibility that is"
+ },
+ {
+  "t0": 606.65,
+  "t1": 636.51,
+  "text": "whether the developing organization has the technical competence required to develop the software for example some software that is being undertaken to develop may require let us say satellite communication and the team members do not know how to use satellite"
+ },
+ {
+  "t0": 636.52,
+  "t1": 667.62,
+  "text": "communication write programs for satellite communication of course they will say that it is infeasible for them technically infeasible the third feasibility that needs to be determined during the feasibility study stage is scheduled feasibility the time that the customer requires the product to be delivered can the development complete by that time so during the feasibility"
+ },
+ {
+  "t0": 667.63,
+  "t1": 694.02,
+  "text": "study typically undertaken these activities are undertaken by the project manager it needs to determine three types of feasibility whether it is cost wise feasible the benefits will outweigh will be much more than the cost incurred the technical feasibility whether it can be done and the scheduled feasibility"
+ },
+ {
+  "t0": 694.03,
+  "t1": 724.05,
+  "text": "whether it can be done in time whether the software will be financially worthwhile whether it is technically feasible whether it can be done within the timeline but let us see how exactly the feasibility study can be carried out"
+ },
+ {
+  "t0": 724.06,
+  "t1": 752.2,
+  "text": "the first thing is to roughly understand what are the requirements of the software what it needs to do so that is the first step understand what the customer wants and to understand what the customer wants we need to understand what are the features of the software that is what sort of data will be input what is the volume of"
+ },
+ {
+  "t0": 752.21,
+  "t1": 782.85,
+  "text": "this data what is the processing that needs to be done on this data and this basically becomes the code to be written and what are the output to be produced by the system and then what are the various constraints on the behavior of the system for example whether backup needs to be kept whether the downtime"
+ },
+ {
+  "t0": 782.86,
+  "t1": 809.98,
+  "text": "requirement is very high and so on or whether the data to be input from different locations of the company and so on so these are the different constraints and once the requirements are understood then the"
+ },
+ {
+  "t0": 809.99,
+  "t1": 841.97,
+  "text": "project manager like to find out that how exactly to go about doing it so that is proposed alternate solutions and then find out the cost for its solution do the cost-benefit analysis check whether schedule wise it is feasible and technically feasible and then find out the best solution and then discuss with the customer and determine whether to go"
+ },
+ {
+  "t0": 841.98,
+  "t1": 872.18,
+  "text": "ahead or abandon the project let us look at a case study that will help us appreciate what are the work or the activities that needs to be undertaken during the feasibility study fails let's take a project of the special Provident scheme for the coalfields limited which"
+ },
+ {
+  "t0": 872.19,
+  "t1": 902.54,
+  "text": "is a large company having large number of employees exceeding 50 thousand now the company has many casual laborers and it's a risky profession mining is a risky profession casualties are high people get injured killed even though there is a Provident Fund but the settlement time is high and therefore"
+ },
+ {
+  "t0": 902.55,
+  "t1": 933.82,
+  "text": "the company feels that it needs a special Provident Fund we're faster disbursement of the benefits can be done now invites software vendors to develop software for the special provision fun scheme many companies so interest and then the project manager comes over visits the main office of the company"
+ },
+ {
+  "t0": 933.83,
+  "t1": 960.68,
+  "text": "finds out tries to understand what are the functional it is required so maybe it has to keep track of how much contribution is made by each employee there is a formula for how much compensation to be paid what are the restrictions and the compensation under which conditions compensation will not"
+ },
+ {
+  "t0": 960.69,
+  "t1": 992.06,
+  "text": "be paid etcetera etcetera and then the manager visit some mine sites finds out how the data will be input and what data will be input that is what are the details of the employees that will be input which will be stored somewhere and then what is their contribution on a daily weekly or monthly basis and once"
+ },
+ {
+  "t0": 992.07,
+  "t1": 1020.35,
+  "text": "if understands that what exactly is required tries to propose alternate solutions the alternate solutions maybe that proposes the data to be maintained locally at the mine sites and only periodically the data to be transferred"
+ },
+ {
+  "t0": 1020.36,
+  "t1": 1048.64,
+  "text": "to the main office so there will become computers at the mine site which will maintain the data it's mine and there will be a main computer main server at the head of s and then here the program will run and depending on the request it"
+ },
+ {
+  "t0": 1048.65,
+  "t1": 1078.0,
+  "text": "will provide the answer but the other solution he might think of is that the data will be transmitted as soon as it is entered or maybe at the end of the day to the mind site all the data will be maintained at the head office instantly result can be the opportunity result is available whereas here the communication costs are"
+ },
+ {
+  "t0": 1078.01,
+  "t1": 1106.41,
+  "text": "less but then there is a delay and data is not up-to-date at the main office has to do a cost-benefit analysis for each alternate solution find out what is suitable to the coalfield officials and then find out the cost for its solution"
+ },
+ {
+  "t0": 1106.42,
+  "t1": 1137.55,
+  "text": "and then determine the best solution and check whether that is acceptable to the organization whether there is technical competence to develop the solution and whether it can be developed within the timeline and based on this the end he would take a go/no-go decision just to summarize the first thing is during"
+ },
+ {
+  "t0": 1137.56,
+  "t1": 1169.38,
+  "text": "feasibility study the work needs to be understood what exactly are the features required what are the data how they will be input what is the processing needs to be done what are the constraints and so on and once rough understanding of the requirements is done then find out what are the best ways to solve it and there"
+ },
+ {
+  "t0": 1169.39,
+  "t1": 1200.54,
+  "text": "can be many alternate solutions examine what are the cost implications of different solutions find out the best solution presented to the customer take their feedback and find out what really is acceptable to them and was done this identify the solution that would be used"
+ },
+ {
+  "t0": 1200.55,
+  "t1": 1231.62,
+  "text": "for this project and if everything goes fine is acceptable to the officials and technically feasible cost wise feasible time wise feasible then the project manager will take a go decision and the high-level solution that he has defined that will be used by the developers and the development will proceed in this style but then the project manager may"
+ },
+ {
+  "t0": 1231.63,
+  "t1": 1261.53,
+  "text": "take a no-go decision may be that the cost that the customer can willing to pay will not really be beneficial to the company to be put so much of effort and develop it may be technical competence is not there with the company or maybe schedule wise the timeline by which the company needs it would be difficult to meet and then the project manager may"
+ },
+ {
+  "t0": 1261.54,
+  "t1": 1289.9,
+  "text": "take a no-go decision and would abandon the project the activities during the feasibility study we can summarize that workout and overall understanding of the problem formulate the different solution strategies propose alternate solutions"
+ },
+ {
+  "t0": 1289.91,
+  "t1": 1320.09,
+  "text": "and then determine the cost in terms of the resource required cost of development and development time form a cost-benefit analysis find out which solution is the best and then may decide to go ahead with the project or abandon the project due to high cost resource constraints or technical reasons one"
+ },
+ {
+  "t0": 1320.1,
+  "t1": 1348.23,
+  "text": "thing we must remember that the cost of a project is not only the development cost but also the operational cost like let us say we want to an educational institute wants to let us say I have a automated solution it's not just developing the software but also setting up the required infrastructure and also"
+ },
+ {
+  "t0": 1348.24,
+  "t1": 1378.83,
+  "text": "the operational cost like who will enter the data we'll take the backup maintenance and so on so an organization trying to deploy an IT solution would identify all these costs and the cost of the solution would be the sum of the development cost setup and operational cost and then would have to identify the"
+ },
+ {
+  "t0": 1378.84,
+  "t1": 1408.21,
+  "text": "benefits of that will accrue from this automation and then check whether the benefits are greater than the cost for a project to be taken up by an organization the benefits must outweigh the costs the costs are the development operation"
+ },
+ {
+  "t0": 1408.22,
+  "t1": 1439.14,
+  "text": "setup costs the benefits some of them are quantifiable some of them may be non quantifiable for example let us say we want to automate the activities bookkeeping activities in an educational institute college some of the benefits are quantifiable that how much manpower is saved by automating it but some are"
+ },
+ {
+  "t0": 1439.15,
+  "t1": 1468.6,
+  "text": "non-quantifiable for example the results may come out faster the students may benefit but then we cannot really put a cost on to this it's difficult to quantify this okay once the feasibility study is over typically the project"
+ },
+ {
+  "t0": 1468.61,
+  "t1": 1500.61,
+  "text": "manager prepares a business case the business case basically mentions that what are the cost and what are the benefit that is the main points in a business case and then it presents to the top management that what are the costs that in cost implications and what benefits arise maybe you will have"
+ },
+ {
+  "t0": 1500.62,
+  "t1": 1527.66,
+  "text": "occasions to develop a business case and typically a good business case should touch upon the following points one is the executive summary that what exactly is being done is taken up to be done for the top management to understand the project background that what Constance's why exactly the need for the"
+ },
+ {
+  "t0": 1527.67,
+  "t1": 1556.88,
+  "text": "project arrows and then the business opportunity that what exactly will be the benefit what difference it will make what if we do not do then the cost how much cost for development implementation set of training and operation and the benefits how much are the quantifiable"
+ },
+ {
+  "t0": 1556.89,
+  "t1": 1585.98,
+  "text": "benefits in terms of revenue generation cost reduction non quantifiable benefits and then what are the risks may be the risks can be that the development costs will be much higher than what is estimated maybe it will take more time than what is estimated maybe that once"
+ },
+ {
+  "t0": 1585.99,
+  "t1": 1615.92,
+  "text": "it is developed it may not be liked by the stakeholders they may not use it and so on but then there must be some arguments or plan regarding how these different threats or risks will be contained or handled these are the different sections for the effective"
+ },
+ {
+  "t0": 1615.93,
+  "t1": 1643.76,
+  "text": "business case and it will be a good idea if you can develop some business case for practice for example assume that you are the IT manager of an organization and the organization plans to develop a payroll software earlier the payroll was"
+ },
+ {
+  "t0": 1643.77,
+  "t1": 1671.15,
+  "text": "done manually and now wants to develop a payroll software and you want to develop a business case for this after the feasibility study or may be that you are the IT official in a college and the college authorities want to automate the academic salary and the purchase"
+ },
+ {
+  "t0": 1671.16,
+  "t1": 1696.22,
+  "text": "activities and you are required to do a feasibility study and present a business case we have so far looked at the feasibility study feds we will look at the requirement analysis and then design"
+ },
+ {
+  "t0": 1696.23,
+  "t1": 1725.42,
+  "text": "coding testing and maintenance but look at here that looks like a cascade of waterfall the water is falling from one level to the next level and that's the reason why the name comes the waterfall model the first stage is the feasibility"
+ },
+ {
+  "t0": 1725.43,
+  "t1": 1758.1,
+  "text": "study and the second stage is the requirements analysis and specification we'll start discussing very briefly that what are the activities done in requirement analysis but right now we are close to the ending time of this lecture we'll stop here we'll continue in the next lecture thank you you"
+ }
+]

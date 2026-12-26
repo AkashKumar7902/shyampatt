@@ -1,0 +1,20 @@
+{
+ "text": "Sliding Window – Retransmissions\n\n- Go-Back-N sender uses a single timer to detect losses\n  - On timeout, resends buffered packets starting at LAR+1\n\n- Selective Repeat sender uses a timer per unacked segment to detect losses\n  - On timeout for segment, resend it\n  - Hope to resend fewer segments\n\nCSE 461 University of Washington\n16",
+ "finish": "stop",
+ "seconds": 11.36,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 793,
+  "completion_tokens": 85,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "edcb48deedd7a3fc11c74393317744026e280b263d8577bfb8d45a17fe658322"
+ ],
+ "at": "2026-12-25T21:28:34+0000"
+}

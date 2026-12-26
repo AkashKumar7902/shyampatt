@@ -1,0 +1,20 @@
+{
+ "text": "The text in the image is:\n\n\\[\n\\frac{\\partial T}{\\partial y^{'}} = (\\gamma w - \\lambda) \\frac{\\partial \\theta}{\\partial x} + \\frac{4 U_{0} dA}{A} \\frac{d \\theta}{dx} = \\lambda \\frac{\\partial \\theta}{\\partial y^{'}} \\left( \\frac{\\partial u}{\\partial y^{'}} \\right)\n\\]\n\n\\[\nU_{0} \\frac{\\partial \\theta}{\\partial y^{'}} + \\nu \\frac{\\partial^{2} \\theta}{\\partial y^{' 2}} + \\frac{4 U_{0} dA}{A} \\frac{d \\theta}{dx} + \\frac{\\nu}{c p (\\tau_{w} - \\tau)} \\left( \\frac{\\partial u}{\\partial y^{'}} \\right)^{2}\n\\]\n\n\\[\n\\left[ U_{0} \\frac{\\partial \\theta}{\\partial y^{'}} \\right] - \\left[ \\int^{1}_{0} \\eta^{2} \\frac{\\partial \\eta}{\\partial x} + f \\frac{d n}{dx} \\right] \\frac{\\partial \\sqrt{u_{0} \\eta}}{\\partial x} + \\frac{4 U_{0} dA}{A} \\frac{d \\theta}{dx}\n\\]\n\n\\[\n= \\lambda \\cdot \\frac{U_{0}}{\\nu x} \\cdot \\theta^{\\prime \\prime} + \\frac{\\nu}{c p (\\tau_{w} - \\tau)} \\cdot\n\\]",
+ "finish": "stop",
+ "seconds": 38.22,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 746,
+  "completion_tokens": 361,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8e8acbbe4ddc6d8e7066c3934ffd8f9addecb328e2be367de06307b6c1372a66"
+ ],
+ "at": "2026-12-25T21:53:41+0000"
+}

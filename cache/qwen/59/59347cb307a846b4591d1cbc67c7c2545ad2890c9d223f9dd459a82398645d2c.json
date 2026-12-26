@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in Markdown:\n\n```\n\\textbf{Group}\n\\begin{tabular}{l l}\n$(S)$ & set \\\\\n\\end{tabular}\n\n\\textbf{Operation}\n\n\\textbf{Cayley table}\n\n(i) (Closure) $\\forall a,b \\in S$ \\\\\n$a + b \\in S$\n\n(ii) (Associativity) $\\forall a,b,c \\in S$ \\\\\n$(a + b) + c = a + (b + c)$\n\n(iii) (Existence of unique identity) \\\\\n$\\exists ! 0 \\in S : \\forall a \\in S$, $a + 0 = 0$\n\n(iv) (Existence of an inverse) \\\\\n$\\forall a \\in S \\exists ! -a : a + (-a) = 0$\n```",
+ "finish": "stop",
+ "seconds": 18.49,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1440,
+  "completion_tokens": 177,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "70442924620b8264d92b92129c042ff4b62642326e59cf91cb42aca7d94ac39c"
+ ],
+ "at": "2026-12-26T02:11:09+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$$P(T>1) = \\frac{1}{2} P(T_1>1) + \\frac{1}{2} P(T_2>1)$$\n\nFor Pump $P_1$, $f_1(x) = \\lambda e^{-\\lambda x}$, $x>0$.\n\n$$P(T_1>1) = \\int_1^\\infty \\lambda e^{-\\lambda x} dx = e^{-\\lambda}$$\n\nFor Pump $P_2$, $f_2(x) = \\lambda^2 x e^{-\\lambda x}$, $x>0$.\n\n$$P(T_2>1) = \\int_1^\\infty \\lambda^2 x e^{-\\lambda x} dx = (1+\\lambda)e^{-\\lambda}$$\n\nNow, $P(T>1) = \\frac{1}{2} e^{-\\lambda} + \\frac{1}{2} (1+\\lambda) e^{-\\lambda} = \\frac{1}{2} (2+\\lambda) e^{-\\lambda}$\n\nIn the question, $P(T>1) = 2e^{-2}$",
+ "finish": "stop",
+ "seconds": 79.86,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2268,
+  "completion_tokens": 248,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "166bf4c6f6a7a3dc00e644f4a3b9099688560f0820df85fbafb540b35480d890"
+ ],
+ "at": "2026-12-26T02:17:02+0000"
+}

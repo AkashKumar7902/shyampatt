@@ -1,0 +1,20 @@
+{
+ "text": "\\[\nF_{s} = -\\iiint_{A} \\nabla p \\, dV\n\\]\n\n\\[\n\\iiint_{A} (\\overrightarrow{x}p - \\nabla p) \\, dV = 0\n\\]\n\n\\[\n\\overrightarrow{x}p - \\nabla p = 0\n\\]\n\n\\[\n\\nabla p = \\overrightarrow{x}p\n\\]\n\n\\[\n\\frac{\\partial p}{\\partial x} = 0, \\quad \\frac{\\partial p}{\\partial y} = 0, \\quad \\frac{\\partial p}{\\partial z} = x_{z}p = -gz\n\\]\n\n\\[\n\\begin{array}{ccc}\nz & y \\\\\n\\downarrow & \\nearrow \\\\\nx\n\\end{array}\n\\]",
+ "finish": "stop",
+ "seconds": 20.91,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1459,
+  "completion_tokens": 180,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "45f870eba66488168d6062cccdaf1e6020605f949974c528e64507582f9f4eb3"
+ ],
+ "at": "2026-12-26T03:41:55+0000"
+}

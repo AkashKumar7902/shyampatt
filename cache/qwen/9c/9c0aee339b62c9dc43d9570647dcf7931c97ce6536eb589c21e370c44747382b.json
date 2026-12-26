@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# Output Parameters - I - L8(8/11)\n\n- The Physical Thickness $\\Delta$ is notionally associated with value of $y$ where $\\theta(\\eta_{\\max}) \\approx 0.01$.\n- Enthalpy Thickness $\\Delta_2$ is defined as\n\n\\[\n\\Delta_2 = \\int_0^\\infty \\frac{\\rho C_p u (T - T_\\infty)}{\\rho_\\infty C_p_\\infty U_\\infty (T_w - T_\\infty)} dy\n\\]\n\n- Dimensionless Form (Uniform Property)\n\n\\[\n\\Delta_2^* = \\frac{\\Delta_2}{x} Re_x^{0.5} = \\int_0^{\\eta_{\\max}} f'(\\theta) d\\eta\n\\]\n```",
+ "finish": "stop",
+ "seconds": 26.55,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1709,
+  "completion_tokens": 180,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "47dc573d6c22a703b67dffb281d82dfb07cbaab1f946c86a9750e7b7b37860be"
+ ],
+ "at": "2026-12-25T22:00:15+0000"
+}

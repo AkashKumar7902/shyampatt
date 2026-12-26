@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# Jet Aircraft Propulsion\n\n## Jet Engine Thrust Characteristics\n\n\\begin{figure}[h]\n    \\centering\n    \\includegraphics[width=\\textwidth]{jet_engine_thrust_characteristics.png}\n    \\caption{Jet Engine Thrust Characteristics}\n    \\label{fig:jet_engine_thrust_characteristics}\n\\end{figure}\n\n\\section*{Altitude}\n\n- Sea Level\n- 2.0 km\n- 4.0 km\n- 6.0 km\n- 8.0 km\n- 10 km\n\n\\section*{Mach Number}\n\n- 0.5\n- 1.0\n\n\\section*{Fn / F_{T,0}}\n\n- 1.0 (Take off)\n- 0.75\n- 0.5\n- 0.25 (Cruise)\n\n\\section*{Aircraft Stall Limit}\n- Unclear\n\n\\section*{Aircraft Cruise Limit}\n- Unclear\n```",
+ "finish": "stop",
+ "seconds": 22.9,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1740,
+  "completion_tokens": 211,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "490284cdcc0e522bb6dcf0c8cc690fbb994a41d88b76e4d264f4a6399b6809af"
+ ],
+ "at": "2026-12-26T01:54:07+0000"
+}

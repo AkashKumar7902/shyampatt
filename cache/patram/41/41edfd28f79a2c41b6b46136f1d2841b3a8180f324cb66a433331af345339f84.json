@@ -1,0 +1,20 @@
+{
+ "text": "© GET\nI.I.T. KGP\n\n<math display=\"block\">\\Delta w_{ji}(n) = \\alpha \\Delta w_{ji}(n-1) + \\gamma \\underline{\\underline{\\sigma_j(n) \\gamma_j(n)}}</math>\n\n<math>\\nearrow</math>\n\n<math>\\alpha</math> : positive number\n\n\"momentum constant\"\n\n<math display=\"block\">\\Delta w_{ji}(n) - \\alpha \\Delta w_{ji}(n-1) = \\gamma \\sigma_j(n) \\gamma_j(n)</math>\n\n<math display=\"block\">\\Delta w_{ji}(n-1) - \\alpha \\Delta w_{ji}(n-2) = \\alpha \\gamma \\sigma_j(n-1) \\gamma_j(n-1)</math>\n\n<math display=\"block\">\\Delta w_{ji}(n) = \\alpha^2 \\Delta w_{ji}(n-2) + \\gamma \\sigma_j(n) \\gamma_j(n)</math>\n\n+",
+ "finish": "stop",
+ "seconds": 29.77,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 983,
+  "completion_tokens": 215,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9241684255be9cff1d40fc6e38a925f5a9ba50f29840682b1934fc3333c49fb7"
+ ],
+ "at": "2026-12-25T20:08:08+0000"
+}

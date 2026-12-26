@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Requirements analysis and specification,\"}",
+ "finish": "stop",
+ "seconds": 3.75,
+ "usage": {
+  "prompt_tokens": 2878,
+  "total_tokens": 2894,
+  "completion_tokens": 16,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: During design phase requirements specification\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "a6fa0e5564105af28edeb6471b73ce12a96043fd2182c38fde4bd6a2d3e2b8dd"
+ ],
+ "at": "2026-12-25T23:41:52+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0433,
+   "top": [
+    [
+     "{\"",
+     -0.0433
+    ],
+    [
+     "```",
+     -3.2577
+    ],
+    [
+     "{\n",
+     -5.9628
+    ],
+    [
+     "false",
+     -8.287
+    ],
+    [
+     "null",
+     -8.3573
+    ],
+    [
+     "true",
+     -8.9276
+    ],
+    [
+     "[\"",
+     -9.2557
+    ],
+    [
+     "The",
+     -9.6073
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0018,
+   "top": [
+    [
+     "shown",
+     -0.0018
+    ],
+    [
+     "Shown",
+     -6.826
+    ],
+    [
+     "show",
+     -8.2869
+    ],
+    [
+     " shown",
+     -8.4901
+    ],
+    [
+     "sh",
+     -10.2635
+    ],
+    [
+     "seen",
+     -10.6776
+    ],
+    [
+     "answer",
+     -11.3338
+    ],
+    [
+     "shows",
+     -11.6307
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.182
+    ],
+    [
+     " false",
+     -14.5648
+    ],
+    [
+     "\":\"",
+     -15.2992
+    ],
+    [
+     ")\":",
+     -15.4945
+    ],
+    [
+     "\\\":",
+     -15.8148
+    ],
+    [
+     "':",
+     -15.9945
+    ],
+    [
+     "”:",
+     -16.5414
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.275,
+   "top": [
+    [
+     " true",
+     -0.275
+    ],
+    [
+     " false",
+     -1.4266
+    ],
+    [
+     " \"",
+     -8.5682
+    ],
+    [
+     " null",
+     -9.6386
+    ],
+    [
+     "true",
+     -10.4354
+    ],
+    [
+     "false",
+     -11.3417
+    ],
+    [
+     " True",
+     -11.9901
+    ],
+    [
+     " False",
+     -12.8651
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0002,
+   "top": [
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     "}",
+     -8.5385
+    ],
+    [
+     ",\"",
+     -12.2807
+    ],
+    [
+     " \"",
+     -14.6322
+    ],
+    [
+     "}\n",
+     -15.2103
+    ],
+    [
+     "<|im_end|>",
+     -15.7025
+    ],
+    [
+     ".",
+     -15.9682
+    ],
+    [
+     " (\"",
+     -16.1478
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " line",
+     -14.8975
+    ],
+    [
+     " \"(",
+     -14.96
+    ],
+    [
+     " \"_",
+     -15.1553
+    ],
+    [
+     "<|im_end|>",
+     -15.335
+    ],
+    [
+     " null",
+     -15.6006
+    ],
+    [
+     " \"$",
+     -16.1475
+    ],
+    [
+     " [\"",
+     -16.3428
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.4912
+    ],
+    [
+     " line",
+     -13.6397
+    ],
+    [
+     "Line",
+     -14.1553
+    ],
+    [
+     "the",
+     -14.249
+    ],
+    [
+     "page",
+     -15.2959
+    ],
+    [
+     "lines",
+     -15.4131
+    ],
+    [
+     "row",
+     -15.6787
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.2217
+    ],
+    [
+     ")\":",
+     -15.792
+    ],
+    [
+     " \":",
+     -16.3857
+    ],
+    [
+     "**:",
+     -16.5732
+    ],
+    [
+     "”:",
+     -16.5889
+    ],
+    [
+     "\">",
+     -16.6514
+    ],
+    [
+     "\\\":",
+     -16.8701
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.2876,
+   "top": [
+    [
+     " \"",
+     -0.2876
+    ],
+    [
+     " \"-",
+     -1.4355
+    ],
+    [
+     " null",
+     -4.6328
+    ],
+    [
+     " \"--",
+     -6.7168
+    ],
+    [
+     " [\"",
+     -8.498
+    ],
+    [
+     " \"~",
+     -9.5058
+    ],
+    [
+     " -",
+     -9.7949
+    ],
+    [
+     " \"(",
+     -9.8496
+    ]
+   ]
+  },
+  {
+   "token": "Requirements",
+   "logprob": -0.5825,
+   "top": [
+    [
+     "Requirements",
+     -0.5825
+    ],
+    [
+     "–",
+     -0.8437
+    ],
+    [
+     "—",
+     -5.6768
+    ],
+    [
+     "−",
+     -6.7861
+    ],
+    [
+     "requirements",
+     -7.0869
+    ],
+    [
+     "Requirement",
+     -7.1807
+    ],
+    [
+     "Design",
+     -7.3096
+    ],
+    [
+     " Requirements",
+     -7.833
+    ]
+   ]
+  },
+  {
+   "token": " analysis",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " analysis",
+     -0.0001
+    ],
+    [
+     " Analysis",
+     -10.3375
+    ],
+    [
+     " and",
+     -11.2672
+    ],
+    [
+     "analysis",
+     -11.8922
+    ],
+    [
+     " specification",
+     -11.9234
+    ],
+    [
+     " analyst",
+     -12.7594
+    ],
+    [
+     " ",
+     -13.0875
+    ],
+    [
+     ",",
+     -13.4937
+    ]
+   ]
+  },
+  {
+   "token": " and",
+   "logprob": -0.0,
+   "top": [
+    [
+     " and",
+     -0.0
+    ],
+    [
+     " ",
+     -12.4795
+    ],
+    [
+     ",",
+     -13.1983
+    ],
+    [
+     "\"}",
+     -13.6201
+    ],
+    [
+     "and",
+     -15.4326
+    ],
+    [
+     " in",
+     -15.5576
+    ],
+    [
+     " of",
+     -15.9404
+    ],
+    [
+     " (",
+     -15.9873
+    ]
+   ]
+  }
+ ]
+}

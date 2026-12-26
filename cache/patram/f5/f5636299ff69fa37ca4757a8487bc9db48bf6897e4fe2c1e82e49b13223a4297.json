@@ -1,0 +1,250 @@
+{
+ "text": "t ↦ sin t",
+ "finish": "stop",
+ "seconds": 9.1,
+ "usage": {
+  "prompt_tokens": 2016,
+  "total_tokens": 2022,
+  "completion_tokens": 6,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: example of real valued function that is not a polynomial function, sine\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "b1517f561b1e6bbc4a9d8e8b1737e72d2c4d6d06c2d5934c331a529dd94e64a4"
+ ],
+ "at": "2026-12-25T23:43:32+0000",
+ "first_tokens": [
+  {
+   "token": "t",
+   "logprob": -0.6818,
+   "top": [
+    [
+     "t",
+     -0.6818
+    ],
+    [
+     "R",
+     -1.0168
+    ],
+    [
+     "IR",
+     -3.2795
+    ],
+    [
+     "K",
+     -3.7248
+    ],
+    [
+     "k",
+     -4.8517
+    ],
+    [
+     "Sin",
+     -5.4787
+    ],
+    [
+     "r",
+     -5.5178
+    ],
+    [
+     "sin",
+     -5.5783
+    ]
+   ]
+  },
+  {
+   "token": "",
+   "logprob": -1.3904,
+   "top": [
+    [
+     "",
+     -1.3904
+    ],
+    [
+     " |",
+     -1.534
+    ],
+    [
+     " →",
+     -1.5671
+    ],
+    [
+     " ",
+     -1.885
+    ],
+    [
+     " \\",
+     -2.8394
+    ],
+    [
+     "",
+     -3.4663
+    ],
+    [
+     "",
+     -4.4234
+    ],
+    [
+     " —",
+     -5.0445
+    ]
+   ]
+  },
+  {
+   "token": " ↦",
+   "logprob": -0.0043,
+   "top": [
+    [
+     " ↦",
+     -0.0043
+    ],
+    [
+     " ↠",
+     -6.2685
+    ],
+    [
+     " ↝",
+     -7.3427
+    ],
+    [
+     " ↗",
+     -7.4755
+    ],
+    [
+     " ↛",
+     -8.4599
+    ],
+    [
+     " ↪",
+     -8.5106
+    ],
+    [
+     " ↘",
+     -8.9599
+    ],
+    [
+     " ↳",
+     -9.1161
+    ]
+   ]
+  },
+  {
+   "token": " sin",
+   "logprob": -0.7674,
+   "top": [
+    [
+     " sin",
+     -0.7674
+    ],
+    [
+     " Sin",
+     -0.9764
+    ],
+    [
+     " S",
+     -2.8963
+    ],
+    [
+     " cos",
+     -4.0233
+    ],
+    [
+     " ",
+     -4.0506
+    ],
+    [
+     " sint",
+     -4.2186
+    ],
+    [
+     " t",
+     -4.5076
+    ],
+    [
+     " Cos",
+     -4.8006
+    ]
+   ]
+  },
+  {
+   "token": " t",
+   "logprob": -0.0406,
+   "top": [
+    [
+     " t",
+     -0.0406
+    ],
+    [
+     "<|im_end|>",
+     -3.3202
+    ],
+    [
+     "(t",
+     -6.2245
+    ],
+    [
+     " (",
+     -7.826
+    ],
+    [
+     "(",
+     -8.4315
+    ],
+    [
+     " ",
+     -8.6346
+    ],
+    [
+     "",
+     -8.9315
+    ],
+    [
+     "\n",
+     -9.0643
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0008,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0008
+    ],
+    [
+     "\n",
+     -8.1767
+    ],
+    [
+     "  \n",
+     -9.3017
+    ],
+    [
+     "\n\n",
+     -9.4735
+    ],
+    [
+     " (",
+     -9.497
+    ],
+    [
+     " ",
+     -10.1767
+    ],
+    [
+     " NOT",
+     -10.2392
+    ],
+    [
+     "",
+     -10.2782
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Δωji(n) = α Δωji(n-1) + ηδj(n)γi(n)\n\nα : positive number\n\"momentum constant.\"\n\nΔωji(n) - α Δωji(n-1) = ηδj(n)γi(n)\n\nΔωji(n-1) - α Δωji(n-2) = αηδj(n-1)γi(n-1)\n\nΔωji(n) = α² Δωji(n-2) + ηδj(n)γi(n)\n",
+ "finish": "stop",
+ "seconds": 13.11,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 537,
+  "completion_tokens": 118,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9241684255be9cff1d40fc6e38a925f5a9ba50f29840682b1934fc3333c49fb7"
+ ],
+ "at": "2026-12-25T21:24:46+0000"
+}

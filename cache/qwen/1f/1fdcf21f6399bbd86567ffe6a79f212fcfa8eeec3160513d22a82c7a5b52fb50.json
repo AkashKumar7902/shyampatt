@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n- Precedence of the operators (High to Low)\n\\[\n\\begin{array}{c}\n() \\\\\n*, \\cdot, U \\\\\n\\phi^* = \\{\\epsilon\\}\n\\end{array}\n\\]\n\n\\end{document}\n```\n\nThis LaTeX code will produce a document with the text and mathematical expressions as seen on the board.",
+ "finish": "stop",
+ "seconds": 14.57,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1369,
+  "completion_tokens": 106,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "09c838fd07e26f6eeefaa1c2141821e13046e0818836592e49e62ffe99dc138f"
+ ],
+ "at": "2026-12-26T02:15:57+0000"
+}

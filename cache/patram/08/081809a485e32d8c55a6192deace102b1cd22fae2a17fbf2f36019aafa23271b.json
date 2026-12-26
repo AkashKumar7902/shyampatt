@@ -1,0 +1,20 @@
+{
+ "text": "Web Caching (2)\n\n• Locally determine copy is still valid\n\t– Based on expiry information such as “Expires” header from server\n\t– Or use a heuristic to guess (cacheable, freshly valid, not modified recently)\n\t– Content is then available right away\n\n<img alt=\"Diagram of a web caching system.\"/><pre>graph LR; Client((Client)) --- Cache[(Cache)]; Cache --- Network((Network)); Network --- Server[Server];</pre>\n\nThe diagram illustrates a web caching system. On the left, a laptop icon is shown next to a pink cylinder labeled \"Cache\". A solid black line connects the \"Cache\" to a grey cloud labeled \"Network\". Another solid black line connects the \"Network\" to a server icon on the right. The server is a grey rectangular box with a small black bar on its left side and three horizontal lines on its right side, with the word \"Server\" written below it.\n\n<img alt=\"Video thumbnail of a man wearing glasses and a purple shirt.\"/>A small video thumbnail showing a man with short brown hair and glasses, wearing a purple button-down shirt. He is looking slightly downwards and to the right. The background is a plain, light-colored wall.\n\nCSE 461 University of Washington\n\n4",
+ "finish": "stop",
+ "seconds": 30.06,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1465,
+  "completion_tokens": 260,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0b6a7bc044731680c9b7bb5819617d6529216f886b26375f71f06a220c6d0153"
+ ],
+ "at": "2026-12-25T20:20:28+0000"
+}

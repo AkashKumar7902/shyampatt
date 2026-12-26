@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nConjugacy relation for groups\n\n$x, y \\in G$ are conjugate to each other provided $\\exists g \\in G$\n\ns.t. $gxg^{-1} = y$\n\nClaim: This $x \\sim y$ is an equiv. relation\n\nProof:\n(i) Reflexivity: $g \\equiv e \\Rightarrow exe^{-1} = x$\n\n(ii) Symmetry: $x \\sim y \\Rightarrow g^{-1}yg = x$\n\n(iii) Transitivity: $g_2yg_2^{-1} = z$\n```\n\nThe image shows a handwritten note with some parts obscured by a pen. The content is mostly clear, but there's a part where the transitivity proof is partially covered.",
+ "finish": "stop",
+ "seconds": 17.95,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1419,
+  "completion_tokens": 156,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e60fb450bf8f5dbb2ce1e754569af1f60563849140e6cef1a308172c218394fc"
+ ],
+ "at": "2026-12-26T02:06:59+0000"
+}

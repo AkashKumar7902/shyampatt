@@ -1,0 +1,20 @@
+{
+ "text": "BACKPLANE BUS\n\n<img alt=\"Diagram of a Backplane Bus architecture.\"/><pre>graph LR; P[P] --- B1[I/O]; P --- B2[I/O]; B1 --- B2; B1 --- M[M]; B2 --- M</pre>\n\nThe diagram illustrates a Backplane Bus architecture. It features a central horizontal line representing the bus. On the left, a box labeled 'P' (Processor) is connected to the bus. From the bus, two vertical lines drop down to two boxes labeled 'I/O' (Input/Output). These two I/O boxes are connected to each other by a horizontal line. Both I/O boxes are also connected to a box labeled 'M' (Memory) on the right. The text 'Small System' is written to the right of the I/O boxes.\n\nProcessor-Memory Bus\n\n<img alt=\"Diagram of a Processor-Memory Bus architecture.\"/><pre>graph LR; P[P] --- M[M]</pre>\n\nThe diagram illustrates a Processor-Memory Bus architecture. It features a central horizontal line representing the bus. On the left, a box labeled 'P' (Processor) is connected to the bus. On the right, a box labeled 'M' (Memory) is connected to the bus. The text 'Small System' is written to the right of the I/O boxes.\n\nHT\nMADRAS",
+ "finish": "stop",
+ "seconds": 29.53,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 709,
+  "completion_tokens": 283,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "270b0306fceb3e2d4906891e4a269bc20febf25bb6b67cef3d1053e7bbdebc36"
+ ],
+ "at": "2026-12-25T19:57:58+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": true,\n  \"line\": \"-Waterfall\\n-V model,\\n-Evolutionary,\\n-Prototyping\\n-Spiral model,\\n-Agile models\"\n}\n```",
+ "finish": "stop",
+ "seconds": 7.6,
+ "usage": {
+  "prompt_tokens": 2165,
+  "total_tokens": 2210,
+  "completion_tokens": 45,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: list of commonly used SDLC models traditional and agile\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "9ec3d6876af19ec8ae01df583ae04623a7feacd8efacd3013f9cd7a38692687f"
+ ],
+ "at": "2026-12-25T23:07:20+0000"
+}

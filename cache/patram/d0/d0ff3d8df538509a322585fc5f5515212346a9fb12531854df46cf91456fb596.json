@@ -1,0 +1,20 @@
+{
+ "text": "Clustering Algorithm\n\n<math>C_1</math> := arbitrarily.\n\n<math>C_2, C_3 \\dots C_k</math> := already picked\n\n<math>C_{k+1}</math> = point farthest from <math>C_1, C_2, \\dots, C_k</math>.\n\n<math>R_k</math> := clustering radius after\n<math>k</math> points are picked.\n\n<math>R_{k+1} \\leq R_k</math>",
+ "finish": "stop",
+ "seconds": 13.66,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 533,
+  "completion_tokens": 107,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7469053ade1f7a549b1173fff07a5c3d4dfd07f3f58f383ed2c7d7d894f6e483"
+ ],
+ "at": "2026-12-25T20:05:14+0000"
+}

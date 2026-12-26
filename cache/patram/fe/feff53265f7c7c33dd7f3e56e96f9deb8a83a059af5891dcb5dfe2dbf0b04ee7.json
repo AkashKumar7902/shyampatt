@@ -1,0 +1,136 @@
+{
+ "text": "FAB",
+ "finish": "stop",
+ "seconds": 4.06,
+ "usage": {
+  "prompt_tokens": 2019,
+  "total_tokens": 2022,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: what are the two ways to find member forces in a 2D truss\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "2dbce39047e19e6720099bbedb96e531cb6e9fb1eb19e759c2b19fb75b798c72"
+ ],
+ "at": "2026-12-25T23:27:48+0000",
+ "first_tokens": [
+  {
+   "token": "F",
+   "logprob": -0.2445,
+   "top": [
+    [
+     "F",
+     -0.2445
+    ],
+    [
+     "NOT",
+     -1.8812
+    ],
+    [
+     "Method",
+     -4.0823
+    ],
+    [
+     "The",
+     -5.5472
+    ],
+    [
+     "",
+     -5.7347
+    ],
+    [
+     "T",
+     -5.7366
+    ],
+    [
+     "Not",
+     -6.014
+    ],
+    [
+     "FIRST",
+     -6.4632
+    ]
+   ]
+  },
+  {
+   "token": "AB",
+   "logprob": -0.7428,
+   "top": [
+    [
+     "AB",
+     -0.7428
+    ],
+    [
+     "BD",
+     -1.0162
+    ],
+    [
+     "_AB",
+     -2.6818
+    ],
+    [
+     "1",
+     -4.0148
+    ],
+    [
+     "_{",
+     -4.6852
+    ],
+    [
+     "_B",
+     -4.9821
+    ],
+    [
+     "_A",
+     -5.109
+    ],
+    [
+     " =",
+     -5.2965
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.2958,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.2958
+    ],
+    [
+     " F",
+     -1.8746
+    ],
+    [
+     ",",
+     -3.0162
+    ],
+    [
+     "\n",
+     -3.3815
+    ],
+    [
+     " +",
+     -5.5846
+    ],
+    [
+     "  \n",
+     -5.6627
+    ],
+    [
+     " =",
+     -5.7369
+    ],
+    [
+     " and",
+     -6.5455
+    ]
+   ]
+  }
+ ]
+}

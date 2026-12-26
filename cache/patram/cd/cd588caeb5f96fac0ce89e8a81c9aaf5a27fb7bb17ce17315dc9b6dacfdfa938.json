@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Identify role of molecular biology & genetic engineering.\"}",
+ "finish": "stop",
+ "seconds": 7.23,
+ "usage": {
+  "prompt_tokens": 2508,
+  "total_tokens": 2529,
+  "completion_tokens": 21,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: tutorial questions on sustainable agriculture, role of genetic engineering and molecular biology\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "7331e6473dce2c5b19932c143b235f4204d89f6a7f1e625e61f4291bfed22a61"
+ ],
+ "at": "2026-12-26T03:04:01+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0322,
+   "top": [
+    [
+     "{\"",
+     -0.0322
+    ],
+    [
+     "```",
+     -3.6785
+    ],
+    [
+     "{\n",
+     -5.2312
+    ],
+    [
+     "true",
+     -7.739
+    ],
+    [
+     "[\"",
+     -8.8484
+    ],
+    [
+     "{",
+     -9.5671
+    ],
+    [
+     "\"",
+     -10.0359
+    ],
+    [
+     " true",
+     -10.1453
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.0903
+    ],
+    [
+     " shown",
+     -8.4419
+    ],
+    [
+     "show",
+     -8.4966
+    ],
+    [
+     "seen",
+     -10.4263
+    ],
+    [
+     "sh",
+     -10.4653
+    ],
+    [
+     "answer",
+     -10.9653
+    ],
+    [
+     "shows",
+     -11.9263
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.0358
+    ],
+    [
+     ")\":",
+     -15.0748
+    ],
+    [
+     "\\\":",
+     -15.3248
+    ],
+    [
+     "\":\"",
+     -15.3248
+    ],
+    [
+     "':",
+     -16.0748
+    ],
+    [
+     " true",
+     -16.1373
+    ],
+    [
+     "”:",
+     -16.4967
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0059,
+   "top": [
+    [
+     " true",
+     -0.0059
+    ],
+    [
+     " false",
+     -5.1738
+    ],
+    [
+     " \"",
+     -8.9707
+    ],
+    [
+     "true",
+     -10.4316
+    ],
+    [
+     " null",
+     -12.0644
+    ],
+    [
+     " True",
+     -12.916
+    ],
+    [
+     " yes",
+     -13.5254
+    ],
+    [
+     " [\"",
+     -13.8144
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0004,
+   "top": [
+    [
+     ",",
+     -0.0004
+    ],
+    [
+     "}",
+     -7.7758
+    ],
+    [
+     ",\"",
+     -12.1664
+    ],
+    [
+     "}\n",
+     -14.3618
+    ],
+    [
+     " \"",
+     -14.9164
+    ],
+    [
+     "<|im_end|>",
+     -15.5883
+    ],
+    [
+     "}\n\n",
+     -15.7368
+    ],
+    [
+     ".",
+     -15.7993
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     "<|im_end|>",
+     -14.6885
+    ],
+    [
+     " \"(",
+     -14.7119
+    ],
+    [
+     " \"_",
+     -14.8057
+    ],
+    [
+     " line",
+     -14.9932
+    ],
+    [
+     " null",
+     -15.4229
+    ],
+    [
+     " [\"",
+     -15.7119
+    ],
+    [
+     " \"$",
+     -15.8682
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.1245
+    ],
+    [
+     "the",
+     -13.562
+    ],
+    [
+     " line",
+     -13.648
+    ],
+    [
+     "Line",
+     -13.6558
+    ],
+    [
+     "lines",
+     -15.0308
+    ],
+    [
+     "row",
+     -15.5464
+    ],
+    [
+     "text",
+     -15.5698
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.54
+    ],
+    [
+     ")\":",
+     -15.5713
+    ],
+    [
+     "”:",
+     -16.2822
+    ],
+    [
+     " null",
+     -16.4463
+    ],
+    [
+     "**:",
+     -16.5635
+    ],
+    [
+     " \":",
+     -16.7822
+    ],
+    [
+     "':",
+     -16.7822
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0069,
+   "top": [
+    [
+     " \"",
+     -0.0069
+    ],
+    [
+     " null",
+     -5.0589
+    ],
+    [
+     " [\"",
+     -7.6956
+    ],
+    [
+     " {\"",
+     -11.0862
+    ],
+    [
+     " \"\"",
+     -11.8831
+    ],
+    [
+     " \"\\\"",
+     -11.8909
+    ],
+    [
+     " \"(",
+     -12.0081
+    ],
+    [
+     " ",
+     -12.1175
+    ]
+   ]
+  },
+  {
+   "token": "Ident",
+   "logprob": -0.0029,
+   "top": [
+    [
+     "Ident",
+     -0.0029
+    ],
+    [
+     "Illustr",
+     -7.0517
+    ],
+    [
+     "Role",
+     -8.2431
+    ],
+    [
+     "T",
+     -8.4814
+    ],
+    [
+     "identify",
+     -8.5908
+    ],
+    [
+     "Identification",
+     -9.165
+    ],
+    [
+     " Identify",
+     -9.3017
+    ],
+    [
+     "t",
+     -9.3486
+    ]
+   ]
+  },
+  {
+   "token": "ify",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "ify",
+     -0.0001
+    ],
+    [
+     "if",
+     -10.2569
+    ],
+    [
+     "ifying",
+     -11.085
+    ],
+    [
+     "ifi",
+     -11.8741
+    ],
+    [
+     "iy",
+     -12.0303
+    ],
+    [
+     "ified",
+     -12.585
+    ],
+    [
+     "IFY",
+     -13.3741
+    ],
+    [
+     "fy",
+     -13.9678
+    ]
+   ]
+  },
+  {
+   "token": " role",
+   "logprob": -0.0101,
+   "top": [
+    [
+     " role",
+     -0.0101
+    ],
+    [
+     " the",
+     -4.6235
+    ],
+    [
+     " roles",
+     -9.518
+    ],
+    [
+     " row",
+     -11.0727
+    ],
+    [
+     " roll",
+     -11.1117
+    ],
+    [
+     "role",
+     -11.3227
+    ],
+    [
+     " ",
+     -11.6586
+    ],
+    [
+     " Role",
+     -11.9242
+    ]
+   ]
+  }
+ ]
+}

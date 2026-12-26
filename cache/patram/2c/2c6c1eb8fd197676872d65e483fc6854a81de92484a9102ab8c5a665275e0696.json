@@ -1,0 +1,20 @@
+{
+ "text": "Vapnik\n\n© CET\nLIT, KGP\n\n<math display=\"block\">\\alpha = \\frac{1}{4}.</math>\n\n<math display=\"block\">R_{\\text{test}}(\\vec{w}) \\leq R_{\\text{train}}(\\vec{w})</math>\n\n<u>Risk</u>\n\n<math display=\"block\">+ \\sqrt{\\frac{h}{N} \\left[ \\log \\left( \\frac{2N}{h} \\right) + 1 \\right]}</math>\n\n<math display=\"block\">R_{\\text{guaranteed}}(\\vec{w}) = R_{\\text{train}}(\\vec{w}) - \\frac{1}{N} \\log \\alpha</math>\n\n<math display=\"block\">+ \\dots</math>\n\n<math display=\"block\">\\epsilon(N, h)</math>\n\n<math display=\"block\">N : \\text{Training pattern.}</math>",
+ "finish": "stop",
+ "seconds": 29.14,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1205,
+  "completion_tokens": 207,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "68c26aa4b688bc90fccf2d4831beb1a089927a9e3a6e5d229e2d2d7189438e3b"
+ ],
+ "at": "2026-12-25T20:06:45+0000"
+}

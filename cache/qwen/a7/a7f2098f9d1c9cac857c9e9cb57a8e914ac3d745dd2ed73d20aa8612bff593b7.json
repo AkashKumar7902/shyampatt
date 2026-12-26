@@ -1,0 +1,20 @@
+{
+ "text": "```\nU(z) = \\frac{z}{z-1} ; y[n] \\rightarrow Y(z) = 2z + 1 + z^{-1}\n\\frac{(2z+1+z^{-1})(z-1)}{z} = \\frac{(2z^2 + z + 1)(z-1)}{z^n}\n= \\frac{2z^3 + z^2 + z - 2z^2 - z - 1}{z^n}\n= \\frac{2z^2 - 1 - z^{-2}}{z^n}\nh[n] = 2\\delta[n+1] - \\delta[n] - \\delta[n-2]\ny[n] - s[n-1] = (2\\delta[n+1] + \\delta[n] + \\delta[n-1]) - (\\delta[n] + \\delta[n-1])\ny[n] = 2\\delta[n+1] - \\delta[n] - \\delta[n-2]\n```",
+ "finish": "stop",
+ "seconds": 20.94,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1496,
+  "completion_tokens": 217,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f2c49557119e7ae460f67eeb449681cf5248ec28cb07c818727d3d1e0ff18700"
+ ],
+ "at": "2026-12-26T03:02:09+0000"
+}

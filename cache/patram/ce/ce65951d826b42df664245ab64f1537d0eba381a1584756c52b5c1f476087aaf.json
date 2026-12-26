@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# RL circuit: example\n\n[Figure: RL circuit diagram showing a voltage source Vs, resistor R1, inductor L, and resistor R2 in series. Current i flows through the inductor.]\n\n[Figure: Graph of voltage Vs versus time t showing a step function at 10 V from t0 to t1.]\n\nR1 = 10 Ω\nR2 = 40 Ω\nL = 0.8 H\nt0 = 0\nt1 = 0.1 s\n\n$i(t) = 0.632 \\exp[-(t - t_1)/\\tau]$ A.\n\n[Figure: Graph of current i (Amp) versus time (sec) showing an exponential decay starting at t1.]\n\nCombining the solutions for $t_0 < t < t_1$ and $t > t_1$, we get\n\n[Figure: Graph of current i (Amp) versus time (sec) showing a step response with a peak at t1.]\n\n(SEQUEL file: ee101_rl1.sqproj)\n\nM. B. Patil, IIT Bombay\n```",
+ "finish": "stop",
+ "seconds": 43.15,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2200,
+  "completion_tokens": 236,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "27b0940439dfcd4beb5bd40e53da10e94f3229eaed614af3c8cd3bd50bc8ad83"
+ ],
+ "at": "2026-12-25T21:39:09+0000"
+}

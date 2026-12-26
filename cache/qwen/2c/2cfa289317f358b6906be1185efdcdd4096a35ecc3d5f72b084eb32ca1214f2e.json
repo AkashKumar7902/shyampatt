@@ -1,0 +1,20 @@
+{
+ "text": "Solution:\n\n$D=60\\text{ mm}, L=400\\text{ mm}, V=25\\text{ m/min}, f=0.2\\text{ mm/rev}$\n\n$C=75, n=0.25, \\text{TCT}=3\\text{ min}, \\text{LC}=5\\text{ Rs./min}$\n\n$\\rightarrow$ Taylor's equation $VT^n=C$\n\n$\\Rightarrow (25)T^{0.25} = 75$\n\n$T = 81\\text{ min}$\n\nTool life\n\nMachining time, $T_m=\\frac{L}{fN}$\n\n$T_m=\\frac{400}{0.2\\times\\frac{1000\\times25}{\\pi\\times60}}$\n\n$T_m=15.0857\\text{ min}$\n\nCutting speed relation with number of revolution\n\n$N=1000\\times\\frac{V}{\\pi D}$\n\nNumber of tool failure/piece $=\\frac{T_m}{T}$\n\n$=\\frac{15.0857}{81}=0.1862$\n\nTool change cost per piece $=$ Labour cost $\\times$ no. of tool failures $\\times$ TCT\n\n$= 5 \\times 0.1862 \\times 3$\n\n$= 2.7936\\text{ Rs.}$",
+ "finish": "stop",
+ "seconds": 34.73,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1597,
+  "completion_tokens": 318,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "24f869e485a4c8839cfd4c89e3f1dddb5d050124d89f37a6c582d19757f29374"
+ ],
+ "at": "2026-12-26T03:15:16+0000"
+}

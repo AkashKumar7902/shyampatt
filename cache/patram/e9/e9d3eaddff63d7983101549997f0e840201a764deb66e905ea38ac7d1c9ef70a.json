@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\n<img alt=\"Hand-drawn energy level diagram for p-type and n-type semiconductors. The diagram shows energy levels for electrons (e) and holes (h) in p-type and n-type regions. In p-type, electrons are at the conduction band (E_F) and holes are at the valence band (E_V). In n-type, electrons are at the valence band (E_V) and holes are at the conduction band (E_F). The Fermi level (E_F) is shown as a horizontal line. The intrinsic carrier concentration (n_i) is indicated as the ratio of the number of electrons (n) to the number of holes (p). The diagram also shows the relationship between the Fermi level and the conduction band (E_C) and valence band (E_V).\"/>\n\np-type\n\n<math display=\"block\">p \\sim N_A</math> <math display=\"block\">n \\sim \\frac{n_i^2}{N_A}</math>\n\n<math display=\"block\">E_F = E_i - k_B T \\ln \\left( \\frac{N_A}{n_i} \\right)</math>\n\nn-type\n\n<math display=\"block\">n \\sim N_D</math> <math display=\"block\">p \\sim \\frac{n_i^2}{N_D}</math>\n\n<math display=\"block\">E_F = E_i + k_B T \\ln \\left( \\frac{N_D}{n_i} \\right)</math>\n\nmetallurgical p-n junction\n\n<math display=\"block\">n_i = \\text{intrinsic carrier concentration in the semiconductor.}</math>\n\n4 / 20",
+ "finish": "stop",
+ "seconds": 112.71,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3177,
+  "completion_tokens": 357,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f11679255f2df03476223d31304e56ef700be2eefd98f0e571e3aac42ab4f456"
+ ],
+ "at": "2026-12-25T20:46:38+0000"
+}

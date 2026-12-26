@@ -1,0 +1,20 @@
+{
+ "text": "20062013 - Windows Journal\n\nFile Edit View Insert Actions Tools Help\n\n<img alt=\"Hand-drawn graph of a function p(x) on a coordinate system. The x-axis is labeled x=0. The y-axis is labeled p(x). The function is a straight line with a positive slope. A vertical dashed line is drawn at x=0. A horizontal dashed line is drawn at y=l. Blue arrows indicate the direction of integration: one arrow points to the right along the x-axis from x=0 to x=l, and another arrow points to the left along the x-axis from x=0 to x=-l. The region between the x-axis and the function p(x) is shaded with blue diagonal lines.\"/>\n\nAt <math>x=0</math>\n\n<math display=\"block\">P_{\\rightarrow} = \\text{No of holes moving towards right end crossing } x=0</math>\n\n<math display=\"block\">= \\frac{A}{2} \\int_{-l}^0 p(x) dx</math>\n\n<math display=\"block\">t = \\frac{l}{2}</math>\n\n<math display=\"block\">P_{\\leftarrow} = \\frac{A}{2} \\int_0^l p(x) dx</math>\n\n<math display=\"block\">P_{\\rightarrow} - P_{\\leftarrow} = ?</math>\n\n<math>l</math> is small, Taylor series and limit\n\nThe expansion to first two terms\n\n<math display=\"block\">p(x) = \\left( p(0) + \\frac{dp}{dx} \\Big|_0 x \\right) + \\dots</math>\n\n<math display=\"block\">P_{\\rightarrow} = - \\left[ -\\frac{A}{2} p(0) \\{ l + \\frac{A}{2} \\frac{dp}{dx} \\Big|_0 \\frac{l^2}{2} \\} \\right]</math>\n\n<math display=\"block\">P_{\\leftarrow} = \\frac{A}{2} p(0) l + \\frac{A}{2} \\frac{dp}{dx} \\Big|_0 \\frac{l^2}{2}</math>\n\n4 / 20",
+ "finish": "stop",
+ "seconds": 104.08,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3296,
+  "completion_tokens": 476,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "142398e39ae30455631e309eda331528f7a2bbd9e27d58319637be4ddb2a632c"
+ ],
+ "at": "2026-12-25T20:42:19+0000"
+}

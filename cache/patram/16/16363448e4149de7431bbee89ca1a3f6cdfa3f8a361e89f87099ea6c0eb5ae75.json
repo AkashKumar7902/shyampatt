@@ -1,0 +1,20 @@
+{
+ "text": "Theorem 1 & 2 imply:\n\nG has a negative cycle\n\niff\n\n$\\exists (u, v) \\Rightarrow$\n\n$\\delta(u) + w(u, v) < \\delta(v)$.\n\n[Figure: A hand-drawn directed graph with a wavy boundary. The vertices are labeled $u$, $u'$, $v$, and $u_1$, $u_2$, $u_3$. Arrows point from $u$ to $u'$, from $u'$ to $v$, and from $u_1$ to $u_2$ and from $u_2$ to $u_3$.]\n\n\"$\\delta(u) + w(u, v) = \\delta(v)$\"\n\n\"$\\delta(u') + w(u, v) > \\delta(v)$\"\n\nIntuitively, we want,\n\nSomething like\n\n$\\delta(u) + w(u, v) \\geq \\delta(v)$\n\n$\\forall (u, v) \\in E$.\n\nAND\n\n$\\exists (u, v) \\Rightarrow$\n\n$\\delta(u) + w(u, v) = \\delta(v)$.\n\n$\\delta(v) = \\min_{(u, v) \\in E} \\underbrace{\\{\\delta(u) + w(u, v)\\}}_{\\checkmark}$\n\n[Figure: A small directed graph with three vertices $u_1$, $u_2$, $u_3$ and two directed edges, one from $u_1$ to $u_2$ and one from $u_2$ to $u_3$.]",
+ "finish": "stop",
+ "seconds": 90.39,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2354,
+  "completion_tokens": 334,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0c39791c63e90a2f5173674333e6cc834e4e665e676ddec83e6286412afde155"
+ ],
+ "at": "2026-12-26T01:04:58+0000"
+}

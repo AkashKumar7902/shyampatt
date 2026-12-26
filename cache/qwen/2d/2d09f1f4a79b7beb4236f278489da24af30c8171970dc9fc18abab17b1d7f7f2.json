@@ -1,0 +1,20 @@
+{
+ "text": "Compute the min of those distances say S.\nReturn min(S, d).\nEnd.\nAnalysis:\nSorting: O(n log n).\nT(n) ≤ 2T(½n) + O(n)\nT(n) is O(n log n).",
+ "finish": "stop",
+ "seconds": 6.26,
+ "usage": {
+  "prompt_tokens": 127,
+  "total_tokens": 178,
+  "completion_tokens": 51,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e1f2043bfafe097ad67904d090657bde1a6f027320a451ff423f87a8cddb542f"
+ ],
+ "at": "2026-12-25T21:24:00+0000"
+}

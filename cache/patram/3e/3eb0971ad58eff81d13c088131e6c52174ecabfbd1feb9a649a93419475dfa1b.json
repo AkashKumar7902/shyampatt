@@ -1,0 +1,20 @@
+{
+ "text": "Lecture 8: Regular expressions\n- algebraic representation of\n  languages\n- applications in text editor\n  to find strings,\n  compiler design\nExp of regular exp.\nReg Exp | Languages\n$\\emptyset$\n$\\epsilon$\n$0 \\cup 01$\n$1^*$\n$(0 \\cup 01) \\cdot 1^*$\n$\\phi$\n$\\epsilon$\n$a$\n$a \\in \\Sigma$\n$R_1 R_2$\n$R_1 \\cdot R_2$\n$R_1^*$\n$(R_1)$\nDefn. $R$ is said to be a\nregular expression (in short\nRE) if $R$ has one of the\nfollowing forms.\nReg Exp | $L(R)$ | Comment\n$\\phi$\n$\\{\\}$\n$\\epsilon$\n$\\{\\epsilon\\}$\n$a$\n$\\{a\\}$\n$a \\in \\Sigma$\n$R_1 R_2$\n$L(R_1) \\cup L(R_2)$\n$R_1 \\cdot R_2$\n$L(R_1) \\cdot L(R_2)$\n$R_1^*$\n$(L(R_1))^*$\n$(R_1)$\n$L(R_1)$",
+ "finish": "stop",
+ "seconds": 45.19,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2283,
+  "completion_tokens": 263,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c4a32ce9fd52233fbe129c7e653c0e80e6f198e046ae6a09df4c58f972fdd44b"
+ ],
+ "at": "2026-12-26T01:30:09+0000"
+}

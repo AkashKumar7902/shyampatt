@@ -1,0 +1,20 @@
+{
+ "text": "# RC circuit: example\n\n[Figure: Circuit diagram showing a voltage source $V_s$ connected in series with a resistor $R = 5\\,\\text{k}\\Omega$ and a capacitor $C = 1\\,\\mu\\text{F}$. The current $i_c$ is indicated flowing through the resistor. The voltage across the capacitor is labeled $V_c$.]\n\n[Figure: Top graph plotting $V_s$ and $V_c$ (Volts) versus time $t$ (msec). The voltage $V_s$ is a square wave at 10 V. The voltage $V_c$ starts at 0 V and rises exponentially towards 10 V, with a small oscillation superimposed.]\n\n[Figure: Bottom graph plotting $i_c$ (mA) versus time $t$ (msec). The current $i_c$ is a square wave oscillating between approximately -1 mA and 2 mA.]\n\nM. B. Patil, IIT Bombay",
+ "finish": "stop",
+ "seconds": 41.63,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2209,
+  "completion_tokens": 205,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f5253e81482154d941865dd21460bf8dc4f32c6ff86693eb24b86a5560687660"
+ ],
+ "at": "2026-12-25T21:41:28+0000"
+}

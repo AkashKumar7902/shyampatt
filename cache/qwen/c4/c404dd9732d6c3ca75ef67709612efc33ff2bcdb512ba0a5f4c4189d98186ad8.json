@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2025 [EC]\n\n\\[\nP_1 = d_1 \\oplus d_2\n\\]\n\\[\nP_2 = d_2 \\oplus d_3\n\\]\n\\[\nP_3 = d_3 \\oplus d_1\n\\]\n\nAll possible combinations:\n\n| \\(d_1\\) | \\(d_2\\) | \\(d_3\\) | \\(P_1\\) | \\(P_2\\) | \\(P_3\\) | Codeword (C) |\n|---------|---------|---------|---------|---------|---------|--------------|\n| 0       | 0       | 0       | 0       | 0       | 0       | 0000000      |\n| 0       | 0       | 1       | 0       | 1       | 1       | 0010111      |\n| 0       | 1       | 0       | 1       | 1       | 0       | 0101100      |\n| 0       | 1       | 1       | 1       | 0       | 1       | 0111011      |\n| 1       | 0       | 0       | 1       | 0       | 1       | 1001101      |\n| 1       | 0       | 1       | 0       | 1       | 0       | 1011100      |\n| 1       | 1       | 0       | 0       | 1       | 0       | 1100011      |\n\n\\(diff \\rightarrow 1\\)\n\n\\(same \\rightarrow 0\\)",
+ "finish": "stop",
+ "seconds": 33.47,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1667,
+  "completion_tokens": 388,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "95ff5a7b6e21fdd13acd6888c181641b0b61726258aa4942f1af83552ad9d0ce"
+ ],
+ "at": "2026-12-26T03:07:23+0000"
+}

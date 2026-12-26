@@ -1,0 +1,20 @@
+{
+ "text": "A perfectly insulated double pipe heat exchanger is operating at steady state.\nSaturated steam enters the inner pipe at 100 °C and leaves as saturated water at 100 °C.\nCooling water enters the outer pipe at 75 °C and exits at 95 °C.\nThe overall heat transfer coefficient is 1 kW m\\(^{-2}\\) K\\(^{-1}\\) and the heat transfer area is 1 m\\(^{2}\\).\nThe average specific heat capacity of water at constant pressure is 4.2 kJ kg\\(^{-1}\\) K\\(^{-1}\\).\nThe required cooling water flow rate is \\_\\_\\_\\_\\_\\_ kg s\\(^{-1}\\) (rounded off to two decimal places).\n\n\\[\n\\dot{m}_{c} c_{p}(T_{out}-T_{in}) = UA \\Delta T_{L}\n\\]\n\n\\[\n\\dot{m}_{c} \\times 4.2 \\times (95-75) = 1 \\times 1 \\times 12.42\n\\]\n\n\\[\n\\Rightarrow \\dot{m}_{c} = \\frac{12.42}{4.2(20)}\n\\]\n\n\\[\n\\boxed{\\dot{m}_{c} = 0.148 \\text{ kg/s}}\n\\]",
+ "finish": "stop",
+ "seconds": 37.3,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1571,
+  "completion_tokens": 292,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3a320b31c0f1de27b37e8b8b7c85e055ed54bba7a17f7cd2cf725445bd58ec45"
+ ],
+ "at": "2026-12-26T02:55:53+0000"
+}

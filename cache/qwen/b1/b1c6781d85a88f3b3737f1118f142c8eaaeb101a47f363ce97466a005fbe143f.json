@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board in LaTeX:\n\n```latex\n\\begin{align*}\n\\text{Re}X &= u, \\quad \\text{Im}X = v \\\\\n(u - \\frac{1}{2})^2 + v^2 &= 0 \\\\\n\\phi(t) &= e^{i\\omega t} \\int_{t_{\\min}}^{t_{\\max}} d\\tau \\, e^{-t/\\tau} \\sigma(\\tau) \\\\\n\\text{relaxation time} &\\quad -t/\\tau \\\\\n\\text{Re}X &= \\int_{t_{\\min}}^{t_{\\max}} \\frac{d\\tau \\, \\sigma(\\tau)}{1 + \\omega^2 \\tau^2}\n\\end{align*}\n```\n\nThis LaTeX code should render the mathematical expressions seen on the board.",
+ "finish": "stop",
+ "seconds": 19.63,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1448,
+  "completion_tokens": 185,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9e4483dc7228af002df63e6a2311ac82d915e1bc29da5f94816e5dac4b640edb"
+ ],
+ "at": "2026-12-25T22:10:46+0000"
+}

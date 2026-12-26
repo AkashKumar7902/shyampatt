@@ -1,0 +1,20 @@
+{
+ "text": "Cayley table\ngroup\n$S$\n$+$)\nset\nbinary operation\n$\\forall a, b \\in S$\n$a+b=b+a$\nmutativity\n(i) (Closure) $\\forall a, b \\in S$\n$a+b \\in S$\n(ii) (Associativity) $\\forall a, b, c \\in S$\n$(a+b)+c=a+(b+c)$\n(iii) (Existence of identity)\n$\\exists! 0$\n(iv) (Existence of inverse)\n$\\forall a \\in S$\n$0+a=a$\n$a+0=a$\n$a+a^{-1}=a^{-1}+a=a$",
+ "finish": "stop",
+ "seconds": 30.21,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2157,
+  "completion_tokens": 137,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "00e88f982e239a6509e292ca1dd8cde6ff0206e10bcde84e32060c9d9a752d46"
+ ],
+ "at": "2026-12-26T01:21:20+0000"
+}

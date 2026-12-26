@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nRC circuit: The switch has been closed for a long time and opens at $t = 0$.\n\n[Figure: Circuit diagrams showing the state of an RC circuit before and after a switch opens at t=0, with the current and voltage waveforms plotted below.]\n\n$t = 0^-$: capacitor is an open circuit $\\Rightarrow i(0^-) = 6 \\text{ V}/(5 \\text{ k} + 1 \\text{ k}) = 1 \\text{ mA}$.\n$v_c(0^-) = i(0^-) R_1 = 5 \\text{ V} \\Rightarrow v_c(0^+) = 5 \\text{ V}$\n$\\Rightarrow i(0^+) = 5 \\text{ V}/(5 \\text{ k} + 5 \\text{ k}) = 0.5 \\text{ mA}$.\n\nLet $i(t) = A \\exp(-t/\\tau) + B$ for $t > 0$, with $\\tau = 10 \\text{ k} \\times 5 \\mu\\text{F} = 50 \\text{ ms}$.\n\nUsing $i(0^+)$ and $i(\\infty) = 0 \\text{ A}$, we get\n$i(t) = 0.5 \\exp(-t/\\tau) \\text{ mA}$.\n\n(SEQUEL file: ee101_rc2.sqproj)\n\n[Figure: Three graphs showing the current $i$ (mA), current $i_c$ (mA), and voltage $v_c$ (V) over time (sec) for the RC circuit.]\n\nM. B. Patil, IIT Bombay\n```",
+ "finish": "stop",
+ "seconds": 68.16,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2324,
+  "completion_tokens": 360,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c348ba3406db11f399c7319dec9897e05670cff437e917256757e3141a8821cf"
+ ],
+ "at": "2026-12-25T21:41:54+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Dispersion relation\"}",
+ "finish": "stop",
+ "seconds": 12.64,
+ "usage": {
+  "prompt_tokens": 2043,
+  "total_tokens": 2057,
+  "completion_tokens": 14,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: jab koi edge relax nahi ho sakta tab uske dono vertices ke distance mein kya relation hota hai\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "cd53fca7fa712178f807684594eef6c3291270253e1a5f4c5f241aef3d360d2b"
+ ],
+ "at": "2026-12-26T03:14:55+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0934,
+   "top": [
+    [
+     "{\"",
+     -0.0934
+    ],
+    [
+     "```",
+     -2.5893
+    ],
+    [
+     "{\n",
+     -4.4584
+    ],
+    [
+     "false",
+     -7.3959
+    ],
+    [
+     "null",
+     -7.3998
+    ],
+    [
+     "true",
+     -8.7123
+    ],
+    [
+     "{",
+     -9.1733
+    ],
+    [
+     "[\"",
+     -9.2123
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -6.8942
+    ],
+    [
+     "show",
+     -8.4841
+    ],
+    [
+     " shown",
+     -8.5934
+    ],
+    [
+     "answer",
+     -10.3903
+    ],
+    [
+     "sh",
+     -10.5934
+    ],
+    [
+     "seen",
+     -10.6013
+    ],
+    [
+     "shows",
+     -11.4763
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.8452
+    ],
+    [
+     ":",
+     -14.142
+    ],
+    [
+     "\":\"",
+     -14.9467
+    ],
+    [
+     ")\":",
+     -15.1655
+    ],
+    [
+     "\\\":",
+     -15.5092
+    ],
+    [
+     "':",
+     -15.8998
+    ],
+    [
+     "”:",
+     -16.4467
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.294,
+   "top": [
+    [
+     " true",
+     -0.294
+    ],
+    [
+     " false",
+     -1.3693
+    ],
+    [
+     " \"",
+     -8.2243
+    ],
+    [
+     " null",
+     -9.4704
+    ],
+    [
+     "true",
+     -10.1345
+    ],
+    [
+     "false",
+     -10.8532
+    ],
+    [
+     " True",
+     -12.2048
+    ],
+    [
+     " False",
+     -12.9704
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0006,
+   "top": [
+    [
+     ",",
+     -0.0006
+    ],
+    [
+     "}",
+     -7.4387
+    ],
+    [
+     ",\"",
+     -12.5793
+    ],
+    [
+     " \"",
+     -14.1418
+    ],
+    [
+     "}\n",
+     -14.4153
+    ],
+    [
+     "<|im_end|>",
+     -14.7043
+    ],
+    [
+     " (\"",
+     -15.4621
+    ],
+    [
+     "}\n\n",
+     -15.5012
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.7075
+    ],
+    [
+     " \"(",
+     -14.0903
+    ],
+    [
+     " \"_",
+     -14.3325
+    ],
+    [
+     " line",
+     -14.5747
+    ],
+    [
+     "<|im_end|>",
+     -14.6997
+    ],
+    [
+     " \"$",
+     -15.02
+    ],
+    [
+     " \".",
+     -15.231
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.4514
+    ],
+    [
+     "Line",
+     -13.6624
+    ],
+    [
+     " line",
+     -13.678
+    ],
+    [
+     "the",
+     -14.4514
+    ],
+    [
+     "lines",
+     -15.2874
+    ],
+    [
+     "text",
+     -15.5764
+    ],
+    [
+     "row",
+     -15.5764
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.1211
+    ],
+    [
+     ")\":",
+     -15.9102
+    ],
+    [
+     " null",
+     -16.0664
+    ],
+    [
+     " \":",
+     -16.1289
+    ],
+    [
+     "”:",
+     -16.2773
+    ],
+    [
+     "**:",
+     -16.3242
+    ],
+    [
+     ":",
+     -16.6211
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.1485,
+   "top": [
+    [
+     " \"",
+     -0.1485
+    ],
+    [
+     " \"-",
+     -2.1382
+    ],
+    [
+     " null",
+     -4.231
+    ],
+    [
+     " \"=",
+     -6.2173
+    ],
+    [
+     " [\"",
+     -7.2407
+    ],
+    [
+     " -",
+     -7.6821
+    ],
+    [
+     " \"\"",
+     -8.3111
+    ],
+    [
+     " \"$",
+     -8.5025
+    ]
+   ]
+  },
+  {
+   "token": "Disp",
+   "logprob": -0.0214,
+   "top": [
+    [
+     "Disp",
+     -0.0214
+    ],
+    [
+     "Dis",
+     -4.3906
+    ],
+    [
+     "disp",
+     -6.0444
+    ],
+    [
+     " Disp",
+     -6.8789
+    ],
+    [
+     "w",
+     -7.3749
+    ],
+    [
+     "−",
+     -7.4414
+    ],
+    [
+     "D",
+     -7.6914
+    ],
+    [
+     "π",
+     -7.7558
+    ]
+   ]
+  },
+  {
+   "token": "ersion",
+   "logprob": -0.0005,
+   "top": [
+    [
+     "ersion",
+     -0.0005
+    ],
+    [
+     "ension",
+     -9.0533
+    ],
+    [
+     "ensation",
+     -9.4283
+    ],
+    [
+     "ERSION",
+     -9.9107
+    ],
+    [
+     "esion",
+     -9.9576
+    ],
+    [
+     "ansion",
+     -11.4888
+    ],
+    [
+     "ation",
+     -11.6568
+    ],
+    [
+     "ertation",
+     -11.7232
+    ]
+   ]
+  },
+  {
+   "token": " relation",
+   "logprob": -0.0256,
+   "top": [
+    [
+     " relation",
+     -0.0256
+    ],
+    [
+     " rel",
+     -4.4534
+    ],
+    [
+     " relat",
+     -5.0569
+    ],
+    [
+     " relations",
+     -5.76
+    ],
+    [
+     " Relation",
+     -6.8186
+    ],
+    [
+     " re",
+     -7.1116
+    ],
+    [
+     " relationship",
+     -7.6077
+    ],
+    [
+     "relation",
+     -7.9592
+    ]
+   ]
+  }
+ ]
+}

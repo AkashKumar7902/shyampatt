@@ -1,0 +1,98 @@
+{
+ "text": "Joint",
+ "finish": "stop",
+ "seconds": 3.73,
+ "usage": {
+  "prompt_tokens": 2016,
+  "total_tokens": 2018,
+  "completion_tokens": 2,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: which truss analysis technique solves member forces by equilibrium at each pin\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "c2f6234bb38b6fc99d9fff3923512561afd2a9421e3281c4cfa517dd558a2462"
+ ],
+ "at": "2026-12-25T23:44:58+0000",
+ "first_tokens": [
+  {
+   "token": "Joint",
+   "logprob": -1.4736,
+   "top": [
+    [
+     "Joint",
+     -1.4736
+    ],
+    [
+     "T",
+     -1.5635
+    ],
+    [
+     "NOT",
+     -1.9287
+    ],
+    [
+     "Ax",
+     -2.3994
+    ],
+    [
+     "Method",
+     -2.8027
+    ],
+    [
+     "Pin",
+     -3.3076
+    ],
+    [
+     "Equ",
+     -3.4453
+    ],
+    [
+     "Not",
+     -3.4668
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0125,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0125
+    ],
+    [
+     " Analysis",
+     -5.7229
+    ],
+    [
+     " method",
+     -5.8636
+    ],
+    [
+     " analysis",
+     -5.9612
+    ],
+    [
+     " Equ",
+     -7.5354
+    ],
+    [
+     " Method",
+     -7.9026
+    ],
+    [
+     " equilibrium",
+     -8.8362
+    ],
+    [
+     " Analy",
+     -8.9143
+    ]
+   ]
+  }
+ ]
+}

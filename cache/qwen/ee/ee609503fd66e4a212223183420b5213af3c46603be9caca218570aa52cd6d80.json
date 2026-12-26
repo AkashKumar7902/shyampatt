@@ -1,0 +1,20 @@
+{
+ "text": "Sequence Numbers\n\n- Need more than 0/1 for Stop-and-Wait ...\n  - But how many?\n\n- For Selective Repeat, need W numbers for packets, plus W for acks of earlier packets\n  - 2W seq. numbers\n  - Fewer for Go-Back-N (W+1)\n\n- Typically implement seq. number with an N-bit counter that wraps around at \\(2^N-1\\)\n  - E.g., N=8: ..., 253, 254, 255, 0, 1, 2, 3, ...\n\nCSE 461 University of Washington\n17",
+ "finish": "stop",
+ "seconds": 14.47,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 849,
+  "completion_tokens": 141,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "248f66495587a7c9e5dc57ad64878d0c28a7d1114f02c5fb976686f2fae02ef6"
+ ],
+ "at": "2026-12-25T21:28:38+0000"
+}

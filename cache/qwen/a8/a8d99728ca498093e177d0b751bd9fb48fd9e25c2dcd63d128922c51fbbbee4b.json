@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2021 | Chemical Engineering | Question 49\n\nThe following isothermal autocatalytic reaction,\n\\[ A + B \\longrightarrow 2B \\ (-r_A) = 0.1 C_A C_B \\ (\\text{mol L}^{-1} \\text{s}^{-1}) \\]\n\nis carried out in an ideal continuous stirred tank reactor (CSTR) operating at a steady state. Pure \\(A\\) at \\(1 \\text{ mol L}^{-1}\\) is fed, and \\(90\\%\\) of \\(A\\) is converted in the CSTR. The space-time of the CSTR is ______ seconds.\n\nReference: Mod 01, Lecture 30; Recycle reactors (Autocatalytic reactions); Chemical Reaction Engineering 1 (Homogenous reactors); by Prof. K. Krishnaiah, Department of Chemical Engineering, IIT Madras (https://www.youtube.com/watch?v=pm0jY4GztZs)\n\n\\[\nF_{A} \\quad \\text{CSTR}, \\quad \\tau = \\frac{C_{A0} - C_{A}}{-r_{A}}\n\\]\n\nGiven \\(\\chi_{A} = 0.9\\) [conversion of \\(A\\)]\n\n\\[\nC_{A} = C_{A0} (1 - \\chi_{A})\n\\]\n\\[\n= 1 (1 - 0.9) = 0.1\n\\]\n\nAuto catalytic\n\\[ A + B \\rightarrow 2B \\]\n\\[-r_{A} = 0.1 C_{A} C_{B}\\]\n\n[unclear]",
+ "finish": "stop",
+ "seconds": 44.86,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1625,
+  "completion_tokens": 346,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "233ffd08a6fc36fe7667a1f89e5d9029c2ee9eadd5d72926e8e26683336f6f8a"
+ ],
+ "at": "2026-12-26T03:15:15+0000"
+}

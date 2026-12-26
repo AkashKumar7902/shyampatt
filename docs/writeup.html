@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Shyampatt: search what was written on the board</title>
+<style>
+@font-face{font-family:"STIX Two Text";src:url(../web/fonts/stix-two-text-latin.woff2);font-weight:400 700}
+@font-face{font-family:"STIX Two Text";font-style:italic;src:url(../web/fonts/stix-two-text-italic-latin.woff2);font-weight:400 700}
+@font-face{font-family:"Tiro";src:url(../web/fonts/tiro-devanagari-hindi.woff2)}
+@page{size:A4;margin:14mm 16mm 13mm}
+body{font:10.1pt/1.36 "STIX Two Text","Tiro",serif;color:#1b1b18;margin:0}
+h1{font-size:17pt;margin:0 0 1mm;font-weight:600}h2{font-size:11.2pt;margin:3.1mm 0 .8mm;font-weight:600;break-after:avoid}
+p{margin:0 0 1.5mm}.by{color:#5e5b52;margin-bottom:2mm}
+table{border-collapse:collapse;width:100%;margin:1mm 0 1.8mm;font-size:9.4pt;break-inside:avoid}
+th,td{text-align:right;padding:.55mm 1.2mm;border-bottom:.2mm solid #d9d4c5;font-variant-numeric:tabular-nums}
+th{font-weight:600;border-bottom-color:#1b1b18;vertical-align:bottom}th:first-child,td:first-child{text-align:left}
+ol,ul{margin:0 0 1.5mm;padding-left:5mm}li{margin-bottom:.6mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin:1mm 0 1.5mm}.two img{width:100%;border:.2mm solid #d9d4c5}.two p{font-size:8.5pt;color:#5e5b52;margin:0}
+code{font-family:"IBM Plex Mono",monospace;font-size:8.4pt}.small{font-size:8.3pt;line-height:1.27;color:#3c3a34}
+</style></head><body>
+<h1><span style="font-family:Tiro">श्यामपट्ट</span> Shyampatt: search what was written on the board</h1>
+<p class="by">Patram Innovision Hackathon, Track 2 (read, then retrieve). Akash Kumar. Held-out results are printed by <code>python eval/run.py</code>.</p>
+
+<h2>Problem</h2>
+<p>NPTEL has thousands of hours of lectures, and a student revising for an exam needs one minute of one of them. Search covers the title and the captions. But a teacher says “so this becomes equal to that” while writing the formula. On the typed slides of our two held-out slide lectures, 482 of 1771 words (27 %) were never spoken while the slide was up; on chalkboards and paper there is no text at all to search. Students also ask in Hindi and Hinglish about lectures given in English.</p>
+
+<h2>Approach</h2>
+<ol>
+<li><b>Pick the boards.</b> From each video, one picture per state of the board, slide or sheet: 513 with writing on them in 12 lectures (7 h 13 min). Slanted pictures are levelled and small ones enlarged first.</li>
+<li><b>Patram 1.5 reads each one</b>: words, formulas as LaTeX, labels inside drawings, and <code>[unclear]</code> where it cannot see. Nothing corrects its text. A reading that loops is dropped and counted.</li>
+<li><b>Search proposes five boards</b>, by words (BM25) and meaning (multilingual-e5-small) over Patram’s readings and the captions.</li>
+<li><b>A second look decides.</b> No search score could separate “it is there” from “it is only close”. So Qwen2.5-VL-7B sees the five boards with the question and must copy the line that answers it. If none passes the cut-off, the answer is “not found”.</li>
+</ol>
+<div class="two"><div><img src="shots/writeup-found.png" alt=""><p>Found: the line, the board and the minute.</p></div><div><img src="shots/writeup-notfound.png" alt=""><p>Not found, with the five boards that were looked at.</p></div></div>
+
+<h2>Results</h2>
+<p>Six lectures and 316 videos were held back. Settings were frozen and predictions written down before any of them was read, and each set was scored once.</p>
+<table><tr><th>1. Finding the board: 204 questions with an answer, 130 without</th><th>Right board first</th><th>Shown, and right</th><th>No answer exists,<br>but one was given</th></tr>
+<tr><td>Captions</td><td>117 of 204</td><td>94 of 204</td><td>2 of 130</td></tr>
+<tr><td>Tesseract + captions</td><td>117 of 204</td><td>95 of 204</td><td>2 of 130</td></tr>
+<tr><td><b>Patram + captions</b></td><td><b>134 of 204</b></td><td><b>112 of 204</b></td><td><b>7 of 130</b></td></tr></table>
+<p>Patram leads by 8.3 points; the 95 % range is −0.5 to +17.7, so this is likely better, not proven.</p>
+<p><b>2. Reading a handwritten answer, with a key nobody here wrote.</b> NPTEL tutors solve past GATE questions by hand, and GATE publishes the official answers. The rule: accept a number when Patram and Qwen read the same one on the same frame; otherwise leave it to a person.</p>
+<table><tr><th>316 videos</th><th>Right</th><th>Wrong</th><th>To a person</th><th>Wrong, of accepted</th></tr>
+<tr><td><b>Patram and Qwen agree (the rule)</b></td><td><b>214</b></td><td><b>20</b></td><td><b>82</b></td><td><b>8.5 %</b></td></tr>
+<tr><td>the same, both asked plainly</td><td>274</td><td>25</td><td>17</td><td>8.4 %</td></tr>
+<tr><td>Patram alone, asked plainly</td><td>261</td><td>55</td><td>0</td><td>17.4 %</td></tr>
+<tr><td>Qwen alone, asked plainly</td><td>231</td><td>85</td><td>0</td><td>26.9 %</td></tr>
+<tr><td>Tesseract, number after the last “=”</td><td>21</td><td>241</td><td>54</td><td>92.0 %</td></tr></table>
+<p>Two readers that agree are wrong about half as often as Patram alone. Asked the same plain question, Patram beats Qwen by 9.5 points (+2.8 to +16.4). With each in its better wording the lead is 3.5 points and not proven (−1.1 to +8.0).</p>
+<p><b>3. Labels other people made</b> (LectureVideoDB, 551 searches). The right frame came first for 478 with Patram, 319 with Tesseract and 504 with Qwen. Patram is far ahead of ordinary OCR; Qwen is ahead of Patram by 4.7 points (2.0 to 7.4).</p>
+
+<h2>What we learned about Patram 1.5</h2>
+<ul>
+<li><b>It reads handwriting that ordinary OCR cannot.</b> On 23 held-out frames it got 514 of 593 symbols on paper and 280 of 404 on chalkboards. Tesseract got 99 of 593 and 10 of 404, Qwen 481 of 593 and 271 of 404. (The key was drafted by two closed models and no person has checked it.)</li>
+<li><b>The wording matters.</b> Telling it not to describe people or the scene, and to write <code>[unclear]</code> instead of guessing, raised the symbols read on paper from 465 to 514 of 593.</li>
+<li><b>Offered a way out, it takes it.</b> Allowed to answer null, it left 60 of the 316 GATE videos blank; asked plainly, none. The blanks are also caution: 32 wrong answers against 55.</li>
+<li><b>It can get stuck.</b> On 14 of the 513 boards, 12 of them chalkboards, it repeated itself until the length limit.</li>
+<li><b>It is a stricter and weaker judge of its own reading.</b> Checking its own boards, it showed the right one for 89 of 204 questions and gave 3 of 130 false results; Qwen, checking the same boards, 112 of 204 and 7 of 130.</li>
+</ul>
+
+<h2>Failures</h2>
+<ul>
+<li><b>We missed our own limit.</b> The GATE rule was chosen to keep wrong answers under 5 % of those accepted. It managed 2.8 % on practice videos and 8.5 % on the held-back ones. We had predicted 2 to 7 %.</li>
+<li><b>Choosing the answer is harder than reading it.</b> We looked at the 20 wrong ones afterwards. In 13, both models took another number for the answer: a given value, an earlier step, or a clip of a different lecture. In 4 the tutor’s own answer is outside the official range, 1 is the right answer in another unit, and in 2 a question mark was read as a digit.</li>
+<li><b>It misses often.</b> 73 of the 204 answerable questions got “not found”, and 19 got a wrong board.</li>
+<li><b>Two predictions about search were wrong.</b> We expected no gain over Tesseract after the second look (there was a likely one), and more than 10 % false finds (there were 5.4 %).</li>
+<li><b>What the tests cannot show.</b> A closed model (Claude) and code wrote the lecture questions, and no person has checked the keys. Six lectures give wide ranges. On the website the second look exists only for the 334 test questions; a new question gets plain search, marked “not checked”. The notebook checks any question.</li>
+</ul>
+
+<h2>Next steps</h2>
+<ol>
+<li>Have 30 questions written by students who have not seen the project, and score them once.</li>
+<li>For final answers, show the models only the last lines written, so that an earlier step cannot be taken for the answer.</li>
+<li>Run the second look for any question typed on the site, and move on to one full NPTEL course.</li>
+</ol>
+<p class="small"><b>Try your own pages:</b> <code>kaggle/try_your_own.ipynb</code>, free GPU. <b>Serving:</b> vLLM 0.30.0, float16, two T4 cards; Patram’s weights checked against the official sha256. <b>Earlier work:</b> searching lecture video by slide OCR and speech (TalkMiner, Adcock et al. 2010; Yang and Meinel 2014); finding handwritten mathematics in lecture video (Davila and Zanibbi 2018); linking notebook photos to video (NoteLink, Srinivasa et al. 2021); LectureVideoDB (Dutta et al. 2018); trusting OCR when several models agree (Consensus Entropy, arXiv 2504.11101). What is added here is Patram reading boards in Indian lectures, questions in Hindi and Hinglish, an honest “not found”, and the GATE test. <b>Material:</b> NPTEL lectures, CC BY-NC-SA. Not affiliated with NPTEL, GATE or BharatGen. Built with Claude Code; no closed model is used in the product or as a scored reader.</p>
+</body></html>

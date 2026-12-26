@@ -1,0 +1,20 @@
+{
+ "text": "```\n\\vec{F}_s = -\\iiint_A \\nabla p \\, dV\n\n\\iiint_A (\\vec{x} \\cdot \\rho - \\nabla p) \\, dV = 0\n\n\\vec{x} \\cdot \\rho - \\nabla p = 0\n\n\\nabla p = \\vec{x} \\cdot \\rho\n\n\\frac{\\partial p}{\\partial x} = 0, \\frac{\\partial p}{\\partial y} = 0, \\frac{\\partial p}{\\partial z} = x_2 \\rho = -g \\rho\n```",
+ "finish": "stop",
+ "seconds": 16.64,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1414,
+  "completion_tokens": 135,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6dcd87509b8ed64c0420202fc1042e1020f4b6299d36442e1eb8b0a52e1f1e22"
+ ],
+ "at": "2026-12-26T03:41:48+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "1. $1.2 = V_{C(max)} - V_{C(max)} e^{-T/2\\tau}$\n2. $V_{C(max)} = 5(1-e^x) + V_{C(max)} e^x \\cdot e^x$\n3. $V_{C(max)} = 5(1-e^x) + V_{C(max)} e^{2x}$\n4. $\\Rightarrow V_{C(max)}[1 - e^{2x}] = 5(1-e^x)$\n5. $\\Rightarrow V_{C(max)} = \\frac{5(1-e^x)}{1-e^{2x}}$\n6. $V_{C(max)} = \\frac{1.2}{1-e^x}$",
+ "finish": "stop",
+ "seconds": 21.01,
+ "usage": {
+  "prompt_tokens": 1233,
+  "total_tokens": 1398,
+  "completion_tokens": 165,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15a44658cb288bc9be121ee5fe477f3940916c3df3fcac64553878e6674cfcd6"
+ ],
+ "at": "2026-12-26T02:52:54+0000"
+}

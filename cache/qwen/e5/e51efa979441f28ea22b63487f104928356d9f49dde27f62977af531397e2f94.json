@@ -1,0 +1,20 @@
+{
+ "text": "```\nT_v = \\frac{\\pi}{4} (\\frac{U}{100})^2\nU = \\% of condensation\nU ≤ 60%\nU ≥ 60% → [breaks]\nd = \\frac{H}{2} = \\frac{(25 \\times 10^{-3})m}{2}\n10 min\n\nLab:\nU \\% = 50%\nT_v @ 50% = \\frac{\\pi}{4} (\\frac{50}{100})^2 = \\frac{\\pi}{16}\nT_v_L = \\frac{\\pi}{16} => T_v_L = \\frac{C_v t_L}{d^2}\n=> C_v = \\frac{T_v_L \\times d^2}{t_L}\n=> C_v = \\left(\\frac{\\pi}{16}\\right) \\times \\left[\\frac{25 \\times 10^{-3}}{2}\\right]^2 \\times 60 \\times 24 \\left(\\frac{m^2}{day}\\right)\nC_v = 4.41786 \\times 10^{-3} m^2/day\n```",
+ "finish": "stop",
+ "seconds": 21.33,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1538,
+  "completion_tokens": 259,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "36968f1a30c5e606359b53d3c1abb43e10fbac847edc4607504d35d66d622ada"
+ ],
+ "at": "2026-12-26T03:40:12+0000"
+}

@@ -1,0 +1,3386 @@
+{
+ "seed": "shyampatt-handkey-v1",
+ "drafters": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "prompt": "This is one frame of a recorded university lecture. Transcribe what is written by hand or printed on the board, slide or paper, for use as an answer key. Accuracy matters more than completeness.\n\nRules:\n- Copy exactly what is there, including the lecturer's own spelling mistakes and wrong formulas. Do not correct, complete or explain.\n- One entry in \"lines\" per written line, top to bottom, left to right. Put mathematics in LaTeX between $ signs; ordinary words stay outside.\n- If part of a line is covered by a hand or person, cut off by the frame edge, or too blurred to be sure of, write [hidden] in place of that part. Never guess it from context.\n- Skip half-erased chalk left from earlier writing, logos, watermarks and channel names.\n- Labels inside a drawing go in \"labels\", not in \"lines\".\n- If nothing is written, return empty lists.\n\nReply with only this JSON:\n{\"writing\": \"hand\" or \"typed\" or \"both\" or \"none\", \"lines\": [\"...\"], \"labels\": [\"...\"], \"unsure\": [\"any line or label you are not certain of\"]}",
+ "split": {
+  "_source": "The table in eval/PREREGISTRATION.md. Edit only together with it.",
+  "dev": [
+   "ee-basic-electronics",
+   "cs-software-engg",
+   "cs-software-engg-l07",
+   "mech-convective-heat",
+   "math-galois",
+   "phys-linear-response",
+   "civil-mechanics-solids"
+  ],
+  "heldout": [
+   "aero-jet-propulsion",
+   "civil-watershed",
+   "cs-graph-algorithms",
+   "phys-group-theory",
+   "math-linear-algebra",
+   "cs-theory-of-computation"
+  ]
+ },
+ "frames": [
+  {
+   "lec": "mech-convective-heat",
+   "idx": 3,
+   "t": 280,
+   "file": "keyframes/003_00280.jpg",
+   "image_sha256": "8a94b8a1012dc42f584932ec403e6b08ef1ee37e7bd464b66802f2238a4ebd13",
+   "writing": "typed",
+   "lines": [
+    "BL Energy Equation L8($\\frac{1}{11}$)",
+    "$\\rho C_p \\left[ u \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} \\right] = k \\frac{\\partial^2 T}{\\partial y^2} + \\mu \\left( \\frac{\\partial u}{\\partial y} \\right)^2 + u \\frac{d p_\\infty}{d x} + \\dot{Q}_{chem} + \\dot{Q}_{rad}$ (1)",
+    "Source Terms and Boundary Conditions:",
+    "1 $\\dot{Q}_{chem}$ and $\\dot{Q}_{rad}$ are presently neglected",
+    "2 $u \\, dp_\\infty / d x$ is important only in high-speed gas flows -",
+    "presently neglected",
+    "3 at $y = 0$, $T = T_w (x)$ ( Wall Temperature )",
+    "4 as $y \\rightarrow \\infty$, $T = T_\\infty$ ( Constant Free Stream Temperature )",
+    "0",
+    "March 28, 2010 3 / 13"
+   ],
+   "labels": [],
+   "agreement": 0.97,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "typed",
+     "lines": [
+      "BL Energy Equation L8($\\frac{1}{11}$)",
+      "$\\rho C_p \\left[ u \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} \\right] = k \\frac{\\partial^2 T}{\\partial y^2} + \\mu \\left( \\frac{\\partial u}{\\partial y} \\right)^2 + u \\frac{d p_\\infty}{d x} + \\dot{Q}_{chem} + \\dot{Q}_{rad}$ (1)",
+      "Source Terms and Boundary Conditions:",
+      "1 $\\dot{Q}_{chem}$ and $\\dot{Q}_{rad}$ are presently neglected",
+      "2 $u \\, dp_\\infty / d x$ is important only in high-speed gas flows -",
+      "presently neglected",
+      "3 at $y = 0$, $T = T_w (x)$ ( Wall Temperature )",
+      "4 as $y \\rightarrow \\infty$, $T = T_\\infty$ ( Constant Free Stream Temperature )",
+      "0",
+      "March 28, 2010 3 / 13"
+     ],
+     "labels": [],
+     "unsure": [
+      "1 $\\dot{Q}_{chem}$ and $\\dot{Q}_{rad}$ are presently neglected (bullet number blurred)",
+      "2 $u \\, dp_\\infty / d x$ is important only in high-speed gas flows - (bullet number blurred)",
+      "3 at $y = 0$, $T = T_w (x)$ ( Wall Temperature ) (bullet number blurred)",
+      "4 as $y \\rightarrow \\infty$, $T = T_\\infty$ ( Constant Free Stream Temperature ) (bullet number blurred)",
+      "0",
+      "March 28, 2010 3 / 13"
+     ],
+     "tokens": [
+      771,
+      635
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "typed",
+     "lines": [
+      "BL Energy Equation L8($\\frac{1}{11}$)",
+      "$\\rho C_p \\left[ u \\frac{\\partial T}{\\partial x} + v \\frac{\\partial T}{\\partial y} \\right] = k \\frac{\\partial^2 T}{\\partial y^2} + \\mu (\\frac{\\partial u}{\\partial y})^2 + u \\frac{dp_\\infty}{d\\,x} + \\dot{Q}_{chem} + \\dot{Q}_{rad}$ (1)",
+      "Source Terms and Boundary Conditions:",
+      "$\\dot{Q}_{chem}$ and $\\dot{Q}_{rad}$ are presently neglected",
+      "$u\\, dp_\\infty / d\\, x$ is important only in high-speed gas flows -",
+      "presently neglected",
+      "at y = 0, T = $T_w$ ( x ) ( Wall Temperature )",
+      "as y $\\rightarrow \\infty$, T = $T_\\infty$ ( Constant Free Stream Temperature )",
+      "March 28, 2010 3 / 13"
+     ],
+     "labels": [],
+     "unsure": [
+      "March 28, 2010 3 / 13"
+     ],
+     "tokens": [
+      771,
+      799
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "mech-convective-heat",
+   "idx": 7,
+   "t": 521,
+   "file": "keyframes/007_00521.jpg",
+   "image_sha256": "15cfb373f2e6afe265d00f1ec71dbd40bf8ff99e0fd05a170fa5966b9106731d",
+   "writing": "hand",
+   "lines": [
+    "$\\frac{\\partial^2 T}{\\partial y^2} = (T_w$ [hidden]",
+    "$u\\frac{\\partial \\theta}{\\partial x} + v\\frac{\\partial \\theta}{\\partial y} + \\frac{u\\theta}{G}\\frac{dG}{dx} = \\alpha\\frac{\\partial^2 \\theta}{\\partial y^2}$",
+    "$+ \\frac{\\nu}{c_p(T_w - T_\\infty)}\\left(\\frac{\\partial u}{\\partial y}\\right)$ [hidden]",
+    "[hidden]",
+    "$[u_\\infty f'][\\theta'$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.915,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\frac{\\partial^2 T}{\\partial y^2} = (T_w$ [hidden]",
+      "$u\\frac{\\partial \\theta}{\\partial x} + v\\frac{\\partial \\theta}{\\partial y} + \\frac{u\\theta}{G}\\frac{dG}{dx} = \\alpha\\frac{\\partial^2 \\theta}{\\partial y^2}$",
+      "$+ \\frac{\\nu}{c_p(T_w - T_\\infty)}\\left(\\frac{\\partial u}{\\partial y}\\right)$ [hidden]",
+      "[hidden]",
+      "$[u_\\infty f'][\\theta'$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\frac{\\partial^2 T}{\\partial y^2} = (T_w$ [hidden]",
+      "$u\\frac{\\partial \\theta}{\\partial x} + v\\frac{\\partial \\theta}{\\partial y} + \\frac{u\\theta}{G}\\frac{dG}{dx} = \\alpha\\frac{\\partial^2 \\theta}{\\partial y^2}$",
+      "$+ \\frac{\\nu}{c_p(T_w - T_\\infty)}\\left(\\frac{\\partial u}{\\partial y}\\right)$ [hidden]",
+      "[hidden]",
+      "$[u_\\infty f'][\\theta'$ [hidden]"
+     ],
+     "tokens": [
+      771,
+      799
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\frac{\\partial^2 \\tau}{\\partial y^2} = (\\tau_w$ [hidden]",
+      "$u\\frac{\\partial \\theta}{\\partial x} + v\\frac{\\partial \\theta}{\\partial y} + \\frac{u\\theta}{G}\\frac{dG}{dx} = \\alpha\\frac{\\partial^2 \\theta}{\\partial y^2}$",
+      "$+ \\frac{\\nu}{C_p(T_w - T_\\infty)}\\left(\\frac{\\partial u}{\\partial y}\\right)$ [hidden]",
+      "$[U_o f'][\\theta' \\partial$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\frac{\\partial^2 \\tau}{\\partial y^2} = (\\tau_w$ [hidden]",
+      "$+ \\frac{\\nu}{C_p(T_w - T_\\infty)}\\left(\\frac{\\partial u}{\\partial y}\\right)$ [hidden]",
+      "$[U_o f'][\\theta' \\partial$ [hidden]"
+     ],
+     "tokens": [
+      771,
+      988
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "mech-convective-heat",
+   "idx": 22,
+   "t": 916,
+   "file": "keyframes/022_00916.jpg",
+   "image_sha256": "0d38f239e1416453da9c0224c4324f6e6fbc9ca76f4a95d56deae23f7ce95cbb",
+   "writing": "hand",
+   "lines": [
+    "[hidden]",
+    "$U_\\infty = c x^m$",
+    "$n = \\sqrt{\\nu U_\\infty x}$",
+    "$= \\sqrt{c\\nu x^{m+1}}$",
+    "$= \\sqrt{c\\nu} \\cdot x^{m+1}$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.857,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]",
+      "$U_\\infty = c x^m$",
+      "$n = \\sqrt{\\nu U_\\infty x}$",
+      "$= \\sqrt{c\\nu x^{m+1}}$",
+      "$= \\sqrt{c\\nu} \\cdot x^{m+1}$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden] (double-underlined writing at the top edge, cut off by the frame)",
+      "$n = \\sqrt{\\nu U_\\infty x}$ (the first symbol looks like n but could be $\\eta$)",
+      "$= \\sqrt{c\\nu} \\cdot x^{m+1}$ [hidden] (the exponent is still being written; the pen covers the area below $m+1$)"
+     ],
+     "tokens": [
+      771,
+      517
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$U_w = cx^m$",
+      "$\\eta = \\sqrt{\\nu U_w x}$",
+      "$= \\sqrt{c\\nu\\, x^{m+1}}$",
+      "$= \\sqrt{c\\nu} \\cdot x^{m+1}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "$= \\sqrt{c\\nu} \\cdot x^{m+1}$",
+      "$\\eta = \\sqrt{\\nu U_w x}$"
+     ],
+     "tokens": [
+      771,
+      541
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "mech-convective-heat",
+   "idx": 32,
+   "t": 1143,
+   "file": "keyframes/032_01143.jpg",
+   "image_sha256": "d688e2703a09445bc6e68f07ca4548389bfdee5d5de64f637c4d455cedca653e",
+   "writing": "hand",
+   "lines": [
+    "$Ec_x = \\frac{U_\\infty^2/2}{C_p (T_w - T_\\infty)}$ — G. $=$ Const",
+    "$= \\frac{C^2 x^{2m}}{2 C_p \\cdot \\Delta T_{ref} \\, x^{\\nu}}$",
+    "$\\nu = 2m$ if $Ec_x \\neq 0$"
+   ],
+   "labels": [],
+   "agreement": 0.843,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$Ec_x = \\frac{U_\\infty^2/2}{C_p (T_w - T_\\infty)}$ — G. $=$ Const",
+      "$= \\frac{C^2 x^{2m}}{2 C_p \\cdot \\Delta T_{ref} \\, x^{\\nu}}$",
+      "$\\nu = 2m$ if $Ec_x \\neq 0$"
+     ],
+     "labels": [],
+     "unsure": [
+      "G. (joined by a pen stroke to $(T_w - T_\\infty)$ in line 1; the character is unclear)",
+      "$(T_w - T_\\infty)$ (the subscripts are hard to read)",
+      "$\\nu$ (exponent of $x$ in line 2 and first symbol of line 3; could be $\\gamma$ or $v$)",
+      "$0$ at the end of line 3 (partly covered by the hand and pen)"
+     ],
+     "tokens": [
+      771,
+      597
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$E_{cx} = \\frac{V_\\infty^2/2}{C_p\\,(T_w - T_\\infty)}$ — $G.$ $=$ const",
+      "$= \\frac{c^2\\, x^{2m}}{2C_p \\cdot \\Delta T_{ref}\\, x^{\\nu}}$",
+      "$\\nu = 2m$ If $E_{cx} \\neq 0$"
+     ],
+     "labels": [],
+     "unsure": [
+      "'G.' beside '= const' in the first line: the letter may be a different symbol",
+      "The final '0' in the last line is close to the hand and pen",
+      "The mark before 'E_{cx}' in the first line may be a bar or stray stroke"
+     ],
+     "tokens": [
+      771,
+      620
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "mech-convective-heat",
+   "idx": 42,
+   "t": 1637,
+   "file": "keyframes/042_01637.jpg",
+   "image_sha256": "f51a231f0c4e9fd416164c0928d26dd6496e85f41b962ec523ffc8813e6e5c62",
+   "writing": "hand",
+   "lines": [
+    "$= -k$ [hidden]",
+    "$= -k\\theta'(0) \\cdot \\sqrt{\\frac{U_\\infty}{\\nu x}}$",
+    "$Nu_x = \\frac{h_x \\cdot x}{k} = -\\frac{x}{\\cancel{k}} \\cdot \\cancel{k}\\, \\theta'(0) \\sqrt{\\frac{U_\\infty}{\\nu x}}$",
+    "$= -\\theta'(0) \\sqrt{\\frac{U_\\infty x}{\\nu}}$",
+    "$= -\\theta'(0)\\, Re_x^{1/2}$",
+    "$\\therefore Nu_x Re_x^{-1/2} = -\\theta'(0)$"
+   ],
+   "labels": [],
+   "agreement": 0.955,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$= -k$ [hidden]",
+      "$= -k\\theta'(0) \\cdot \\sqrt{\\frac{U_\\infty}{\\nu x}}$",
+      "$Nu_x = \\frac{h_x \\cdot x}{k} = -\\frac{x}{\\cancel{k}} \\cdot \\cancel{k}\\, \\theta'(0) \\sqrt{\\frac{U_\\infty}{\\nu x}}$",
+      "$= -\\theta'(0) \\sqrt{\\frac{U_\\infty x}{\\nu}}$",
+      "$= -\\theta'(0)\\, Re_x^{1/2}$",
+      "$\\therefore Nu_x Re_x^{-1/2} = -\\theta'(0)$"
+     ],
+     "labels": [],
+     "unsure": [
+      "$= -k$ [hidden]",
+      "$= -k\\theta'(0) \\cdot \\sqrt{\\frac{U_\\infty}{\\nu x}}$"
+     ],
+     "tokens": [
+      771,
+      352
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$= -k$ [hidden]",
+      "$= -\\cancel{k}\\theta'(0)\\cdot\\sqrt{\\dfrac{U_\\infty}{\\nu x}}$",
+      "$Nu_x = \\dfrac{h_x \\cdot x}{k} = -\\dfrac{x}{\\cancel{k}}\\cdot\\cancel{k}\\,\\theta'(0)\\sqrt{\\dfrac{U_\\infty}{\\nu x}}$",
+      "$= -\\theta'(0)\\sqrt{\\dfrac{U_\\infty x}{\\nu}}$",
+      "$= -\\theta'(0)\\, Re_x^{1/2}$",
+      "$\\therefore \\underline{Nu_x Re_x^{-1/2} = -\\theta'(0)}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "$= -k$ [hidden]"
+     ],
+     "tokens": [
+      771,
+      658
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "mech-convective-heat",
+   "idx": 48,
+   "t": 1946,
+   "file": "keyframes/048_01946.jpg",
+   "image_sha256": "be09fb3960a6c27c76f21c618dc43cfff9d8548b4028d88e245751efca4eea4e",
+   "writing": "typed",
+   "lines": [
+    "Typical Profiles - L8($\\frac{10}{11}$)",
+    "Flat Plate, No Suction/Blowing, Const Wall Temp, No Viscous",
+    "Dissipation ( Pr = 1 )",
+    "Figure: $f''' + 0.5 f f'' = 0$ and $\\theta'' + 0.5 f \\theta' = 0$ .",
+    "$f(0) = f'(0) = 0, \\theta(0) = 0$ and $f'(\\infty) = 1, \\theta(\\infty) = 0$ .",
+    "Hence, $\\theta(\\eta) = 1 - f'(\\eta)$ - Perfect Analogy Between Heat and",
+    "Momentum Transfer $\\Delta^* = \\delta^*, \\Delta_2^* = \\delta_2^*$ and $-\\theta'(0) = f''(0)$",
+    "March 28, 2010 12 / 13"
+   ],
+   "labels": [
+    "$\\theta$",
+    "$f'$",
+    "$f''$",
+    "$\\theta'$",
+    "$m = B_f = Ec = \\gamma = 0$",
+    "Pr = 1.0",
+    "$\\eta$",
+    "1.0",
+    "0.8",
+    "0.6",
+    "0.4",
+    "0.2",
+    "0.0",
+    "-0.2",
+    "-0.4",
+    "0.0",
+    "1.0",
+    "2.0",
+    "3.0",
+    "4.0",
+    "5.0",
+    "6.0",
+    "7.0"
+   ],
+   "agreement": 0.836,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "typed",
+     "lines": [
+      "Typical Profiles - L8($\\frac{10}{11}$)",
+      "Flat Plate, No Suction/Blowing, Const Wall Temp, No Viscous",
+      "Dissipation ( Pr = 1 )",
+      "Figure: $f''' + 0.5 f f'' = 0$ and $\\theta'' + 0.5 f \\theta' = 0$ .",
+      "$f(0) = f'(0) = 0, \\theta(0) = 0$ and $f'(\\infty) = 1, \\theta(\\infty) = 0$ .",
+      "Hence, $\\theta(\\eta) = 1 - f'(\\eta)$ - Perfect Analogy Between Heat and",
+      "Momentum Transfer $\\Delta^* = \\delta^*, \\Delta_2^* = \\delta_2^*$ and $-\\theta'(0) = f''(0)$",
+      "March 28, 2010 12 / 13"
+     ],
+     "labels": [
+      "$\\theta$",
+      "$f'$",
+      "$f''$",
+      "$\\theta'$",
+      "$m = B_f = Ec = \\gamma = 0$",
+      "Pr = 1.0",
+      "$\\eta$",
+      "1.0",
+      "0.8",
+      "0.6",
+      "0.4",
+      "0.2",
+      "0.0",
+      "-0.2",
+      "-0.4",
+      "0.0",
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ],
+     "unsure": [
+      "$f(0) = f'(0) = 0, \\theta(0) = 0$ and $f'(\\infty) = 1, \\theta(\\infty) = 0$ .",
+      "Momentum Transfer $\\Delta^* = \\delta^*, \\Delta_2^* = \\delta_2^*$ and $-\\theta'(0) = f''(0)$",
+      "$\\theta'$",
+      "$m = B_f = Ec = \\gamma = 0$",
+      "axis tick numbers on the graph (very small and blurred)"
+     ],
+     "tokens": [
+      771,
+      668
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "typed",
+     "lines": [
+      "Typical Profiles - L8($\\frac{10}{11}$)",
+      "Flat Plate, No Suction/Blowing, Const Wall Temp, No Viscous",
+      "Dissipation ( Pr = 1 )",
+      "Figure: $f''' + 0.5 f f'' = 0$ and $\\theta'' + 0.5 f \\theta' = 0$ .",
+      "$f(0) = f'(0) = 0, \\theta(0) = 0$ and $f'(\\infty) = 1, \\theta(\\infty) = 0$ .",
+      "Hence, $\\theta(\\eta) = 1 - f'(\\eta)$ - Perfect Analogy Between Heat and",
+      "Momentum Transfer $\\Delta^* = \\delta^*$, $\\Delta_2^* = \\delta_2^*$ and $-\\theta'(0) = f''(0)$"
+     ],
+     "labels": [
+      "$\\theta$",
+      "$f'$",
+      "$f''$",
+      "$\\theta'$",
+      "$m = B_f = Ec = \\gamma = 0$",
+      "Pr = 1.0",
+      "$\\eta$"
+     ],
+     "unsure": [
+      "$f(0) = f'(0) = 0, \\theta(0) = 0$ and $f'(\\infty) = 1, \\theta(\\infty) = 0$ .",
+      "$m = B_f = Ec = \\gamma = 0$",
+      "Momentum Transfer $\\Delta^* = \\delta^*$, $\\Delta_2^* = \\delta_2^*$ and $-\\theta'(0) = f''(0)$",
+      "$\\theta'$"
+     ],
+     "tokens": [
+      771,
+      847
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-galois",
+   "idx": 3,
+   "t": 176,
+   "file": "keyframes/003_00176.jpg",
+   "image_sha256": "8ad85f78bb9a2b79dac6f17c978f795f5806607f4ff3777493576e5976a55ebc",
+   "writing": "hand",
+   "lines": [
+    "K field, $0 \\neq F \\in K[X]$ ①",
+    "$\\shortparallel$",
+    "$a_0 + a_1 X + \\cdots + a_n X^n, \\; a_n \\neq 0$",
+    "$\\shortparallel$",
+    "$n = \\deg F, \\; lc(F)$",
+    "$F : K \\longrightarrow K$",
+    "$t \\longmapsto F(t) = a_0 + a_1 t + \\cdots + a_n t^n$",
+    "p[hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.976,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "K field, $0 \\neq F \\in K[X]$ ①",
+      "$\\shortparallel$",
+      "$a_0 + a_1 X + \\cdots + a_n X^n, \\; a_n \\neq 0$",
+      "$\\shortparallel$",
+      "$n = \\deg F, \\; lc(F)$",
+      "$F : K \\longrightarrow K$",
+      "$t \\longmapsto F(t) = a_0 + a_1 t + \\cdots + a_n t^n$",
+      "p[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$a_0 + a_1 X + \\cdots + a_n X^n, \\; a_n \\neq 0$ (the subscript n is written so that it resembles m)",
+      "$t \\longmapsto F(t) = a_0 + a_1 t + \\cdots + a_n t^n$ (the subscript n is written so that it resembles m)",
+      "p[hidden] (word still being written; the first letter could be p or P)"
+     ],
+     "tokens": [
+      1571,
+      559
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "K field, $0 \\neq F \\in K[X]$",
+      "$\\shortparallel$",
+      "$a_0 + a_1 X + \\cdots + a_n X^n$, $a_n \\neq 0$",
+      "$\\shortparallel$",
+      "$n = \\deg F$, $lc(F)$",
+      "$F : K \\longrightarrow K$",
+      "$t \\longmapsto F(t) = a_0 + a_1 t + \\cdots + a_n t^n$",
+      "P[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "P[hidden]"
+     ],
+     "tokens": [
+      1571,
+      521
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-galois",
+   "idx": 11,
+   "t": 442,
+   "file": "keyframes/011_00442.jpg",
+   "image_sha256": "f260786500488c58c78d4b493ea62863e73677bdd07be66b17333dd15ec591ad",
+   "writing": "hand",
+   "lines": [
+    "In general one cannot recover",
+    "③",
+    "F from the poly function.",
+    "Some more examples :",
+    "$K = \\mathbb{R}$",
+    "$\\mathbb{R} \\longrightarrow \\mathbb{R}$",
+    "$t \\longmapsto$ Si[hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.941,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "In general one cannot recover",
+      "③",
+      "F from the poly function.",
+      "Some more examples :",
+      "$K = \\mathbb{R}$",
+      "$\\mathbb{R} \\longrightarrow \\mathbb{R}$",
+      "$t \\longmapsto$ Si[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "F from the poly function.",
+      "$t \\longmapsto$ Si[hidden]"
+     ],
+     "tokens": [
+      1571,
+      155
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "In general one cannot recover ③",
+      "$F$ from the polyfunction.",
+      "Some more examples :",
+      "$K = \\mathbb{R}$ $\\mathbb{R} \\longrightarrow \\mathbb{R}$",
+      "$t \\longmapsto$ Si[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$F$ from the polyfunction.",
+      "$t \\longmapsto$ Si[hidden]"
+     ],
+     "tokens": [
+      1571,
+      459
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-galois",
+   "idx": 21,
+   "t": 893,
+   "file": "keyframes/021_00893.jpg",
+   "image_sha256": "9617af059d5ff27412a25fecd0912bac66caf217c0cbfb840853274fa062dd1f",
+   "writing": "hand",
+   "lines": [
+    "Such that $F(a_i) = G(a_i)$",
+    "for all $i=1, \\cdots, n+1$, then $F = G$.",
+    "$K = \\mathbb{Z}_p$ $F = X^{p-1} - \\overline{1}$",
+    "$\\mathbb{Z}_p \\longrightarrow \\mathbb{Z}_p$",
+    "[hidden]"
+   ],
+   "labels": [
+    "5",
+    "2"
+   ],
+   "agreement": 0.909,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Such that $F(a_i) = G(a_i)$",
+      "for all $i=1, \\cdots, n+1$, then $F = G$.",
+      "$K = \\mathbb{Z}_p$ $F = X^{p-1} - \\overline{1}$",
+      "$\\mathbb{Z}_p \\longrightarrow \\mathbb{Z}_p$",
+      "[hidden]"
+     ],
+     "labels": [
+      "5",
+      "2"
+     ],
+     "unsure": [
+      "[hidden]"
+     ],
+     "tokens": [
+      1571,
+      172
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "⑤",
+      "Such that $F(a_i) = G(a_i)$",
+      "forall $i = 1, \\cdots, n+1$, then $F = G$.",
+      "$K = \\mathbb{Z}_p$ $F = X^{p-1} - \\bar{1}$",
+      "②",
+      "$\\mathbb{Z}_p \\longrightarrow \\mathbb{Z}_p$",
+      "[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "forall $i = 1, \\cdots, n+1$, then $F = G$.",
+      "[hidden]"
+     ],
+     "tokens": [
+      1571,
+      457
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-galois",
+   "idx": 22,
+   "t": 945,
+   "file": "keyframes/022_00945.jpg",
+   "image_sha256": "e0c0c92cc3bb24b66bdb4042488b5c0da79715318b0b3f9d087f740c21dbe2f0",
+   "writing": "hand",
+   "lines": [
+    "Such that $F(a_i) = G(a_i)$ ⑤",
+    "for all $i = 1, \\cdots, n+1$, then $F = G$.",
+    "Proof Look at $F - G \\in K[X]$",
+    "d[hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.957,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Such that $F(a_i) = G(a_i)$ ⑤",
+      "for all $i = 1, \\cdots, n+1$, then $F = G$.",
+      "Proof Look at $F - G \\in K[X]$",
+      "d[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "d[hidden]"
+     ],
+     "tokens": [
+      1571,
+      120
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Such that $F(a_i) = G(a_i)$ ⑤",
+      "forall $i = 1, \\cdots, n+1$, then $F = G$.",
+      "Proof Look at $F - G \\in K[X]$",
+      "d[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "forall $i = 1, \\cdots, n+1$, then $F = G$.",
+      "d[hidden]"
+     ],
+     "tokens": [
+      1571,
+      395
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-galois",
+   "idx": 32,
+   "t": 1286,
+   "file": "keyframes/032_01286.jpg",
+   "image_sha256": "cad43c6d2eefb17777b2beef699b8079f2c47d6ebe39a3be85effa1f00693a2c",
+   "writing": "hand",
+   "lines": [
+    "Corollary:",
+    "If $K$ is an infinite field",
+    "⑦",
+    "(e.g. $K = \\mathbb{Q}, \\mathbb{R}$ or $\\mathbb{C}$)",
+    "$F, G \\in K[X]$, $F \\neq G$,",
+    "then the functions",
+    "$F: K \\longrightarrow K$, $G: K \\longrightarrow K$",
+    "$a \\longmapsto F(a)$ $a$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.966,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Corollary:",
+      "If $K$ is an infinite field",
+      "⑦",
+      "(e.g. $K = \\mathbb{Q}, \\mathbb{R}$ or $\\mathbb{C}$)",
+      "$F, G \\in K[X]$, $F \\neq G$,",
+      "then the functions",
+      "$F: K \\longrightarrow K$, $G: K \\longrightarrow K$",
+      "$a \\longmapsto F(a)$ $a$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "Corollary: (top of the line is cut off by the frame edge)",
+      "$a \\longmapsto F(a)$ $a$ [hidden] (the second arrow is still being written; only its initial vertical stroke is visible at the pen tip)"
+     ],
+     "tokens": [
+      1571,
+      268
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Corollary:",
+      "$\\textcircled{7}$",
+      "If $K$ is an infinite field",
+      "(e.g. $K = \\mathbb{Q}$, $\\mathbb{R}$ or $\\mathbb{C}$)",
+      "$F, G \\in K[X]$, $F \\neq G$,",
+      "then the functions",
+      "$F: K \\longrightarrow K$, $G: K \\longrightarrow K$",
+      "$a \\longmapsto F(a)$ $a$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "Corollary:"
+     ],
+     "tokens": [
+      1571,
+      440
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-galois",
+   "idx": 49,
+   "t": 1819,
+   "file": "keyframes/049_01819.jpg",
+   "image_sha256": "d4bd62d60ba98fb2fa03dbcef368e801d4e3339ac64e3de94705d0c9d6cb2e0b",
+   "writing": "hand",
+   "lines": [
+    "10",
+    "$K$ alg closed. Then",
+    "every $F \\in K[X]$, $F$ non-constant,",
+    "splits into linear factors in $K[X]$"
+   ],
+   "labels": [],
+   "agreement": 0.909,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "10",
+      "$K$ alg closed. Then",
+      "every $F \\in K[X]$, $F$ non-constant,",
+      "splits into linear factors in $K[X]$"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      85
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "10",
+      "$K$ alg closed. Then",
+      "every $F \\in K[X]$, $F$ non-Constant,",
+      "Splits into linear factors in $K[X]$"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      212
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-linear-response",
+   "idx": 7,
+   "t": 122,
+   "file": "keyframes/007_00122.jpg",
+   "image_sha256": "ad1455578b8e52c1c3294eb8eeefb7338e0b2d30b6c0a5d38cc0ddbccdabbda8",
+   "writing": "hand",
+   "lines": [
+    "[hidden] $\\frac{[hidden]\\ \\operatorname{Im} \\chi(\\omega')}{\\omega' - \\omega}$ $= P \\frac{2}{\\pi} \\int_{0}^{\\infty} d$[hidden]",
+    "[hidden] $d\\omega' \\ \\frac{\\operatorname{Re} \\chi(\\omega')}{\\omega' - \\omega}$"
+   ],
+   "labels": [],
+   "agreement": 0.912,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden] $\\frac{[hidden]\\ \\operatorname{Im} \\chi(\\omega')}{\\omega' - \\omega}$ $= P \\frac{2}{\\pi} \\int_{0}^{\\infty} d$[hidden]",
+      "[hidden] $d\\omega' \\ \\frac{\\operatorname{Re} \\chi(\\omega')}{\\omega' - \\omega}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "Line 1: the left part is cut off by the frame edge (only a prime mark is visible before Im); after $d$ the integrand is covered by the lecturer, with only a partly written letter, possibly the start of 'Im', visible near his hand",
+      "Line 2: the left part is cut off by the frame edge; only a fragment of what may be integral limits is visible before $d\\omega'$"
+     ],
+     "tokens": [
+      1571,
+      305
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden] $\\frac{\\mathrm{Im}\\,\\chi(\\omega')}{\\omega'-\\omega}$ $= P\\,\\frac{2}{\\pi}\\int_{0}^{\\infty} d\\omega$ [hidden]",
+      "[hidden] $_{0}$ $d\\omega'\\,\\frac{\\mathrm{Re}\\,\\chi(\\omega')}{\\omega'-\\omega}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "The 'dω' after the integral sign is partly covered by the lecturer's head, so a prime or further symbols may be hidden.",
+      "The lower limit '0' at the left edge of the second line is partly cut off."
+     ],
+     "tokens": [
+      1571,
+      642
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-linear-response",
+   "idx": 28,
+   "t": 538,
+   "file": "keyframes/028_00538.jpg",
+   "image_sha256": "f3844de6f10e196eb3d9b31a0ed37591e5781a5f96183b335253a4ea541d10e4",
+   "writing": "hand",
+   "lines": [
+    "$\\chi(\\omega') \\longrightarrow$ [hidden] $)$ as $|\\omega'| \\to \\infty$ in the UHP.",
+    "$f(\\omega') = \\dfrac{\\chi(\\omega') - \\chi(\\omega_0)}{(\\omega' - \\omega)(\\omega' - \\omega_0)}$"
+   ],
+   "labels": [
+    "$\\omega'$"
+   ],
+   "agreement": 0.968,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\chi(\\omega') \\longrightarrow$ [hidden] $)$ as $|\\omega'| \\to \\infty$ in the UHP.",
+      "$f(\\omega') = \\dfrac{\\chi(\\omega') - \\chi(\\omega_0)}{(\\omega' - \\omega)(\\omega' - \\omega_0)}$"
+     ],
+     "labels": [
+      "$\\omega'$"
+     ],
+     "unsure": [
+      "$\\chi(\\omega') \\longrightarrow$ [hidden] $)$ as $|\\omega'| \\to \\infty$ in the UHP.",
+      "$\\omega'$"
+     ],
+     "tokens": [
+      1571,
+      232
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\chi(\\omega') \\to$ [hidden] $)$ as $|\\omega'| \\to \\infty$ in the UHP.",
+      "$f(\\omega') = \\dfrac{\\chi(\\omega') - \\chi(\\omega_0)}{(\\omega'-\\omega)(\\omega'-\\omega_0)}$"
+     ],
+     "labels": [
+      "$\\omega'$"
+     ],
+     "unsure": [
+      "$\\omega'$ (circled label in the top drawing; the prime is faint)",
+      "$f(\\omega') = \\dfrac{\\chi(\\omega') - \\chi(\\omega_0)}{(\\omega'-\\omega)(\\omega'-\\omega_0)}$ (the opening parenthesis of the denominator is partly covered by the lecturer's fingers)"
+     ],
+     "tokens": [
+      1571,
+      620
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-linear-response",
+   "idx": 33,
+   "t": 863,
+   "file": "keyframes/033_00863.jpg",
+   "image_sha256": "8c721e2bd2481bfee474b257ca6cc8786801710bce7d4e22407ee4f14981ab08",
+   "writing": "hand",
+   "lines": [
+    "LCR series circuit",
+    "$L \\frac{dI}{dt} + R$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "LCR series circuit",
+      "$L \\frac{dI}{dt} + R$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$L \\frac{dI}{dt} + R$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      90
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "LCR series circuit",
+      "$L \\frac{dI}{dt} + R$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      131
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-linear-response",
+   "idx": 45,
+   "t": 1103,
+   "file": "keyframes/045_01103.jpg",
+   "image_sha256": "48e4bd6cc73ebe7bc184ca56d47cf5fa675d1bc63493f9da347f018d85cdb6d5",
+   "writing": "hand",
+   "lines": [
+    "$Y(\\omega) = \\frac{i\\omega}{L(\\omega^2 + i\\gamma\\omega -}$ [hidden]",
+    "$\\omega_0 = \\frac{1}{\\sqrt{LC}}$",
+    "$\\gamma = \\frac{R}{L}$",
+    "$\\downarrow$",
+    "[hidden] $(\\omega)\\ \\tilde{V}(\\omega)$",
+    "$\\downarrow$",
+    "poles at [hidden]",
+    "[hidden] $\\frac{i\\omega}{+ \\frac{R}{L} i\\omega - \\frac{1}{LC})}$"
+   ],
+   "labels": [],
+   "agreement": 0.901,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$Y(\\omega) = \\frac{i\\omega}{L(\\omega^2 + i\\gamma\\omega -}$ [hidden]",
+      "$\\omega_0 = \\frac{1}{\\sqrt{LC}}$",
+      "$\\gamma = \\frac{R}{L}$",
+      "$\\downarrow$",
+      "[hidden] $(\\omega)\\ \\tilde{V}(\\omega)$",
+      "$\\downarrow$",
+      "poles at [hidden]",
+      "[hidden] $\\frac{i\\omega}{+ \\frac{R}{L} i\\omega - \\frac{1}{LC})}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "poles at [hidden]",
+      "[hidden] $\\frac{i\\omega}{+ \\frac{R}{L} i\\omega - \\frac{1}{LC})}$"
+     ],
+     "tokens": [
+      1571,
+      309
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$Y(\\omega)=\\dfrac{i\\omega}{L(\\omega^2+i\\gamma\\omega-}$ [hidden]",
+      "$\\omega_0=\\dfrac{1}{\\sqrt{LC}}$",
+      "$\\gamma=\\dfrac{R}{L}$",
+      "$\\downarrow$",
+      "[hidden] $(\\omega)\\,\\tilde{V}(\\omega)$",
+      "poles a[hidden]",
+      "$\\downarrow$",
+      "[hidden] $i\\omega$",
+      "[hidden] $+\\dfrac{R}{L}i\\omega-\\dfrac{1}{LC}\\Big)$"
+     ],
+     "labels": [],
+     "unsure": [
+      "$Y(\\omega)=\\dfrac{i\\omega}{L(\\omega^2+i\\gamma\\omega-}$ [hidden]",
+      "poles a[hidden]",
+      "[hidden] $i\\omega$"
+     ],
+     "tokens": [
+      1571,
+      719
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-linear-response",
+   "idx": 76,
+   "t": 1554,
+   "file": "keyframes/076_01554.jpg",
+   "image_sha256": "380746514a066fc6e37558e5c2aa2babbdbf8b63ce8b7606c63b36c1fabbdb4c",
+   "writing": "hand",
+   "lines": [
+    "$\\chi(\\omega) = \\int_0^\\infty dt\\, e^{i\\omega t}\\, \\phi(t)$",
+    "relaxation time",
+    "$\\phi(t) = \\phi_0\\, e^{-t/\\tau}$ (Debye relaxation) [hidden]",
+    "$\\chi(\\omega) = \\frac{\\phi_0 \\tau}{1 - i\\omega\\tau} = \\phi_0 \\tau \\left[ \\frac{1}{1+\\omega^2\\tau^2} + \\frac{i\\omega}{1+\\omega^2\\tau^2} \\right]$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.953,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\chi(\\omega) = \\int_0^\\infty dt\\, e^{i\\omega t}\\, \\phi(t)$",
+      "relaxation time",
+      "$\\phi(t) = \\phi_0\\, e^{-t/\\tau}$ (Debye relaxation) [hidden]",
+      "$\\chi(\\omega) = \\frac{\\phi_0 \\tau}{1 - i\\omega\\tau} = \\phi_0 \\tau \\left[ \\frac{1}{1+\\omega^2\\tau^2} + \\frac{i\\omega}{1+\\omega^2\\tau^2} \\right]$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\phi(t) = \\phi_0\\, e^{-t/\\tau}$ (Debye relaxation) [hidden]",
+      "$\\chi(\\omega) = \\frac{\\phi_0 \\tau}{1 - i\\omega\\tau} = \\phi_0 \\tau \\left[ \\frac{1}{1+\\omega^2\\tau^2} + \\frac{i\\omega}{1+\\omega^2\\tau^2} \\right]$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      430
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\chi(\\omega) = \\int_0^{\\infty} dt\\, e^{i\\omega t}\\, \\phi(t)$",
+      "relaxation",
+      "time",
+      "$\\phi(t) = \\phi_0\\, e^{-t/\\tau}$ (Debye relaxation) [hidden]",
+      "$\\chi(\\omega) = \\dfrac{\\phi_0 \\tau}{1 - i\\omega\\tau} = \\phi_0 \\tau \\left[ \\dfrac{1}{1+\\omega^2\\tau^2} + \\dfrac{i\\omega}{1+\\omega^2\\tau^2} \\right]$ [hidden] $(\\omega^2 -$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "The partial expression $(\\omega^2 -$ at the right edge of the last line is cut off and faint",
+      "The character at the right edge after (Debye relaxation), possibly the start of another expression, is marked [hidden]"
+     ],
+     "tokens": [
+      1571,
+      636
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-linear-response",
+   "idx": 93,
+   "t": 1837,
+   "file": "keyframes/093_01837.jpg",
+   "image_sha256": "88bb8256580046cf8971591071b6a29028b9af406963b6a492a6a616ce0c9644",
+   "writing": "hand",
+   "lines": [
+    "$\\chi(\\omega) = \\int_0^\\infty dt$ [hidden] $^{i\\omega t}$ [hidden] $\\phi(t)$",
+    "relaxation time",
+    "$\\mathrm{Re}\\,\\chi = u, \\ \\mathrm{Im}\\,\\chi = v$ [hidden]",
+    "[hidden] $\\int^{\\tau_{max}}$ [hidden] $d\\tau \\ e^{-t/\\tau} \\ \\sigma(\\tau)$",
+    "$\\left(u - \\frac{1}{2}\\right)^2 + v^2 = \\frac{1}{4}$ [hidden]",
+    "[hidden] $\\int^{\\tau}$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.98,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\chi(\\omega) = \\int_0^\\infty dt$ [hidden] $^{i\\omega t}$ [hidden] $\\phi(t)$",
+      "relaxation time",
+      "$\\mathrm{Re}\\,\\chi = u, \\ \\mathrm{Im}\\,\\chi = v$ [hidden]",
+      "[hidden] $\\int^{\\tau_{max}}$ [hidden] $d\\tau \\ e^{-t/\\tau} \\ \\sigma(\\tau)$",
+      "$\\left(u - \\frac{1}{2}\\right)^2 + v^2 = \\frac{1}{4}$ [hidden]",
+      "[hidden] $\\int^{\\tau}$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\chi(\\omega) = \\int_0^\\infty dt$ [hidden] $^{i\\omega t}$ [hidden] $\\phi(t)$",
+      "$\\mathrm{Re}\\,\\chi = u, \\ \\mathrm{Im}\\,\\chi = v$ [hidden]",
+      "[hidden] $\\int^{\\tau}$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      423
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\chi(\\omega) = \\int_0^\\infty d$[hidden]$^{i\\omega t}$ [hidden] $\\phi(t)$",
+      "relaxation",
+      "time",
+      "$\\mathrm{Re}\\,\\chi = u,\\ \\mathrm{Im}\\,\\chi = v$[hidden]",
+      "$\\int^{\\tau_{max}}$ [hidden] $d\\tau \\; e^{-t/\\tau} \\; \\sigma(\\tau)$",
+      "$\\left(u-\\frac{1}{2}\\right)^2 + v^2 = \\frac{1}{4}$",
+      "$\\int^{\\tau}$[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\int^{\\tau_{max}}$ [hidden] $d\\tau \\; e^{-t/\\tau} \\; \\sigma(\\tau)$",
+      "$\\int^{\\tau}$[hidden]"
+     ],
+     "tokens": [
+      1571,
+      795
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "civil-mechanics-solids",
+   "idx": 5,
+   "t": 222,
+   "file": "keyframes/005_00222.jpg",
+   "image_sha256": "047f15d739176b5ea2c24d822f75ab03559b48bb4671e7930d89f552cfdefc88",
+   "writing": "hand",
+   "lines": [
+    "Metod of joints"
+   ],
+   "labels": [
+    "$F_1$",
+    "B",
+    "C",
+    "D"
+   ],
+   "agreement": 0.889,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Metod of joints"
+     ],
+     "labels": [
+      "$F_1$",
+      "B",
+      "C",
+      "D"
+     ],
+     "unsure": [],
+     "tokens": [
+      1571,
+      54
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Meted of joints"
+     ],
+     "labels": [
+      "$F_1$",
+      "B",
+      "C",
+      "D"
+     ],
+     "unsure": [],
+     "tokens": [
+      1571,
+      196
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "civil-mechanics-solids",
+   "idx": 7,
+   "t": 412,
+   "file": "keyframes/007_00412.jpg",
+   "image_sha256": "69f9c1730d6e37f39127d5376b439d311138db7ceeda37623a38f6eff1487642",
+   "writing": "hand",
+   "lines": [
+    "Solution of Plane Truss",
+    "- Method of joints",
+    "- Method of sections"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Solution of Plane Truss",
+      "- Method of joints",
+      "- Method of sections"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      58
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Solution of Plane Truss",
+      "- Method of joints",
+      "- Method of sections"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      58
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "civil-mechanics-solids",
+   "idx": 9,
+   "t": 637,
+   "file": "keyframes/009_00637.jpg",
+   "image_sha256": "17a34ad8d3f6928c06ad02fde337eafd76ece91520380af35cd3ae96991c1510",
+   "writing": "hand",
+   "lines": [
+    "[hidden] of Plane Truss",
+    "[hidden]d of joints",
+    "[hidden]d of sections",
+    "Metod of j[hidden]"
+   ],
+   "labels": [
+    "Y",
+    "X",
+    "$F_1$",
+    "F[hidden]",
+    "$A_x$",
+    "A",
+    "$A_y$",
+    "C",
+    "F[hidden]"
+   ],
+   "agreement": 0.868,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden] of Plane Truss",
+      "[hidden]d of joints",
+      "[hidden]d of sections",
+      "Metod of j[hidden]"
+     ],
+     "labels": [
+      "Y",
+      "X",
+      "$F_1$",
+      "F[hidden]",
+      "$A_x$",
+      "A",
+      "$A_y$",
+      "C",
+      "F[hidden]"
+     ],
+     "unsure": [
+      "Metod of j[hidden]",
+      "F[hidden] (upper right, beside the top joint, cut off by the frame edge)",
+      "C",
+      "F[hidden] (lower right, beside the downward arrow, cut off by the frame edge)"
+     ],
+     "tokens": [
+      1571,
+      206
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden] of Plane Truss",
+      "Meted of j[hidden]",
+      "[hidden]d of joints",
+      "[hidden]d of sections"
+     ],
+     "labels": [
+      "y",
+      "x",
+      "$F_1$",
+      "[hidden]",
+      "$A_x$",
+      "A",
+      "C[hidden]",
+      "$A_y$",
+      "F[hidden]"
+     ],
+     "unsure": [
+      "Meted of j[hidden]",
+      "C[hidden]",
+      "F[hidden]",
+      "[hidden]"
+     ],
+     "tokens": [
+      1571,
+      559
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "civil-mechanics-solids",
+   "idx": 19,
+   "t": 942,
+   "file": "keyframes/019_00942.jpg",
+   "image_sha256": "c2f6234bb38b6fc99d9fff3923512561afd2a9421e3281c4cfa517dd558a2462",
+   "writing": "hand",
+   "lines": [
+    "M[hidden]",
+    "Ax[hidden]"
+   ],
+   "labels": [
+    "C",
+    "C",
+    "Joint",
+    "T",
+    "T"
+   ],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "M[hidden]",
+      "Ax[hidden]"
+     ],
+     "labels": [
+      "C",
+      "C",
+      "Joint",
+      "T",
+      "T"
+     ],
+     "unsure": [
+      "M[hidden]"
+     ],
+     "tokens": [
+      1571,
+      74
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "M[hidden]",
+      "Ax[hidden]"
+     ],
+     "labels": [
+      "C",
+      "C",
+      "Joint",
+      "T",
+      "T"
+     ],
+     "unsure": [
+      "M[hidden]",
+      "Ax[hidden]"
+     ],
+     "tokens": [
+      1571,
+      320
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "civil-mechanics-solids",
+   "idx": 24,
+   "t": 1264,
+   "file": "keyframes/024_01264.jpg",
+   "image_sha256": "6447a4b2148ddf6b131e4c2df5c4e401c3a2aa24c8a99d8a62fb6eb2f6b2e471",
+   "writing": "none",
+   "lines": [],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "none",
+     "lines": [],
+     "labels": [],
+     "unsure": [
+      "A single chalk dot at the upper left of the board; no text or symbols accompany it",
+      "The paper in the lecturer's hand has writing on it, but it is too small, angled and blurred to read: [hidden]"
+     ],
+     "tokens": [
+      1571,
+      98
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]: the paper in the lecturer's hands has faint writing that is too blurred and covered to read, and it is unclear whether it is handwritten or printed. The board itself has no legible writing."
+     ],
+     "tokens": [
+      1571,
+      362
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "civil-mechanics-solids",
+   "idx": 25,
+   "t": 1283,
+   "file": "keyframes/025_01283.jpg",
+   "image_sha256": "d2b70e6d979cd5d22cb5efc5eccd0fd198388bdc6eaebc1c15920f56b2917f72",
+   "writing": "hand",
+   "lines": [],
+   "labels": [
+    "$F_{AB}$"
+   ],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [],
+     "labels": [
+      "$F_{AB}$"
+     ],
+     "unsure": [],
+     "tokens": [
+      1571,
+      40
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [],
+     "labels": [
+      "$F_{AB}$"
+     ],
+     "unsure": [
+      "$F_{AB}$: the long curved stroke at the top appears to be the top bar of the F, but it could be intended as a vector mark over it"
+     ],
+     "tokens": [
+      1571,
+      297
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-graph-algorithms",
+   "idx": 2,
+   "t": 95,
+   "file": "keyframes/002_00095.jpg",
+   "image_sha256": "2ee1dd143ba8b7ecf4b02c113e67d402da59b1239d2c969b8bb7e4e396273e46",
+   "writing": "hand",
+   "lines": [
+    "Properties of shortest path Distances.",
+    "Let $G = (V, E, w, s)$.",
+    "$\\delta(v)$ = weight of shortest path",
+    "from $s$ to $v$.",
+    "if $\\delta(u) + w(u,v) < \\delta(v)$",
+    "Then $G$ has a nega[hidden]"
+   ],
+   "labels": [
+    "$u$",
+    "$v$",
+    "$\\delta(u)$",
+    "$\\delta(v)$."
+   ],
+   "agreement": 0.955,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Properties of shortest path Distances.",
+      "Let $G = (V, E, w, s)$.",
+      "$\\delta(v)$ = weight of shortest path",
+      "from $s$ to $v$.",
+      "if $\\delta(u) + w(u,v) < \\delta(v)$",
+      "Then $G$ has a nega[hidden]"
+     ],
+     "labels": [
+      "$u$",
+      "$v$",
+      "$\\delta(u)$",
+      "$\\delta(v)$."
+     ],
+     "unsure": [
+      "Then $G$ has a nega[hidden]"
+     ],
+     "tokens": [
+      1571,
+      426
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Properties of shortest path Distances.",
+      "Let $G = (V, E, w, s)$.",
+      "$\\delta(v)$ = weight of shortest path",
+      "from $s$ to $v$.",
+      "if $\\delta(u) + w(u,v) < \\delta(v)$",
+      "then $G$ has a negat"
+     ],
+     "labels": [
+      "$u$",
+      "$v$",
+      "$\\delta(u)$",
+      "$\\delta(v)$."
+     ],
+     "unsure": [
+      "then $G$ has a negat"
+     ],
+     "tokens": [
+      1571,
+      386
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-graph-algorithms",
+   "idx": 5,
+   "t": 353,
+   "file": "keyframes/005_00353.jpg",
+   "image_sha256": "b1d256997c3695501563390581cc14504c59d3719a4c5cc58d56b444b058c828",
+   "writing": "hand",
+   "lines": [
+    "$v_k = v_0 \\cdot$"
+   ],
+   "labels": [
+    "$v_k | v_0$",
+    "$v_{k-1}$",
+    "$v_1$",
+    "$v_{k-2}$",
+    "$v_2$"
+   ],
+   "agreement": 0.935,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$v_k = v_0 \\cdot$"
+     ],
+     "labels": [
+      "$v_k | v_0$",
+      "$v_{k-1}$",
+      "$v_1$",
+      "$v_{k-2}$",
+      "$v_2$"
+     ],
+     "unsure": [
+      "$v_k = v_0 \\cdot$ (the final mark is a small dot or short stroke, possibly a full stop or the start of an unfinished symbol)",
+      "$v_k | v_0$ (the vertical stroke may be a separator between two labels of the same vertex)"
+     ],
+     "tokens": [
+      1571,
+      185
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$v_k = v_0$ ."
+     ],
+     "labels": [
+      "$v_k \\mid v_0$",
+      "$v_{k-1}$",
+      "$v_1$",
+      "$v_{k-2}$",
+      "$\\ldots$",
+      "$v_2$"
+     ],
+     "unsure": [
+      "$v_k = v_0$ . (the trailing dot may be a period or a stray mark)"
+     ],
+     "tokens": [
+      1571,
+      407
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-graph-algorithms",
+   "idx": 8,
+   "t": 526,
+   "file": "keyframes/008_00526.jpg",
+   "image_sha256": "00eb2eed01af760befdcc67863f5efd54d5336f3f0036f5d6235adb5a8545938",
+   "writing": "hand",
+   "lines": [
+    "negative",
+    "cycle C",
+    "$v_k = v_0$ .",
+    "$\\delta(v_0) + w(v_0, v_1) \\geq \\delta(v_1)$",
+    "$\\delta(v_1) + w(v_1, v_2) \\geq \\delta(v_2)$",
+    "$\\vdots$",
+    "$\\delta(v_{k-1}) + w(v_{k-1}, v_k) \\geq \\delta(v_k)$",
+    "$\\sum_{i=0}^{k-1} \\delta(v_i) + w(C) \\geq \\sum_{i=1}^{k} \\delta(v_i)$ ."
+   ],
+   "labels": [
+    "$v_k | v_0$",
+    "$v_{k-1}$",
+    "$v_1$",
+    "$v_{k-2}$",
+    "$\\ddots$",
+    "$v_2$"
+   ],
+   "agreement": 0.957,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "negative",
+      "cycle C",
+      "$v_k = v_0$ .",
+      "$\\delta(v_0) + w(v_0, v_1) \\geq \\delta(v_1)$",
+      "$\\delta(v_1) + w(v_1, v_2) \\geq \\delta(v_2)$",
+      "$\\vdots$",
+      "$\\delta(v_{k-1}) + w(v_{k-1}, v_k) \\geq \\delta(v_k)$",
+      "$\\sum_{i=0}^{k-1} \\delta(v_i) + w(C) \\geq \\sum_{i=1}^{k} \\delta(v_i)$ ."
+     ],
+     "labels": [
+      "$v_k | v_0$",
+      "$v_{k-1}$",
+      "$v_1$",
+      "$v_{k-2}$",
+      "$\\ddots$",
+      "$v_2$"
+     ],
+     "unsure": [
+      "$v_k = v_0$ . (the trailing dot may be a stray mark)",
+      "$\\delta(v_0) + w(v_0, v_1) \\geq \\delta(v_1)$ (the closing bracket of $\\delta(v_0)$ looks like a vertical stroke)",
+      "$\\sum_{i=0}^{k-1} \\delta(v_i) + w(C) \\geq \\sum_{i=1}^{k} \\delta(v_i)$ . (the trailing dot may be the pen cursor)"
+     ],
+     "tokens": [
+      1571,
+      477
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "negative",
+      "cycle C",
+      "$v_k = v_0$ .",
+      "$\\delta(v_0) + w(v_0, v_1) \\geqslant \\delta(v_1)$",
+      "$\\delta(v_1) + w(v_1, v_2) \\geqslant \\delta(v_2)$",
+      "$\\vdots$",
+      "$\\delta(v_{k-1}) + w(v_{k-1}, v_k) \\geqslant \\delta(v_k)$",
+      "$\\sum_{i=0}^{k-1} \\delta(v_i) + w(C) \\geqslant \\sum_{i=1}^{k} \\delta(v_i)$ ."
+     ],
+     "labels": [
+      "$v_k | v_0$",
+      "$v_{k-1}$",
+      "$v_{k-2}$",
+      "$v_1$",
+      "$v_2$",
+      "$\\ldots$"
+     ],
+     "unsure": [],
+     "tokens": [
+      1571,
+      516
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-graph-algorithms",
+   "idx": 14,
+   "t": 871,
+   "file": "keyframes/014_00871.jpg",
+   "image_sha256": "a35709e56b3b39617d175f6957dd64c46b7ab1d521ac04f2412c698e07e7f67c",
+   "writing": "hand",
+   "lines": [
+    "Theorem 1 & 2 imply:",
+    "G has a negative cycle",
+    "iff",
+    "$\\exists \\ (u, v) \\ \\ni$",
+    "$\\delta(u) + w(u, v) < \\delta(v)$.",
+    "\" $\\delta(u) + w(u,$ [hidden]"
+   ],
+   "labels": [
+    "$u$",
+    "$v$",
+    "$s$"
+   ],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Theorem 1 & 2 imply:",
+      "G has a negative cycle",
+      "iff",
+      "$\\exists \\ (u, v) \\ \\ni$",
+      "$\\delta(u) + w(u, v) < \\delta(v)$.",
+      "\" $\\delta(u) + w(u,$ [hidden]"
+     ],
+     "labels": [
+      "$u$",
+      "$v$",
+      "$s$"
+     ],
+     "unsure": [
+      "$\\exists \\ (u, v) \\ \\ni$ (the last symbol is a handwritten \"such that\" sign, shaped like a reversed epsilon)",
+      "\" $\\delta(u) + w(u,$ [hidden] (line is still being written; only a small mark is visible after the comma)",
+      "$s$ (label at the lower left end of the wavy path)"
+     ],
+     "tokens": [
+      1571,
+      273
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Theorem 1 & 2 imply:",
+      "$G$ has a negative cycle",
+      "iff",
+      "$\\exists$ $(u,v)$ $\\ni$",
+      "$\\delta(u) + w(u,v) < \\delta(v)$ .",
+      "\" $\\delta(u) + w(u,$"
+     ],
+     "labels": [
+      "u",
+      "v",
+      "s"
+     ],
+     "unsure": [
+      "s (mark below the start of the wavy line; its shape is unclear)"
+     ],
+     "tokens": [
+      1571,
+      517
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-graph-algorithms",
+   "idx": 18,
+   "t": 1216,
+   "file": "keyframes/018_01216.jpg",
+   "image_sha256": "e05dc6fe37527982e5646a68f271ca8f38c1972838c31a3dfa24721f435808d9",
+   "writing": "hand",
+   "lines": [],
+   "labels": [
+    "$\\delta(u_1)$ ✓",
+    "$u_1$",
+    "$u_2$",
+    "$\\delta(u_2)$ ✓",
+    "$\\delta(u_3)$ ✓",
+    "$u_3$",
+    "$v$",
+    "$\\delta(v)$ !?"
+   ],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [],
+     "labels": [
+      "$\\delta(u_1)$ ✓",
+      "$u_1$",
+      "$u_2$",
+      "$\\delta(u_2)$ ✓",
+      "$\\delta(u_3)$ ✓",
+      "$u_3$",
+      "$v$",
+      "$\\delta(v)$ !?"
+     ],
+     "unsure": [
+      "$\\delta(v)$ !? (the punctuation after $\\delta(v)$ could be ?? or !?)"
+     ],
+     "tokens": [
+      1571,
+      162
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\delta(v)$ ??"
+     ],
+     "labels": [
+      "$\\delta(u_1)$",
+      "$u_1$",
+      "$u_2$",
+      "$\\delta(u_2)$",
+      "$\\delta(u_3)$",
+      "$v$",
+      "$u_3$"
+     ],
+     "unsure": [
+      "$\\delta(v)$ ??"
+     ],
+     "tokens": [
+      1571,
+      347
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-graph-algorithms",
+   "idx": 20,
+   "t": 1428,
+   "file": "keyframes/020_01428.jpg",
+   "image_sha256": "c6666544f88f59f248c21c3968c5386d39324843aff2ae765a4aa29ad1478aa7",
+   "writing": "hand",
+   "lines": [
+    "We assume that G has no",
+    "negative cycles.",
+    "If G has no negative cyles,",
+    "① Contrapositive of Th. 1 is True:",
+    "$\\forall (u,v) \\in E.$",
+    "$\\delta(u) + w(u,v) \\geq \\delta(v).$",
+    "If G has no negative cycl"
+   ],
+   "labels": [
+    "$\\delta(u_1)$",
+    "$u_1$",
+    "$u_2$",
+    "$\\delta(u_2)$",
+    "$\\delta(u_3)$",
+    "$u_3$",
+    "$v$",
+    "$\\delta(v)$ ??"
+   ],
+   "agreement": 0.969,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "We assume that G has no",
+      "negative cycles.",
+      "If G has no negative cyles,",
+      "① Contrapositive of Th. 1 is True:",
+      "$\\forall (u,v) \\in E.$",
+      "$\\delta(u) + w(u,v) \\geq \\delta(v).$",
+      "If G has no negative cycl"
+     ],
+     "labels": [
+      "$\\delta(u_1)$",
+      "$u_1$",
+      "$u_2$",
+      "$\\delta(u_2)$",
+      "$\\delta(u_3)$",
+      "$u_3$",
+      "$v$",
+      "$\\delta(v)$ ??"
+     ],
+     "unsure": [
+      "$\\delta(v)$ ??",
+      "If G has no negative cyles,",
+      "If G has no negative cycl"
+     ],
+     "tokens": [
+      1571,
+      543
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "If $G$ has no negative cycl",
+      "We assume that $G$ has no",
+      "negative cycles.",
+      "If $G$ has no negative cycles,",
+      "① Contrapositive of Th. 1 is True:",
+      "$\\forall (u,v) \\in E$.",
+      "$\\delta(u) + w(u,v) \\geqslant \\delta(v)$."
+     ],
+     "labels": [
+      "$\\delta(u_1)$",
+      "$u_1$",
+      "$u_2$",
+      "$\\delta(u_2)$",
+      "$\\delta(u_3)$",
+      "$v$",
+      "$u_3$",
+      "$\\delta(v)$ !?"
+     ],
+     "unsure": [
+      "If $G$ has no negative cycl"
+     ],
+     "tokens": [
+      1571,
+      553
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-group-theory",
+   "idx": 4,
+   "t": 149,
+   "file": "keyframes/004_00149.jpg",
+   "image_sha256": "501bb98c22b9353c2ad2346a7e020d902c825cc55b6120703682a8e68bbb955d",
+   "writing": "both",
+   "lines": [
+    "Conjugacy classes :",
+    "Motications : Methane molecule",
+    "... 4 equivalent axes : H-C bonds",
+    "Similarity transf. in linear algebra",
+    "PH 520 L___ / Slide 7"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "both",
+     "lines": [
+      "Conjugacy classes :",
+      "Motications : Methane molecule",
+      "... 4 equivalent axes : H-C bonds",
+      "Similarity transf. in linear algebra",
+      "PH 520 L___ / Slide 7"
+     ],
+     "labels": [],
+     "unsure": [
+      "Motications : Methane molecule",
+      "... 4 equivalent axes : H-C bonds"
+     ],
+     "tokens": [
+      1571,
+      134
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "both",
+     "lines": [
+      "Conjugacy classes :",
+      "Motications : Methane molecule",
+      "... 4 equivalent axes : H$-$C bonds",
+      "PH 520 L___ / Slide 7",
+      "Similarity transf. in linear algebra"
+     ],
+     "labels": [],
+     "unsure": [
+      "Motications : Methane molecule",
+      "... 4 equivalent axes : H$-$C bonds"
+     ],
+     "tokens": [
+      1571,
+      541
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-group-theory",
+   "idx": 10,
+   "t": 514,
+   "file": "keyframes/010_00514.jpg",
+   "image_sha256": "8c3cb236d97abc162c2a1fff3c2d95486384fa2b8b3c08d82ce96a3556014663",
+   "writing": "both",
+   "lines": [
+    "Conjugacy relation for groups",
+    "$x, y \\in G$ are conjugate to each",
+    "other provided $\\exists \\ g \\in G$",
+    "s.t. $g x g^{-1} = y$",
+    "PH 520 L___ / Slide 8",
+    "Claim: This $x R y$ is an equiv. relation",
+    "Proof: (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+    "(ii) Symmetry $g x g^{-1} = y \\Rightarrow$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "both",
+     "lines": [
+      "Conjugacy relation for groups",
+      "$x, y \\in G$ are conjugate to each",
+      "other provided $\\exists \\ g \\in G$",
+      "s.t. $g x g^{-1} = y$",
+      "PH 520 L___ / Slide 8",
+      "Claim: This $x R y$ is an equiv. relation",
+      "Proof: (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+      "(ii) Symmetry $g x g^{-1} = y \\Rightarrow$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "(ii) Symmetry $g x g^{-1} = y \\Rightarrow$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      252
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "both",
+     "lines": [
+      "PH 520 L___ / Slide 8",
+      "Conjugacy relation for groups",
+      "$x, y \\in G$ are conjugate to each",
+      "other provided $\\exists$ $g \\in G$",
+      "s.t. $g x g^{-1} = y$",
+      "Claim : This $x R y$ is an equiv. relation",
+      "Proof : (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+      "(ii) Symmetry $g x g^{-1} = y \\Rightarrow$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      346
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-group-theory",
+   "idx": 18,
+   "t": 774,
+   "file": "keyframes/018_00774.jpg",
+   "image_sha256": "0bab4cfe40326bc754806345af33cb8486eba560d6f0dcc7b52affe8fef8dded",
+   "writing": "both",
+   "lines": [
+    "[hidden], $y \\in G$ are [hidden]",
+    "CDEEP",
+    "IIT Bombay",
+    "PH 520 L___ / Slide 8",
+    "[hidden]other provided $\\exists\\ g \\in G$",
+    "s.t. $g x g^{-1} = y$",
+    "[hidden]laim : This $x R y$ is an equiv. relation",
+    "[hidden]oof : (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+    "(ii) Symmetry $g x g^{-1} = y \\Rightarrow g^{-1} y g = x$",
+    "or $(g^{-1})\\ y\\ (g^{-1})^{-1} =$ [hidden] $x$",
+    "[hidden]iii) Transitivity : $g_1 x g_1^{-1} = y$ & $g_2 y g_2^{-1} = z$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.972,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "both",
+     "lines": [
+      "[hidden], $y \\in G$ are [hidden]",
+      "CDEEP",
+      "IIT Bombay",
+      "PH 520 L___ / Slide 8",
+      "[hidden]other provided $\\exists\\ g \\in G$",
+      "s.t. $g x g^{-1} = y$",
+      "[hidden]laim : This $x R y$ is an equiv. relation",
+      "[hidden]oof : (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+      "(ii) Symmetry $g x g^{-1} = y \\Rightarrow g^{-1} y g = x$",
+      "or $(g^{-1})\\ y\\ (g^{-1})^{-1} =$ [hidden] $x$",
+      "[hidden]iii) Transitivity : $g_1 x g_1^{-1} = y$ & $g_2 y g_2^{-1} = z$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden], $y \\in G$ are [hidden]",
+      "CDEEP",
+      "[hidden]oof : (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+      "or $(g^{-1})\\ y\\ (g^{-1})^{-1} =$ [hidden] $x$",
+      "[hidden]iii) Transitivity : $g_1 x g_1^{-1} = y$ & $g_2 y g_2^{-1} = z$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      509
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "both",
+     "lines": [
+      "[hidden], $y \\in G$ [hidden]",
+      "[hidden]",
+      "IIT Bombay",
+      "PH 520 L___ / Slide 8",
+      "[hidden]ther provided $\\exists$ $g \\in G$",
+      "s.t. $g x g^{-1} = y$",
+      "[hidden]laim : This $x R y$ is an equiv. relation",
+      "[hidden]roof : (i) Reflexive : $g \\equiv e \\Rightarrow e x e^{-1} = x$",
+      "(ii) Symmetry $g x g^{-1} = y \\Rightarrow g^{-1} y g = x$",
+      "or $(g^{-1})\\, y\\, (g^{-1})^{-1} = x$",
+      "[hidden]iii) Transitivity : $g_1 x g_1^{-1} = y$ & $g_2 y g_2^{-1} = z$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]ther provided $\\exists$ $g \\in G$",
+      "or $(g^{-1})\\, y\\, (g^{-1})^{-1} = x$",
+      "[hidden]iii) Transitivity : $g_1 x g_1^{-1} = y$ & $g_2 y g_2^{-1} = z$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      1249
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-group-theory",
+   "idx": 31,
+   "t": 1457,
+   "file": "keyframes/031_01457.jpg",
+   "image_sha256": "dab4c32962f3e3097f7a0da883efcd0385474226f0e23d66231ed8da8db03873",
+   "writing": "both",
+   "lines": [
+    "Definition of a cycle :",
+    "Given $\\pi$ consider its effect on a",
+    "specific member of the carrier",
+    "PH 520 L___ / Slide [hidden]",
+    "space, eg. $\\pi(1)$. If r is the smallest",
+    "number s.t. $\\pi^{r}(1) =$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.976,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "both",
+     "lines": [
+      "Definition of a cycle :",
+      "Given $\\pi$ consider its effect on a",
+      "specific member of the carrier",
+      "PH 520 L___ / Slide [hidden]",
+      "space, eg. $\\pi(1)$. If r is the smallest",
+      "number s.t. $\\pi^{r}(1) =$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "PH 520 L___ / Slide [hidden]",
+      "number s.t. $\\pi^{r}(1) =$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      504
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "both",
+     "lines": [
+      "Definition of a cycle :",
+      "PH 520 L___ / Slide 1[hidden]",
+      "Given $\\pi$ consider its effect on a",
+      "specific member of the carrier",
+      "eg.",
+      "space, $\\pi(1)$ . If r is the smallest",
+      "number s.t. $\\pi^{r}(1) = 1$"
+     ],
+     "labels": [],
+     "unsure": [
+      "PH 520 L___ / Slide 1[hidden]",
+      "number s.t. $\\pi^{r}(1) = 1$"
+     ],
+     "tokens": [
+      1571,
+      567
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-group-theory",
+   "idx": 36,
+   "t": 1707,
+   "file": "keyframes/036_01707.jpg",
+   "image_sha256": "fa3fcd85e4e0c81bca4c8b0b26cd43c4aa1a2c28faf572f128048241cc1bec75",
+   "writing": "both",
+   "lines": [
+    "We shall see that conjugacy classes",
+    "in $S_n$ are subsets with same cycle",
+    "structure for its elements.",
+    "PH 520 L___ / Slide 12",
+    "Example: Start with multiplication",
+    "$S_8$ $\\pi_1 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix}$ $\\pi_2 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "both",
+     "lines": [
+      "We shall see that conjugacy classes",
+      "in $S_n$ are subsets with same cycle",
+      "structure for its elements.",
+      "PH 520 L___ / Slide 12",
+      "Example: Start with multiplication",
+      "$S_8$ $\\pi_1 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix}$ $\\pi_2 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "PH 520 L___ / Slide 12"
+     ],
+     "tokens": [
+      1571,
+      320
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "both",
+     "lines": [
+      "We shall see that conjugacy classes",
+      "in $S_n$ are subsets with same cycle",
+      "structure for its elements.",
+      "PH 520 L___ / Slide 12",
+      "Example : Start with multiplication",
+      "$S_8$ $\\pi_1 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix}$ $\\pi_2 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$"
+     ],
+     "labels": [],
+     "unsure": [],
+     "tokens": [
+      1571,
+      638
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "phys-group-theory",
+   "idx": 46,
+   "t": 2188,
+   "file": "keyframes/046_02188.jpg",
+   "image_sha256": "70170ae934c998b4e80ed26cc16c3f249d69452ef8e1a387499c3032fc7c6c1d",
+   "writing": "both",
+   "lines": [
+    "$S_8$ $\\pi_1 = \\begin{pmatrix} \\text{[hidden]} \\\\ 3\\ 5\\ 7\\ 1\\ 2\\ 8\\ 4\\ 6 \\end{pmatrix}$ [hidden] $\\begin{pmatrix} \\text{[hidden]} \\\\ 2\\ 5\\ 6\\ \\text{[hidden]} \\end{pmatrix}$",
+    "$= (1\\ 3\\ 7\\ 4)(2\\ 5)(6\\ 8)$ $= (1\\ 2\\ 5)(3\\ 6\\ 7\\ 4\\ \\text{[hidden]})$",
+    "$\\pi_2 \\circ \\pi_1 = \\begin{pmatrix} 3 & \\text{[hidden]} & 7 & 1 & 2 & 8 & 4 & 6 \\\\ 6 & \\text{[hidden]} & 4 & 2 & 5 & 3 & 8 & 7 \\end{pmatrix} \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix}$",
+    "$= \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 6 & 1 & 4 & 2 & 5 & 3 & 8 & 7 \\end{pmatrix} \\rightarrow (1\\ 6\\ 3\\ 4\\ 2)\\underbrace{(5)}(7\\ 8)$",
+    "often not written",
+    "in cycle notation",
+    "Next consider",
+    "$\\pi_{\\text{[hidden]}} \\circ \\pi_2 = \\begin{pmatrix} 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\\\ 5 & 2 & 8 & 6 & 3 & 4 & 1 & 7 \\end{pmatrix} \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$",
+    "$= \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 5 & 2 & 8 & 6 & 3 & 4 & 1 & 7 \\end{pmatrix}$",
+    "PH 520 L___ / Slide [hidden]",
+    "$\\rightarrow (1\\ 5\\ 3\\ 8\\ 7)(2)(4\\ 6)$"
+   ],
+   "labels": [],
+   "agreement": 0.974,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "both",
+     "lines": [
+      "$S_8$ $\\pi_1 = \\begin{pmatrix} \\text{[hidden]} \\\\ 3\\ 5\\ 7\\ 1\\ 2\\ 8\\ 4\\ 6 \\end{pmatrix}$ [hidden] $\\begin{pmatrix} \\text{[hidden]} \\\\ 2\\ 5\\ 6\\ \\text{[hidden]} \\end{pmatrix}$",
+      "$= (1\\ 3\\ 7\\ 4)(2\\ 5)(6\\ 8)$ $= (1\\ 2\\ 5)(3\\ 6\\ 7\\ 4\\ \\text{[hidden]})$",
+      "$\\pi_2 \\circ \\pi_1 = \\begin{pmatrix} 3 & \\text{[hidden]} & 7 & 1 & 2 & 8 & 4 & 6 \\\\ 6 & \\text{[hidden]} & 4 & 2 & 5 & 3 & 8 & 7 \\end{pmatrix} \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix}$",
+      "$= \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 6 & 1 & 4 & 2 & 5 & 3 & 8 & 7 \\end{pmatrix} \\rightarrow (1\\ 6\\ 3\\ 4\\ 2)\\underbrace{(5)}(7\\ 8)$",
+      "often not written",
+      "in cycle notation",
+      "Next consider",
+      "$\\pi_{\\text{[hidden]}} \\circ \\pi_2 = \\begin{pmatrix} 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\\\ 5 & 2 & 8 & 6 & 3 & 4 & 1 & 7 \\end{pmatrix} \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$",
+      "$= \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 5 & 2 & 8 & 6 & 3 & 4 & 1 & 7 \\end{pmatrix}$",
+      "PH 520 L___ / Slide [hidden]",
+      "$\\rightarrow (1\\ 5\\ 3\\ 8\\ 7)(2)(4\\ 6)$"
+     ],
+     "labels": [],
+     "unsure": [
+      "Line 1: the top rows are cut off by the frame edge, and the right-hand matrix is only partly visible",
+      "Line 2: the last entry of the second cycle in $(3\\ 6\\ 7\\ 4\\ \\text{[hidden]})$ is overwritten, possibly 8",
+      "Line 3: the second column of the first matrix is overwritten in both rows; the top entry may be 5 and the bottom entry may be 1",
+      "Line 8: the subscript of the first $\\pi$ is overwritten, possibly 1",
+      "Lines 3 and 8: red strokes are drawn through parts of the matching rows (top row of the first matrix, bottom row of the second); the digits beneath are transcribed without the strokes",
+      "Line 10: the handwritten slide number is cut off by the frame edge"
+     ],
+     "tokens": [
+      1571,
+      1890
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "both",
+     "lines": [
+      "$S_8$ $\\pi_1 = \\begin{pmatrix} \\text{[hidden]} \\\\ 3\\;5\\;7\\;1\\;2\\;8\\;4\\;6 \\end{pmatrix}$",
+      "[hidden] $(2\\;5\\;6\\;8$ [hidden]",
+      "$= (1\\,3\\,7\\,4)(2\\,5)(6\\,8)$",
+      "$= (1\\,2\\,5)(3\\,6\\,7\\,4\\,8)$",
+      "$\\pi_2 \\circ \\pi_1 = \\begin{pmatrix} 3\\;5\\;7\\;1\\;2\\;8\\;4\\;6 \\\\ 6\\;1\\;4\\;2\\;5\\;3\\;8\\;7 \\end{pmatrix} \\begin{pmatrix} 1\\;2\\;3\\;4\\;5\\;6\\;7\\;8 \\\\ 3\\;5\\;7\\;1\\;2\\;8\\;4\\;6 \\end{pmatrix}$",
+      "$= \\begin{pmatrix} 1\\;2\\;3\\;4\\;5\\;6\\;7\\;8 \\\\ 6\\;1\\;4\\;2\\;5\\;3\\;8\\;7 \\end{pmatrix} \\rightarrow (1\\,6\\,3\\,4\\,2)(5)(7\\,8)$",
+      "often not written",
+      "in cycle notation",
+      "Next consider",
+      "$\\pi_1 \\circ \\pi_2 = \\begin{pmatrix} 2\\;5\\;6\\;8\\;1\\;7\\;4\\;3 \\\\ 5\\;2\\;8\\;6\\;3\\;4\\;1\\;7 \\end{pmatrix} \\begin{pmatrix} 1\\;2\\;3\\;4\\;5\\;6\\;7\\;8 \\\\ 2\\;5\\;6\\;8\\;1\\;7\\;4\\;3 \\end{pmatrix}$",
+      "$= \\begin{pmatrix} 1\\;2\\;3\\;4\\;5\\;6\\;7\\;8 \\\\ 5\\;2\\;8\\;6\\;3\\;4\\;1\\;7 \\end{pmatrix}$",
+      "PH 520 L___ / Slide 1[hidden]",
+      "$\\rightarrow (1\\,5\\,3\\,8\\,7)(2)(4\\,6)$"
+     ],
+     "labels": [],
+     "unsure": [
+      "$= (1\\,2\\,5)(3\\,6\\,7\\,4\\,8)$: the last digits are faint and smudged",
+      "$\\pi_2 \\circ \\pi_1$ line: the second column of the first matrix (5 over 1) is overwritten",
+      "[hidden] $(2\\;5\\;6\\;8$ [hidden]: cut off at the top edge of the frame",
+      "PH 520 L___ / Slide 1[hidden]: the slide number is cut off at the right"
+     ],
+     "tokens": [
+      1571,
+      1775
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-linear-algebra",
+   "idx": 0,
+   "t": 21,
+   "file": "keyframes/000_00021.jpg",
+   "image_sha256": "b44938427c921a866a65614a1aeaf625af575b4bb5b739548aab5ea78c34e562",
+   "writing": "hand",
+   "lines": [
+    "Contd.",
+    "$I x = 0$",
+    "$\\Rightarrow x = 0$",
+    "$\\Rightarrow \\text{rref}(A) = I_n$",
+    "For $A \\in \\mathbb{R}^{n \\times n}$",
+    "• $\\text{rref}(A) = I_n$",
+    "• $Ax = 0$ has a",
+    "unique solution",
+    "given by $x = 0$",
+    "• $A$ is invertible.",
+    "Contd.",
+    "$M(AM) = M$",
+    "$\\Rightarrow M^{-1} M (AM) = M^{-1} M$",
+    "$\\Rightarrow AM = I_n$",
+    "$M$ is the inverse",
+    "of $A$",
+    "Ex Show that",
+    "the inv of",
+    "a square",
+    "matrix is",
+    "unique",
+    "Supp. $\\exists \\bar{A} : \\bar{A}A = A\\bar{A} = I_n$",
+    "Consider $Ax = 0$",
+    "$\\Rightarrow \\bar{A}Ax = \\bar{A}0 = 0$",
+    "$\\Rightarrow \\exists M :$ [hidden]",
+    "Look at [hidden]",
+    "$MA =$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.944,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Contd.",
+      "$I x = 0$",
+      "$\\Rightarrow x = 0$",
+      "$\\Rightarrow \\text{rref}(A) = I_n$",
+      "For $A \\in \\mathbb{R}^{n \\times n}$",
+      "• $\\text{rref}(A) = I_n$",
+      "• $Ax = 0$ has a",
+      "unique solution",
+      "given by $x = 0$",
+      "• $A$ is invertible.",
+      "Contd.",
+      "$M(AM) = M$",
+      "$\\Rightarrow M^{-1} M (AM) = M^{-1} M$",
+      "$\\Rightarrow AM = I_n$",
+      "$M$ is the inverse",
+      "of $A$",
+      "Ex Show that",
+      "the inv of",
+      "a square",
+      "matrix is",
+      "unique",
+      "Supp. $\\exists \\bar{A} : \\bar{A}A = A\\bar{A} = I_n$",
+      "Consider $Ax = 0$",
+      "$\\Rightarrow \\bar{A}Ax = \\bar{A}0 = 0$",
+      "$\\Rightarrow \\exists M :$ [hidden]",
+      "Look at [hidden]",
+      "$MA =$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "For $A \\in \\mathbb{R}^{n \\times n}$",
+      "Supp. $\\exists \\bar{A} : \\bar{A}A = A\\bar{A} = I_n$",
+      "$\\Rightarrow \\bar{A}Ax = \\bar{A}0 = 0$"
+     ],
+     "tokens": [
+      1571,
+      524
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Contd.",
+      "$Ix = 0$",
+      "$\\Rightarrow x = 0$",
+      "$\\Rightarrow rref(A) = I_n$",
+      "For $A \\in \\mathbb{R}^{n \\times n}$",
+      "$\\circ$ $rref(A) = I_n$",
+      "$\\circ$ $Ax = 0$ has a",
+      "unique solution",
+      "given by $x = 0$",
+      "$\\circ$ $A$ is invertible.",
+      "contd.",
+      "$M(AM) = M$",
+      "$\\Rightarrow M^{-1}M(AM) = M^{-1}M$",
+      "$\\Rightarrow AM = I_n$",
+      "$M$ is <u>the</u> inverse",
+      "of $A$",
+      "Ex Show that",
+      "the inv of",
+      "a square",
+      "matrix is",
+      "unique",
+      "Supp $\\exists \\bar{A} : \\bar{A}A = A\\bar{A} = I_n$",
+      "Consider $Ax = 0$",
+      "$\\Rightarrow \\bar{A}Ax = \\bar{A}0 = 0$",
+      "$\\Rightarrow \\exists M :$ [hidden]",
+      "Look at [hidden]",
+      "$MA =$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\Rightarrow \\bar{A}Ax = \\bar{A}0 = 0$ (the bar over the A in $\\bar{A}0$ is faint or may be absent)",
+      "For $A \\in \\mathbb{R}^{n \\times n}$ (the superscript is small and faint)",
+      "Look at [hidden]",
+      "$\\Rightarrow \\exists M :$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      963
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-linear-algebra",
+   "idx": 13,
+   "t": 657,
+   "file": "keyframes/013_00657.jpg",
+   "image_sha256": "520d253fa0d10c1f83cbcce63628545dbba2fe4118156e690d74a0e81127f6b2",
+   "writing": "hand",
+   "lines": [
+    "Suppose for $A \\in \\mathbb{R}^{m \\times n}$, $m < n$,",
+    "we have $\\zeta \\in \\mathbb{R}^n$ :",
+    "$A\\zeta = b$",
+    "Now, look for $\\xi \\neq 0$ $\\in \\mathbb{R}^n$ :",
+    "$A\\xi = 0$",
+    "Clearly such a $\\xi$ exists!",
+    "$A(\\zeta + \\alpha\\xi) = A\\zeta + \\alpha \\cancelto{0}{A\\xi}$",
+    "$(\\alpha \\in \\mathbb{R})$ $= b$",
+    "row rank $[\\, R \\,]$",
+    "row rank $[\\, R \\;\\vdots\\; \\hat{b} \\,]$",
+    "$R =$",
+    "$[\\, R \\;\\vdots\\; \\hat{b} \\,] =$",
+    "No sol$^n$ unless",
+    "the ranks are",
+    "equal"
+   ],
+   "labels": [
+    "$*$"
+   ],
+   "agreement": 0.983,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Suppose for $A \\in \\mathbb{R}^{m \\times n}$, $m < n$,",
+      "we have $\\zeta \\in \\mathbb{R}^n$ :",
+      "$A\\zeta = b$",
+      "Now, look for $\\xi \\neq 0$ $\\in \\mathbb{R}^n$ :",
+      "$A\\xi = 0$",
+      "Clearly such a $\\xi$ exists!",
+      "$A(\\zeta + \\alpha\\xi) = A\\zeta + \\alpha \\cancelto{0}{A\\xi}$",
+      "$(\\alpha \\in \\mathbb{R})$ $= b$",
+      "row rank $[\\, R \\,]$",
+      "row rank $[\\, R \\;\\vdots\\; \\hat{b} \\,]$",
+      "$R =$",
+      "$[\\, R \\;\\vdots\\; \\hat{b} \\,] =$",
+      "No sol$^n$ unless",
+      "the ranks are",
+      "equal"
+     ],
+     "labels": [
+      "$*$"
+     ],
+     "unsure": [
+      "$A(\\zeta + \\alpha\\xi) = A\\zeta + \\alpha \\cancelto{0}{A\\xi}$",
+      "No sol$^n$ unless"
+     ],
+     "tokens": [
+      1571,
+      432
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Suppose for $A \\in \\mathbb{R}^{m \\times n}$, $m < n$,",
+      "row rank$[\\, R \\,]$",
+      "we have $\\zeta \\in \\mathbb{R}^n$ :",
+      "$A\\zeta = b$",
+      "row rank$[\\, R \\,\\vdots\\, \\hat{b} \\,]$",
+      "Now, look for $\\xi^{\\in \\mathbb{R}^n} \\neq 0$ :",
+      "$A\\,\\xi = 0$",
+      "$R =$",
+      "No sol$^n$ unless",
+      "Clearly such a $\\xi$ exists!",
+      "the ranks are",
+      "$[\\, R \\,\\vdots\\, \\hat{b} \\,] =$",
+      "equal",
+      "$A(\\zeta + \\alpha\\xi) = A\\zeta + \\alpha \\cancel{A\\xi}^{\\nearrow 0}$",
+      "$= b$",
+      "$(\\alpha \\in \\mathbb{R})$"
+     ],
+     "labels": [
+      "$*$"
+     ],
+     "unsure": [
+      "$\\zeta$ (the first vector symbol, in 'we have', '$A\\zeta = b$' and the expansion, could be another Greek letter such as $\\rho$)",
+      "No sol$^n$ unless"
+     ],
+     "tokens": [
+      1571,
+      1018
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-linear-algebra",
+   "idx": 19,
+   "t": 1275,
+   "file": "keyframes/019_01275.jpg",
+   "image_sha256": "98826e0fac54a6f51cb6c9215dfadaf2a42ff8eedad585d16c67108e4ed43486",
+   "writing": "hand",
+   "lines": [
+    "$\\sqrt{3}$",
+    "[hidden] $1, 2$"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\sqrt{3}$",
+      "[hidden] $1, 2$"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden] $1, 2$"
+     ],
+     "tokens": [
+      1571,
+      70
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\sqrt{3}$",
+      "[hidden]$, 1, 2$"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]$, 1, 2$"
+     ],
+     "tokens": [
+      1571,
+      400
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-linear-algebra",
+   "idx": 24,
+   "t": 1468,
+   "file": "keyframes/024_01468.jpg",
+   "image_sha256": "f36607458c33479cc96cdfb701cd56ac32ee3bf3cb3591186a2032a72cf094bf",
+   "writing": "hand",
+   "lines": [
+    "$\\sqrt{3}$",
+    "$S = \\{0, 1, 2$ [hidden]",
+    "$\\sqrt{2} = 3$",
+    "for $a,$ [hidden]",
+    "$a \\oplus$ [hidden]",
+    "$a \\odot b =$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.947,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\sqrt{3}$",
+      "$S = \\{0, 1, 2$ [hidden]",
+      "$\\sqrt{2} = 3$",
+      "for $a,$ [hidden]",
+      "$a \\oplus$ [hidden]",
+      "$a \\odot b =$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$S = \\{0, 1, 2$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      150
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "$\\sqrt{3}$",
+      "$S = \\{0, 1, 2$ [hidden]",
+      "$\\sqrt{2}\\cdot = 3$",
+      "for $a,$ [hidden]",
+      "$a \\oplus$ [hidden]",
+      "$a \\odot b$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$\\sqrt{2}\\cdot = 3$",
+      "$a \\odot b$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      428
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "math-linear-algebra",
+   "idx": 42,
+   "t": 1969,
+   "file": "keyframes/042_01969.jpg",
+   "image_sha256": "d159e7f5963c002069d7e7914e5b3818c1b0d2473587d5d451295aed3490d0be",
+   "writing": "hand",
+   "lines": [
+    "Group",
+    "$(S, +)$",
+    "set",
+    "binary operation",
+    "$\\forall\\ a, b \\in S$",
+    "$a + b$ [hidden]",
+    "Cayley tables",
+    "(i) (Closu[hidden]",
+    "(ii) (Asso[hidden]",
+    "$(a +$ [hidden]",
+    "(iii) (Existe[hidden]",
+    "$\\exists!\\ $ [hidden]",
+    "(iv) (Existen[hidden]",
+    "$\\forall a \\in S$ [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.921,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Group",
+      "$(S, +)$",
+      "set",
+      "binary operation",
+      "$\\forall\\ a, b \\in S$",
+      "$a + b$ [hidden]",
+      "Cayley tables",
+      "(i) (Closu[hidden]",
+      "(ii) (Asso[hidden]",
+      "$(a +$ [hidden]",
+      "(iii) (Existe[hidden]",
+      "$\\exists!\\ $ [hidden]",
+      "(iv) (Existen[hidden]",
+      "$\\forall a \\in S$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$a + b$ [hidden]",
+      "(i) (Closu[hidden]",
+      "(ii) (Asso[hidden]",
+      "$\\exists!\\ $ [hidden]",
+      "$\\forall a \\in S$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      280
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "Cayley tables",
+      "Group",
+      "(i) (Closur[hidden]",
+      "$(S, +)$",
+      "(ii) (Assoc[hidden]",
+      "set",
+      "binary operation",
+      "$(a+$[hidden]",
+      "$\\forall a, b \\in S$",
+      "(iii) (Existe[hidden]",
+      "$a+b$[hidden]",
+      "$\\exists ! \\, 0$[hidden]",
+      "(iv) (Existen[hidden]",
+      "$\\forall a \\in S$ [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "$a+b$[hidden]",
+      "$\\exists ! \\, 0$[hidden]",
+      "$\\forall a \\in S$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      624
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-theory-of-computation",
+   "idx": 4,
+   "t": 183,
+   "file": "keyframes/004_00183.jpg",
+   "image_sha256": "961a4ce38525ab72ea3ca62705533c85417a0ac3b16e931fdced3e08f491d0d8",
+   "writing": "hand",
+   "lines": [
+    "[hidden]",
+    "languages",
+    "applications in text editor",
+    "to find strings,",
+    "com[hidden]er"
+   ],
+   "labels": [],
+   "agreement": 1.0,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]",
+      "languages",
+      "applications in text editor",
+      "to find strings,",
+      "com[hidden]er"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden] (top line cut off by the frame edge; only the descender of a letter is visible)",
+      "com[hidden]er (middle of the word is covered by the lecturer's hand)"
+     ],
+     "tokens": [
+      1571,
+      126
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]",
+      "languages",
+      "applications in text editor",
+      "to find strings,",
+      "com[hidden]er"
+     ],
+     "labels": [],
+     "unsure": [
+      "com[hidden]er"
+     ],
+     "tokens": [
+      1571,
+      975
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-theory-of-computation",
+   "idx": 11,
+   "t": 353,
+   "file": "keyframes/011_00353.jpg",
+   "image_sha256": "3da4bc79a6c250e1a37e9a03bbedef9e965e16cc4aed0045ad305f25044ebc05",
+   "writing": "hand",
+   "lines": [
+    "- algebraic rep [hidden]",
+    "languages",
+    "- applications in text editor",
+    "to find strings,",
+    "compiler design.",
+    "Egs of regular exp.",
+    "1"
+   ],
+   "labels": [],
+   "agreement": 0.947,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "- algebraic rep [hidden]",
+      "languages",
+      "- applications in text editor",
+      "to find strings,",
+      "compiler design.",
+      "Egs of regular exp.",
+      "1"
+     ],
+     "labels": [],
+     "unsure": [
+      "- algebraic rep [hidden]",
+      "Egs of regular exp.",
+      "1"
+     ],
+     "tokens": [
+      1571,
+      114
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "- algebraic rep [hidden]",
+      "languages",
+      "- applications in text editor",
+      "to find strings,",
+      "compiler design.",
+      "Eg of regular exp.",
+      "1"
+     ],
+     "labels": [],
+     "unsure": [
+      "- algebraic rep [hidden]",
+      "Eg of regular exp.",
+      "1"
+     ],
+     "tokens": [
+      1571,
+      526
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-theory-of-computation",
+   "idx": 23,
+   "t": 878,
+   "file": "keyframes/023_00878.jpg",
+   "image_sha256": "d6055be3353aed2c273bf889e912ad2d488da24468c5b97caea64e41152b2bc7",
+   "writing": "hand",
+   "lines": [
+    "[hidden]",
+    "applications in text editor",
+    "to find strings,",
+    "compiler design.",
+    "[hidden] regular exp.",
+    "Reg Exp | Language",
+    "$0$ | $\\{0\\}$",
+    "$\\epsilon$ | [hidden]",
+    "$0 \\cup 0$[hidden] | [hidden]",
+    "[hidden]$^*$ | [hidden] $\\}$",
+    "$(0 \\cup$ [hidden] | [hidden] $\\}$",
+    "[hidden]",
+    "following [hidden]",
+    "Reg exp | Language | Comment",
+    "$\\phi$ | $\\{\\ \\}$",
+    "$\\epsilon$ | $\\{\\epsilon\\}$",
+    "$a$ | $\\{a\\}$ | $a \\in \\Sigma$",
+    "$R_1 \\cup R_2$ | $L(R_1) \\cup L(R_2)$",
+    "$R_1 \\cdot R_2$ | $L(R_1) \\cdot L(R_2)$",
+    "$R_1^*$ | $(L(R_1))^*$",
+    "[hidden]$_1)$"
+   ],
+   "labels": [],
+   "agreement": 0.873,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]",
+      "applications in text editor",
+      "to find strings,",
+      "compiler design.",
+      "[hidden] regular exp.",
+      "Reg Exp | Language",
+      "$0$ | $\\{0\\}$",
+      "$\\epsilon$ | [hidden]",
+      "$0 \\cup 0$[hidden] | [hidden]",
+      "[hidden]$^*$ | [hidden] $\\}$",
+      "$(0 \\cup$ [hidden] | [hidden] $\\}$",
+      "[hidden]",
+      "following [hidden]",
+      "Reg exp | Language | Comment",
+      "$\\phi$ | $\\{\\ \\}$",
+      "$\\epsilon$ | $\\{\\epsilon\\}$",
+      "$a$ | $\\{a\\}$ | $a \\in \\Sigma$",
+      "$R_1 \\cup R_2$ | $L(R_1) \\cup L(R_2)$",
+      "$R_1 \\cdot R_2$ | $L(R_1) \\cdot L(R_2)$",
+      "$R_1^*$ | $(L(R_1))^*$",
+      "[hidden]$_1)$"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]",
+      "$0 \\cup 0$[hidden] | [hidden]",
+      "[hidden]$^*$ | [hidden] $\\}$",
+      "$(0 \\cup$ [hidden] | [hidden] $\\}$",
+      "following [hidden]",
+      "[hidden]$_1)$"
+     ],
+     "tokens": [
+      1571,
+      503
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]anguage",
+      "[hidden]",
+      "applications in text editor",
+      "following",
+      "[hidden]",
+      "to find strings,",
+      "Reg exp",
+      "Language",
+      "Comment",
+      "$\\phi$",
+      "$\\{\\ \\}$",
+      "compiler design.",
+      "$\\epsilon$",
+      "$\\{\\epsilon\\}$",
+      "regular exp.",
+      "$a$",
+      "$\\{a\\}$",
+      "$a \\in \\Sigma$",
+      "Reg Exp",
+      "Languag[hidden]",
+      "$R_1 \\cup R_2$",
+      "$L(R_1) \\cup L(R_2)$",
+      "$0$",
+      "$\\{$ [hidden]",
+      "$\\epsilon$",
+      "$R_1 \\cdot R_2$",
+      "$L(R_1) \\cdot L(R_2)$",
+      "$0 \\cup 0$[hidden]",
+      "[hidden]$*$[hidden]",
+      "$R_1^*$",
+      "$(L(R_1))^*$",
+      "[hidden]$0 \\cup$[hidden]",
+      "[hidden]$\\}$",
+      "[hidden]$)$"
+     ],
+     "labels": [],
+     "unsure": [
+      "applications in text editor",
+      "[hidden]anguage",
+      "$\\{$ [hidden]",
+      "$0 \\cup 0$[hidden]",
+      "[hidden]$*$[hidden]",
+      "[hidden]$0 \\cup$[hidden]",
+      "[hidden]$\\}$",
+      "[hidden]$)$"
+     ],
+     "tokens": [
+      1571,
+      1046
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-theory-of-computation",
+   "idx": 31,
+   "t": 1068,
+   "file": "keyframes/031_01068.jpg",
+   "image_sha256": "374950a4fb4ef4958921b4c7b23708c97f752965358470bbd9a31419cd30db6d",
+   "writing": "hand",
+   "lines": [
+    "[hidden]xpressions",
+    "[hidden]entation of",
+    "[hidden]nt editor",
+    "[hidden]s,",
+    "[hidden]",
+    "[hidden]nguages",
+    "[hidden]}",
+    "[hidden] 01}",
+    "[hidden]1, 11, 111, ... }",
+    "[hidden]0, 011, 0111, [hidden] }",
+    "Defn. R is said to be a",
+    "regular expression (in short",
+    "RE) if R has one of the",
+    "following forms.",
+    "Reg exp | Language $L(R)$ | Comme[hidden]",
+    "$\\phi$ | $\\{\\}$ | [hidden]",
+    "$\\epsilon$ | $\\{\\epsilon\\}$ | [hidden]",
+    "$a$ | $\\{a\\}$ | [hidden]",
+    "$R_1 \\cup R_2$ | $L(R_1) \\cup L($ [hidden]",
+    "$R_1 \\cdot R_2$ | $L(R_1) \\cdot L(R$ [hidden]",
+    "$R_1^*$ | $(L(R_1))^*$ [hidden]",
+    "$(R_1)$ | $L(R_1)$ [hidden]",
+    "Note:",
+    "- For every regular exp. R",
+    "there is a unique lang",
+    "$L(R)$ corresponding to it",
+    "Converse is not true.",
+    "- [hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.923,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]xpressions",
+      "[hidden]entation of",
+      "[hidden]nt editor",
+      "[hidden]s,",
+      "[hidden]",
+      "[hidden]nguages",
+      "[hidden]}",
+      "[hidden] 01}",
+      "[hidden]1, 11, 111, ... }",
+      "[hidden]0, 011, 0111, [hidden] }",
+      "Defn. R is said to be a",
+      "regular expression (in short",
+      "RE) if R has one of the",
+      "following forms.",
+      "Reg exp | Language $L(R)$ | Comme[hidden]",
+      "$\\phi$ | $\\{\\}$ | [hidden]",
+      "$\\epsilon$ | $\\{\\epsilon\\}$ | [hidden]",
+      "$a$ | $\\{a\\}$ | [hidden]",
+      "$R_1 \\cup R_2$ | $L(R_1) \\cup L($ [hidden]",
+      "$R_1 \\cdot R_2$ | $L(R_1) \\cdot L(R$ [hidden]",
+      "$R_1^*$ | $(L(R_1))^*$ [hidden]",
+      "$(R_1)$ | $L(R_1)$ [hidden]",
+      "Note:",
+      "- For every regular exp. R",
+      "there is a unique lang",
+      "$L(R)$ corresponding to it",
+      "Converse is not true.",
+      "- [hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]s,",
+      "[hidden]",
+      "[hidden]1, 11, 111, ... }",
+      "[hidden]0, 011, 0111, [hidden] }",
+      "Reg exp | Language $L(R)$ | Comme[hidden]",
+      "$a$ | $\\{a\\}$ | [hidden]"
+     ],
+     "tokens": [
+      1571,
+      583
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]xpressions",
+      "[hidden]entation of",
+      "[hidden]nt editor",
+      "[hidden],",
+      "[hidden]guages",
+      "[hidden]$\\}$",
+      "$01\\}$",
+      "[hidden]$1, 11, 111, \\cdots \\}$",
+      "[hidden]$01, 011, 0111, \\cdots \\}$",
+      "Defn: $R$ is said to be a",
+      "regular expression (in short",
+      "RE) if $R$ has one of the",
+      "following forms.",
+      "Reg exp",
+      "Language",
+      "$L(R)$",
+      "Comme[hidden]",
+      "$\\phi$",
+      "$\\{\\}$",
+      "$\\epsilon$",
+      "$\\{\\epsilon\\}$",
+      "$a$",
+      "$\\{a\\}$",
+      "$R_1 \\cup R_2$",
+      "$L(R_1) \\cup L($[hidden]",
+      "$R_1 \\cdot R_2$",
+      "$L(R_1) \\cdot L($[hidden]",
+      "$R_1^*$",
+      "$(L(R_1))^*$",
+      "$(R_1)$",
+      "$L(R_1)$",
+      "Note:",
+      "- For every regular exp. $R$",
+      "there is a unique lang",
+      "$L(R)$ corresponding to it",
+      "Converse is not true.",
+      "-[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden],",
+      "[hidden]$\\}$",
+      "[hidden]$1, 11, 111, \\cdots \\}$",
+      "[hidden]$01, 011, 0111, \\cdots \\}$",
+      "-[hidden]"
+     ],
+     "tokens": [
+      1571,
+      925
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-theory-of-computation",
+   "idx": 44,
+   "t": 1599,
+   "file": "keyframes/044_01599.jpg",
+   "image_sha256": "88987735ddfd03f6dfec8d11f569c96d386d57fb4ca13aae06524baf8f0e1fcb",
+   "writing": "hand",
+   "lines": [
+    "More examp[hidden]",
+    "RE | Language",
+    "$01$ | $\\{01\\}$",
+    "$01 + 1$ | $\\{01, 1\\}$",
+    "$(01 + \\epsilon)1$ | $\\{011$[hidden]",
+    "$(0 + 10)^*(\\epsilon + 1)$ | $\\{\\epsilon, 1,$ [hidden] $, 101,$",
+    "$00, 001$ [hidden] $0101,$",
+    "$100, 10$[hidden]",
+    "[hidden]",
+    "regular e[hidden]",
+    "RE) if R[hidden]",
+    "following [hidden]",
+    "Reg exp [hidden]",
+    "$\\phi$ [hidden]",
+    "$\\epsilon$ [hidden]",
+    "$a$ [hidden]",
+    "$R \\cup R$[hidden]"
+   ],
+   "labels": [],
+   "agreement": 0.947,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "More examp[hidden]",
+      "RE | Language",
+      "$01$ | $\\{01\\}$",
+      "$01 + 1$ | $\\{01, 1\\}$",
+      "$(01 + \\epsilon)1$ | $\\{011$[hidden]",
+      "$(0 + 10)^*(\\epsilon + 1)$ | $\\{\\epsilon, 1,$ [hidden] $, 101,$",
+      "$00, 001$ [hidden] $0101,$",
+      "$100, 10$[hidden]",
+      "[hidden]",
+      "regular e[hidden]",
+      "RE) if R[hidden]",
+      "following [hidden]",
+      "Reg exp [hidden]",
+      "$\\phi$ [hidden]",
+      "$\\epsilon$ [hidden]",
+      "$a$ [hidden]",
+      "$R \\cup R$[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "More examp[hidden]",
+      "$(01 + \\epsilon)1$ | $\\{011$[hidden]",
+      "$(0 + 10)^*(\\epsilon + 1)$ | $\\{\\epsilon, 1,$ [hidden] $, 101,$",
+      "$00, 001$ [hidden] $0101,$",
+      "$100, 10$[hidden]",
+      "[hidden]",
+      "$R \\cup R$[hidden]"
+     ],
+     "tokens": [
+      1571,
+      452
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "More examp[hidden]",
+      "[hidden]",
+      "Language",
+      "regular e[hidden]",
+      "RE",
+      "$\\{01\\}$",
+      "RE) if R[hidden]",
+      "$01$",
+      "$\\{01, 1\\}$",
+      "following [hidden]",
+      "$01 + 1$",
+      "$\\{011$[hidden]",
+      "Reg exp",
+      "$(01+\\epsilon)1$",
+      "$(0+10)^*(\\epsilon+1)$",
+      "$\\{\\epsilon, 1, 0$[hidden]$, 101,$",
+      "$\\phi$",
+      "$00, 00$[hidden] $0101,$",
+      "$\\epsilon$",
+      "$100, 10$[hidden]",
+      "$a$",
+      "[hidden]",
+      "$R \\cup R$[hidden]"
+     ],
+     "labels": [],
+     "unsure": [
+      "More examp[hidden]",
+      "$100, 10$[hidden]",
+      "$R \\cup R$[hidden]",
+      "following [hidden]"
+     ],
+     "tokens": [
+      1571,
+      770
+     ]
+    }
+   },
+   "checked_by": null
+  },
+  {
+   "lec": "cs-theory-of-computation",
+   "idx": 55,
+   "t": 1848,
+   "file": "keyframes/055_01848.jpg",
+   "image_sha256": "d91996544f1006744f01013ea725acd6617973708a6ece28d62bb2d97c36d2b4",
+   "writing": "hand",
+   "lines": [
+    "[hidden]",
+    "Lang",
+    "[hidden]",
+    "$\\{01\\}$",
+    "$\\{w \\mid w$ has a single",
+    "$0^* 1 0^*$",
+    "$\\{01, 1\\}$",
+    "$1 \\}$",
+    "[hidden] $1$",
+    "$\\{011,$ [hidden]",
+    "[hidden] $(\\epsilon + 1)$",
+    "$\\{\\epsilon, 1, 0$ [hidden] $01,$",
+    "$\\{w \\mid w$ has at most",
+    "$0^* + 0^* 1 0^*$",
+    "$00, 001$ [hidden] $0101,$",
+    "a single $1 \\}$",
+    "$100$ [hidden]",
+    "$\\{w \\mid |w|$ is div. by $3\\}$"
+   ],
+   "labels": [],
+   "agreement": 0.952,
+   "drafts": {
+    "claude-opus-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]",
+      "Lang",
+      "[hidden]",
+      "$\\{01\\}$",
+      "$\\{w \\mid w$ has a single",
+      "$0^* 1 0^*$",
+      "$\\{01, 1\\}$",
+      "$1 \\}$",
+      "[hidden] $1$",
+      "$\\{011,$ [hidden]",
+      "[hidden] $(\\epsilon + 1)$",
+      "$\\{\\epsilon, 1, 0$ [hidden] $01,$",
+      "$\\{w \\mid w$ has at most",
+      "$0^* + 0^* 1 0^*$",
+      "$00, 001$ [hidden] $0101,$",
+      "a single $1 \\}$",
+      "$100$ [hidden]",
+      "$\\{w \\mid |w|$ is div. by $3\\}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]",
+      "[hidden] $1$",
+      "[hidden] $(\\epsilon + 1)$",
+      "$\\{\\epsilon, 1, 0$ [hidden] $01,$",
+      "$00, 001$ [hidden] $0101,$",
+      "$100$ [hidden]"
+     ],
+     "tokens": [
+      1571,
+      610
+     ]
+    },
+    "claude-sonnet-5-6": {
+     "writing": "hand",
+     "lines": [
+      "[hidden]",
+      "Lang",
+      "[hidden]",
+      "$\\{ 01 \\}$",
+      "$0^* 1 0^*$",
+      "$\\{ w |$ $w$ has a single",
+      "$\\{ 01, 1 \\}$",
+      "$1 \\}$",
+      "$\\{ 011,$[hidden]",
+      "[hidden]$1$",
+      "$\\{ \\epsilon, 1, 0$[hidden]$01,$",
+      "$\\{ w |$ $w$ has at most",
+      "$0^* + 0^* 1 0^*$",
+      "[hidden]$\\epsilon + 1)$",
+      "$00, 001$[hidden]$0101,$",
+      "a single $1 \\}$",
+      "$100$[hidden]",
+      "$\\{ w |$ $|w|$ is div. by $3 \\}$"
+     ],
+     "labels": [],
+     "unsure": [
+      "[hidden]$\\epsilon + 1)$",
+      "$00, 001$[hidden]$0101,$",
+      "$100$[hidden]",
+      "$\\{ \\epsilon, 1, 0$[hidden]$01,$"
+     ],
+     "tokens": [
+      1571,
+      854
+     ]
+    }
+   },
+   "checked_by": null
+  }
+ ]
+}

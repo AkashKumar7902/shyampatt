@@ -1,0 +1,20 @@
+{
+ "text": "$$P_V = nRT.$$\n$$P_1 V_1 = nRT.$$\n$$10 \\times V_1 = 2 \\times 8.314 \\times 300$$\n$$V_1 = 249.42.$$\n$$P_1 \\alpha \\frac{1}{V} = P_1 V_1^{\\frac{1}{2}} = P_2 V_2^{\\frac{1}{2}}$$\n$$10 \\times (249.42)^{\\frac{5}{3}} = 1 \\times (V_2)^{\\frac{5}{3}}$$\n$$V_2 = 992.96$$\n$$W = \\frac{P_1 V_1 - P_2 V_2}{\\gamma - 1}$$\n$$= \\frac{10 \\times 249.42 - 1 \\times 992.96}{5/3 - 1}$$\n$$W = 2252 \\text{ Joules}$$",
+ "finish": "stop",
+ "seconds": 77.76,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2237,
+  "completion_tokens": 217,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b21f648e6dfbffc4f0761ef27fc039325a7d2724cc2561dda5c8df1648c2279d"
+ ],
+ "at": "2026-12-26T01:37:59+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "$$x_2(t) = \\delta(t+3) + \\text{rect}(t/2) + 2\\delta(t-2)$$\n\n$\\downarrow$ FT\n\n$$x_2(\\omega) = 1e^{3j\\omega} + 2s_a(\\omega) + 2e^{-j2\\omega}$$\n\n$$Y(0) = x_1(0) \\cdot x_2(0)$$\n\n$$= 3 \\left[ 1 + 2 + 2 \\right] = 3 \\times 5 = \\underline{15} \\quad \\underline{Ans}$$",
+ "finish": "stop",
+ "seconds": 50.37,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2159,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "73cd7365d6ca9879fcca51537d6599cef768d167ab6001b2d28b21760493a18e"
+ ],
+ "at": "2026-12-26T02:43:48+0000"
+}

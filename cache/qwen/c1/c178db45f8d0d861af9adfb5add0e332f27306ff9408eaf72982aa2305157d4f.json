@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in Markdown:\n\n```\n# Regular Expressions and String Languages\n\n## Regular Expressions\n\n### Languages\n\n- ∅\n- {ε}\n- {0}\n- {0, 1}\n- {ε, 0, 1}\n- {ε, 0, 01, 011, ...}\n- {0, 01, 011, 0111, ...}\n\n### Operations\n\n#### Union\nR₁ ∪ R₂\n\n#### Concatenation\nR₁ · R₂\n\n#### Kleene Star\nR₁*\n\n#### Kleene Plus\n(R₁)*\n\n#### Language of Regular Expression\nL(R₁)\n\n#### Language of Union\nL(R₁) ∪ L(R₂)\n\n#### Language of Concatenation\nL(R₁) · L(R₂)\n\n#### Language of Kleene Star\nL(R₁)*\n\n#### Language of Kleene Plus\n(L(R₁))*\n```",
+ "finish": "stop",
+ "seconds": 19.7,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1468,
+  "completion_tokens": 205,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9f7bac402a5659ce658472c08c680a1dac104651c89364e703e7581ec11bc36a"
+ ],
+ "at": "2026-12-26T02:15:07+0000"
+}

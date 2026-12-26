@@ -1,0 +1,20 @@
+{
+ "text": "| | | |\n|---|---|---|\n| | $R \\in$ if $R$ has the following forms: | |\n| | regular | language | Comment |\n| $\\phi$ | $\\{ \\phi \\}$ | $\\{ \\phi \\}$ | $a \\in \\Sigma$ |\n| $\\epsilon$ | $\\{ \\epsilon \\}$ | $\\{ \\epsilon \\}$ | |\n| $a$ | $\\{ a \\}$ | $\\{ a \\}$ | |\n| $R_1 R_2$ | | $L(R_1) U L(R_2)$ | |\n| $R_1 \\cdot R_2$ | | $L(R_1) \\cdot L(R_2)$ | |",
+ "finish": "stop",
+ "seconds": 35.92,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2160,
+  "completion_tokens": 156,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3bca2a529cebcf8f65714e917c10d7bc5b37f95e46a8c05c73a28f85cd8d548a"
+ ],
+ "at": "2026-12-26T01:29:41+0000"
+}

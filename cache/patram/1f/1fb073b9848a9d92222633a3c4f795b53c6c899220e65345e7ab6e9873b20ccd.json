@@ -1,0 +1,20 @@
+{
+ "text": "{\"shown\": true, \"line\": \"RC circuit: The switch has been closed for a long time and opens at t = 0.\"}",
+ "finish": "stop",
+ "seconds": 3.4,
+ "usage": {
+  "prompt_tokens": 2024,
+  "total_tokens": 2055,
+  "completion_tokens": 31,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Using these conditions, we obtain\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "725a99d73a73776005c610c5c2cfb923629a625c652602ce39596280b64ca4e5"
+ ],
+ "at": "2026-12-25T22:46:57+0000"
+}

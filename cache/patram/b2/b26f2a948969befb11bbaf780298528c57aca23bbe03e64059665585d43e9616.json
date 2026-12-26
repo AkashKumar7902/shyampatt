@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Maintenance phase consumes maximum effort.\"}",
+ "finish": "stop",
+ "seconds": 4.11,
+ "usage": {
+  "prompt_tokens": 2890,
+  "total_tokens": 2907,
+  "completion_tokens": 17,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: software life cycle ke kis phase me sabse zyada effort lagta hai\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "88dda69d5cead6a6eda6139a6142a606801061d5f4ef362034e283bac3b6934d"
+ ],
+ "at": "2026-12-25T23:37:23+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0712,
+   "top": [
+    [
+     "{\"",
+     -0.0712
+    ],
+    [
+     "```",
+     -2.8217
+    ],
+    [
+     "{\n",
+     -4.812
+    ],
+    [
+     "true",
+     -8.3237
+    ],
+    [
+     "[\"",
+     -8.6362
+    ],
+    [
+     "The",
+     -9.5893
+    ],
+    [
+     "{",
+     -9.6362
+    ],
+    [
+     "\"",
+     -10.0737
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0018,
+   "top": [
+    [
+     "shown",
+     -0.0018
+    ],
+    [
+     "Shown",
+     -6.7909
+    ],
+    [
+     "show",
+     -8.3455
+    ],
+    [
+     " shown",
+     -8.4393
+    ],
+    [
+     "sh",
+     -10.494
+    ],
+    [
+     "answer",
+     -10.5409
+    ],
+    [
+     "seen",
+     -10.7596
+    ],
+    [
+     "shows",
+     -11.6502
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.2247
+    ],
+    [
+     ")\":",
+     -15.3185
+    ],
+    [
+     "\\\":",
+     -15.7013
+    ],
+    [
+     "\":\"",
+     -15.7091
+    ],
+    [
+     "':",
+     -16.0841
+    ],
+    [
+     " true",
+     -16.3654
+    ],
+    [
+     "”:",
+     -16.5529
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0212,
+   "top": [
+    [
+     " true",
+     -0.0212
+    ],
+    [
+     " false",
+     -3.8728
+    ],
+    [
+     " \"",
+     -8.8728
+    ],
+    [
+     "true",
+     -10.2712
+    ],
+    [
+     " null",
+     -11.7243
+    ],
+    [
+     " True",
+     -12.4665
+    ],
+    [
+     "false",
+     -13.404
+    ],
+    [
+     " [\"",
+     -13.5603
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0003,
+   "top": [
+    [
+     ",",
+     -0.0003
+    ],
+    [
+     "}",
+     -8.1355
+    ],
+    [
+     ",\"",
+     -12.4402
+    ],
+    [
+     "}\n",
+     -14.6121
+    ],
+    [
+     " \"",
+     -15.0574
+    ],
+    [
+     "<|im_end|>",
+     -15.8464
+    ],
+    [
+     ".",
+     -15.9246
+    ],
+    [
+     "}\n\n",
+     -15.9636
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " line",
+     -14.5498
+    ],
+    [
+     " \"(",
+     -14.6201
+    ],
+    [
+     " \"_",
+     -15.0576
+    ],
+    [
+     "<|im_end|>",
+     -15.2764
+    ],
+    [
+     " null",
+     -15.6123
+    ],
+    [
+     " [\"",
+     -15.6826
+    ],
+    [
+     " ",
+     -15.7451
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.4352
+    ],
+    [
+     " line",
+     -13.6696
+    ],
+    [
+     "Line",
+     -13.8727
+    ],
+    [
+     "the",
+     -14.8102
+    ],
+    [
+     "lines",
+     -15.2399
+    ],
+    [
+     "page",
+     -15.7789
+    ],
+    [
+     "text",
+     -15.8414
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.8355
+    ],
+    [
+     ")\":",
+     -15.9292
+    ],
+    [
+     "**:",
+     -16.2183
+    ],
+    [
+     " \":",
+     -16.2183
+    ],
+    [
+     "”:",
+     -16.5308
+    ],
+    [
+     "\">",
+     -16.5464
+    ],
+    [
+     "':",
+     -16.8433
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0922,
+   "top": [
+    [
+     " \"",
+     -0.0922
+    ],
+    [
+     " \"-",
+     -2.477
+    ],
+    [
+     " null",
+     -6.0356
+    ],
+    [
+     " \"--",
+     -7.3012
+    ],
+    [
+     " [\"",
+     -8.2153
+    ],
+    [
+     " \"\\\"",
+     -9.3207
+    ],
+    [
+     " \"(",
+     -9.7348
+    ],
+    [
+     " \"~",
+     -10.0395
+    ]
+   ]
+  },
+  {
+   "token": "Maintenance",
+   "logprob": -0.5894,
+   "top": [
+    [
+     "Maintenance",
+     -0.5894
+    ],
+    [
+     "Among",
+     -1.2252
+    ],
+    [
+     "–",
+     -2.1119
+    ],
+    [
+     "Testing",
+     -4.4723
+    ],
+    [
+     "Within",
+     -5.6539
+    ],
+    [
+     "Maint",
+     -6.2633
+    ],
+    [
+     "among",
+     -6.7711
+    ],
+    [
+     " –",
+     -7.0641
+    ]
+   ]
+  },
+  {
+   "token": " phase",
+   "logprob": -0.0,
+   "top": [
+    [
+     " phase",
+     -0.0
+    ],
+    [
+     " Phase",
+     -11.4873
+    ],
+    [
+     "phase",
+     -12.003
+    ],
+    [
+     " ",
+     -12.6045
+    ],
+    [
+     " phases",
+     -13.1514
+    ],
+    [
+     "-phase",
+     -13.6514
+    ],
+    [
+     " phrase",
+     -14.3858
+    ],
+    [
+     " stage",
+     -14.8076
+    ]
+   ]
+  },
+  {
+   "token": " consumes",
+   "logprob": -0.0003,
+   "top": [
+    [
+     " consumes",
+     -0.0003
+    ],
+    [
+     " consum",
+     -9.073
+    ],
+    [
+     "consum",
+     -10.1824
+    ],
+    [
+     " consumed",
+     -10.5574
+    ],
+    [
+     " consume",
+     -11.2058
+    ],
+    [
+     " Consum",
+     -11.5418
+    ],
+    [
+     " consumers",
+     -11.7996
+    ],
+    [
+     " con",
+     -12.0574
+    ]
+   ]
+  }
+ ]
+}

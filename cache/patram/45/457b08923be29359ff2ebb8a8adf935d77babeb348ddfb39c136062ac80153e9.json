@@ -1,0 +1,20 @@
+{
+ "text": "FBD of P,\nFPR\n$F_P = \\mu_R P$\n$R_P$\n$\\varphi$\nP\n$\\varepsilon_H = 0 \\Rightarrow F_{PR} \\cos \\varphi = \\mu_R P$ - ①\n$\\varepsilon_V = 0 \\Rightarrow F_{PR} \\sin \\varphi = R_P$ - ②\n$\\Rightarrow \\mu_P = \\frac{1}{\\tan \\varphi}$\n\nFBD of Q,\n$F_{RQ}$\n$\\psi$\n$R_Q$\n$F_Q = \\mu_R Q$\n$\\varepsilon_H = 0 \\Rightarrow F_{RQ} \\cos \\psi = \\mu_R Q$ - ③\n$\\varepsilon_V = 0 \\Rightarrow F_{RQ} \\sin \\psi = R_Q$ - ④\n$\\Rightarrow \\mu_Q = \\frac{1}{\\tan \\psi}$",
+ "finish": "stop",
+ "seconds": 85.76,
+ "usage": {
+  "prompt_tokens": 2875,
+  "total_tokens": 3081,
+  "completion_tokens": 206,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d53374724d20964840920a925a18f5e1238f1fa2f519540a4a232e5e8951b5fd"
+ ],
+ "at": "2026-12-26T01:53:59+0000"
+}

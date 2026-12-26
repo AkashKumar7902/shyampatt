@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.39,
+ "usage": {
+  "prompt_tokens": 2024,
+  "total_tokens": 2029,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: series RC 5k 1 microfarad capacitor voltage and current waveforms for 10 V input\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "8c721e2bd2481bfee474b257ca6cc8786801710bce7d4e22407ee4f14981ab08"
+ ],
+ "at": "2026-12-25T23:37:56+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0223,
+   "top": [
+    [
+     "NOT",
+     -0.0223
+    ],
+    [
+     "L",
+     -4.6288
+    ],
+    [
+     "LC",
+     -4.7656
+    ],
+    [
+     "Not",
+     -7.4531
+    ],
+    [
+     "LR",
+     -8.207
+    ],
+    [
+     "LTR",
+     -8.4413
+    ],
+    [
+     " NOT",
+     -8.5585
+    ],
+    [
+     "The",
+     -8.5976
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.8375
+    ],
+    [
+     " OR",
+     -11.9703
+    ],
+    [
+     " on",
+     -12.1109
+    ],
+    [
+     " AT",
+     -12.7515
+    ],
+    [
+     " AN",
+     -12.8765
+    ],
+    [
+     " ONE",
+     -13.3531
+    ],
+    [
+     " UP",
+     -13.4078
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.0137
+    ],
+    [
+     " This",
+     -11.8496
+    ],
+    [
+     " this",
+     -12.0684
+    ],
+    [
+     " THE",
+     -12.9356
+    ],
+    [
+     "This",
+     -13.459
+    ],
+    [
+     "_this",
+     -14.1231
+    ],
+    [
+     " THESE",
+     -14.4434
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.8681
+    ],
+    [
+     " BO",
+     -10.6885
+    ],
+    [
+     " Board",
+     -12.0869
+    ],
+    [
+     "_BOARD",
+     -12.6806
+    ],
+    [
+     "_board",
+     -13.0244
+    ],
+    [
+     " board",
+     -13.04
+    ],
+    [
+     " BOOK",
+     -13.4931
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0001
+    ],
+    [
+     "\n\n",
+     -9.2037
+    ],
+    [
+     ".",
+     -10.9927
+    ],
+    [
+     "\n",
+     -12.4146
+    ],
+    [
+     " —",
+     -13.0084
+    ],
+    [
+     "  \n",
+     -13.6099
+    ],
+    [
+     " (",
+     -13.8443
+    ],
+    [
+     "</",
+     -14.1959
+    ]
+   ]
+  }
+ ]
+}

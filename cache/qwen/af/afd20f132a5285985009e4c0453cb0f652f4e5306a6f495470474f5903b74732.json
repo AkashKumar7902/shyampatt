@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2021 | MT | Question 25\n\nQ.25 The vacancy concentration in a crystal doubles upon increasing the temperature from 27°C to 127°C. The enthalpy (in kJ mol⁻¹) of vacancy formation is: _______ (round off to 2 decimal places). Given: R = 8.314 J mol⁻¹ K⁻¹\n\nSolution:\n# Equilibrium concentration of vacancy\n\\( n_{eq} = N \\exp\\left(-\\frac{\\Delta H_f}{RT}\\right) \\)\n\nWhere,\n\\( n_{eq} = \\) Equilibrium Vacancy Concentration\n\\( N = \\) Total no of atoms\n\\( \\Delta H_f = \\) Enthalpy of formation of one vacancy (J·mol⁻¹)\n\\( R = \\) Gas constant (J·mol⁻¹·K⁻¹)\n\\( T = \\) Temperature (K)\n\nNow,\n\\( T_1 = 27 + 273 = 300 \\, K \\quad \\& \\quad n_{eq}^1 = x \\)\n\\( T_2 = 127 + 273 = 400 \\, K \\quad \\& \\quad n_{eq}^2 = 2x \\)\n\\( R = 8.314 \\, J \\cdot mol^{-1} \\cdot K^{-1} \\)\n\n\\( \\frac{n_{eq}^2}{n_{eq}^1} = \\frac{N \\exp\\left(-\\frac{\\Delta H_f}{R \\cdot (300)}\\right)}{N \\exp\\left(-\\frac{\\Delta H_f}{R \\cdot (400)}\\right)} \\)\n\n\\( \\Rightarrow \\frac{x}{2x} = \\exp\\left[\\frac{\\Delta H_f}{R} \\left(\\frac{1}{400} - \\frac{1}{300}\\right)\\right] \\)\n\n\\( \\Rightarrow \\frac{1}{2} = \\exp\\left[\\frac{\\Delta H_f}{R} \\times \\frac{1}{1200}\\right] \\)\n\n\\( \\Rightarrow \\Delta H_f = 1200 R \\ln 2 \\)\n\n\\( \\Rightarrow \\Delta H_f = 6915.39 \\, J \\cdot mol^{-1} \\Rightarrow \\Delta H_f = 6.91 \\, kJ \\cdot mol^{-1} \\)\n\nAnswer",
+ "finish": "stop",
+ "seconds": 52.61,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1817,
+  "completion_tokens": 538,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "625c0245f4a3a7fc8c1868fbbfdb3d067ee76fdd36de36caae7793e6c7243eab"
+ ],
+ "at": "2026-12-26T03:14:21+0000"
+}

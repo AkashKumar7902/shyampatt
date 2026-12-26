@@ -1,0 +1,804 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:26.109 --> 00:00:34.539
+Let us continue our study of polynomials over
+a field specially the zeros of the polynomial,
+
+00:00:34.539 --> 00:00:41.110
+their number, their multiplicities, etc etc
+this is last in the last half we have seen
+
+00:00:41.110 --> 00:00:49.570
+that if you take polynomial over a finite
+field Z mod p, special polynomial I showed
+
+00:00:49.570 --> 00:00:55.379
+you that it can split into linear factors
+completely and just from this identity we
+
+00:00:55.379 --> 00:01:01.110
+can also deduce nice formulas like Wilson
+formula, etc etc.
+
+00:01:01.110 --> 00:01:12.520
+Now I am going to take up the problem. So
+again we have K to be a base field and we
+
+00:01:12.520 --> 00:01:22.640
+have a polynomial F 
+so this is this polynomial has the coefficients,
+
+00:01:22.640 --> 00:01:36.340
+so a 0 plus a 1 x, etc etc plus a n X power
+n, a n is non-zero, so if F is let us assume
+
+00:01:36.340 --> 00:01:43.360
+F is non-zero polynomial, F is 0 then we do
+not have to study anything, this n is called
+
+00:01:43.360 --> 00:01:55.200
+the leading coefficient of F and n is called
+the degree of F and we are always concern
+
+00:01:55.200 --> 00:02:04.200
+with zeros of the polynomial F somewhere may
+not be in K, may be in a bigger field and
+
+00:02:04.200 --> 00:02:10.780
+we have to find whether such a big field exist
+or not, all these questions are still hazy,
+
+00:02:10.780 --> 00:02:15.840
+we just began to study polynomials over a
+field, okay.
+
+00:02:15.840 --> 00:02:23.560
+So this F also you can think as a function,
+F is a function, think of it is a function
+
+00:02:23.560 --> 00:02:35.380
+from K to K, (now what is how do you) so if
+I have a t an element in K then this will
+
+00:02:35.380 --> 00:02:41.040
+you want again an element in K so that is
+F of t, remember F of t is an element in K
+
+00:02:41.040 --> 00:02:49.810
+again because t is in K, this F of t is nothing
+but a 0 plus a 1 t plus plus plus plus plus
+
+00:02:49.810 --> 00:03:10.190
+a n t power n. So such a function this is
+called a polynomial function defined by defined
+
+00:03:10.190 --> 00:03:23.209
+by the polynomial F actually strictly speaking
+I should not use the word their defined by
+
+00:03:23.209 --> 00:03:25.910
+a polynomial F you will say in a minute.
+
+00:03:25.910 --> 00:03:35.920
+Because two different polynomials can define
+the same function for example so for example
+
+00:03:35.920 --> 00:04:00.209
+let us take now K equal to Z mod p and F equal
+to X power p minus 1 minus 1 bar the earlier
+
+00:04:00.209 --> 00:04:12.180
+polynomial then what is that function defined
+by F on Z mod p Z mod p to Z mod p. So any
+
+00:04:12.180 --> 00:04:25.281
+element here will look like k bar, where (k
+is in between 0) and k is equal to 0 to p
+
+00:04:25.281 --> 00:04:35.770
+minus 1, so where does it go? It goes to F
+of k bar, but F of k bar is k bar power p
+
+00:04:35.770 --> 00:04:45.279
+minus 1 minus 1 bar but just above we saw
+that this is nothing but 0 for every k for
+
+00:04:45.279 --> 00:04:52.860
+every k bar. So that means this function the
+polynomial function defined by F is actually
+
+00:04:52.860 --> 00:05:10.770
+0 function constant function 0.
+So F defines the 0 function the constant function
+
+00:05:10.770 --> 00:05:26.360
+0. So if I take F equal to 0 polynomial, then
+what is the function on Z mod p? That any
+
+00:05:26.360 --> 00:05:33.619
+k bar goes to take the polynomial and evaluate
+this at k bar, but 0 is a polynomial and when
+
+00:05:33.619 --> 00:05:38.669
+you evaluate k bar there is no X there so
+therefore it goes to 0, so this is also the
+
+00:05:38.669 --> 00:05:43.850
+constant function 0. So this F and this F
+will define the same function but they are
+
+00:05:43.850 --> 00:05:52.570
+different polynomials, so you cannot recover
+a polynomial from a functioning general.
+
+00:05:52.570 --> 00:06:14.580
+So let me note this so this example shows
+that in general, one cannot recover F from
+
+00:06:14.580 --> 00:06:34.580
+(the function) the polynomial function. So
+also it is harder to see which functions are
+
+00:06:34.580 --> 00:06:43.080
+polynomial functions, when I say polynomial
+functions they are functions defined by polynomials
+
+00:06:43.080 --> 00:06:46.789
+and these polynomials are not unique therefore
+the coefficients are not uniquely determined
+
+00:06:46.789 --> 00:06:53.770
+(and so I want) therefore it needs to study
+some more examples.
+
+00:06:53.770 --> 00:07:06.330
+So some more examples, this time we do not
+take so let us take the classical example,
+
+00:07:06.330 --> 00:07:16.210
+so now I will take the field to be real numbers
+and let us take the example R to R function,
+
+00:07:16.210 --> 00:07:33.970
+t going to Sin t, this 
+is a Sin function or you can take Cos or another
+
+00:07:33.970 --> 00:07:46.499
+function is Cos t, t goes to Cos t or another
+function is t go to e power t, this is exponential
+
+00:07:46.499 --> 00:07:51.560
+function, these are trigonometric functions,
+none of these functions are polynomial functions
+
+00:07:51.560 --> 00:08:13.550
+none of these 
+functions are polynomial functions, why? (none)
+
+00:08:13.550 --> 00:08:20.489
+Simply because we have seen above that given
+a polynomial it can have only finitely many
+
+00:08:20.489 --> 00:08:29.509
+zeros with the (same field) same base field
+we have checked that if you are given a polynomial
+
+00:08:29.509 --> 00:08:34.320
+with coefficients in a field K then these
+polynomial can have only finitely many zeros
+
+00:08:34.320 --> 00:08:40.710
+in K or in any other field bigger field also
+because this number is bounded by the degree
+
+00:08:40.710 --> 00:08:46.540
+of that polynomial unless it is a 0 function
+everybody will be 0 that is the only case
+
+00:08:46.540 --> 00:08:55.730
+but your polynomial is non-zero then it can
+have only finitely many zeros, but these functions
+
+00:08:55.730 --> 00:09:04.490
+you know what is the graph of Sin X?
+So if you try to draw a graph Sin 0 is 0 at
+
+00:09:04.490 --> 00:09:13.790
+pi by 2 it is so the graph will look like
+this, so every multiple of 2 pi it will keep
+
+00:09:13.790 --> 00:09:25.060
+hitting the X axis, right. So all these points
+are zeros of the Sin function and they are
+
+00:09:25.060 --> 00:09:36.589
+countably many in fact countably infinite.
+Similarly for Cos and for e power t, e power
+
+00:09:36.589 --> 00:09:42.819
+t there is no 0 actually so you still have
+to find a different argument for e power t
+
+00:09:42.819 --> 00:09:50.240
+that it cannot be polynomial function, I suggest
+that you think about it why does e power t
+
+00:09:50.240 --> 00:09:59.850
+is not a polynomial function.
+So let me just put this as an exercise that
+
+00:09:59.850 --> 00:10:06.320
+the exponential function is not defined by
+a polynomial function, okay. So you see we
+
+00:10:06.320 --> 00:10:13.649
+are trying to understand the polynomials by
+the zeros etc etc.
+
+00:10:13.649 --> 00:10:19.050
+So I want to put therefore I want to prove
+a theorem which is very important theorem
+
+00:10:19.050 --> 00:10:25.300
+which one proves I do not know which subject
+you prove this but it should be proved in
+
+00:10:25.300 --> 00:10:38.110
+algebra or wherever. So this theorem actually
+it is called identity theorem 
+
+00:10:38.110 --> 00:10:54.519
+for polynomials, so what does it say? It says
+that if I have two polynomials. So let F and
+
+00:10:54.519 --> 00:11:07.389
+G be two polynomials with coefficient in the
+field (X) K of degree less equal to n both
+
+00:11:07.389 --> 00:11:22.189
+are of degree less equal to n.
+Suppose if 
+
+00:11:22.189 --> 00:11:27.879
+the values of F and G I will write into the
+words and then we will convert into notation,
+
+00:11:27.879 --> 00:11:34.589
+notation actually is always better but sometimes
+it is good to write in the words also. If
+
+00:11:34.589 --> 00:12:06.240
+the values of F and G are equal at n plus
+1 distinct elements in K, then F must be equal
+
+00:12:06.240 --> 00:12:17.399
+to G and F must be equal to G, and F equal
+to G means what? That is by definition the
+
+00:12:17.399 --> 00:12:30.999
+corresponding coefficients are equal, so the
+corresponding coefficients of F and G are
+
+00:12:30.999 --> 00:12:40.160
+equal, what do I mean by corresponding coefficient?
+That means the coefficient of X power i here
+
+00:12:40.160 --> 00:12:47.209
+and coefficient of X power i, here if it is
+a i, that is also a i here, so that is what
+
+00:12:47.209 --> 00:12:50.790
+we need to prove.
+Now do you write in terms of the notation?
+
+00:12:50.790 --> 00:12:56.470
+If the values of F and G are equal at n plus
+1 distinct, distinct is also very important
+
+00:12:56.470 --> 00:13:04.749
+point. So now I am going to write this into
+the notation, so if will variable to prove
+
+00:13:04.749 --> 00:13:18.019
+soon, if there exist a 1 to a n plus 1 in
+the field K distinct they are distinct no
+
+00:13:18.019 --> 00:13:24.540
+two of them are equal, so better to write
+also distinct see this is also called pair
+
+00:13:24.540 --> 00:13:36.689
+wise distinct that means if you take a i and
+a j they should not be equal if i not equal
+
+00:13:36.689 --> 00:13:38.590
+to j.
+
+00:13:38.590 --> 00:13:52.029
+If there exist n distinct points in K elements
+in K such that there values of F and G are
+
+00:13:52.029 --> 00:14:19.350
+equal, F of a i equal to G of a i for all
+i from 1 to n plus 1, then F equal to G. So
+
+00:14:19.350 --> 00:14:25.070
+if you want to test F and G are equal then
+you find n plus 1 distinct points so their
+
+00:14:25.070 --> 00:14:35.999
+values are equal, okay let us proof this.
+So remember in the early example I just want
+
+00:14:35.999 --> 00:14:45.759
+to show you this example see this polynomial
+and the 0 polynomial the polynomial functions
+
+00:14:45.759 --> 00:14:53.050
+are equal but here the degree is p minus 1
+and they are all together only p minus 1 elements
+
+00:14:53.050 --> 00:15:03.540
+in the field Z by p cross, so therefore we
+cannot apply this theorem that is why F and
+
+00:15:03.540 --> 00:15:07.470
+that 0 polynomials are equal in that example,
+okay.
+
+00:15:07.470 --> 00:15:20.089
+So let us proof this, proof so remember I
+want to proof F equal to G, okay. So how do
+
+00:15:20.089 --> 00:15:31.470
+we proof? Let us look at the difference, look
+at F minus G, F is a polynomial, G is a polynomial
+
+00:15:31.470 --> 00:15:35.779
+and we know we can add polynomial, subtract
+polynomial, multiply polynomials. So look
+
+00:15:35.779 --> 00:15:45.180
+at this, this is a new polynomial with coefficients
+in K X, what is the degree of F minus G? Degree
+
+00:15:45.180 --> 00:15:56.119
+of F minus G cannot be more than n, because
+F has degree less equal to n, G has degree
+
+00:15:56.119 --> 00:16:01.459
+less equal to n, may be when the top degree
+term might also get cancelled in any case
+
+00:16:01.459 --> 00:16:10.529
+the degree of the difference will be less
+equal to n because since both degree F less
+
+00:16:10.529 --> 00:16:17.819
+equal to n and degree G is also less equal
+to n, so degree is less equal to n.
+
+00:16:17.819 --> 00:16:29.850
+(And then) but I know that this there are
+a 1 to a n plus 1 distinct, this is given
+
+00:16:29.850 --> 00:16:39.180
+distinct such that F of a i equal to G of
+a i this is given to us, but then F minus
+
+00:16:39.180 --> 00:16:53.249
+G at any a i this is equal to F of a i minus
+G of a i but this is 0 for all i from 1 to
+
+00:16:53.249 --> 00:17:04.770
+n plus 1 that means this a i is 0 of this
+F minus G and we have seen yesterday last
+
+00:17:04.770 --> 00:17:10.600
+lecture that if somebody is 0 of the polynomial
+then the linear factor should divide that
+
+00:17:10.600 --> 00:17:18.060
+polynomial F minus G.
+So then all this X minus a 1, X minus a 2,
+
+00:17:18.060 --> 00:17:31.809
+etc X minus a n plus 1 all of them they divide
+F minus G, but they are all different linear
+
+00:17:31.809 --> 00:17:38.030
+factors you see none of them are equal because
+the a i's are different. So therefore all
+
+00:17:38.030 --> 00:17:44.059
+these guys are different prime elements in
+the polynomial ring, they are prime elements
+
+00:17:44.059 --> 00:17:48.400
+in the polynomial ring and they are different
+and each one of them divide this polynomial
+
+00:17:48.400 --> 00:17:55.389
+therefore their product will also divide (so
+6).
+
+00:17:55.389 --> 00:18:08.490
+So then the product X minus a 1, X minus a
+2 all this is X minus a n plus 1 divide F
+
+00:18:08.490 --> 00:18:20.590
+minus G, but if this polynomial and divide
+where in K X, if this polynomial divide the
+
+00:18:20.590 --> 00:18:26.150
+polynomial F minus G then the degree of F
+minus G should be atleast this is a factor
+
+00:18:26.150 --> 00:18:32.360
+of F minus G so that should mean that n plus
+1 which is the degree of this side should
+
+00:18:32.360 --> 00:18:38.760
+be less equal to degree of F minus G, but
+degree of F minus G is less equal to n by
+
+00:18:38.760 --> 00:18:45.990
+our assumption, so this cannot happen.
+So the only chance is this F minus G is 0
+
+00:18:45.990 --> 00:18:52.059
+polynomial because if it is a non-zero polynomial
+then only we know, remember that theorem has
+
+00:18:52.059 --> 00:18:57.350
+the theorem we proved in the morning that
+has an assumption that if you have a non-zero
+
+00:18:57.350 --> 00:19:05.700
+polynomial then it can have maximum degree
+number of zeros in the base field K or (why)
+
+00:19:05.700 --> 00:19:10.840
+every in every extension also the polynomial
+cannot have more zeros than the degree of
+
+00:19:10.840 --> 00:19:17.020
+that polynomial if it is non-zero.
+So the only possibility is F minus G is a
+
+00:19:17.020 --> 00:19:31.250
+0 polynomial, so this is if (F minus G is
+0) F minus G is non-zero then only this inequality
+
+00:19:31.250 --> 00:19:38.799
+holds, okay. So that is the contradiction
+therefore only possibility F minus G is 0
+
+00:19:38.799 --> 00:19:45.799
+that is F equal to G that is what we wanted
+to know. So it is very simple we are deducing
+
+00:19:45.799 --> 00:19:49.660
+this as a consequence from the what we proved
+it.
+
+00:19:49.660 --> 00:20:00.470
+Okay, let us continue. So another consequence,
+now suppose for a moment our field was infinite.
+
+00:20:00.470 --> 00:20:16.150
+So if K is an infinite field 
+that means K as a set is infinite, so for
+
+00:20:16.150 --> 00:20:32.610
+example K equal to Q or R or C, so this is
+I am writing this should be corollary to the
+
+00:20:32.610 --> 00:20:53.400
+earlier statement and F and G are two polynomials
+with coefficients in K and suppose F is not
+
+00:20:53.400 --> 00:21:11.360
+equal to G, then the functions 
+I will use the same letter for denoting the
+
+00:21:11.360 --> 00:21:22.250
+function which is from K to K and G is also
+function from K to K, this is a going to F
+
+00:21:22.250 --> 00:21:39.260
+of a and this is a going to G of a are distinct
+polynomial functions.
+
+00:21:39.260 --> 00:21:52.640
+Because if they are equal functions that means
+they will agree at infinitely many points,
+
+00:21:52.640 --> 00:21:58.320
+they agree at every point in K their equal
+function means they agree at every point in
+
+00:21:58.320 --> 00:22:03.820
+K, but K has infinitely many points. So therefore
+they agree at more than definitely degree
+
+00:22:03.820 --> 00:22:10.720
+F and degree G are finite degree F and degree
+G both are bounded by some natural number,
+
+00:22:10.720 --> 00:22:17.220
+we know it. So by earlier theorem it will
+tell you F equal to G but that is not possible,
+
+00:22:17.220 --> 00:22:25.190
+so this is because K is infinite.
+So over a field over a infinite field a polynomial
+
+00:22:25.190 --> 00:22:29.880
+function you can identify that polynomial
+functions are polynomials, there is no ambiguity
+
+00:22:29.880 --> 00:22:35.180
+in that but over a finite field one cannot
+do this, okay.
+
+00:22:35.180 --> 00:22:44.120
+So now I (am) want to analyse. So next topic
+I will introduce now it will come on its own
+
+00:22:44.120 --> 00:23:03.880
+after few minutes. So suppose I have a polynomial
+suppose there is no prime polynomial in K
+
+00:23:03.880 --> 00:23:18.530
+X of degree bigger equal to 2, suppose this
+is a big assumption prime once again let me
+
+00:23:18.530 --> 00:23:29.360
+say the prime polynomial means it is a polynomial
+monic polynomial and it has no proper factor
+
+00:23:29.360 --> 00:23:36.169
+when I say proper factor means the only factor
+is either itself or it is a unit multiple
+
+00:23:36.169 --> 00:23:41.850
+of that prime that polynomial, so that is
+the constant multiple non-zero constant multiple
+
+00:23:41.850 --> 00:23:46.820
+of that polynomial, so these are called improper
+factors.
+
+00:23:46.820 --> 00:23:56.570
+So like for example in case of integers suppose
+I take 6, (2 is a factor) 2 is a proper factor
+
+00:23:56.570 --> 00:24:05.159
+because 6 is 2 times 3, whereas minus 2 has
+which are the factors 1, minus 1 I am talking
+
+00:24:05.159 --> 00:24:14.159
+in Z now (1 minus 1, 2 minus 1) 1 minus 1,
+2 minus 2, but all these are called improper
+
+00:24:14.159 --> 00:24:22.210
+factors because they are either units or they
+are unit multiples of the given integer. So
+
+00:24:22.210 --> 00:24:27.280
+in general a prime polynomial over a field
+means it is a monic polynomial first and the
+
+00:24:27.280 --> 00:24:35.540
+only factors are unit multiples of the given
+polynomial they are called prime polynomials.
+
+00:24:35.540 --> 00:24:46.769
+Okay, so if it has no prime factor of degree
+bigger equal to 2, no prime factor. So that
+
+00:24:46.769 --> 00:24:51.570
+means what? What will that polynomial will
+look like? That means the polynomial F should
+
+00:24:51.570 --> 00:24:58.390
+look arbitrary polynomial, there is no prime
+polynomial of degree bigger equal to 2 in
+
+00:24:58.390 --> 00:25:09.890
+K X, so given any F in K X non-zero F, how
+can you write? We just wrote that it has some
+
+00:25:09.890 --> 00:25:15.429
+linear factors and it has a prime factor of
+degree bigger equal to 2, but there is no
+
+00:25:15.429 --> 00:25:21.000
+prime polynomial of degree bigger equal to
+2 in K X at all.
+
+00:25:21.000 --> 00:25:30.179
+So this F will look like the leading coefficient
+of F times product X minus c power alpha c,
+
+00:25:30.179 --> 00:25:39.830
+this product is varying over c in K actually
+such that F of c is 0 so they are finitely
+
+00:25:39.830 --> 00:25:50.779
+many at most degree F times and this alpha
+c’s are the non-zero natural numbers so
+
+00:25:50.779 --> 00:26:01.210
+this is how F will look like that means F
+has only linear factors. So that is F has
+
+00:26:01.210 --> 00:26:25.419
+only linear factors. In this case I will also
+write F splits into linear factors in K X
+
+00:26:25.419 --> 00:26:31.720
+this is what I will write.
+So what did we observed that if there is no
+
+00:26:31.720 --> 00:26:37.010
+prime polynomial in K X of degree bigger equal
+to 2, then every non-zero polynomial in K
+
+00:26:37.010 --> 00:26:43.640
+X actually splits into linear factors and
+then we can count the zeros and all zeros
+
+00:26:43.640 --> 00:26:50.260
+are in K range, so this is very very special
+property of the field. So let me say you first
+
+00:26:50.260 --> 00:27:03.090
+atleast one field that we will proof that
+that has this property and we will proof also
+
+00:27:03.090 --> 00:27:10.830
+that any given any field we can always enlarge
+to such a field, where the bigger field has
+
+00:27:10.830 --> 00:27:17.590
+this property that there are no prime polynomials
+of degree bigger equal to 2 in a bigger field.
+
+00:27:17.590 --> 00:27:37.570
+So for that convenient to make a following
+definition so definition let K be a field
+
+00:27:37.570 --> 00:28:04.880
+then we will call then K is called algebraically
+closed if every non-constant 
+
+00:28:04.880 --> 00:28:21.380
+polynomial F in K X has a zero in K such a
+field is called algebraically closed. So what
+
+00:28:21.380 --> 00:28:33.520
+does this notation means? Given F in K X,
+F non-constant means F is not in K, then there
+
+00:28:33.520 --> 00:28:49.500
+exist a in K such that F of a is 0, such as
+for every F we have this then we call that
+
+00:28:49.500 --> 00:28:54.950
+field to be algebraically closed and once
+we have this then we know that this X minus
+
+00:28:54.950 --> 00:29:09.340
+a is a factor of F times some other polynomial
+G, then this G is a new polynomial in K X,
+
+00:29:09.340 --> 00:29:15.740
+if G is constant we stop here, if G is not
+constant again I apply the same that means
+
+00:29:15.740 --> 00:29:21.390
+G will have a linear factor again, so that
+will come out of this and collect the powers
+
+00:29:21.390 --> 00:29:22.390
+together and so on.
+
+00:29:22.390 --> 00:29:39.950
+So if K is algebraically closed I will just
+note it here, so K algebraically closed then
+
+00:29:39.950 --> 00:29:58.309
+every non-constant F every polynomial F with
+coefficients in K, F non-constant splits into
+
+00:29:58.309 --> 00:30:13.730
+linear factors in K X. So therefore our study
+if your field is algebraically closed our
+
+00:30:13.730 --> 00:30:24.820
+study is much easier. So I will just end this
+discussion by stating a theorem and which
+
+00:30:24.820 --> 00:30:30.580
+we will prove it. So first of all examples
+of such fields, so this is the theorem which
+
+00:30:30.580 --> 00:30:45.509
+has a big history and we will prove it sometime.
+So this theorem this is called Gauss D'Alembert,
+
+00:30:45.509 --> 00:31:08.480
+which says the field C of complex numbers
+is algebraically closed, this is very very
+
+00:31:08.480 --> 00:31:17.889
+important theorem, remember former days like
+Vieta and even later Galois, Abel and so on
+
+00:31:17.889 --> 00:31:24.889
+they did not know the proof of this, but they
+somehow where convinced in their minds including
+
+00:31:24.889 --> 00:31:31.630
+Lagrange that the C has this property that
+every polynomial with coefficients in C factors
+
+00:31:31.630 --> 00:31:41.070
+into linear factors in C X and this what was
+implicitly used in their discussion about
+
+00:31:41.070 --> 00:31:49.149
+polynomials, zeros and further study Galva
+groups etc, etc this was used and this we
+
+00:31:49.149 --> 00:31:56.760
+will proof it sometime in the coming future.
+So I would like to stop here and just remind
+
+00:31:56.760 --> 00:32:04.519
+you that what we have done is we have begun
+our study of polynomials over a field K and
+
+00:32:04.519 --> 00:32:10.130
+we want to study the zeros for example how
+many zeros the polynomial has we have seen
+
+00:32:10.130 --> 00:32:15.850
+that the number of zeros is always bounded
+by the degree, this is what we proved, also
+
+00:32:15.850 --> 00:32:23.090
+we have also mentioned that the polynomial
+functions polynomials we can also think about
+
+00:32:23.090 --> 00:32:26.539
+polynomial functions.
+But in this thinking if your field is not
+
+00:32:26.539 --> 00:32:33.289
+infinite you may still lose some information
+that two polynomials might give the same polynomial
+
+00:32:33.289 --> 00:32:40.309
+functions, but over infinite field two distinct
+polynomials will define distinct polynomial
+
+00:32:40.309 --> 00:32:49.379
+functions and so on. Now next time also I
+will give some little more remarks about this
+
+00:32:49.379 --> 00:32:57.259
+theorem of Gauss D'Alembert and then we will
+continue our study of polynomials in general
+
+00:32:57.259 --> 00:33:07.559
+and then we will also now soon start studying
+field extensions, okay so I stop here, thank
+
+00:33:07.559 --> 00:33:08.750
+you very much.
+

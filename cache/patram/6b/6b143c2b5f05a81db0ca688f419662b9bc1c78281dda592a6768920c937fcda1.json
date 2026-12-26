@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nNPTEL\n\n$$\n\\begin{aligned}\n\\int_{-\\infty}^{t} dt' \\quad & \\tilde{I}(t') \\\\\n\\tilde{I}(w) = & Y(w) \\tilde{V}(w) \\\\\n\\downarrow & i\\omega \\\\\n\\frac{L(w^2 + R i\\omega - \\frac{1}{L})}{L} & \\\\\nY(w) = & \\frac{i\\omega}{L(w^2 + i\\omega)} \\\\\n\\downarrow & \\\\\n\\text{poles at } w = & \\\\\n\\end{aligned}\n$$\n```",
+ "finish": "stop",
+ "seconds": 28.42,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2102,
+  "completion_tokens": 138,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "dc1c9deeb15d91eff1fb62dd410f05de7e0ce9b608a3f8d4cbb7714e07fb1b78"
+ ],
+ "at": "2026-12-25T21:06:42+0000"
+}

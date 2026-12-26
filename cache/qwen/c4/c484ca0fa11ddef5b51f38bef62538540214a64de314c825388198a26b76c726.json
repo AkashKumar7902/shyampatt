@@ -1,0 +1,20 @@
+{
+ "text": "A perfectly insulated double pipe heat exchanger is operating at steady state.\nSaturated steam enters the inner pipe at 100°C and leaves as saturated water at 100°C.\nCooling water enters the outer pipe at 75°C and exits at 95°C.\nThe overall heat transfer coefficient is 1 kW m² K⁻¹ and the heat transfer area is 1 m².\nThe average specific heat capacity of water at constant pressure is 4.2 kJ kg⁻¹ K⁻¹.\nThe required cooling water flow rate is _______ kg s⁻¹ (rounded off to two decimal places).\n\n\\[\nT_{c,\\text{in}} = 75^{\\circ}\\mathrm{C}\n\\]\n\n\\[\n\\dot{m}_{c} = ?\n\\]\n\n\\[\nh_{ow} = 1 \\frac{\\mathrm{kW}}{\\mathrm{m}^{2}\\mathrm{K}}\n\\]\n\n\\[\nA = 1 \\mathrm{~m}^{2}\n\\]\n\n\\[\nC_{p} = 4.2 \\frac{\\mathrm{kJ}}{\\mathrm{kg}\\cdot\\mathrm{K}}\n\\]\n\n\\[\n\\dot{m}_{c} = ?\n\\]\n\nHeat Balance:\n\n\\[\n\\dot{Q}_{c} = \\dot{m}_{c} C_{p} \\Delta T = (\\dot{m}_{c}) C_{p} (T_{\\text{out}} - T_{\\text{in}})\n\\]\n\n\\[\n\\dot{Q}_{h} = U A \\Delta T_{\\text{LMPT}}\n\\]\n\n\\[\n\\dot{Q}_{c} = \\dot{Q}_{h}\n\\]\n\n\\[\n\\Rightarrow \\Delta T = \\frac{\\Delta T_{1} - \\Delta T_{2}}{\\ln \\left( \\frac{\\Delta T_{1}}{\\Delta T_{2}} \\right)}\n\\]\n\n\\[\n= \\frac{(100-75) - (100-95)}{\\ln \\left( \\frac{25}{5} \\right)} = \\frac{25 - 5}{\\ln (5)} = 12.42^{\\circ}\\mathrm{C}\n\\]\n\n\\[\n\\Delta T_{L} = 12.42^{\\circ}\\mathrm{C}\n\\]\n\nSteam\n\n\\[\nT_{\\text{in}} = 100^{\\circ}\\mathrm{C}\n\\]\n\n\\[\nT_{\\text{out}} = 95^{\\circ}\\mathrm{C}\n\\]",
+ "finish": "stop",
+ "seconds": 65.01,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1828,
+  "completion_tokens": 549,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b9ec910914f1ce59a412de4e1c8808a918c81c7176041b89627fffe4aedb2cfb"
+ ],
+ "at": "2026-12-26T02:56:21+0000"
+}

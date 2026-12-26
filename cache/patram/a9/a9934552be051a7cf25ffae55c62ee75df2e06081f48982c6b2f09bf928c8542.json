@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\n<math display=\"block\">\\eta = \\frac{1}{2\\pi^2} \\left[ \\frac{2m_e^*}{\\hbar^2} \\right]^{3/2} \\int_0^\\infty \\frac{\\eta'^{1/2} (k_B T)^{1/2}}{1 + e^{\\eta - \\eta_c}} (k_B T) d\\eta</math>\n\n<math display=\"block\">= \\frac{1}{2\\pi^2} \\left[ \\frac{2m_e^* k_B T}{\\hbar^2} \\right]^{3/2} \\int_0^\\infty \\left[ \\frac{\\eta'^{1/2}}{1 + e^{\\eta - \\eta_c}} \\right] d\\eta</math>\n\nFermi-Dirac integral of order <math>1/2</math>\n\n<math display=\"block\">F_{1/2}(\\eta_c) = \\int_0^\\infty \\left[ \\frac{\\eta'^{1/2}}{1 + e^{\\eta - \\eta_c}} \\right] d\\eta</math>\n\n<img alt=\"A red arrow pointing from the Fermi-Dirac integral definition to the integral expression for F_{1/2}(\\eta_c).\"/>\n\n1/25",
+ "finish": "stop",
+ "seconds": 45.1,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1301,
+  "completion_tokens": 303,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "1237c0cf7d9b4ef03ec1d7908cc0faccc111c8955a7f374582c36fb7be9589b2"
+ ],
+ "at": "2026-12-25T21:03:29+0000"
+}

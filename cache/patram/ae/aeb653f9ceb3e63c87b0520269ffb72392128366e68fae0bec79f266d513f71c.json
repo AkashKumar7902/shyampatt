@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"For every regular exp. R there is a unique lang L(R) corresponding to it ( converse is not true.\"}",
+ "finish": "stop",
+ "seconds": 21.01,
+ "usage": {
+  "prompt_tokens": 2031,
+  "total_tokens": 2065,
+  "completion_tokens": 34,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: do regular expressions equivalent hai ya nahi kaise check kare\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "374950a4fb4ef4958921b4c7b23708c97f752965358470bbd9a31419cd30db6d"
+ ],
+ "at": "2026-12-26T02:58:47+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.1347,
+   "top": [
+    [
+     "{\"",
+     -0.1347
+    ],
+    [
+     "```",
+     -2.2156
+    ],
+    [
+     "{\n",
+     -4.4363
+    ],
+    [
+     "false",
+     -6.4206
+    ],
+    [
+     "null",
+     -6.5105
+    ],
+    [
+     "true",
+     -8.1511
+    ],
+    [
+     "\"",
+     -8.8386
+    ],
+    [
+     "{",
+     -8.9011
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0019,
+   "top": [
+    [
+     "shown",
+     -0.0019
+    ],
+    [
+     "Shown",
+     -6.7792
+    ],
+    [
+     "show",
+     -8.412
+    ],
+    [
+     " shown",
+     -8.5605
+    ],
+    [
+     "answer",
+     -10.2167
+    ],
+    [
+     "sh",
+     -10.3417
+    ],
+    [
+     "seen",
+     -10.3964
+    ],
+    [
+     "shows",
+     -11.3026
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.2794
+    ],
+    [
+     ":",
+     -13.6466
+    ],
+    [
+     "\":\"",
+     -14.7482
+    ],
+    [
+     ")\":",
+     -15.2091
+    ],
+    [
+     "\\\":",
+     -15.4591
+    ],
+    [
+     "':",
+     -15.9044
+    ],
+    [
+     "”:",
+     -16.4825
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.5278,
+   "top": [
+    [
+     " true",
+     -0.5278
+    ],
+    [
+     " false",
+     -0.893
+    ],
+    [
+     " \"",
+     -7.8569
+    ],
+    [
+     " null",
+     -9.1303
+    ],
+    [
+     "true",
+     -10.1069
+    ],
+    [
+     "false",
+     -10.2319
+    ],
+    [
+     " True",
+     -12.1303
+    ],
+    [
+     " False",
+     -12.2631
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0007,
+   "top": [
+    [
+     ",",
+     -0.0007
+    ],
+    [
+     "}",
+     -7.2327
+    ],
+    [
+     ",\"",
+     -12.0374
+    ],
+    [
+     " \"",
+     -14.1311
+    ],
+    [
+     "}\n",
+     -14.342
+    ],
+    [
+     "<|im_end|>",
+     -14.5452
+    ],
+    [
+     " (\"",
+     -15.2327
+    ],
+    [
+     "}\n\n",
+     -15.3499
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -14.5444
+    ],
+    [
+     " \"(",
+     -14.5757
+    ],
+    [
+     " line",
+     -15.0601
+    ],
+    [
+     " \"_",
+     -15.1929
+    ],
+    [
+     "<|im_end|>",
+     -15.3491
+    ],
+    [
+     " \"$",
+     -15.7241
+    ],
+    [
+     " \".",
+     -15.9507
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "note",
+     -13.2046
+    ],
+    [
+     "Line",
+     -13.2905
+    ],
+    [
+     "label",
+     -13.4468
+    ],
+    [
+     " line",
+     -13.6343
+    ],
+    [
+     "the",
+     -14.1187
+    ],
+    [
+     "lines",
+     -14.8218
+    ],
+    [
+     "page",
+     -15.1187
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.8201
+    ],
+    [
+     ")\":",
+     -15.6794
+    ],
+    [
+     " \":",
+     -16.031
+    ],
+    [
+     "”:",
+     -16.1716
+    ],
+    [
+     "**:",
+     -16.406
+    ],
+    [
+     ":",
+     -16.4294
+    ],
+    [
+     " null",
+     -16.5154
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.155,
+   "top": [
+    [
+     " \"",
+     -0.155
+    ],
+    [
+     " \"-",
+     -2.0891
+    ],
+    [
+     " null",
+     -4.3693
+    ],
+    [
+     " \"(",
+     -5.3772
+    ],
+    [
+     " [\"",
+     -7.2248
+    ],
+    [
+     " \"[",
+     -8.6584
+    ],
+    [
+     " \"\\\"",
+     -8.9318
+    ],
+    [
+     " -",
+     -9.1818
+    ]
+   ]
+  },
+  {
+   "token": "For",
+   "logprob": -1.1178,
+   "top": [
+    [
+     "For",
+     -1.1178
+    ],
+    [
+     "there",
+     -1.6423
+    ],
+    [
+     "L",
+     -2.0016
+    ],
+    [
+     "Note",
+     -2.6989
+    ],
+    [
+     "for",
+     -2.9977
+    ],
+    [
+     "Con",
+     -3.2253
+    ],
+    [
+     "There",
+     -3.6803
+    ],
+    [
+     "Every",
+     -4.3073
+    ]
+   ]
+  },
+  {
+   "token": " every",
+   "logprob": -0.0103,
+   "top": [
+    [
+     " every",
+     -0.0103
+    ],
+    [
+     " any",
+     -5.5191
+    ],
+    [
+     " Every",
+     -6.7827
+    ],
+    [
+     " each",
+     -6.9976
+    ],
+    [
+     " e",
+     -7.1265
+    ],
+    [
+     " a",
+     -7.7671
+    ],
+    [
+     " ever",
+     -7.8648
+    ],
+    [
+     " regular",
+     -8.2085
+    ]
+   ]
+  },
+  {
+   "token": " regular",
+   "logprob": -0.017,
+   "top": [
+    [
+     " regular",
+     -0.017
+    ],
+    [
+     " reg",
+     -4.7826
+    ],
+    [
+     " regex",
+     -5.976
+    ],
+    [
+     " Regular",
+     -6.2533
+    ],
+    [
+     " regul",
+     -7.0424
+    ],
+    [
+     " re",
+     -7.7728
+    ],
+    [
+     " Reg",
+     -8.015
+    ],
+    [
+     " language",
+     -8.0345
+    ]
+   ]
+  }
+ ]
+}

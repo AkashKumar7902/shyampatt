@@ -1,0 +1,20 @@
+{
+ "text": "The image contains handwritten mathematical equations related to heat transfer and fluid dynamics. Here is the extracted text:\n\n\\[\n\\begin{aligned}\n& \\frac{\\partial T}{\\partial x} = \\frac{2}{\\alpha}\\left[\\tau_{0}+\\theta\\left(T_{w}-T_{a}\\right)\\right] \\\\\n& = \\left(\\tau_{w}-\\tau_{a}\\right) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{d}{dx}\\left(T_{w}-T_{a}\\right) \\\\\n& \\frac{\\partial T}{\\partial y} = \\frac{\\partial}{\\partial y}\\left[\\tau_{0}+\\theta\\left(T_{w}-T_{a}\\right)\\right] \\\\\n& = \\left(\\tau_{w}-\\tau_{a}\\right) \\frac{\\partial \\theta}{\\partial y} \\\\\n& \\frac{\\partial^{2} T}{\\partial z^{2}} = \\left(\\tau_{w}-\\tau_{a}\\right) \\frac{\\partial^{2} \\theta}{\\partial z^{2}} \\\\\n& u \\frac{\\partial \\theta}{\\partial x} + v \\frac{\\partial \\theta}{\\partial y} + \\frac{u \\theta}{\\alpha} \\frac{d \\sigma}{d x} = \\lambda \\frac{\\partial^{2} \\theta}{\\partial y^{2}} \\\\\n& \\frac{d \\tau_{W}}{d x} = \\frac{d \\sigma}{d x}\n\\end{aligned}\n\\]\n\nThese equations appear to be part of a derivation or analysis in the context of boundary layer theory, heat conduction, and fluid mechanics.",
+ "finish": "stop",
+ "seconds": 38.46,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 751,
+  "completion_tokens": 366,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ac5d6ebecaa57a7982336f502320072d7210f0d8975fcaf2659a7ab331473f8f"
+ ],
+ "at": "2026-12-25T21:53:09+0000"
+}

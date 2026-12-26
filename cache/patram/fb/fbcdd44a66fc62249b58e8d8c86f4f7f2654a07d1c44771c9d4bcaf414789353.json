@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nI.I.T. KGP\n\n<math display=\"block\">F^*(\\vec{x}) = \\sum_{i=1}^{m_i} \\omega_i G(\\|\\vec{x} - \\vec{t}_i\\|_C)</math>\n\nfor the case\nof Gaussian\n\n<math display=\"block\">G(\\|\\vec{x} - \\vec{t}_i\\|_C) = \\exp \\left[ - \\underbrace{(\\vec{x} - \\vec{t}_i)^T}_{\\vec{c}^T} \\underbrace{\\vec{c}}_{\\vec{c}} \\underbrace{(\\vec{x} - \\vec{t}_i)}_{\\vec{c}} \\right]</math>\n\n<math display=\"block\">= \\exp \\left[ - \\frac{1}{2} \\underbrace{(\\vec{x} - \\vec{t}_i)^T}_{\\vec{c}^T} \\underbrace{\\Sigma^{-1}}_{\\Sigma^{-1}} \\underbrace{(\\vec{x} - \\vec{t}_i)}_{\\vec{c}} \\right]</math>\n\nwhere, the inverse matrix\nby <math>\\frac{1}{2} \\Sigma^{-1} = \\vec{c}^T \\vec{c}</math>\nand <math>\\Sigma</math> is the covariance matrix.",
+ "finish": "stop",
+ "seconds": 42.99,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 1068,
+  "completion_tokens": 300,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "51ddd09797cbd88dbbb0ecb18a86db43a832e1c40da075c5117f0331f50c36fa"
+ ],
+ "at": "2026-12-25T20:10:02+0000"
+}

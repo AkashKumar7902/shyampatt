@@ -1,0 +1,20 @@
+{
+ "text": "Caching\n- Resolution latency should be low\n  - Adds delay to web browsing\n- Cache query/responses to answer future queries immediately\n  - Including partial (iterative) answers\n  - Responses carry a TTL for caching\n\nquery\nresponse\nCache\nNameserver\nout\n\nCSE 461 University of Washington\n8",
+ "finish": "stop",
+ "seconds": 8.36,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 779,
+  "completion_tokens": 71,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "57ba83cb5365e84a7fe7888a6b0feadc322b9ac3d7427e26827e4962ce0e3f95"
+ ],
+ "at": "2026-12-25T21:29:11+0000"
+}

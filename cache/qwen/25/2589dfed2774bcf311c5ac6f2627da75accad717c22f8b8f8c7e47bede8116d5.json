@@ -1,0 +1,20 @@
+{
+ "text": "Distance Vector Algorithm\n\nEach node maintains a vector of distances (and next hops) to all destinations\n\n1. Initialize vector with 0 (zero) cost to self, ∞ (infinity) to other destinations\n2. Periodically send vector to neighbors\n3. Update vector for each destination by selecting the shortest distance heard, after adding cost of neighbor link\n   - Use the best neighbor for forwarding\n\nCSE 461 University of Washington\n5",
+ "finish": "stop",
+ "seconds": 10.31,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 802,
+  "completion_tokens": 94,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d4f26a105a8ce6b7f32f9b44182654007155d75545c86addb67e910a17afca7f"
+ ],
+ "at": "2026-12-25T21:27:51+0000"
+}

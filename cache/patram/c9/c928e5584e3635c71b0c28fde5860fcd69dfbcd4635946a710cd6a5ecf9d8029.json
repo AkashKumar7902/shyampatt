@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$Y(\\omega) = \\frac{i\\omega}{L(\\omega^2 + i\\beta\\omega - \\omega_0^2)}$$\n\n$$\\omega_0 = \\frac{1}{\\sqrt{LC}}$$\n\n$$\\beta = \\frac{R}{L}$$\n\npoles at $\\omega = -\\frac{i\\beta}{2} \\pm \\sqrt{\\omega_0^2 - \\frac{\\beta^2}{4}}$ (underdamped)\n\nNPTEL\n```",
+ "finish": "stop",
+ "seconds": 24.87,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2077,
+  "completion_tokens": 113,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8af851d3ea328fd6487df8399f2bfc83f3c00bda615fa1c36eb1da66154ec2b6"
+ ],
+ "at": "2026-12-25T21:06:05+0000"
+}

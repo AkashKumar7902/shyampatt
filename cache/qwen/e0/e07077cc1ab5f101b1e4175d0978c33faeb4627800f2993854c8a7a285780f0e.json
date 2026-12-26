@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nRC circuit: The switch has been closed for a long time and opens at t = 0.\n\n\\[\n\\begin{aligned}\n& \\text{t }=0^{-}: \\text{capacitor is an open circuit} \\Rightarrow i(0^{-}) = 6 \\text{ V}/(5 \\text{k} + 1 \\text{k}) = 1 \\text{ mA}. \\\\\n& v_{c}(0^{-}) = i(0^{-}) R_{1} = 5 \\text{ V} \\Rightarrow v_{c}(0^{+}) = 5 \\text{ V} \\\\\n& \\Rightarrow i(0^{+}) = 5 \\text{ V}/(5 \\text{k} + 5 \\text{k}) = 0.5 \\text{ mA}.\n\\end{aligned}\n\\]\n\nLet \\( i(t) = A \\exp(-t/\\tau) + B \\) for \\( t > 0 \\), with \\( \\tau = 10 \\text{k} \\times 5 \\mu \\text{F} = 50 \\text{ ms} \\).\n\nUsing \\( i(0^{+}) \\) and \\( i(\\infty) = 0 \\text{ A} \\), we get\n\n\\[\ni(t) = 0.5 \\exp(-t/\\tau) \\text{ mA}.\n\\]\n```",
+ "finish": "stop",
+ "seconds": 22.31,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1559,
+  "completion_tokens": 296,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ad794b4e2186ac70c47f4c372c332530f1395462994c18e50477a230ac05ad5a"
+ ],
+ "at": "2026-12-25T22:17:34+0000"
+}

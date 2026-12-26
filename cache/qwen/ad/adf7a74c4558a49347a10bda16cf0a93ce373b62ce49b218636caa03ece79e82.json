@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image written in Markdown with LaTeX formulas:\n\n```markdown\n\\[\n\\eta = \\sqrt{2x}\n\\]\n\n\\[\n\\left[ U_{0} x^{2} \\right] \\left[ \\theta^{\\prime} \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ \\frac{1}{4} \\sqrt{U_{0}} \\alpha x \\cdot \\frac{\\partial \\eta}{\\partial x} + f \\alpha \\frac{\\partial \\eta}{\\partial x} \\right] \\theta \\sqrt{\\frac{U_{0}}{2x}} \\cdot \\frac{\\partial \\eta}{\\partial x}\n\\]\n\n\\[\n= \\left[ U_{0} x^{2} \\right] \\left[ \\theta^{\\prime} \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f \\alpha^{\\prime} U_{0} \\frac{\\partial \\eta}{\\partial x} + f \\theta \\frac{\\partial \\eta}{\\partial x} \\right]\n\\]\n\n\\[\n- f \\theta \\cdot \\sqrt{\\frac{U_{0}}{2x}} \\frac{\\partial \\eta}{\\partial x} + \\frac{f^{\\prime} \\alpha \\theta}{9} \\frac{\\partial G}{\\partial x} + \\frac{\\gamma^{\\prime} \\cdot U_{0}^{3}}{4 (U_{0} - \\epsilon)} \\left( \\frac{\\partial \\eta}{\\partial x} \\right)^{2}\n\\]\n\n\\[\n= \\times \\frac{4 \\pi}{\\sqrt{2x}} \\theta^{\\prime} + f^{\\prime} \\alpha \\frac{\\partial G}{\\partial x} + \\frac{\\gamma^{\\prime} \\cdot U_{0}^{3}}{4 (U_{0} - \\epsilon)} \\left( \\frac{\\partial \\eta}{\\partial x} \\right)^{2}\n\\]\n\n\\[\n- f \\theta \\cdot \\sqrt{\\frac{U_{0}}{2x}} \\frac{\\partial \\eta}{\\partial x}\n\\]\n```\n\nThis text captures the mathematical expressions visible in the image.",
+ "finish": "stop",
+ "seconds": 44.66,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 911,
+  "completion_tokens": 487,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6ee9b98bfb92f40e268f8db45ebee56aeb2de40c9a8f5fbf835e8c53b3547b7e"
+ ],
+ "at": "2026-12-25T21:56:03+0000"
+}

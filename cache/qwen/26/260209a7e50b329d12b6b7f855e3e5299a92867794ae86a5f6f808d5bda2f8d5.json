@@ -1,0 +1,20 @@
+{
+ "text": "Material and component balance\n\n$F = D + W \\quad : \\quad 50 = D + W \\cdots (1)$\n\n$Fx_F = Dx_D + Wx_W$\n\n$25 = 0.9D + 0.04W \\cdots (2)$\n\nSolving (1) & (2); $D = \\frac{27.5}{kmol/min}$\n\n$W = \\frac{22.47}{kmol/min}$\n\nStripping section; $y = 1.5x - 0.005$\n\n$y = \\left(\\frac{R_V + 1}{R_V}\\right)x - \\frac{x_{W}}{R_V} \\quad ; \\quad R_V \\rightarrow \\text{Boil up ratio}$\n\n$\\frac{R_V + 1}{R_V} = 1.5 \\Rightarrow R_V = 2$\n\n[unclear]\n\n$R_V = \\frac{V}{W}$",
+ "finish": "stop",
+ "seconds": 36.45,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1494,
+  "completion_tokens": 215,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e1a6829f93fa101fa599c38a0027ce5082e0998c73329b966d197d9e1139b52a"
+ ],
+ "at": "2026-12-26T03:22:42+0000"
+}

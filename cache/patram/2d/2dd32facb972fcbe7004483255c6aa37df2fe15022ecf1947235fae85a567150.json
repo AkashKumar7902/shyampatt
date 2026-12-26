@@ -1,0 +1,136 @@
+{
+ "text": "Method of",
+ "finish": "stop",
+ "seconds": 1.04,
+ "usage": {
+  "prompt_tokens": 2019,
+  "total_tokens": 2022,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: method of joints aur method of sections me se kab kaun sa use kare\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "17a34ad8d3f6928c06ad02fde337eafd76ece91520380af35cd3ae96991c1510"
+ ],
+ "at": "2026-12-25T23:24:14+0000",
+ "first_tokens": [
+  {
+   "token": "Method",
+   "logprob": -0.5519,
+   "top": [
+    [
+     "Method",
+     -0.5519
+    ],
+    [
+     "NOT",
+     -1.1608
+    ],
+    [
+     "Met",
+     -3.2961
+    ],
+    [
+     "Not",
+     -4.0685
+    ],
+    [
+     "M",
+     -4.2677
+    ],
+    [
+     "A",
+     -4.8517
+    ],
+    [
+     "METHOD",
+     -4.9338
+    ],
+    [
+     "method",
+     -5.3595
+    ]
+   ]
+  },
+  {
+   "token": " of",
+   "logprob": -0.0043,
+   "top": [
+    [
+     " of",
+     -0.0043
+    ],
+    [
+     "<|im_end|>",
+     -6.3949
+    ],
+    [
+     " Of",
+     -6.8442
+    ],
+    [
+     " od",
+     -8.4731
+    ],
+    [
+     " o",
+     -8.6762
+    ],
+    [
+     " ",
+     -8.7074
+    ],
+    [
+     " &",
+     -9.0121
+    ],
+    [
+     " ol",
+     -9.6215
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -1.1345,
+   "top": [
+    [
+     "<|im_end|>",
+     -1.1345
+    ],
+    [
+     " J",
+     -1.1995
+    ],
+    [
+     " joints",
+     -1.6717
+    ],
+    [
+     " j",
+     -2.1512
+    ],
+    [
+     " i",
+     -3.8543
+    ],
+    [
+     " joint",
+     -4.0164
+    ],
+    [
+     " ",
+     -5.4324
+    ],
+    [
+     " Joint",
+     -5.5144
+    ]
+   ]
+  }
+ ]
+}

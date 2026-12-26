@@ -1,0 +1,32 @@
+# Python 3.11. Replaying the evaluation (python eval/run.py) needs only the first block.
+numpy==2.4.6
+matplotlib==3.11.2
+requests==2.34.2
+pillow==13.0.0
+
+# Tesseract baseline (plus the system package tesseract-ocr 5.3.4), used when a reading is not cached
+pytesseract==0.3.13
+
+# Embedding model, only for texts not in cache/embeddings
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+sentence-transformers==6.3.0
+
+# Server
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+
+# Preparing lectures and benchmarks (scripts/)
+opencv-python-headless==5.1.0.95
+scipy==1.17.1
+imagehash==5.0.3
+yt-dlp==2026.12.12
+yt-dlp-ejs==0.9.0
+pyarrow==27.0.0
+huggingface-hub==2.8.0
+rank-bm25==0.2.2
+
+# Tests
+pytest==9.2.0
+httpx==0.29.0

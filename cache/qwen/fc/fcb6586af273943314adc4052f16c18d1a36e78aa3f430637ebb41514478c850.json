@@ -1,0 +1,20 @@
+{
+ "text": "Equilibrium\nEach fundamental process is balanced by an inverse process.\n\n\\[\n\\left.\\frac{\\partial n}{\\partial t}\\right|_{R, G} = 0 = \\left.\\frac{\\partial p}{\\partial t}\\right|_{R, G}\n\\]\n\n\\[\nc_n = \\text{electron capture coefficient}\n\\]\n\\[\ne_n = \\text{electron emission coefficient}\n\\]\n\n\\[\n\\Rightarrow c_n p_{T0} n_0 = e_n o n_{T0}\n\\]\n\\[\ne_n o = c_n o p_{T0} n_{T0}\n\\]\n\\[\ne_p o = c_p o \\frac{n_{T0} p_{T0}}{p_{T0}}\n\\]\n\\[\n\\text{Assume } e_n \\approx e_n o \\quad c_n \\approx c_n o\n\\]\n\\[\ne_p \\approx e_n o \\quad c_p \\approx c_p o\n\\]",
+ "finish": "stop",
+ "seconds": 32.73,
+ "usage": {
+  "prompt_tokens": 2719,
+  "total_tokens": 2930,
+  "completion_tokens": 211,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fe541615a8898d0890608ba11b7715a06abb20680db898aa6fb9b0b5d05268fd"
+ ],
+ "at": "2026-12-25T21:33:03+0000"
+}

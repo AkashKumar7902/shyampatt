@@ -1,0 +1,20 @@
+{
+ "text": "The image contains a mathematical equation being written on a piece of paper. Here is the extracted text:\n\n\\[\n\\eta = \\sqrt{\\frac{u_0}{2x}}\n\\]\n\n\\[\n\\left[ u_0 \\theta' \\right] \\left[ \\frac{1}{x} \\frac{\\partial u_0}{\\partial x} \\right] - \\left[ \\frac{1}{x} \\sqrt{u_0} u_0 \\cdot \\frac{\\partial n}{\\partial x} + \\frac{\\partial n}{\\partial x} \\theta' \\sqrt{\\frac{u_0}{2x}} \\cdot \\frac{\\partial n}{\\partial x} \\right]\n\\]\n\n\\[\n= \\frac{\\left( u_0 \\theta' \\right) \\left[ \\frac{1}{x} \\frac{\\partial u_0}{\\partial x} \\right]}{\\left[ \\frac{1}{x} \\sqrt{u_0} u_0 \\cdot \\frac{\\partial n}{\\partial x} + \\frac{\\partial n}{\\partial x} \\theta' \\sqrt{\\frac{u_0}{2x}} \\cdot \\frac{\\partial n}{\\partial x} \\right]}\n\\]\n\n\\[\n- \\theta' \\sqrt{\\frac{u_0}{2x}} \\frac{\\partial n}{\\partial x} + \\frac{\\partial n}{\\partial x} \\frac{\\partial \\theta'}{\\partial x}\n\\]\n\n\\[\n= - \\theta' \\sqrt{\\frac{u_0}{2x}} \\frac{\\partial n}{\\partial x} + \\frac{\\partial n}{\\partial x} \\frac{\\partial \\theta'}{\\partial x}\n\\]",
+ "finish": "stop",
+ "seconds": 34.62,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 762,
+  "completion_tokens": 377,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "bae0890de2a40780e009219cd316f1700320975f57df53e4b91b9dbef64d941f"
+ ],
+ "at": "2026-12-25T21:55:48+0000"
+}

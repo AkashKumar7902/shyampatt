@@ -1,0 +1,20 @@
+{
+ "text": "Constant rate:\n$$t_c = \\frac{-W}{A} \\frac{\\left[x_c - x_i\\right]}{N_c}$$\n$$N_c = 2 \\text{ kg/m}^2\\text{h}$$\n$$t_c = \\frac{-W}{A} \\frac{\\left[0.2 - 0.35\\right]}{2}$$\n$$t_c = 0.075 \\frac{W}{A}$$\n\nFalling rate;\n$$t_b = \\frac{-W}{A} \\int_{x_c}^{x_b} \\frac{dx}{N}$$\n$$N = 10x$$\n$$t_b = \\frac{-W}{A} \\int_{0.2}^{0.1} \\frac{dx}{10x}$$\n$$t_b = \\frac{-W}{A} \\frac{1}{10} \\ln\\left(\\frac{0.1}{0.2}\\right)$$\n$$= \\frac{-W}{A} \\frac{1}{10} \\ln\\left(\\frac{1}{2}\\right)$$\n$$= \\frac{-W}{10A} \\left[\\ln 2^0 - \\ln 2\\right]$$\n$$= \\frac{-W}{A} \\frac{-0.693}{10} = \\frac{W}{A} \\left(0.0693\\right)$$\n\n$$S = t_c + t_b$$\n$$S = 0.075 \\frac{W}{A} + 0.0693 \\frac{W}{A}$$\n$$S = \\frac{W}{A} \\left(0.075 + 0.0693\\right)$$\n$$\\frac{W}{A} = \\frac{S}{0.075 + 0.0693}$$\n$$\\approx 35 \\text{ kg/m}^2.$$",
+ "finish": "stop",
+ "seconds": 83.6,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2438,
+  "completion_tokens": 418,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "60f571d732d03c09dda601144f8abeb16d65e2e8454dcfb546798555ee5906f6"
+ ],
+ "at": "2026-12-26T01:31:47+0000"
+}

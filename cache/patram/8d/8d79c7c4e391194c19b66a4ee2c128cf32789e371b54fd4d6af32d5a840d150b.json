@@ -1,0 +1,20 @@
+{
+ "text": "Sink Trees (2)\n\n• Implications:\n\t– Only need to use destination to follow shortest paths\n\t– Each node only need to send to the next hop\n• <u>Forwarding table</u> at a node\n\t– Lists next hop for each destination\n\t– Routing table may know more\n\n<img alt=\"A directed graph illustrating Sink Trees. Nodes are labeled A through H. Blue arrows represent the forwarding path from a source node to a sink node (E). The path is A -> B -> C -> E. Gray arrows represent the shortest path from a source node to a destination node. The path is G -> F -> E. The graph shows various edge weights: A-B (4), B-C (2), C-E (1), G-F (4), F-E (2), G-B (3), B-E (10), B-D (4), D-E (2), D-C (2), H-C (3).\"/>\n\nThe diagram shows a directed graph with nodes A, B, C, D, E, F, G, and H. Blue arrows indicate the forwarding path from a source node to a sink node (E). The path is A -> B -> C -> E. Gray arrows indicate the shortest path from a source node to a destination node. The path is G -> F -> E. The graph shows various edge weights: A-B (4), B-C (2), C-E (1), G-F (4), F-E (2), G-B (3), B-E (10), B-D (4), D-E (2), D-C (2), H-C (3).\n\nCSE 461 University of Washington\n\n9",
+ "finish": "stop",
+ "seconds": 50.17,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1551,
+  "completion_tokens": 346,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2d27ef4d9a39c1ab931f19151121ec43e3c919c823e8e1fb8bb55d8aacb82351"
+ ],
+ "at": "2026-12-25T20:16:30+0000"
+}

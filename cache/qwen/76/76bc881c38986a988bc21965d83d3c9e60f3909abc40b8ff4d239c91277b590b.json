@@ -1,0 +1,20 @@
+{
+ "text": "More examples\nRE\n01\n01 + 1\n(01+ε)1\n(0+10)*(ε+1)\n{013}\n{01, 13}\n{011, 13}\n{ε, 1, 0, 01, 10, 101,\n00, 001, 010, 0101,\n100, 1001, 1010, 10101}\nLanguage\n\nExamples (Lang → RE)\nLang\n{w | w has a single 1}\n{w | w has at most a single 1}\n{w | w is divisible by 3}\nRE\n0*10*\n0* + 0*10*\n((0+1)(0+1)(0+1))*\nNotes",
+ "finish": "stop",
+ "seconds": 15.14,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1416,
+  "completion_tokens": 192,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "06488eef97dae42eb7f3e09ad3a81cdfa19c33be0f1dcd140934cc4ea97115a8"
+ ],
+ "at": "2026-12-26T02:17:20+0000"
+}

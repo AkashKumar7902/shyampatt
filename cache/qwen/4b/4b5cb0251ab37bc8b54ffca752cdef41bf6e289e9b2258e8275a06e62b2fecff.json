@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# JET AIRCRAFT PROPULSION\n\nLect-3\n\nTypical thrust generation capability of small aircraft engines of similar power\n\n\\begin{tikzpicture}\n    \\begin{axis}[\n        title={},\n        xlabel={Flight Mach no.},\n        ylabel={Thrust, kN},\n        xmin=0, xmax=0.75,\n        ymin=0, ymax=4000,\n        xtick={0, 0.25, 0.5, 0.75},\n        ytick={0, 1000, 2000, 3000, 4000},\n        legend pos=north east,\n        ymajorgrids=true,\n        grid style=dashed,\n    ]\n    \n    \\addplot[\n        domain=0:0.75, \n        samples=2, \n        dashed,\n        thick,\n    ] {1000};\n    \\addlegendentry{Turbojets}\n    \n    \\addplot[\n        domain=0:0.75, \n        samples=2, \n        thick,\n    ] {3000};\n    \\addlegendentry{Turbo-props}\n    \n    \\addplot[\n        domain=0:0.75, \n        samples=2, \n        thick,\n    ] {2000};\n    \\addlegendentry{Piston-props}\n    \n    \\end{axis}\n\\end{tikzpicture}\n```",
+ "finish": "stop",
+ "seconds": 26.45,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1849,
+  "completion_tokens": 320,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ae4d3db288297ff70850cef73cad124c069d086ccadd6350f222df0e7f81cec6"
+ ],
+ "at": "2026-12-26T01:53:37+0000"
+}

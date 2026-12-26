@@ -1,0 +1,440 @@
+{
+ "text": "{\"shown\": false, \"line\": null}",
+ "finish": "stop",
+ "seconds": 1.72,
+ "usage": {
+  "prompt_tokens": 2038,
+  "total_tokens": 2049,
+  "completion_tokens": 11,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: finite set of integers pe addition aur multiplication kaise define karte hai field banane ke liye\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "0d6f4602b9fac8fbf4c5cf1e27006835c7eaa0ccb6a5458fdd9f4f54de7be253"
+ ],
+ "at": "2026-12-26T02:54:43+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0774,
+   "top": [
+    [
+     "{\"",
+     -0.0774
+    ],
+    [
+     "```",
+     -2.9762
+    ],
+    [
+     "{\n",
+     -4.4977
+    ],
+    [
+     "false",
+     -5.068
+    ],
+    [
+     "null",
+     -5.5563
+    ],
+    [
+     "\"",
+     -8.3844
+    ],
+    [
+     " false",
+     -8.4938
+    ],
+    [
+     "{",
+     -8.7126
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -7.0568
+    ],
+    [
+     "show",
+     -8.2834
+    ],
+    [
+     " shown",
+     -8.3927
+    ],
+    [
+     "answer",
+     -10.2131
+    ],
+    [
+     "seen",
+     -10.3459
+    ],
+    [
+     "sh",
+     -10.4943
+    ],
+    [
+     "shows",
+     -11.2521
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.0201
+    ],
+    [
+     ":",
+     -13.8717
+    ],
+    [
+     "\":\"",
+     -14.8561
+    ],
+    [
+     ")\":",
+     -15.1764
+    ],
+    [
+     "\\\":",
+     -15.5514
+    ],
+    [
+     "':",
+     -16.067
+    ],
+    [
+     "”:",
+     -16.4108
+    ]
+   ]
+  },
+  {
+   "token": " false",
+   "logprob": -0.1215,
+   "top": [
+    [
+     " false",
+     -0.1215
+    ],
+    [
+     " true",
+     -2.1749
+    ],
+    [
+     " \"",
+     -7.8664
+    ],
+    [
+     " null",
+     -8.2687
+    ],
+    [
+     "false",
+     -9.589
+    ],
+    [
+     " False",
+     -11.5656
+    ],
+    [
+     "true",
+     -11.6906
+    ],
+    [
+     " [\"",
+     -13.2609
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0126,
+   "top": [
+    [
+     ",",
+     -0.0126
+    ],
+    [
+     "}",
+     -4.3832
+    ],
+    [
+     "<|im_end|>",
+     -10.9906
+    ],
+    [
+     ",\"",
+     -11.85
+    ],
+    [
+     " null",
+     -12.8031
+    ],
+    [
+     "}\n",
+     -13.225
+    ],
+    [
+     "}\n\n",
+     -13.2328
+    ],
+    [
+     "null",
+     -13.5141
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -11.4922
+    ],
+    [
+     "<|im_end|>",
+     -12.4688
+    ],
+    [
+     " line",
+     -13.6797
+    ],
+    [
+     " \"(",
+     -13.9375
+    ],
+    [
+     " \"_",
+     -14.8438
+    ],
+    [
+     " \".",
+     -14.9453
+    ],
+    [
+     " ",
+     -15.1875
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.5676
+    ],
+    [
+     "Line",
+     -13.5754
+    ],
+    [
+     " line",
+     -13.677
+    ],
+    [
+     "the",
+     -13.9895
+    ],
+    [
+     "lines",
+     -14.9583
+    ],
+    [
+     "row",
+     -15.0911
+    ],
+    [
+     "page",
+     -15.4348
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " null",
+     -13.0176
+    ],
+    [
+     "\":\"",
+     -14.7988
+    ],
+    [
+     ")\":",
+     -15.3457
+    ],
+    [
+     "null",
+     -15.5176
+    ],
+    [
+     "”:",
+     -15.541
+    ],
+    [
+     "**:",
+     -16.252
+    ],
+    [
+     "\\\":",
+     -16.5254
+    ]
+   ]
+  },
+  {
+   "token": " null",
+   "logprob": -0.0025,
+   "top": [
+    [
+     " null",
+     -0.0025
+    ],
+    [
+     " \"",
+     -6.0878
+    ],
+    [
+     " \"(",
+     -9.2479
+    ],
+    [
+     "null",
+     -10.4198
+    ],
+    [
+     " none",
+     -11.7714
+    ],
+    [
+     " false",
+     -12.4432
+    ],
+    [
+     " [\"",
+     -12.4432
+    ],
+    [
+     " ",
+     -12.6698
+    ]
+   ]
+  },
+  {
+   "token": "}",
+   "logprob": -0.0003,
+   "top": [
+    [
+     "}",
+     -0.0003
+    ],
+    [
+     ",",
+     -8.6675
+    ],
+    [
+     "}\n\n",
+     -9.5269
+    ],
+    [
+     "\"}",
+     -10.8472
+    ],
+    [
+     "<|im_end|>",
+     -11.1753
+    ],
+    [
+     "}\n",
+     -12.6441
+    ],
+    [
+     " }",
+     -13.1285
+    ],
+    [
+     "}</",
+     -13.6753
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0
+    ],
+    [
+     " \n\n",
+     -15.5322
+    ],
+    [
+     "<illegible_partial>",
+     -17.7275
+    ],
+    [
+     "  \n",
+     -18.6025
+    ],
+    [
+     "<illegible_complete>",
+     -18.79
+    ],
+    [
+     "  \n\n",
+     -18.8525
+    ],
+    [
+     " —",
+     -18.8994
+    ],
+    [
+     "</illegible_partial>",
+     -19.3213
+    ]
+   ]
+  }
+ ]
+}

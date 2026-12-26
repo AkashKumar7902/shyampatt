@@ -1,0 +1,20 @@
+{
+ "text": "Cayley table\n(1) (Closure) $\\forall a,b \\in S$\n$a+b \\in S$\n(2) (Associativity) $\\forall a,b,c \\in S$\n$(a+b)+c = a+(b+c)$\n(3) (Existence of unique identity)\n$\\exists! 0 \\cdot \\forall a \\in S, a+0=a$\n(4) (Existence of an inverse)\n$\\forall a \\in S, \\exists! -a : a+(-a)=0, -a+a=0$\nbinary operation\n$a,b \\in S$\n$b+a = b+a$\n[unclear]",
+ "finish": "stop",
+ "seconds": 26.98,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2158,
+  "completion_tokens": 138,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3aab351e608487fff7b34082f8eb5064a9febef0a13beb754674d1deab0d0507"
+ ],
+ "at": "2026-12-26T01:21:22+0000"
+}

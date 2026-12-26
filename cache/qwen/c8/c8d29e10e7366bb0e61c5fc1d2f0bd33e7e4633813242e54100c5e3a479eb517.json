@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nConjugacy relation for groups\n\n$x, y \\in G$ are conjugate to each other provided $\\exists g \\in G$\n\ns.t. $g x g^{-1} = y$\n\nClaim: This $x R y$ is an equiv. relation\n\nProof:\n(i) Reflexive: $g \\equiv e \\Rightarrow e x e^{-1} = x$\n\n(ii) Symmetry: $g x g^{-1} = y \\Rightarrow g^{-1} y g = x$\n\n(iii) Transitivity: $g, x \\in$\n```",
+ "finish": "stop",
+ "seconds": 10.91,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1384,
+  "completion_tokens": 121,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "5b0039b772194cb3abea5fe6dca403b3b348b4417193e787028042b2e22f4929"
+ ],
+ "at": "2026-12-26T02:04:22+0000"
+}

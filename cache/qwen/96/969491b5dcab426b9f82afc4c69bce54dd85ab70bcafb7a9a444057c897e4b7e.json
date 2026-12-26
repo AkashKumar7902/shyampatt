@@ -1,0 +1,20 @@
+{
+ "text": "TCP Tahoe/Reno\n- Avoid congestion collapse without changing routers (or even receivers)\n- Idea is to fix timeouts and introduce a congestion window (cwnd) over the sliding window to limit queues/loss\n- TCP Tahoe/Reno implements AIMD by adapting cwnd using packet loss as the network feedback signal\n\nCSE 461 University of Washington\n6",
+ "finish": "stop",
+ "seconds": 9.91,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 783,
+  "completion_tokens": 75,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "be0549bbea9a1a47def008ad3e8eab717374d8b3665b992cbdb07340d2d02d32"
+ ],
+ "at": "2026-12-25T21:28:59+0000"
+}

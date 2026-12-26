@@ -1,0 +1,20 @@
+{
+ "text": "$RC$ circuit: The switch has been closed for a long time and opens at $t = 0$.\n\n[Figure: Circuit diagram showing a switch opening at $t=0$ in a loop with a 5 k resistor, a 1 k resistor, and a 5 $\\mu$F capacitor, connected to a 6 V source and an output current $i_c$.]\n\n[Figure: Circuit diagram for $t < 0$ showing the same loop with the switch closed, labeled $t < 0$.]\n\n[Figure: Circuit diagram for $t > 0$ showing the same loop with the switch open, labeled $t > 0$.]\n\n$t = 0^-$: capacitor is an open circuit $\\Rightarrow i(0^-) = 6 \\text{ V}/(5 \\text{ k} + 1 \\text{ k}) = 1 \\text{ mA}$.\n\n$v_c(0^-) = i(0^-) R_1 = 5 \\text{ V} \\Rightarrow v_c(0^+) = 5 \\text{ V}$\n\n$\\Rightarrow i(0^+) = 5 \\text{ V}/(5 \\text{ k} + 5 \\text{ k}) = 0.5 \\text{ mA}$.\n\nLet $i(t) = A \\exp(-t/\\tau) + B$ for $t > 0$, with $\\tau = 10 \\text{ k} \\times 5 \\mu\\text{F} = 50 \\text{ ms}$.\n\nUsing $i(0^+)$ and $i(\\infty) = 0 \\text{ A}$, we get\n\n$i(t) = 0.5 \\exp(-t/\\tau) \\text{ mA}$.\n\n[Figure: Graph of current $i$ (mA) versus time (sec) showing a step from 1 mA to 0 mA at $t=0$.]",
+ "finish": "stop",
+ "seconds": 54.21,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2414,
+  "completion_tokens": 410,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "ad794b4e2186ac70c47f4c372c332530f1395462994c18e50477a230ac05ad5a"
+ ],
+ "at": "2026-12-25T21:40:26+0000"
+}

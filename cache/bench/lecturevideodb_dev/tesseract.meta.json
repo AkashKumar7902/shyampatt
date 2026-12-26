@@ -1,0 +1,50 @@
+{
+ "chosen": "upscale_invert_sparse",
+ "validation": {
+  "raw": {
+   "recall_mean": 0.4853,
+   "precision_mean": 0.4476,
+   "n": 100
+  },
+  "upscale": {
+   "recall_mean": 0.4559,
+   "precision_mean": 0.4212,
+   "n": 100
+  },
+  "upscale_invert": {
+   "recall_mean": 0.4605,
+   "precision_mean": 0.4227,
+   "n": 100
+  },
+  "upscale_invert_sparse": {
+   "recall_mean": 0.4897,
+   "precision_mean": 0.4019,
+   "n": 100
+  }
+ },
+ "configs": {
+  "raw": {
+   "width": null,
+   "invert": false,
+   "psm": 3
+  },
+  "upscale": {
+   "width": 1600,
+   "invert": false,
+   "psm": 3
+  },
+  "upscale_invert": {
+   "width": 1600,
+   "invert": true,
+   "psm": 3
+  },
+  "upscale_invert_sparse": {
+   "width": 1600,
+   "invert": true,
+   "psm": 11
+  }
+ },
+ "tesseract": "5.3.4",
+ "lang": "eng",
+ "at": "2026-12-25T23:59:35+0530"
+}

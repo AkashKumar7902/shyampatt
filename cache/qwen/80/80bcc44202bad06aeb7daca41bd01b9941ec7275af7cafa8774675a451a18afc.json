@@ -1,0 +1,20 @@
+{
+ "text": "Server Program (outline)\nsocket() // make socket\ngetaddrinfo() // for port on this host\nbind() // associate port with socket\nlisten() // prepare to accept connections\naccept() // wait for a connection [block]\n...\nrecv() // wait for request\n...\nsend() // send the reply\nclose() // eventually disconnect\n\nCSE 461 University of Washington\n13",
+ "finish": "stop",
+ "seconds": 9.02,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 791,
+  "completion_tokens": 83,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "38fa469adf0e19caa7294116e0aac5e105ef80f7e3a0b59b28ee3c7f841b9592"
+ ],
+ "at": "2026-12-25T21:27:48+0000"
+}

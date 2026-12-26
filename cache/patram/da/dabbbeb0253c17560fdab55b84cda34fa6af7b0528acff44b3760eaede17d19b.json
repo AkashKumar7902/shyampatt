@@ -1,0 +1,20 @@
+{
+ "text": "Example: Start with multiplication\n\n$$S_8 \\quad \\pi_1 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix} \\quad \\pi_2 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$$\n\n$$= (1\\ 3\\ 7\\ 4)(2\\ 5)(6\\ 8) \\quad = (1\\ 2\\ 5)(3\\ 6\\ 7\\ 4\\ 8)$$\n\n$$\\pi_2 \\circ \\pi_1 = \\begin{pmatrix} 3 & 3 & 7 & 1 & 2 & 8 & 4 & 6 \\\\ 6 & 4 & 2 & 5 & 3 & 8 & 7 \\end{pmatrix} \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 3 & 5 & 7 & 1 & 2 & 8 & 4 & 6 \\end{pmatrix}$$\n\n$$= \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 6 & 1 & 4 & 2 & 5 & 3 & 8 & 7 \\end{pmatrix} \\quad \\longrightarrow \\quad (1\\ 6\\ 3\\ 4\\ 2)(5)(7\\ 9)$$\n\nOften not written in cycle notation\n\nNext consider\n\n$$\\pi_2 \\circ \\pi_2 = \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix} \\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\\\ 2 & 5 & 6 & 8 & 1 & 7 & 4 & 3 \\end{pmatrix}$$",
+ "finish": "stop",
+ "seconds": 94.35,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2562,
+  "completion_tokens": 558,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "79fa87e1f28ae61885cf7df230c8f61241a597ad5de685dfb245b15a38d9e8cf"
+ ],
+ "at": "2026-12-26T01:10:18+0000"
+}

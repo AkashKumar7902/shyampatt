@@ -1,0 +1,20 @@
+{
+ "text": "Binary Exponential Backoff (BEB)\n- Cleverly estimates the probability\n  - 1st collision, wait 0 or 1 frame times\n  - 2nd collision, wait from 0 to 3 times\n  - 3rd collision, wait from 0 to 7 times ...\n- BEB doubles interval for each successive collision\n  - Quickly gets large enough to work\n  - Very efficient in practice\n\nCSE 461 University of Washington\n18",
+ "finish": "stop",
+ "seconds": 12.75,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 812,
+  "completion_tokens": 104,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cda469ab75ae5a13dfb0cfcd13283b2bb8bca62c39f05b72c8fbe8b76ed5fba1"
+ ],
+ "at": "2026-12-25T21:27:03+0000"
+}

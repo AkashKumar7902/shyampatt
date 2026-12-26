@@ -1,0 +1,20 @@
+{
+ "text": "More examples\nRE | Language\n01 | {0, 1, 3}\n01 + 1 | {0, 1, 1, 3}\n(01 + ε)1 | {0, 1, 1, 3}\n0 + 10 | {0, 1, 10}\n\nDefn R is said to be a regular expression (in sh RE) if R has one of the following forms:\nRegexp | Language | Common\n∅ | {} | \nε | {ε} | \na | {a} | a ∈ Σ\nR₁R₂ | L(R₁) ∪ L(R₂)\nR₁ · R₂ | L(R₁) · L(R₂)\nR₁* | (L(R₁))*\n(R₁) | L(R₁)",
+ "finish": "stop",
+ "seconds": 14.92,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1400,
+  "completion_tokens": 176,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "fecb71c702cb75222c077eefc6e098eca5fecf985de29a797d7ac82065943de3"
+ ],
+ "at": "2026-12-26T02:16:08+0000"
+}

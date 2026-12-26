@@ -1,0 +1,20 @@
+{
+ "text": "$$\n\\frac{2x}{\\partial y} = (x_0)\n$$\n\n$$\n\\frac{2x}{\\partial y} = \\frac{u_0^2 + v_0^2}{\\partial x} + \\frac{u_0}{\\partial y} \\frac{dG}{dx} = \\frac{2x_0}{\\partial y} + \\frac{v}{\\partial x} \\frac{dG}{dx} + \\frac{u_0}{\\partial x} \\frac{dG}{dx}\n$$\n\n$$\n\\left[ u_0^2 + \\left[ \\frac{\\partial^2 G}{\\partial x^2} \\right] - \\left[ f^2 \\frac{\\partial^2 G}{\\partial x^2} + f \\frac{dG}{dx} \\right] \\right] \\frac{\\partial}{\\partial x} \\sqrt{u_0^2 + \\frac{u_0}{\\partial x} \\frac{dG}{dx}}\n$$\n\n$$\n= \\frac{u_0}{\\partial x} \\frac{\\partial}{\\partial x} \\sqrt{u_0^2 + \\frac{u_0}{\\partial x} \\frac{dG}{dx}}\n$$\n\n$$\nu_0 = c x^m\n$$\n\n$$\n\\eta = \\sqrt{v_0 u_0^2} = v_0 \\sqrt{u_0}\n$$\n\n$$\n\\gamma = \\frac{\\eta}{v_0} = \\sqrt{u_0}\n$$",
+ "finish": "stop",
+ "seconds": 54.72,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1159,
+  "completion_tokens": 352,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "20f5b186248a2bb6c75132d669c4c98a3b3550b8309a166796f04bdabe7fb6a1"
+ ],
+ "at": "2026-12-25T20:26:03+0000"
+}

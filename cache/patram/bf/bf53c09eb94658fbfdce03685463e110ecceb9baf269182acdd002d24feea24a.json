@@ -1,0 +1,20 @@
+{
+ "text": "<math display=\"block\">\\sqrt{\\frac{u_0}{v_x}}</math>\n\n<math display=\"block\">\\eta = \\frac{v_x}{2}</math>\n\n<math display=\"block\">\\text{LHS} [u_0 f'] [\\theta \\frac{d\\eta}{dx}] - [f' \\cdot \\sqrt{v_0} u_0 \\frac{d\\eta}{dx} + f \\frac{d\\eta}{dx}]</math>\n\n<math display=\"block\">\\text{LHS} [u_0 f'] [\\theta \\frac{d\\eta}{dx}] - [f' \\theta' u_0 \\frac{d\\eta}{dx} + f \\theta' \\sqrt{v_0} \\frac{d\\eta}{dx}]</math>\n\n<math display=\"block\">\\begin{aligned} & - f \\theta' \\cdot \\sqrt{v_0} \\frac{d\\eta}{dx} + f' u_0 \\frac{d\\theta}{dx} \\\\ & = \\alpha \\frac{u_0}{v_x} \\theta'' + \\frac{\\gamma}{\\alpha (v_0 - v)} \\frac{u_0^3}{v_x^2} (4'')^2 \\end{aligned}</math>\n\n<math display=\"block\">- f \\theta' \\sqrt{\\frac{v_x}{u_0}}</math>",
+ "finish": "stop",
+ "seconds": 44.13,
+ "usage": {
+  "prompt_tokens": 2442,
+  "total_tokens": 2752,
+  "completion_tokens": 310,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b024b0e0dadea7500455ea5cfd3055f3f05844823ea8add96e896014b2bea2a0"
+ ],
+ "at": "2026-12-25T19:27:10+0000"
+}

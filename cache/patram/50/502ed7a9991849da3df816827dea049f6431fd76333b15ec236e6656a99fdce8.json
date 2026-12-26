@@ -1,0 +1,212 @@
+{
+ "text": "t | → Si",
+ "finish": "stop",
+ "seconds": 3.86,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2020,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Find expressions for VC (t) and iC (t)\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "f260786500488c58c78d4b493ea62863e73677bdd07be66b17333dd15ec591ad"
+ ],
+ "at": "2026-12-25T23:49:53+0000",
+ "first_tokens": [
+  {
+   "token": "t",
+   "logprob": -0.5941,
+   "top": [
+    [
+     "t",
+     -0.5941
+    ],
+    [
+     "NOT",
+     -1.1148
+    ],
+    [
+     "i",
+     -2.7818
+    ],
+    [
+     "K",
+     -4.9147
+    ],
+    [
+     "C",
+     -5.0065
+    ],
+    [
+     "Not",
+     -5.6041
+    ],
+    [
+     "ti",
+     -5.9674
+    ],
+    [
+     "not",
+     -6.2994
+    ]
+   ]
+  },
+  {
+   "token": " |",
+   "logprob": -1.2028,
+   "top": [
+    [
+     " |",
+     -1.2028
+    ],
+    [
+     " ",
+     -1.3287
+    ],
+    [
+     " →",
+     -1.8991
+    ],
+    [
+     " I",
+     -3.1324
+    ],
+    [
+     " =",
+     -3.3532
+    ],
+    [
+     "",
+     -3.3629
+    ],
+    [
+     " \\",
+     -4.0114
+    ],
+    [
+     "",
+     -4.3219
+    ]
+   ]
+  },
+  {
+   "token": " →",
+   "logprob": -1.1311,
+   "top": [
+    [
+     " →",
+     -1.1311
+    ],
+    [
+     " Si",
+     -2.2786
+    ],
+    [
+     " ----",
+     -2.6013
+    ],
+    [
+     " —",
+     -2.8552
+    ],
+    [
+     " ---",
+     -3.3826
+    ],
+    [
+     "",
+     -3.4353
+    ],
+    [
+     "---",
+     -3.5134
+    ],
+    [
+     " ",
+     -3.6824
+    ]
+   ]
+  },
+  {
+   "token": " Si",
+   "logprob": -0.0938,
+   "top": [
+    [
+     " Si",
+     -0.0938
+    ],
+    [
+     " si",
+     -3.376
+    ],
+    [
+     " S",
+     -3.9002
+    ],
+    [
+     " SI",
+     -5.2637
+    ],
+    [
+     " s",
+     -5.5958
+    ],
+    [
+     " |",
+     -5.8262
+    ],
+    [
+     " Sin",
+     -5.9786
+    ],
+    [
+     " ",
+     -6.0118
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0128,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0128
+    ],
+    [
+     "\n",
+     -6.13
+    ],
+    [
+     "\n\n",
+     -6.669
+    ],
+    [
+     ".",
+     -6.712
+    ],
+    [
+     "  \n",
+     -6.8682
+    ],
+    [
+     " (",
+     -7.0167
+    ],
+    [
+     " i",
+     -7.0206
+    ],
+    [
+     " |",
+     -7.087
+    ]
+   ]
+  }
+ ]
+}

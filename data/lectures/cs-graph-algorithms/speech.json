@@ -1,0 +1,317 @@
+[
+ {
+  "t0": 1.28,
+  "t1": 26.76,
+  "text": "We have been looking at the properties specifically the mathematical properties of the shortest path distances. Let G is a graph with vertex set E, edge set E, weight function w and a source vertex s. Let us assume that this is the instance of"
+ },
+ {
+  "t0": 26.76,
+  "t1": 46.72,
+  "text": "a single source shortest path problem and let delta (v) is the weight of shortest path from"
+ },
+ {
+  "t0": 46.72,
+  "t1": 72.28,
+  "text": "s to v. These notations we have introduced already. And suppose we have an edge (u, v) you have the value delta (u) associated with this and a delta (v) associated with this."
+ },
+ {
+  "t0": 72.28,
+  "t1": 84.84,
+  "text": "We have seen that, if delta (u) plus weight of (u, v) is less than delta (v),"
+ },
+ {
+  "t0": 84.84,
+  "t1": 114.96,
+  "text": "if this is the case then G has a negative cycle. If delta (u) plus w(u, v) is less than delta (v) then G has negative cycle. We are going to look into a kind of a converse for this,"
+ },
+ {
+  "t0": 114.96,
+  "t1": 135.4,
+  "text": "which will be our next theorem. If G has a negative cycle then,"
+ },
+ {
+  "t0": 135.4,
+  "t1": 155.44,
+  "text": "G has an edge (u, v) such that delta (u) plus weight of (u, v) is less than delta (v)."
+ },
+ {
+  "t0": 155.44,
+  "t1": 187.2,
+  "text": "So if the graph has a negative cycle then there is an edge satisfying this property, if there is an edge satisfying this property then G has a negative cycle. So, this is a kind of a characterization, okay. So, how do we prove this? It is a kind of a converse, this is an important theorem and the proof technique is also pretty canonical in the"
+ },
+ {
+  "t0": 187.2,
+  "t1": 217.52,
+  "text": "sense these kind of arguments we will use often in the course of our discussion of proofs for other theorems, okay. The proof is by contradiction, this is by contradiction. Suppose for all edges,"
+ },
+ {
+  "t0": 217.52,
+  "t1": 248.32,
+  "text": "right, what is the negative of there exist an edge? It is a negative is for all edge, proof by contradiction, suppose for all edge (u, v) we have the following delta (u) plus weight of (u, v) is greater than or equal to delta (v). I am assuming this for the sake of contradiction,"
+ },
+ {
+  "t0": 248.32,
+  "t1": 266.28,
+  "text": "you will see that. Since G has a negative cycle let C be a negative cycle of size k,"
+ },
+ {
+  "t0": 266.28,
+  "t1": 283.92,
+  "text": "so let us say it starts with v0, v1, v2and so on, vk, where vk equal to v0, it is a negative cycle."
+ },
+ {
+  "t0": 283.92,
+  "t1": 299.64,
+  "text": "I have given the list of vertices of the cycle v0, v1, v2,"
+ },
+ {
+  "t0": 307.16,
+  "t1": 329.64,
+  "text": "vk-2, vk-1, next is vk the same thing is vk it is a cycle, end to end connection So the same vertex has got 2 notations v0 and vk because it is an end to end connection"
+ },
+ {
+  "t0": 330.52,
+  "t1": 359.64,
+  "text": "we have vk is same as v0. If it is an open path the starting vertex and ending vertex would be different, because it is a cycle by our notation we said vk equal to v0 and this is how the scenario is. Note that this is a negative cycle."
+ },
+ {
+  "t0": 364.6,
+  "t1": 392.12,
+  "text": "Since G has a negative cycle, we have taken a negative cycle c and these are the edges of the cycle. We know that for each edge, the condition that we have stated, look at the condition, delta (u) plus w(u, v) is greater than or equal to delta (v) for an edge (u, v)."
+ },
+ {
+  "t0": 392.12,
+  "t1": 415.16,
+  "text": "So, for (v0, v1), delta (v0) plus weight of (v0 v1) is greater than or equal to delta (v1). For the edge (v0 v1) this is true. For the edge (v1 v2),"
+ },
+ {
+  "t0": 415.16,
+  "t1": 446.32,
+  "text": "delta (v1) plus w(v1 v2) is greater than or equal to delta (v2) and so on. Finally the last one delta (vk-1) plus w(vk-1 vk) is greater than or equal to delta (vk)"
+ },
+ {
+  "t0": 446.32,
+  "t1": 472.48,
+  "text": "Because for each edge this is true, for the edges in the cycle this is true. So, we have k inequalities, adding all these inequalities we get the following, this is sigma i equal to"
+ },
+ {
+  "t0": 472.48,
+  "t1": 494.84,
+  "text": "0 to k-1 because v0, v1 is there, delta (vi) plus, (v0, vi) is an edge of the cycle, (v1, v2) is an edge of the cycle. So these are all the k edges of the cycle, the cycle has got k edges"
+ },
+ {
+  "t0": 494.84,
+  "t1": 519.52,
+  "text": "and the weights of this, therefore this is weight of the cycle c. This is greater than or equal to sigma i equal to 1 to k of delta (vi) because here you have v1, v2, vk, i goes from 1 to k."
+ },
+ {
+  "t0": 519.52,
+  "t1": 539.44,
+  "text": "So adding all these inequalities we get another inequality. Since vk equal to v0, these two are equal, actually this expression and this expression are equal, okay. Why? Let us see."
+ },
+ {
+  "t0": 541.0,
+  "t1": 570.36,
+  "text": "delta (v0) plus delta (v1) plus delta (vk-1) is equal, to v0 is same as vk, therefore this is delta (vk) plus delta (v1) plus delta (vk-1), delta (v0) plus delta (v1) plus plus delta (vk-1) Since, v0 is equal to vk delta (vk) plus delta (v1) plus plus delta (vk-1), move the vk term"
+ },
+ {
+  "t0": 570.36,
+  "t1": 588.64,
+  "text": "to the end, you will see that this is delta (v1) plus delta (v2) plus delta (vk-1) plus delta (vk), alright. delta (v1) plus delta (v2) plus plus delta (vk-1) plus delta (vk)"
+ },
+ {
+  "t0": 588.64,
+  "t1": 617.72,
+  "text": "Therefore, these two sums are equal, alright, this implies sigma i equal to 0 to k-1 of delta (vi) is same as sigma i equal to 1 to k of delta (vi) , Summation i is equal to 0 to k-1 delat vi is equal"
+ },
+ {
+  "t0": 617.72,
+  "t1": 648.84,
+  "text": "to summation i is equal to k delta (vi) because these two are equal we cancel this. Equal terms can be cancelled and you get this implies w(c) is greater than or equal to 0, Why this is greater than or equal to 0? I cancel these two equal terms okay, so this term, the term on the left and the term on the right are cancelled. But this"
+ },
+ {
+  "t0": 648.84,
+  "t1": 659.4,
+  "text": "is a contradiction weight of the c is greater than or equal to 0 is a contradiction. This"
+ },
+ {
+  "t0": 659.4,
+  "t1": 689.24,
+  "text": "contradicts the fact that c is a negative cycle, c is a negative cycle. This implies not all edges"
+ },
+ {
+  "t0": 689.8,
+  "t1": 710.24,
+  "text": "will have this property, it is negation, this implies there exist an edge (u v) such that delta (u) plus weight of (u v) is less than delta (v)."
+ },
+ {
+  "t0": 710.24,
+  "t1": 718.96,
+  "text": "We have proved by contradiction the statement of the theorem, okay, very clean and simple proof."
+ },
+ {
+  "t0": 718.96,
+  "t1": 749.16,
+  "text": "So theorem 1 and 2 imply the following: G has a negative cycle if and only if"
+ },
+ {
+  "t0": 751.92,
+  "t1": 778.4,
+  "text": "there exist an edge (u, v) such that delta (u) plus weight of (u, v) is less than delta (v). This is the first mathematical property and what is the implication of this mathematical property?"
+ },
+ {
+  "t0": 778.4,
+  "t1": 801.84,
+  "text": "If G has a negative cycle then the delta (u) and delta (v) and all are not related by any equation, okay. There is no specific relation, one as an upper bound, some of the neighbors may have larger value, some of them have a smaller value and it could be anything."
+ },
+ {
+  "t0": 801.84,
+  "t1": 824.48,
+  "text": "So we are not able to say precisely anything about the values delta (v). What would you generally expect? Just a common sense requirement. If (u v) is an edge,"
+ },
+ {
+  "t0": 824.48,
+  "t1": 848.16,
+  "text": "if s is a vertex suppose this is a shortest path. If this is a shortest path and if this is a last edge how would you have reached u. Just a common sense thinking, you will not wander"
+ },
+ {
+  "t0": 848.16,
+  "t1": 865.4,
+  "text": "around and reach u. The way in which you would reach u from s must be a shortest one, ideally this is what you would expect, so you would expect a kind of a relation where"
+ },
+ {
+  "t0": 865.4,
+  "t1": 890.44,
+  "text": "you have something like delta (u) plus weight of (u, v) is equal to delta (v) kind of a relation. And if this is a shortest one if you reach any other way, right, suppose"
+ },
+ {
+  "t0": 890.44,
+  "t1": 910.4,
+  "text": "you reach from some other vertex, some u dash, even if you have taken a shortest path to u dash, that path is not shortest path, it is longer than that, therefore you"
+ },
+ {
+  "t0": 910.4,
+  "t1": 939.16,
+  "text": "would expect delta (u dash) plus w (u, v) is greater than or equal to delta (v), right. If you reach v in any other way that will define a longer path, but if you reach via u that is"
+ },
+ {
+  "t0": 939.16,
+  "t1": 955.68,
+  "text": "going to define the shortest path. Any other way is going to be longer, therefore this will be the shortest. It is a kind of intuition. This is what we would want,"
+ },
+ {
+  "t0": 955.68,
+  "t1": 977.8,
+  "text": "right. In other words we would want something like, intuitively we want something like delta"
+ },
+ {
+  "t0": 977.8,
+  "t1": 1000.32,
+  "text": "(u) plus weight of (u, v) is greater than or equal to delta (v) for all (u, v) in , any last edge."
+ },
+ {
+  "t0": 1000.32,
+  "t1": 1022.88,
+  "text": "for all (u,v) belongs to E And there exist an edge (u, v) such that delta (u) plus weight of (u, v) is exactly delta (v),"
+ },
+ {
+  "t0": 1022.88,
+  "t1": 1052.8,
+  "text": "This what we would intuitively want. If this is the case then we can write something like delta (v) equal to minimum over (u, v) belong to E such that delta (u) plus weight of (u, v)."
+ },
+ {
+  "t0": 1052.8,
+  "t1": 1083.44,
+  "text": "Calculate all these values, take the minimum you will get delta (v). Pictorially suppose this is v and from u1 there is an edge, from u2 there is an edge, from u3 there is an edge. For u1 calculate this, for u2 you calculate this and for u3 you, for every incoming edge. Assuming that I have the information related to"
+ },
+ {
+  "t0": 1083.44,
+  "t1": 1110.0,
+  "text": "the shortest path, the distance to the neighbors, then I can find the distance, the shortest, weight of the shortest path to v because it is just going to be the minimum. This is intuition, right. This is what ideally we would like to have. I mean if it is there then we can kind"
+ },
+ {
+  "t0": 1110.0,
+  "t1": 1130.16,
+  "text": "of proceed but that is not going to happen if G a negative cycle. If G has a negative cycle you can see that there are edges for which this kind of inequalities do not hold good, right."
+ },
+ {
+  "t0": 1130.16,
+  "t1": 1160.56,
+  "text": "Therefore, we are going to work only with graph that do not have negative cycle, okay. If G has a negative cycle then even if I have the information about all the shortest paths to the neighbor, that is not enough to find the shortest path to v. In other words I have v,"
+ },
+ {
+  "t0": 1160.56,
+  "t1": 1188.32,
+  "text": "I have some u1, I have information delta (u1), I have u2 and I have delta (u2) this information. Like this I may have several neighbors and I may have information about them still that is"
+ },
+ {
+  "t0": 1188.32,
+  "t1": 1212.48,
+  "text": "not enough to find delta (v). A shortest path from s to v must have a last edge ending in v, it should be one of these edges (u1, v) or (u2, v) or (u3,v) one of the edges must be there the"
+ },
+ {
+  "t0": 1212.48,
+  "t1": 1237.16,
+  "text": "last edge. However, none of these edges are helpful in finding the shortest path. Because if G has a negative edge we do not have any inequalities, we do not have a specific relation,"
+ },
+ {
+  "t0": 1237.16,
+  "t1": 1258.6,
+  "text": "okay. Therefore, if G has a negative cycle we are unable to determine the weight of the shortest path in terms of the weight of the shortest path of its neighbors, okay."
+ },
+ {
+  "t0": 1259.6,
+  "t1": 1286.72,
+  "text": "So, we assume that G has no negative cycles. In fact, we can show that no efficient algorithm is"
+ },
+ {
+  "t0": 1286.72,
+  "t1": 1306.44,
+  "text": "likely to exist if G has a negative cycle. If G has negative cycle then finding the shortest paths and shortest path distances is NP complete, it is a very hard problem alright. We have no way"
+ },
+ {
+  "t0": 1306.44,
+  "t1": 1326.24,
+  "text": "of solving them efficiently. NP complete means there is no hope that we will be able to find a polynomial time algorithm for it. Therefore the assumption that G has no"
+ },
+ {
+  "t0": 1326.24,
+  "t1": 1348.52,
+  "text": "negative cycle is becoming important even from the complexity theory point of view, okay. So, what are the immediate consequences of assuming that G has no negative cycle?"
+ },
+ {
+  "t0": 1349.64,
+  "t1": 1378.44,
+  "text": "If G has no negative cycles, one, contrapositive of theorem 1 is true. That means"
+ },
+ {
+  "t0": 1382.48,
+  "t1": 1408.44,
+  "text": "for every edge, for all (u v) in E, delta (u), plus weight of (u v) is greater than or equal to delta (v). A property that we were looking for is true,"
+ },
+ {
+  "t0": 1409.24,
+  "t1": 1438.64,
+  "text": "okay. The second most important property that, if G has no negative cycle, there exists an edge (u"
+ },
+ {
+  "t0": 1438.64,
+  "t1": 1465.92,
+  "text": "v) such that delta (v) is in fact equal to delta (u) plus weight of (u v). This property alone is not enough, they all provide the upper bound, delta (v) is smaller than these quantities, but what is the exact one? It is smaller than all these quantities,"
+ },
+ {
+  "t0": 1465.92,
+  "t1": 1493.2,
+  "text": "one of them is equal, therefore it is the minimum of these kind of quantities, right. That is the conclusion we get the moment we prove this. So this is the next important theorem, if G has no negative cycles then there exist an edge (u v) such that,"
+ },
+ {
+  "t0": 1493.2,
+  "t1": 1523.32,
+  "text": "delta (v) equal to delta (u) plus, is a statement of the theorem. So if G has no negative cycles, the contrapositive implies these inequalities but they provide only an upper bound, this does not give still a formula. In order to have a formula we need one more result. In other words if G has no negative cycle we are going to"
+ },
+ {
+  "t0": 1523.32,
+  "t1": 1539.68,
+  "text": "show that there exist an edge (u v) such that delta (v) equal to delta (u) plus w (u v). We will see the proof of this theorem in our next session thank you."
+ }
+]

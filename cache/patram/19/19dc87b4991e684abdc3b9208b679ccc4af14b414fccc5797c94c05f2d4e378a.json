@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Sustainable Agricultural Practices\"}",
+ "finish": "stop",
+ "seconds": 3.52,
+ "usage": {
+  "prompt_tokens": 2503,
+  "total_tokens": 2518,
+  "completion_tokens": 15,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: agricultural practices and watershed management lecture topics list\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "16aa1aa4311b14068fbe20794f6420ed2f5db351d4f64d3dced387ac2ee3fc4e"
+ ],
+ "at": "2026-12-26T02:55:27+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0316,
+   "top": [
+    [
+     "{\"",
+     -0.0316
+    ],
+    [
+     "```",
+     -3.6236
+    ],
+    [
+     "{\n",
+     -5.7857
+    ],
+    [
+     "true",
+     -7.942
+    ],
+    [
+     "[\"",
+     -8.1842
+    ],
+    [
+     "\"",
+     -9.2232
+    ],
+    [
+     "null",
+     -9.7701
+    ],
+    [
+     "false",
+     -9.9732
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0014,
+   "top": [
+    [
+     "shown",
+     -0.0014
+    ],
+    [
+     "Shown",
+     -7.0678
+    ],
+    [
+     " shown",
+     -8.521
+    ],
+    [
+     "show",
+     -8.6147
+    ],
+    [
+     "sh",
+     -10.3491
+    ],
+    [
+     "seen",
+     -10.4585
+    ],
+    [
+     "answer",
+     -11.1147
+    ],
+    [
+     "shows",
+     -12.0053
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.041
+    ],
+    [
+     ")\":",
+     -15.1113
+    ],
+    [
+     "\":\"",
+     -15.4004
+    ],
+    [
+     "\\\":",
+     -15.5176
+    ],
+    [
+     "':",
+     -16.1504
+    ],
+    [
+     " true",
+     -16.2285
+    ],
+    [
+     "”:",
+     -16.5566
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0196,
+   "top": [
+    [
+     " true",
+     -0.0196
+    ],
+    [
+     " false",
+     -3.9585
+    ],
+    [
+     " \"",
+     -8.398
+    ],
+    [
+     "true",
+     -10.1167
+    ],
+    [
+     " null",
+     -11.2886
+    ],
+    [
+     " True",
+     -12.2183
+    ],
+    [
+     " [\"",
+     -12.898
+    ],
+    [
+     " yes",
+     -13.0621
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0011,
+   "top": [
+    [
+     ",",
+     -0.0011
+    ],
+    [
+     "}",
+     -6.8104
+    ],
+    [
+     ",\"",
+     -12.2089
+    ],
+    [
+     "}\n",
+     -14.0057
+    ],
+    [
+     " \"",
+     -14.5917
+    ],
+    [
+     "<|im_end|>",
+     -14.9354
+    ],
+    [
+     "}\n\n",
+     -15.1776
+    ],
+    [
+     ".",
+     -15.5761
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.343
+    ],
+    [
+     " line",
+     -14.3899
+    ],
+    [
+     "<|im_end|>",
+     -14.5383
+    ],
+    [
+     " \"_",
+     -14.7024
+    ],
+    [
+     " null",
+     -14.9524
+    ],
+    [
+     " ",
+     -15.0227
+    ],
+    [
+     " \".",
+     -15.554
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.2226
+    ],
+    [
+     " line",
+     -13.2304
+    ],
+    [
+     "the",
+     -13.4882
+    ],
+    [
+     "Line",
+     -13.5585
+    ],
+    [
+     "lines",
+     -15.1367
+    ],
+    [
+     "text",
+     -15.1601
+    ],
+    [
+     "l",
+     -15.3554
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.0698
+    ],
+    [
+     " null",
+     -14.7808
+    ],
+    [
+     ")\":",
+     -15.4917
+    ],
+    [
+     "**:",
+     -15.9526
+    ],
+    [
+     "”:",
+     -15.9839
+    ],
+    [
+     "\",",
+     -16.4761
+    ],
+    [
+     " \":",
+     -16.648
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0149,
+   "top": [
+    [
+     " \"",
+     -0.0149
+    ],
+    [
+     " null",
+     -4.291
+    ],
+    [
+     " [\"",
+     -6.9688
+    ],
+    [
+     " {\"",
+     -10.3594
+    ],
+    [
+     " \"\"",
+     -10.9922
+    ],
+    [
+     " \"(",
+     -11.1797
+    ],
+    [
+     " \"\\\"",
+     -11.3906
+    ],
+    [
+     " ",
+     -11.5391
+    ]
+   ]
+  },
+  {
+   "token": "S",
+   "logprob": -0.6563,
+   "top": [
+    [
+     "S",
+     -0.6563
+    ],
+    [
+     "W",
+     -0.7555
+    ],
+    [
+     "waters",
+     -5.294
+    ],
+    [
+     "A",
+     -6.6788
+    ],
+    [
+     "B",
+     -7.8233
+    ],
+    [
+     " Waters",
+     -8.3155
+    ],
+    [
+     "Water",
+     -8.3624
+    ],
+    [
+     "The",
+     -8.4522
+    ]
+   ]
+  },
+  {
+   "token": "ustainable",
+   "logprob": -0.0101,
+   "top": [
+    [
+     "ustainable",
+     -0.0101
+    ],
+    [
+     "UST",
+     -4.7041
+    ],
+    [
+     "ust",
+     -7.1807
+    ],
+    [
+     "ustain",
+     -9.4307
+    ],
+    [
+     "ustainability",
+     -10.1494
+    ],
+    [
+     " sustainable",
+     -10.876
+    ],
+    [
+     "US",
+     -11.4775
+    ],
+    [
+     "ST",
+     -11.6338
+    ]
+   ]
+  },
+  {
+   "token": " Agricultural",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " Agricultural",
+     -0.0001
+    ],
+    [
+     " Agriculture",
+     -9.7701
+    ],
+    [
+     " agricultural",
+     -10.5123
+    ],
+    [
+     " Agricult",
+     -11.6138
+    ],
+    [
+     " Agr",
+     -12.2701
+    ],
+    [
+     " ",
+     -12.2935
+    ],
+    [
+     " Ag",
+     -13.5669
+    ],
+    [
+     "gricult",
+     -14.1841
+    ]
+   ]
+  }
+ ]
+}

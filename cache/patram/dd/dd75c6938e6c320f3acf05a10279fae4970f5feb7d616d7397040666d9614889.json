@@ -1,0 +1,20 @@
+{
+ "text": "For every edge <math>e</math>, say <math>e = \\{u, v\\}</math>\n\n- Remove <math>e</math> from <math>G</math>\n- add vertices <math>u'</math> & <math>v'</math> and\nconnect <math>u'</math> to <math>u</math> & <math>v'</math> to <math>v</math>.\n\n→ gives graph <math>G_e</math>\n\nFeed <math>G_e</math> to an alg for HP.\n\nIf this alg says <u>YES</u> for any <math>e</math> output <u>YES</u>",
+ "finish": "stop",
+ "seconds": 14.85,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 565,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0481d443f8cfecd11719c84cb2d97926ab7837371d103f799cb4441cbdfaefb2"
+ ],
+ "at": "2026-12-25T20:05:29+0000"
+}

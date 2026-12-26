@@ -1,0 +1,20 @@
+{
+ "text": "GATE-ME Q&A\nSet-2 Year-2022, Q-50\n\nQ.60\nA rigid tank of volume of 8 m³ is being filled up with air from a pipeline connected through a valve. Initially the valve is closed and the tank is assumed to be completely evacuated. The air pressure and temperature inside the pipeline are maintained at 600 kPa and 306 K, respectively. The filling of the tank begins by opening the valve and the process ends when the tank pressure is equal to the pipeline pressure. During the filling process, heat loss to the surrounding is 1000 kJ. The specific heats of air at constant pressure and at constant volume are 1.005 kJ/kg.K and 0.718 kJ/kg.K, respectively. Neglect changes in kinetic energy and potential energy.\n\nThe final temperature of the tank after the completion of the filling process is _______ K (round off to the nearest integer).\n\nmass balance\n\\[\n\\left(\\frac{dm}{dt}\\right)_{cv} = \\dot{m}_{i} - \\dot{m}_{o}\n\\]\n\nenergy balance\n\\[\n\\left(\\frac{du}{dt}\\right)_{cv} = \\dot{m}_{i}h_{i} + Q - W - \\dot{m}_{o}h_{o}\n\\]\n\\[\n= \\dot{m}_{i}c_{v}T_{2} = \\dot{m}_{i}c_{p}T_{i} - 1000\n\\]\n\nReference: Basic Thermodynamics by Prof.S.K. Som, Department of Mechanical Engineering, IIT Kharagpur.\n\n[unclear]",
+ "finish": "stop",
+ "seconds": 49.72,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1645,
+  "completion_tokens": 366,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a5586509821ede10898e5bc8c7cd787684aa48e969d90c69b5f7cbde976d5bd9"
+ ],
+ "at": "2026-12-26T03:21:44+0000"
+}

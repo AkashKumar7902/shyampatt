@@ -1,0 +1,20 @@
+{
+ "text": "IPSEC (IP Security)\n- Longstanding effort to secure the IP layer\n  - Adds confidentiality, integrity/authenticity\n- IPSEC operation:\n  - Keys are set up for communicating host pairs\n  - Communication becomes more connection-oriented\n  - Header and trailer added to protect IP packets\n\nTunnel Mode\nNew IP header\nESP header\nOld IP header\nTCP header\nPayload + padding\nAuthentication (HMAC)\n\nAuthenticated\nEncrypted\n\nIntroduction to Computer Networks\n11",
+ "finish": "stop",
+ "seconds": 12.75,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 809,
+  "completion_tokens": 101,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e7a55d807ebe8252b7e1a42f19df7f92f178ca4273aefc093bb0c90182538457"
+ ],
+ "at": "2026-12-25T21:30:44+0000"
+}

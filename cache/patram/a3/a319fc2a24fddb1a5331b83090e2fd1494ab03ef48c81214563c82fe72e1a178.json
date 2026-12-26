@@ -1,0 +1,20 @@
+{
+ "text": "<u>Continuity Equation:</u>\n\n<math display=\"block\">\\frac{\\partial n}{\\partial t} = \\frac{1}{q} \\nabla \\cdot J_n + \\frac{\\partial n}{\\partial t} \\Big|_{R-G} + \\frac{\\partial n}{\\partial t} \\Big|_{\\text{Other processes}}</math>\n\n<math display=\"block\">\\frac{\\partial p}{\\partial t} = -\\frac{1}{q} \\nabla \\cdot J_p + \\frac{\\partial p}{\\partial t} \\Big|_{R-G} + \\frac{\\partial p}{\\partial t} \\Big|_{\\text{Other processes}}</math>\n\nMinimality Diffusion equation\n\n<math display=\"block\">\\frac{\\partial \\Delta n p}{\\partial t} = D_n \\frac{\\partial^2 \\Delta n p}{\\partial x^2} - \\frac{\\Delta n p}{\\tau_n} + g_{ph}</math>\n\n<math display=\"block\">\\frac{\\partial \\Delta p n}{\\partial t} = D_p \\frac{\\partial^2 \\Delta p n}{\\partial x^2} - \\frac{\\Delta p n}{\\tau_p} + g_{ph}</math>\n\nPoisson's Equation\n\n<math display=\"block\">\\nabla \\cdot \\mathbf{E} = \\frac{\\rho}{\\epsilon}</math>\n\nnot resistivity\nis charge density\n\n<math display=\"block\">\\rho = q(p - n + N_{D^+} - N_{A^-})</math>\n\n7 / 20",
+ "finish": "stop",
+ "seconds": 120.87,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3169,
+  "completion_tokens": 349,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "394a7e463cf38def8755ba198138a29b8c3b6eb92d7c9fef7bbe078cd5d60073"
+ ],
+ "at": "2026-12-25T20:45:56+0000"
+}

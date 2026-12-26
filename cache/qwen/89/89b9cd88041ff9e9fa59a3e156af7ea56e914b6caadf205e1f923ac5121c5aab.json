@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board in Markdown format:\n\n```\n\\textbf{Method of Joints}\n\n\\begin{tikzpicture}\n    \\draw (0,0) -- (4,0) node[midway, above] {$F_1$};\n    \\draw (4,0) -- (4,4) node[midway, right] {$B$};\n    \\draw (4,4) -- (0,4) node[midway, left] {$A_x$};\n    \\draw (0,4) -- (0,0) node[midway, below] {$C$};\n    \\draw (0,0) -- (2,2) node[midway, right] {$D$};\n    \\draw (2,2) -- (4,0) node[midway, below] {$F_2$};\n    \\draw (2,2) -- (2,0) node[midway, below] {$D_y$};\n\\end{tikzpicture}\n\n\\begin{tikzpicture}\n    \\draw[->] (0,0) -- (3,1) node[midway, right] {$F_{AB}$};\n    \\draw[->] (0,0) -- (3,-1) node[midway, right] {$F_{AC}$};\n    \\draw (0,0) circle (0.1);\n    \\node at (0,0) [above] {$A$};\n    \\node at (0,0) [right] {$A_x$};\n    \\node at (0,0) [below] {$A_y$};\n\\end{tikzpicture}\n```",
+ "finish": "stop",
+ "seconds": 38.75,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1615,
+  "completion_tokens": 352,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3c2c0bc66f867a23a39fa9a5277daf93fe1d8457cd5f809e56f05ca14130808d"
+ ],
+ "at": "2026-12-25T22:16:56+0000"
+}

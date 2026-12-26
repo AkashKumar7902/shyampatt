@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": false,\n  \"line\": null\n}\n```",
+ "finish": "stop",
+ "seconds": 1.66,
+ "usage": {
+  "prompt_tokens": 1290,
+  "total_tokens": 1309,
+  "completion_tokens": 19,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: example of real valued function that is not a polynomial function, sine\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "5cdaf888c9ce519a4eb97f9e20b4e0c1ab480e6bff90d5b66d9474f84f23234a"
+ ],
+ "at": "2026-12-25T23:04:36+0000"
+}

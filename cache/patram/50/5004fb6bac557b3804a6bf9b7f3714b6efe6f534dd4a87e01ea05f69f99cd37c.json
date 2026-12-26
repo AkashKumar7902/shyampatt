@@ -1,0 +1,20 @@
+{
+ "text": "$$25 = 100 \\, I_B \\times 2 \\, k + 100 \\, I_B \\times 50$$\n$$= I_B (7000 + 3000) \\Rightarrow I_B = \\frac{25}{10000} = 0.25 \\, \\text{mA}$$\n$$I_E = 100 \\, I_B = 25 \\, \\text{mA}$$\nNow check the assumption.\nOur assumption was the voltage across the Zener diode\nis less than Zener voltage (given as $V_Z$ in question)\nVoltage across the Zener diode\n$$= V_{BE} + I_E \\times 10 = 0.7 \\, \\text{V} + 25 \\times 10 = 2.5 \\, \\text{V}$$\n$$2.5 < V_Z \\rightarrow \\text{the voltage across the Zener diode is}$$\n$$100\\% \\text{ than its Breakdown voltage}$$\nSo our assumption was correct.\nThe answer $I_E = 25 \\, \\text{mA}$",
+ "finish": "stop",
+ "seconds": 72.32,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2258,
+  "completion_tokens": 238,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0f1d31f24ebf521d085fc56005d46672ac9d53500cdb6e308128e0ecbd708111"
+ ],
+ "at": "2026-12-26T02:05:31+0000"
+}

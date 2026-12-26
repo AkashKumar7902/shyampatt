@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.19,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2023,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: capacitor voltage just after switch opens, same as just before, 5 volt\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "f5253e81482154d941865dd21460bf8dc4f32c6ff86693eb24b86a5560687660"
+ ],
+ "at": "2026-12-25T23:50:10+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.1014,
+   "top": [
+    [
+     "NOT",
+     -0.1014
+    ],
+    [
+     "V",
+     -2.6868
+    ],
+    [
+     "10",
+     -4.2786
+    ],
+    [
+     "5",
+     -5.6536
+    ],
+    [
+     "C",
+     -6.2357
+    ],
+    [
+     "Not",
+     -6.5989
+    ],
+    [
+     "1",
+     -6.7552
+    ],
+    [
+     "The",
+     -7.0169
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.6207
+    ],
+    [
+     " on",
+     -11.6597
+    ],
+    [
+     " OR",
+     -11.9801
+    ],
+    [
+     " AT",
+     -12.4488
+    ],
+    [
+     " ONE",
+     -12.5035
+    ],
+    [
+     " AN",
+     -12.7457
+    ],
+    [
+     " UP",
+     -13.0582
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " THIS",
+     -0.0001
+    ],
+    [
+     "THIS",
+     -10.7862
+    ],
+    [
+     " this",
+     -11.5518
+    ],
+    [
+     " This",
+     -12.0831
+    ],
+    [
+     " THE",
+     -12.4815
+    ],
+    [
+     "This",
+     -13.419
+    ],
+    [
+     " THESE",
+     -13.5518
+    ],
+    [
+     "_this",
+     -13.8018
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.681
+    ],
+    [
+     " BO",
+     -11.0873
+    ],
+    [
+     " Board",
+     -12.5716
+    ],
+    [
+     "_BOARD",
+     -12.7748
+    ],
+    [
+     "_board",
+     -12.8841
+    ],
+    [
+     " board",
+     -13.1029
+    ],
+    [
+     " BOOK",
+     -13.4545
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0017,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0017
+    ],
+    [
+     "\n\n",
+     -6.4167
+    ],
+    [
+     ".",
+     -10.6628
+    ],
+    [
+     " —",
+     -10.7409
+    ],
+    [
+     " (",
+     -11.5847
+    ],
+    [
+     "\n",
+     -11.6628
+    ],
+    [
+     "  \n",
+     -12.9284
+    ],
+    [
+     "</",
+     -13.28
+    ]
+   ]
+  }
+ ]
+}

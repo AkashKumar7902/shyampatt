@@ -1,0 +1,20 @@
+{
+ "text": "Socket API (3)\n\n<table><tr><th>Primitive</th><th>Meaning</th></tr><tr><td>SOCKET</td><td>Create a new communication endpoint</td></tr><tr><td>BIND</td><td>Associate a local address with a socket</td></tr><tr><td>LISTEN</td><td>Announce willingness to accept connections; give queue size</td></tr><tr><td>ACCEPT</td><td>Passively establish an incoming connection</td></tr><tr><td>CONNECT</td><td>Actively attempt to establish a connection</td></tr><tr><td>SEND</td><td>Send some data over the connection</td></tr><tr><td>RECEIVE</td><td>Receive some data from the connection</td></tr><tr><td>CLOSE</td><td>Release the connection</td></tr></table>\n\nCSE 461 University of Washington\n\n7",
+ "finish": "stop",
+ "seconds": 31.83,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1414,
+  "completion_tokens": 209,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d426dc0a33a8f13155315b6c4f87b84cf7e6f4daafb3ffd44f31a12b7e856496"
+ ],
+ "at": "2026-12-25T20:16:20+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$U_w = c x^m$$\n\n$$\n\\begin{aligned}\nn &= \\sqrt{y U_w x} \\\\\n&= \\sqrt{c y \\cdot x \\frac{m+1}{2}} \\\\\n&= \\sqrt{c y} \\cdot x \\frac{m+1}{2} \\\\\n\\frac{dn}{dx} &= \\sqrt{c y} \\cdot \\left(\\frac{m+1}{2}\\right) x \\frac{m-1}{2} \\\\\n\\frac{x}{n} \\frac{dn}{dx} &= \\frac{x}{\\sqrt{c y} \\cdot x \\frac{m+1}{2}} \\cdot \\sqrt{c y} \\cdot \\left(\\frac{m+1}{2}\\right) x \\frac{m-1}{2} \\\\\n&= \\left(\\frac{m+1}{2}\\right)\n\\end{aligned}\n$$\n```",
+ "finish": "stop",
+ "seconds": 36.22,
+ "usage": {
+  "prompt_tokens": 2441,
+  "total_tokens": 2647,
+  "completion_tokens": 206,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0fff3fdcf5bf5eff06f48749ed6d42ab2d900521521ef872427907b0b353a648"
+ ],
+ "at": "2026-12-25T20:38:33+0000"
+}

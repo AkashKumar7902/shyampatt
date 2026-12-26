@@ -1,0 +1,136 @@
+{
+ "text": "FAB",
+ "finish": "stop",
+ "seconds": 6.61,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2018,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: compression member force direction on pin, towards or away from it\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "74ebd952d1ae038e6ab831f3bed2e4fcca29d23316a1a7d75d15a08554b00121"
+ ],
+ "at": "2026-12-25T23:35:35+0000",
+ "first_tokens": [
+  {
+   "token": "F",
+   "logprob": -0.9926,
+   "top": [
+    [
+     "F",
+     -0.9926
+    ],
+    [
+     "",
+     -1.395
+    ],
+    [
+     "NOT",
+     -1.7524
+    ],
+    [
+     "D",
+     -2.2013
+    ],
+    [
+     "AB",
+     -4.8471
+    ],
+    [
+     "A",
+     -5.2436
+    ],
+    [
+     "Not",
+     -5.308
+    ],
+    [
+     "Compression",
+     -5.4057
+    ]
+   ]
+  },
+  {
+   "token": "AB",
+   "logprob": -1.4803,
+   "top": [
+    [
+     "AB",
+     -1.4803
+    ],
+    [
+     "2",
+     -1.5023
+    ],
+    [
+     "1",
+     -1.6927
+    ],
+    [
+     "_",
+     -2.6947
+    ],
+    [
+     "y",
+     -2.8939
+    ],
+    [
+     "_D",
+     -3.4584
+    ],
+    [
+     "_AB",
+     -3.6049
+    ],
+    [
+     "₂",
+     -3.6342
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0483,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0483
+    ],
+    [
+     ",",
+     -4.0019
+    ],
+    [
+     "\n",
+     -4.5038
+    ],
+    [
+     " F",
+     -4.7753
+    ],
+    [
+     "  \n",
+     -7.0058
+    ],
+    [
+     " and",
+     -7.0683
+    ],
+    [
+     " D",
+     -7.0722
+    ],
+    [
+     " →",
+     -7.3534
+    ]
+   ]
+  }
+ ]
+}

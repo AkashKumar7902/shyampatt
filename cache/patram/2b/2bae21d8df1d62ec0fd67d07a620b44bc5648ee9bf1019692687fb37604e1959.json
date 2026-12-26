@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Maintenance phase consumes maximum effort.\"}",
+ "finish": "stop",
+ "seconds": 9.56,
+ "usage": {
+  "prompt_tokens": 2883,
+  "total_tokens": 2900,
+  "completion_tokens": 17,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: why classical waterfall model cannot be used in real projects\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "88dda69d5cead6a6eda6139a6142a606801061d5f4ef362034e283bac3b6934d"
+ ],
+ "at": "2026-12-25T23:37:33+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0527,
+   "top": [
+    [
+     "{\"",
+     -0.0527
+    ],
+    [
+     "```",
+     -3.3027
+    ],
+    [
+     "{\n",
+     -4.5723
+    ],
+    [
+     "false",
+     -6.5527
+    ],
+    [
+     "null",
+     -6.8809
+    ],
+    [
+     "true",
+     -7.9746
+    ],
+    [
+     "\"",
+     -8.5332
+    ],
+    [
+     "{",
+     -8.7285
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -7.0182
+    ],
+    [
+     "show",
+     -8.276
+    ],
+    [
+     " shown",
+     -8.362
+    ],
+    [
+     "sh",
+     -9.9948
+    ],
+    [
+     "seen",
+     -10.4479
+    ],
+    [
+     "answer",
+     -10.9401
+    ],
+    [
+     "shows",
+     -11.6745
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.8601
+    ],
+    [
+     ":",
+     -13.8914
+    ],
+    [
+     "\":\"",
+     -14.8054
+    ],
+    [
+     ")\":",
+     -14.9929
+    ],
+    [
+     "\\\":",
+     -15.6335
+    ],
+    [
+     "':",
+     -16.0007
+    ],
+    [
+     "”:",
+     -16.5164
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.4694,
+   "top": [
+    [
+     " true",
+     -0.4694
+    ],
+    [
+     " false",
+     -0.983
+    ],
+    [
+     " \"",
+     -8.2799
+    ],
+    [
+     " null",
+     -9.2409
+    ],
+    [
+     "true",
+     -10.1549
+    ],
+    [
+     "false",
+     -10.483
+    ],
+    [
+     " True",
+     -12.069
+    ],
+    [
+     " False",
+     -12.3815
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0012,
+   "top": [
+    [
+     ",",
+     -0.0012
+    ],
+    [
+     "}",
+     -6.7061
+    ],
+    [
+     ",\"",
+     -11.7842
+    ],
+    [
+     "}\n",
+     -14.1748
+    ],
+    [
+     " \"",
+     -14.9483
+    ],
+    [
+     "<|im_end|>",
+     -15.0108
+    ],
+    [
+     "}\n\n",
+     -15.1201
+    ],
+    [
+     ".",
+     -15.3936
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -12.6582
+    ],
+    [
+     " \"_",
+     -14.1035
+    ],
+    [
+     " \"(",
+     -14.1191
+    ],
+    [
+     " line",
+     -14.416
+    ],
+    [
+     "<|im_end|>",
+     -14.6973
+    ],
+    [
+     " \".",
+     -15.3379
+    ],
+    [
+     " ",
+     -15.4316
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -12.9754
+    ],
+    [
+     " line",
+     -13.5066
+    ],
+    [
+     "Line",
+     -13.6629
+    ],
+    [
+     "the",
+     -14.0223
+    ],
+    [
+     "lines",
+     -14.8269
+    ],
+    [
+     "text",
+     -15.4051
+    ],
+    [
+     "l",
+     -15.4051
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.0381
+    ],
+    [
+     " null",
+     -14.7959
+    ],
+    [
+     ")\":",
+     -15.8272
+    ],
+    [
+     "**:",
+     -16.2803
+    ],
+    [
+     "”:",
+     -16.3506
+    ],
+    [
+     " \":",
+     -16.4912
+    ],
+    [
+     "\">",
+     -16.6631
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.116,
+   "top": [
+    [
+     " \"",
+     -0.116
+    ],
+    [
+     " null",
+     -2.5369
+    ],
+    [
+     " \"-",
+     -3.5321
+    ],
+    [
+     " [\"",
+     -8.0848
+    ],
+    [
+     " \"(",
+     -9.2606
+    ],
+    [
+     " \"\\\"",
+     -9.3543
+    ],
+    [
+     " \"--",
+     -9.3778
+    ],
+    [
+     " -",
+     -9.5731
+    ]
+   ]
+  },
+  {
+   "token": "Maintenance",
+   "logprob": -1.0547,
+   "top": [
+    [
+     "Maintenance",
+     -1.0547
+    ],
+    [
+     "Among",
+     -1.291
+    ],
+    [
+     "Testing",
+     -1.5566
+    ],
+    [
+     "–",
+     -2.9668
+    ],
+    [
+     "Ph",
+     -3.061
+    ],
+    [
+     "Development",
+     -4.9814
+    ],
+    [
+     "ph",
+     -5.1914
+    ],
+    [
+     "testing",
+     -5.3564
+    ]
+   ]
+  },
+  {
+   "token": " phase",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " phase",
+     -0.0001
+    ],
+    [
+     "phase",
+     -11.4947
+    ],
+    [
+     " Phase",
+     -11.5884
+    ],
+    [
+     " ",
+     -11.8306
+    ],
+    [
+     "\"}",
+     -11.9634
+    ],
+    [
+     " phases",
+     -12.3072
+    ],
+    [
+     "-phase",
+     -12.6978
+    ],
+    [
+     " and",
+     -13.4322
+    ]
+   ]
+  },
+  {
+   "token": " consumes",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " consumes",
+     -0.0002
+    ],
+    [
+     " consum",
+     -9.1643
+    ],
+    [
+     "consum",
+     -10.2268
+    ],
+    [
+     " consumed",
+     -10.6721
+    ],
+    [
+     " Consum",
+     -11.7893
+    ],
+    [
+     " consume",
+     -11.8206
+    ],
+    [
+     " consumers",
+     -11.8987
+    ],
+    [
+     "Consum",
+     -12.0706
+    ]
+   ]
+  }
+ ]
+}

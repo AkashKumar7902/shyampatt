@@ -1,0 +1,20 @@
+{
+ "text": "Shooting Method - L8(7/11)\n\nThe 2nd order equation is split into two 1st order ODEs\n\n\\[\n\\frac{d \\theta}{d \\eta} = \\theta' \\quad \\text{with} \\quad \\theta(0) = 1 \\quad (\\text{known})\n\\]\n(7)\n\n\\[\n\\frac{d \\theta'}{d \\eta} = \\theta'' = -Pr \\left[ \\frac{(m+1)}{2} t \\theta' - \\gamma f' \\theta + 2 Ec (f')^2 \\right]\n\\]\nwith \\(\\theta'(0)\\) (unknown)\n(8)\n\nSolution of Velocity Boundary Layer gives \\(f, f', f''\\)\n\nThen, \\(\\theta'(0)\\) is guessed and the two equations are solved by R-K method from \\(\\eta = 0\\) to \\(\\eta_{max}\\).\n\nAt each iteration, BC \\(\\theta(\\eta_{max}) \\rightarrow 0\\) is checked.\n\nIf NOT satisfied, \\(\\theta'(0)\\) is revised\n\nMarch 26, 2010\n9 / 33",
+ "finish": "stop",
+ "seconds": 32.42,
+ "usage": {
+  "prompt_tokens": 385,
+  "total_tokens": 638,
+  "completion_tokens": 253,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8f99bbff50b62fc5f35af936c8dbda189ad2fab25c866d1bc7ba4a945fbfe508"
+ ],
+ "at": "2026-12-25T22:00:03+0000"
+}

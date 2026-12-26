@@ -1,0 +1,326 @@
+{
+ "text": "L dI/dt + R",
+ "finish": "stop",
+ "seconds": 4.78,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2026,
+  "completion_tokens": 8,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: how to start differential equation for inductor, capacitor and resistor connected in series\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "8c721e2bd2481bfee474b257ca6cc8786801710bce7d4e22407ee4f14981ab08"
+ ],
+ "at": "2026-12-25T23:37:50+0000",
+ "first_tokens": [
+  {
+   "token": "L",
+   "logprob": -0.2847,
+   "top": [
+    [
+     "L",
+     -0.2847
+    ],
+    [
+     "NOT",
+     -1.9216
+    ],
+    [
+     "LC",
+     -2.4723
+    ],
+    [
+     "LR",
+     -5.9225
+    ],
+    [
+     "LTR",
+     -6.1491
+    ],
+    [
+     "OCR",
+     -6.6491
+    ],
+    [
+     "d",
+     -7.5397
+    ],
+    [
+     "Not",
+     -7.5436
+    ]
+   ]
+  },
+  {
+   "token": " d",
+   "logprob": -0.1001,
+   "top": [
+    [
+     " d",
+     -0.1001
+    ],
+    [
+     " (",
+     -3.1646
+    ],
+    [
+     " di",
+     -3.8413
+    ],
+    [
+     "d",
+     -4.9859
+    ],
+    [
+     " *",
+     -5.1948
+    ],
+    [
+     "(d",
+     -5.8804
+    ],
+    [
+     " DI",
+     -6.2944
+    ],
+    [
+     " \\",
+     -6.3413
+    ]
+   ]
+  },
+  {
+   "token": "I",
+   "logprob": -0.0023,
+   "top": [
+    [
+     "I",
+     -0.0023
+    ],
+    [
+     " I",
+     -6.2884
+    ],
+    [
+     "/d",
+     -9.2767
+    ],
+    [
+     "",
+     -9.8548
+    ],
+    [
+     "\\",
+     -10.5814
+    ],
+    [
+     "İ",
+     -10.9252
+    ],
+    [
+     "L",
+     -11.5111
+    ],
+    [
+     "",
+     -11.5267
+    ]
+   ]
+  },
+  {
+   "token": "/d",
+   "logprob": -0.1718,
+   "top": [
+    [
+     "/d",
+     -0.1718
+    ],
+    [
+     " /",
+     -2.5624
+    ],
+    [
+     " dt",
+     -2.9062
+    ],
+    [
+     "\n",
+     -4.1776
+    ],
+    [
+     "/",
+     -5.0409
+    ],
+    [
+     " \n",
+     -7.9042
+    ],
+    [
+     "dt",
+     -7.9862
+    ],
+    [
+     " over",
+     -8.0175
+    ]
+   ]
+  },
+  {
+   "token": "t",
+   "logprob": -0.0004,
+   "top": [
+    [
+     "t",
+     -0.0004
+    ],
+    [
+     "T",
+     -8.1801
+    ],
+    [
+     " t",
+     -9.5238
+    ],
+    [
+     "tt",
+     -12.4496
+    ],
+    [
+     "т",
+     -12.5043
+    ],
+    [
+     "I",
+     -12.6684
+    ],
+    [
+     "x",
+     -12.9574
+    ],
+    [
+     "τ",
+     -13.0902
+    ]
+   ]
+  },
+  {
+   "token": " +",
+   "logprob": -0.0026,
+   "top": [
+    [
+     " +",
+     -0.0026
+    ],
+    [
+     "+",
+     -6.9459
+    ],
+    [
+     "<|im_end|>",
+     -7.4225
+    ],
+    [
+     " ",
+     -7.7662
+    ],
+    [
+     " R",
+     -8.6178
+    ],
+    [
+     " =",
+     -8.8444
+    ],
+    [
+     "\n",
+     -10.5866
+    ],
+    [
+     "",
+     -10.9381
+    ]
+   ]
+  },
+  {
+   "token": " R",
+   "logprob": -0.4291,
+   "top": [
+    [
+     " R",
+     -0.4291
+    ],
+    [
+     " RI",
+     -1.1304
+    ],
+    [
+     " Ri",
+     -4.9591
+    ],
+    [
+     " RE",
+     -5.1114
+    ],
+    [
+     " IR",
+     -5.5489
+    ],
+    [
+     " RL",
+     -6.5684
+    ],
+    [
+     " RC",
+     -6.7872
+    ],
+    [
+     " I",
+     -7.463
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.495,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.495
+    ],
+    [
+     " I",
+     -1.2419
+    ],
+    [
+     " =",
+     -2.6752
+    ],
+    [
+     " E",
+     -5.14
+    ],
+    [
+     " +",
+     -5.2494
+    ],
+    [
+     " ",
+     -6.6596
+    ],
+    [
+     "l",
+     -6.8431
+    ],
+    [
+     " V",
+     -6.9096
+    ]
+   ]
+  }
+ ]
+}

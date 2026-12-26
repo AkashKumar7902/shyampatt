@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# LCR series circuit\n\n$$\n\\frac{dI}{dt} + RI + \\frac{1}{C} \\int_{-\\infty}^{t} dt' I(t')\n$$\n\n$$\n(-i\\omega L + R - \\frac{1}{i\\omega C}) \\tilde{I}(t) = \\tilde{I}(\\omega) = Y(\\omega) \\tilde{V}(\\omega)\n$$\n\n$$\n\\frac{i\\omega}{L(\\omega^2 + \\frac{R}{L}i\\omega - \\frac{1}{LC})}\n$$\n\nNPTEL\n```",
+ "finish": "stop",
+ "seconds": 31.23,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2103,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "d92be0f1668964b30a94124338c5a0435cd0d93430f9e0d2be6d9cda1a121252"
+ ],
+ "at": "2026-12-25T21:04:48+0000"
+}

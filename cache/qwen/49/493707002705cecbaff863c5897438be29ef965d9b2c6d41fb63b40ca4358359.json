@@ -1,0 +1,20 @@
+{
+ "text": "Solution\n\nNet flux = $\\iint \\vec{D} \\cdot d\\vec{A}$ = $\\iint \\vec{D} \\cdot d\\vec{A}$\n\n= $\\iint [\\rho \\cos^2 \\phi \\hat{a}_\\rho + z^2 \\sin^2 \\phi \\hat{a}_\\phi] \\cdot (\\rho d\\phi dz) \\hat{a}_\\rho$\n\n= $\\iint (\\rho \\cos^2 \\phi) \\cdot (\\rho d\\phi dz)$\n\n= $\\iint \\rho^2 \\cos^2 \\phi d\\phi dz$ $[\\rho = 3]$ = $9 \\iint \\frac{\\cos^2 \\phi}{2} d\\phi dz$\n\n= $9 \\left( \\int_{0}^{2\\pi} \\cos^2 \\phi d\\phi \\right) \\left( \\int_{z=0}^{2} dz \\right)$\n\n= $9 \\times \\int_{0}^{2\\pi} \\left(\\frac{1 - \\cos 2\\phi}{2}\\right) d\\phi \\cdot \\int_{z=0}^{2} dz$\n\n= $\\frac{9}{2} \\times 2\\pi \\times 2$ = $18\\pi$ = $56.54$ $\\leftarrow$ Net flux",
+ "finish": "stop",
+ "seconds": 24.07,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1580,
+  "completion_tokens": 301,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b182d57947d795e0f2faf81cfa6b191ab55f3cc757349443ac52445f00d94f07"
+ ],
+ "at": "2026-12-26T03:13:19+0000"
+}

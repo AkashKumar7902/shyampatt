@@ -1,0 +1,20 @@
+{
+ "text": "Question 19\n\nGATE 2021 | EC | Question 19\n\nConsider the circuit shown in the figure. The value of \\( V_0 \\) (round off to one decimal place) is ________ V\n\nNPTEL Video reference: Lecture - 3 KCL, KVL & Network Analysis by Prof. S.C.Dutta Roy, IIT Delhi\n\n\\[\n\\begin{aligned}\n&I_B = 6 + 2 = 8 \\text{ mA} \\\\\n&4 \\text{mA} \\\\\n&6 \\text{mA} \\\\\n&2 \\text{mA} \\\\\n&V_0 \\\\\n&1 \\text{k}\\Omega \\\\\n&1 \\text{k}\\Omega \\\\\n&1 \\text{k}\\Omega \\\\\n&1 \\text{k}\\Omega \\\\\n&\\text{By KCL @ node A} \\rightarrow (6 \\text{m}) + (4 \\text{m}) = \\frac{V_0}{1 \\text{k}\\Omega} + \\frac{V_0}{1 \\text{k}\\Omega} + (8 \\text{m}) \\\\\n&\\Rightarrow 2 \\text{mA} = \\frac{2 V_0}{1 \\text{k}\\Omega}\n\\end{aligned}\n\\]",
+ "finish": "stop",
+ "seconds": 28.87,
+ "usage": {
+  "prompt_tokens": 2157,
+  "total_tokens": 2424,
+  "completion_tokens": 267,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "2f82ca358ccb702bb401e8c85693abb696989d524ea1367b441a6733088feb10"
+ ],
+ "at": "2026-12-26T02:56:18+0000"
+}

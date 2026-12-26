@@ -1,0 +1,20 @@
+{
+ "text": "Spanning Tree Algorithm (3)\n\n• Details:\n\t– Each switch initially believes it is the root of the tree\n\t– Each switch sends periodic updates to neighbors with:\n\t\t• Its address, address of the root, and distance (in hops) to root\n\t– Switches favors ports with shorter distances to lowest root\n\t\t• Uses lowest address as a tie for distances\n\nHi, I'm <u>C</u>, the root is <u>A</u>, it's <u>2</u> hops away\n\nor (C, A, 2)\n\n<img alt=\"Diagram of two switches, C and A, connected by a single link. A speech bubble from switch C contains the text 'Hi, I'm C, the root is A, it's 2 hops away'.\"/>\n\nThe diagram shows two switches, labeled 'C' and 'A', connected by a single horizontal line representing a network link. A pink speech bubble originates from the top of switch 'C' and contains the text: \"Hi, I'm C, the root is A, it's 2 hops away\". To the right of the speech bubble, the text \"(C, A, 2)\" is displayed.\n\nCSE 461 University of Washington\n\n12",
+ "finish": "stop",
+ "seconds": 25.58,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1466,
+  "completion_tokens": 261,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e48abd435d2e4934044ee30087054051ad9961cf55450adc44d156c68c9d6d31"
+ ],
+ "at": "2026-12-25T20:14:33+0000"
+}

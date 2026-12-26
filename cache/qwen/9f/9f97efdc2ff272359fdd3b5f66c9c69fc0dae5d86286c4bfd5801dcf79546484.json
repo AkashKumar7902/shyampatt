@@ -1,0 +1,20 @@
+{
+ "text": "```\nPEP = 25\nADP = 25\nPyruvate = 50\nATP = 50\n\n\\varphi = \\frac{(50)(50)}{(25)(25)} = \\frac{2500}{625} = 4\n\n\\Delta G = \\Delta G^o + RT \\ln \\varphi\n\n\\Delta G = -31.4 + 8.315 \\times 10^{-3} \\times 310 \\times \\ln(4)\n\n= -31.4 + 2.57 \\times 1.38\n\n= -31.4 + 3.52\n\n\\Delta G = -27.8 kJ mol^-1\n\n37°C\n\nK = 37 + 273\n\n= 310\n```",
+ "finish": "stop",
+ "seconds": 22.1,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1473,
+  "completion_tokens": 194,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "889039f9cea7fe16dc524837f9116a987bc22d279e62592730a9a61171e58e89"
+ ],
+ "at": "2026-12-26T02:55:44+0000"
+}

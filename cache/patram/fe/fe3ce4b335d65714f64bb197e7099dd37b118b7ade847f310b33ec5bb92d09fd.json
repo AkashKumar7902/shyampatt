@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2021 | MT | Question 54\nGATE PORTAL\nNPTEL\n\nQ.54\nNickel undergoes isothermal oxidation at 800 K for a duration of 400 s resulting in a weight gain of 2 mg cm$^{-2}$. The weight gain (mg cm$^{-2}$) after a duration of 1600 s is: ________ (round off to nearest integer).\nAssume: Weight gain is proportional to square root of time.\n\nSolution:\n$T = 800$ K (Isothermal)\n$t_1 = 400$ s, $W_1 = 2$ mg cm$^{-2}$\n$t_2 = 1600$ s, $W_2 = ?$ (mg cm$^{-2}$)\n$W \\propto \\sqrt{t} \\Rightarrow W = K\\sqrt{t}$ ($K =$ constant)\n$\\frac{W_1}{W_2} = \\frac{K\\sqrt{t_1}}{K\\sqrt{t_2}}$\n$\\Rightarrow \\frac{W_1}{W_2} = \\sqrt{\\frac{t_1}{t_2}}$\n$\\Rightarrow W_2 = W_1 \\sqrt{\\frac{t_2}{t_1}} = 2 \\sqrt{\\frac{1600}{400}} = 4$ mg cm$^{-2}$\n$W_2 = 4$ mg cm$^{-2}$",
+ "finish": "stop",
+ "seconds": 88.3,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2329,
+  "completion_tokens": 309,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7e07255e8a0bca94a2ed0fd9afeb13a5cf8ba6963b831b6771b3cff757e9dc83"
+ ],
+ "at": "2026-12-26T01:08:21+0000"
+}

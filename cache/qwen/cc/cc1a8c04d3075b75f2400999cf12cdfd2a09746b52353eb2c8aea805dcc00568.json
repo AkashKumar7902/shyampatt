@@ -1,0 +1,20 @@
+{
+ "text": "Here is the handwritten content from the image, converted to LaTeX:\n\n```latex\n\\gamma = \\frac{n}{2x} = \\sqrt{\\frac{n}{2x}}\n\n\\left[ u_{0}f' \\right] \\left[ \\theta \\frac{\\partial \\gamma}{\\partial x} \\right] - \\left[ f \\cdot \\sqrt{u_{0}x} \\cdot \\frac{\\partial u_{0}}{\\partial x} + f \\frac{\\partial \\gamma}{\\partial x} \\theta \\sqrt{u_{0}x} \\right]\n\n\\left[ u_{0}f' \\right] \\left[ \\sigma' \\frac{\\partial \\gamma}{\\partial x} \\right] - \\left[ f \\sigma' u_{0} \\cdot \\frac{\\partial \\gamma}{\\partial x} + f \\right]\n```\n\nThis LaTeX code should render the mathematical expressions as they appear in the image.",
+ "finish": "stop",
+ "seconds": 28.57,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 628,
+  "completion_tokens": 204,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "da2ede0a7f22c5e0e01e488399bae6deebed8517daca05672a7eb014636e68be"
+ ],
+ "at": "2026-12-25T21:54:37+0000"
+}

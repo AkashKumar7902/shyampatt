@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.env
+data/lectures/*/video.*
+data/lectures/*/frames_raw/
+data/bench/raw/
+.modal.toml
+node_modules/
+build/
+
+# Frames of the GATE solution videos: 72 MB, rebuilt by scripts/gate.py; scoring needs only their hashes
+data/gate/frames/**/*.jpg
+# page text of a public benchmark: rebuilt by scripts/run_tesseract_baseline.py, not republished
+cache/bench/vidore_v3_pharma/tesseract_pages.json

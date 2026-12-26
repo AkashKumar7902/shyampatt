@@ -1,0 +1,20 @@
+{
+ "text": "Sliding Window – Retransmissions\n\n• Go-Back-N sender uses a single timer to detect losses\n\t– On timeout, resends buffered packets starting at LAR+1\n• Selective Repeat sender uses a timer per unacked segment to detect losses\n\t– On timeout for segment, resend it\n\t– Hope to resend fewer segments\n\n<img alt=\"A man with glasses and a purple shirt speaking.\"/>A photograph of a man with short, light-colored hair and glasses, wearing a purple collared shirt. He is looking slightly downwards and to the right, as if speaking. The background is a plain, light-colored wall with a white door visible on the left.\n\nCSE 461 University of Washington\n\n16",
+ "finish": "stop",
+ "seconds": 25.3,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1354,
+  "completion_tokens": 149,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "edcb48deedd7a3fc11c74393317744026e280b263d8577bfb8d45a17fe658322"
+ ],
+ "at": "2026-12-25T20:18:09+0000"
+}

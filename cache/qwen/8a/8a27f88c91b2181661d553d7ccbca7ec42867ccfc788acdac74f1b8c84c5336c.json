@@ -1,0 +1,20 @@
+{
+ "text": "Link-State Setting\n\nNodes compute their forwarding table in the same distributed setting as for distance vector:\n\n1. Nodes know only the cost to their neighbors; not the topology\n2. Nodes can talk only to their neighbors using messages\n3. All nodes run the same algorithm concurrently\n4. Nodes/links may fail, messages may be lost\n\nCSE 461 University of Washington\n4",
+ "finish": "stop",
+ "seconds": 6.03,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 789,
+  "completion_tokens": 81,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6b0a620733447218ce16e80a4e4aff20bb8b1e8e9220f3749866eefe70ad2a53"
+ ],
+ "at": "2026-12-25T21:27:56+0000"
+}

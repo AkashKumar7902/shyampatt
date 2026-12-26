@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\nPage Width\n\nB I\n\n<u>Example</u> : Si Calculate conductivity\n\nI Intrinsic Si at RT\n\n<math display=\"block\">\\sigma = g(n_i \\times \\mu_n + p_i \\times \\mu_p)</math>\n\n<math display=\"block\">= 1.6 \\times 10^{-19} (10^{10} \\times 1360 + 10^{10} \\times 460)</math>\n\n<math display=\"block\">= 2000 \\times 10^{-9} \\Omega \\cdot \\text{cm} \\approx \\frac{2 \\times 10^{-6} \\Omega \\cdot \\text{cm}}{n}</math>\n\nII Extrinsic Si : <math>N_D = 10^{15} / \\text{cm}^3 = n</math>\n\n<math display=\"block\">p = n_i^2 / n = 10^5 / \\text{cm}^3</math>\n\n<math display=\"block\">\\sigma_{ex} = g(10^{15} \\times 1360 + 10^5 \\times 460)</math>\n\n<math display=\"block\">= 10^5 \\times \\sigma_{in}</math>\n\n9 / 20",
+ "finish": "stop",
+ "seconds": 70.27,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3090,
+  "completion_tokens": 270,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9c0a27bfde04c263652d05f3a58d17cd3ad8ccd10c73d705f3ce2b44965b59de"
+ ],
+ "at": "2026-12-25T20:40:45+0000"
+}

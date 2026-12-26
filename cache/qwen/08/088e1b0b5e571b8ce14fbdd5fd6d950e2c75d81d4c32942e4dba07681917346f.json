@@ -1,0 +1,20 @@
+{
+ "text": "RL circuit: example\n\nR1 = 10 Ω\nR2 = 40 Ω\nL = 0.8 H\nt0 = 0\nt1 = 0.1 s\n\nFor t0 < t < t1, i(t) = 1 - exp(-t/τ) Amp.\nConsider t > t1.\ni(t1+) = i(t1-) = 1 - e^-1 = 0.632 A (Note: t1/τ = 1).\ni(∞) = 0 A.\n\nIn reality, V_s changes at t = t1,\nand we need to work out the solution for t > t1 separately.",
+ "finish": "stop",
+ "seconds": 13.0,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1372,
+  "completion_tokens": 148,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "57c8d4431e52bd6c5ae1379e71a69d069dd7c1d29019d4641b98c7e950712ee4"
+ ],
+ "at": "2026-12-25T22:16:56+0000"
+}

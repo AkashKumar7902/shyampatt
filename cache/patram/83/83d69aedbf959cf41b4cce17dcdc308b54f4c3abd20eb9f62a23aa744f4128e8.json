@@ -1,0 +1,20 @@
+{
+ "text": "<math display=\"block\">\\frac{-\\hbar^2}{2m} \\nabla^2 \\psi(\\vec{r}) = \\varepsilon \\psi(\\vec{r}) \\rightarrow \\text{Born-Von Karman Boundary Conditions.}</math>\n\n<math display=\"block\">\\begin{cases} \\psi(x+l, y, z) = \\psi(x, y, z) \\\\ \\psi(x, y+l, z) = \\psi(x, y, z) \\\\ \\psi(x, y, z+l) = \\psi(x, y, z) \\end{cases}</math>\n\n<img alt=\"A hand-drawn diagram of a sphere with a red wavy line representing a boundary condition. The wavy line is tangent to the sphere at several points, illustrating the periodic boundary conditions for the wave function.\"/>\n\nsolution <math>\\rightarrow</math> <math>\\psi_k(\\vec{r}) = \\frac{1}{\\sqrt{V}} e^{jk \\cdot \\vec{r}}</math>\n\n<math display=\"block\">\\varepsilon = \\frac{\\hbar^2}{2m} \\vec{k} \\cdot \\vec{k} = \\frac{\\hbar^2}{2m} k</math>\n\n<math display=\"block\">\\vec{k} = k_x \\hat{x} + k_y \\hat{y} + k_z \\hat{z}</math>\n\n1 / 20",
+ "finish": "stop",
+ "seconds": 41.91,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1302,
+  "completion_tokens": 304,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15b727703de20f4cd6a6b68d734a744b7f044b7235e49e31f1f6de247b83fb42"
+ ],
+ "at": "2026-12-25T20:35:19+0000"
+}

@@ -1,0 +1,136 @@
+{
+ "text": "K=R",
+ "finish": "stop",
+ "seconds": 3.8,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2018,
+  "completion_tokens": 3,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: can two different polynomials give same function over an infinite field\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "f260786500488c58c78d4b493ea62863e73677bdd07be66b17333dd15ec591ad"
+ ],
+ "at": "2026-12-25T23:49:53+0000",
+ "first_tokens": [
+  {
+   "token": "K",
+   "logprob": -0.5668,
+   "top": [
+    [
+     "K",
+     -0.5668
+    ],
+    [
+     "R",
+     -2.3818
+    ],
+    [
+     "NOT",
+     -2.6825
+    ],
+    [
+     "In",
+     -2.9394
+    ],
+    [
+     "IR",
+     -3.0754
+    ],
+    [
+     "",
+     -3.4814
+    ],
+    [
+     "t",
+     -3.5512
+    ],
+    [
+     "k",
+     -4.2641
+    ]
+   ]
+  },
+  {
+   "token": "=R",
+   "logprob": -0.704,
+   "top": [
+    [
+     "=R",
+     -0.704
+    ],
+    [
+     " =",
+     -1.29
+    ],
+    [
+     "=",
+     -1.4887
+    ],
+    [
+     "=r",
+     -8.2211
+    ],
+    [
+     "\\R",
+     -8.4946
+    ],
+    [
+     "=\\",
+     -8.6508
+    ],
+    [
+     "=F",
+     -8.6664
+    ],
+    [
+     "={",
+     -8.7016
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.8049,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.8049
+    ],
+    [
+     " IR",
+     -1.4218
+    ],
+    [
+     "\n",
+     -2.0007
+    ],
+    [
+     "  \n",
+     -3.6755
+    ],
+    [
+     " ",
+     -3.6813
+    ],
+    [
+     " R",
+     -3.7575
+    ],
+    [
+     " →",
+     -3.8259
+    ],
+    [
+     "   ",
+     -4.488
+    ]
+   ]
+  }
+ ]
+}

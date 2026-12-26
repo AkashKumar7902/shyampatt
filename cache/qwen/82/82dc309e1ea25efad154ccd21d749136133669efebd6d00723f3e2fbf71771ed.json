@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board in LaTeX:\n\n```latex\n\\[\nS = \\bigcap H_i\n\\]\n\n\\[\na x + b y = \\alpha\n\\]\n\n\\[\nc x + d y = \\beta\n\\]\n\n\\[\na x_1 + b y_1 = \\alpha\n\\]\n\n\\[\na x_2 + b y_2 = \\alpha\n\\]\n\n\\[\n\\begin{bmatrix}\na & b \\\\\ny_1 - y_2\n\\end{bmatrix}\n\\begin{bmatrix}\nx_1 - x_2\n\\end{bmatrix} = 0\n\\]\n\n\\[\n\\text{Hyperplanes}\n\\]\n\n\\[\nH_i \\text{ is described by a normal}\n\\]\n\n\\[\n\\text{and a bias.}\n\\]\n```\n\nThe equations and text on the board have been transcribed to LaTeX format.",
+ "finish": "stop",
+ "seconds": 14.65,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1455,
+  "completion_tokens": 192,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "971c662204371762de8da7b37f04cd401fb80c510aeddf6ee112b38e1585289d"
+ ],
+ "at": "2026-12-26T02:09:46+0000"
+}

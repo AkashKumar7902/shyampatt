@@ -1,0 +1,20 @@
+{
+ "text": "Defn. $R$ is said to be a regular expression (in short RE) if $R$ has one of the following forms.\n\n| Regexp | Language | Comment |\n|---|---|---|\n| $\\phi$ | $\\{\\}$ | |\n| $\\epsilon$ | $\\{\\epsilon\\}$ | |\n| $a$ | $\\{a\\}$ | |\n| $R_1 R_2$ | $L(R_1) L(R_2)$ | |\n| $R_1 \\cdot R_2$ | $L(R_1) \\cdot L(R_2)$ | |\n| $R_1^*$ | $(L(R_1))^*$ | |\n| $(R_1)$ | $L(R_1)$ | |\n\nNote.\n- For every regular exp. $R$ there is a unique lang $L(R)$ corresponding to it.\n- Conversely is not true.",
+ "finish": "stop",
+ "seconds": 59.34,
+ "usage": {
+  "prompt_tokens": 2004,
+  "total_tokens": 2195,
+  "completion_tokens": 191,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "374950a4fb4ef4958921b4c7b23708c97f752965358470bbd9a31419cd30db6d"
+ ],
+ "at": "2026-12-26T01:31:17+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "The text on the blackboard is as follows:\n\n```\nLanguages in text editor\nand strings,\nregex design.\nregular exp.\n\nExp\nLanguages\n∅\n{ε}\n{0,}\n{ε}\n{0,01}\n{ε, 1, 11, 111, ...}\n{0 01, 011, 0111, ...}\n\nfollowing\nRegexp Language Comment\n∅\nε\na\na ∈ Σ\n\nR1 ∪ R2\nR1 · R2\nR1*\n(R1)\nL(R1) ∪ L(R2)\nL(R1) · L(R2)\n(L(R1))*\nL(R1)\n```",
+ "finish": "stop",
+ "seconds": 14.63,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1375,
+  "completion_tokens": 151,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "9f7bac402a5659ce658472c08c680a1dac104651c89364e703e7581ec11bc36a"
+ ],
+ "at": "2026-12-26T02:15:02+0000"
+}

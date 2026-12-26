@@ -1,0 +1,20 @@
+{
+ "text": "GATE 2021 | MT | Question 54\n\nQ.54 Nickel undergoes isothermal oxidation at \\(800 \\, \\text{K}\\) for a duration of \\(400 \\, \\text{s}\\), resulting in a weight gain of \\(2 \\, \\text{mg cm}^{-2}\\). The weight gain (\\(\\text{mg cm}^{-2}\\)) after a duration of \\(1600 \\, \\text{s}\\) is: ________ (round off to nearest integer).\n\nAssume: Weight gain is proportional to square root of time.\n\nSolution:\n\n\\[\nT = 800 \\, \\text{K} \\quad (\\text{Isothermal})\n\\]\n\n\\[\nt_1 = 400 \\, \\text{s}, \\quad w_1 = 2 \\, \\text{mg cm}^{-2}\n\\]\n\n\\[\nt_2 = 1600 \\, \\text{s}, \\quad w_2 = ? \\, (\\text{mg cm}^{-2})\n\\]\n\n\\[\nw \\propto \\sqrt{t} \\quad \\Rightarrow \\quad w = K \\sqrt{t} \\quad (K = \\text{constant})\n\\]\n\n\\[\n\\frac{w_1}{w_2} = \\frac{K \\sqrt{t_1}}{K \\sqrt{t_2}}\n\\]\n\n\\[\n\\Rightarrow \\frac{w_1}{w_2} = \\sqrt{\\frac{t_1}{t_2}} \\quad \\Rightarrow \\quad w_2 = w_1 \\sqrt{\\frac{t_2}{t_1}} = 2 \\sqrt{\\frac{1600}{400}} = 4 \\, \\text{mg cm}^{-2}\n\\]\n\n\\[\nw_2 = 4 \\, \\text{mg cm}^{-2}\n\\]",
+ "finish": "stop",
+ "seconds": 48.87,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1690,
+  "completion_tokens": 411,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "7e07255e8a0bca94a2ed0fd9afeb13a5cf8ba6963b831b6771b3cff757e9dc83"
+ ],
+ "at": "2026-12-26T03:01:12+0000"
+}

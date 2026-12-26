@@ -1,0 +1,20 @@
+{
+ "text": "<u>Generalized RBF.</u>\n\n© GET\nI.I.T.-KGP\n\n<math>m_i</math> : Hidden neurons\n\nApproximate solution to <math>\\boxed{m_i \\leq N}</math> regularization problem.\n\n<math display=\"block\">F(\\vec{x}) = \\sum_{i=1}^{m_i} w_i \\phi_i(\\vec{x})</math>\n\nwhere, <math>\\{\\phi_i(\\vec{x}) \\mid i = 1, 2, \\dots, m_i\\}</math> is a new set of basis functions which are linearly independent.\n\nWith RBF in mind, we set\n\n<math display=\"block\">\\phi_i(\\vec{x}) = G(\\|\\vec{x} - \\vec{x}_i\\|), \\quad i = 1, 2, \\dots, m_i</math>",
+ "finish": "stop",
+ "seconds": 24.19,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 954,
+  "completion_tokens": 186,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4484704944297ea8098f8391a56324a36d975b80d9c954a549457009ffce41d2"
+ ],
+ "at": "2026-12-25T20:09:16+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "the $z_1$ and $z_2$ are standard normal variables.\n\nTheir correlation is\n\n$$f = \\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{\\mathrm{Var}(X)}\\sqrt{\\mathrm{Var}(Y)}} = \\frac{14}{4 \\cdot 5} = 0.7$$\n\nHence, $P(X > 2, Y > 2) = P(z_1 > 0, z_2 > 0)$\n\nFor a standard bivariate normal distribution with\ncorrelation $f$, using the quadrant probability formula\n\n$$P(z_1 > 0, z_2 > 0) = \\frac{1}{4} + \\frac{1}{2\\pi} \\sin^{-1}(f)$$",
+ "finish": "stop",
+ "seconds": 55.5,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2188,
+  "completion_tokens": 168,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4391adf8aa157e60c9adc57988bc59f3322abbec7f38e99d3fd29ef8c62fb688"
+ ],
+ "at": "2026-12-26T02:48:10+0000"
+}

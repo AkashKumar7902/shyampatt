@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Examine alternate solution strategies in terms of:\"}",
+ "finish": "stop",
+ "seconds": 8.63,
+ "usage": {
+  "prompt_tokens": 2883,
+  "total_tokens": 2903,
+  "completion_tokens": 20,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: on what basis are alternative solutions compared in feasibility study\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "467e0ad7fd0ce32f8fc435dc493080626e302efc07284f58f83b82f8156b79c9"
+ ],
+ "at": "2026-12-25T23:29:44+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0534,
+   "top": [
+    [
+     "{\"",
+     -0.0534
+    ],
+    [
+     "```",
+     -3.1335
+    ],
+    [
+     "{\n",
+     -4.8835
+    ],
+    [
+     "true",
+     -8.5241
+    ],
+    [
+     "[\"",
+     -8.821
+    ],
+    [
+     "{",
+     -9.8991
+    ],
+    [
+     "The",
+     -10.1803
+    ],
+    [
+     "\"",
+     -10.2897
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0018,
+   "top": [
+    [
+     "shown",
+     -0.0018
+    ],
+    [
+     "Shown",
+     -6.826
+    ],
+    [
+     "show",
+     -8.2284
+    ],
+    [
+     " shown",
+     -8.3768
+    ],
+    [
+     "answer",
+     -10.1502
+    ],
+    [
+     "sh",
+     -10.2596
+    ],
+    [
+     "seen",
+     -10.744
+    ],
+    [
+     "shows",
+     -11.6112
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.6695
+    ],
+    [
+     ")\":",
+     -14.9351
+    ],
+    [
+     "\":\"",
+     -15.4351
+    ],
+    [
+     "\\\":",
+     -15.4664
+    ],
+    [
+     "':",
+     -16.0601
+    ],
+    [
+     " true",
+     -16.232
+    ],
+    [
+     "”:",
+     -16.7476
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0052,
+   "top": [
+    [
+     " true",
+     -0.0052
+    ],
+    [
+     " false",
+     -5.2923
+    ],
+    [
+     " \"",
+     -9.6048
+    ],
+    [
+     "true",
+     -10.4485
+    ],
+    [
+     " null",
+     -12.6204
+    ],
+    [
+     " True",
+     -12.7532
+    ],
+    [
+     " [\"",
+     -14.4173
+    ],
+    [
+     " yes",
+     -14.5344
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0003,
+   "top": [
+    [
+     ",",
+     -0.0003
+    ],
+    [
+     "}",
+     -8.0755
+    ],
+    [
+     ",\"",
+     -12.2318
+    ],
+    [
+     "}\n",
+     -14.6849
+    ],
+    [
+     " \"",
+     -15.0052
+    ],
+    [
+     "}\n\n",
+     -15.9818
+    ],
+    [
+     "<|im_end|>",
+     -15.9974
+    ],
+    [
+     ".",
+     -15.9974
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.8762
+    ],
+    [
+     " line",
+     -14.9465
+    ],
+    [
+     " \"_",
+     -15.4309
+    ],
+    [
+     "<|im_end|>",
+     -15.5012
+    ],
+    [
+     " \"$",
+     -16.1418
+    ],
+    [
+     "=\"",
+     -16.2434
+    ],
+    [
+     " \".",
+     -16.3606
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     " line",
+     -13.6333
+    ],
+    [
+     "Line",
+     -13.8521
+    ],
+    [
+     "label",
+     -13.9067
+    ],
+    [
+     "the",
+     -14.2896
+    ],
+    [
+     "lines",
+     -14.938
+    ],
+    [
+     "page",
+     -15.3677
+    ],
+    [
+     "text",
+     -15.6802
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.2671
+    ],
+    [
+     ")\":",
+     -15.9546
+    ],
+    [
+     "”:",
+     -16.6733
+    ],
+    [
+     " \":",
+     -16.7046
+    ],
+    [
+     "**:",
+     -16.8765
+    ],
+    [
+     "':",
+     -17.0327
+    ],
+    [
+     "\">",
+     -17.064
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0032,
+   "top": [
+    [
+     " \"",
+     -0.0032
+    ],
+    [
+     " null",
+     -6.0291
+    ],
+    [
+     " [\"",
+     -8.2635
+    ],
+    [
+     " \"-",
+     -8.3767
+    ],
+    [
+     " \"\\\"",
+     -9.8377
+    ],
+    [
+     " ",
+     -10.3924
+    ],
+    [
+     " \"(",
+     -10.4939
+    ],
+    [
+     " {\"",
+     -10.5564
+    ]
+   ]
+  },
+  {
+   "token": "Ex",
+   "logprob": -0.4391,
+   "top": [
+    [
+     "Ex",
+     -0.4391
+    ],
+    [
+     "resources",
+     -1.6276
+    ],
+    [
+     "cost",
+     -3.1179
+    ],
+    [
+     "Exam",
+     -3.1728
+    ],
+    [
+     "•",
+     -3.8517
+    ],
+    [
+     "ex",
+     -4.1833
+    ],
+    [
+     "resource",
+     -4.8161
+    ],
+    [
+     "in",
+     -5.8454
+    ]
+   ]
+  },
+  {
+   "token": "amine",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "amine",
+     -0.0001
+    ],
+    [
+     "plain",
+     -10.15
+    ],
+    [
+     "amination",
+     -11.2047
+    ],
+    [
+     " am",
+     -11.8922
+    ],
+    [
+     "mine",
+     -13.5718
+    ],
+    [
+     "aminer",
+     -13.8297
+    ],
+    [
+     " examine",
+     -14.0406
+    ],
+    [
+     "amin",
+     -14.2515
+    ]
+   ]
+  },
+  {
+   "token": " alternate",
+   "logprob": -0.0063,
+   "top": [
+    [
+     " alternate",
+     -0.0063
+    ],
+    [
+     " alternative",
+     -5.0924
+    ],
+    [
+     "alternate",
+     -10.7214
+    ],
+    [
+     " alter",
+     -11.2135
+    ],
+    [
+     " a",
+     -11.9948
+    ],
+    [
+     " ",
+     -12.026
+    ],
+    [
+     " alternating",
+     -12.2682
+    ],
+    [
+     "Alternate",
+     -12.4167
+    ]
+   ]
+  }
+ ]
+}

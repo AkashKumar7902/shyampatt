@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\n\\frac{\\partial T}{\\partial x} &= \\frac{2}{\\partial x} \\left[ T_0 + \\theta (T_w - T_0) \\right] \\\\\n&= (T_w - T_0) \\frac{\\partial \\theta}{\\partial x} + \\theta \\frac{\\partial T_w}{\\partial x} \\\\\n\\frac{\\partial T}{\\partial y} &= \\frac{\\partial}{\\partial y} \\left[ T_0 + \\theta (T_w - T_0) \\right] \\\\\n&= (T_w - T_0) \\frac{\\partial \\theta}{\\partial y} \\\\\n\\frac{\\partial T}{\\partial z} &= (T_w - T_0) \\frac{\\partial \\theta}{\\partial z}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\n\\mu \\frac{\\partial T}{\\partial x} + \\nu \\frac{\\partial T}{\\partial y} &= \\lambda \\frac{\\partial T}{\\partial z} \\\\\n+ \\mu \\frac{\\partial}{\\partial x} \\left( \\frac{\\partial T}{\\partial y} \\right) &= \\\\\n(T_w - T_0) \\left[ \\mu \\frac{\\partial \\theta}{\\partial x} + \\nu \\frac{\\partial \\theta}{\\partial y} \\right] \\\\\n+ \\theta \\mu \\frac{\\partial T_w}{\\partial x} &= \\lambda (T_w - T_0) \\\\\n+ \\nu \\frac{\\partial}{\\partial y} \\left( \\frac{\\partial T_w}{\\partial z} \\right) &= \\\\\n\\frac{\\partial T_w}{\\partial x} &= \\frac{\\partial \\theta}{\\partial x}\n\\end{aligned}\n$$\n```",
+ "finish": "stop",
+ "seconds": 55.49,
+ "usage": {
+  "prompt_tokens": 767,
+  "total_tokens": 1162,
+  "completion_tokens": 395,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "624ef167efbbd92b905eae431ac38949818ed1ae6e6659e0bed4e249af3ada12"
+ ],
+ "at": "2026-12-25T20:18:42+0000"
+}

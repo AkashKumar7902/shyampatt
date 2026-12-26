@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image in LaTeX:\n\n```latex\n\\begin{equation}\n\\frac{\\partial^2 \\tau}{\\partial y^2} = C_{TW}\n\\end{equation}\n\n\\begin{equation}\nu \\frac{\\partial \\theta}{\\partial x} + v \\frac{\\partial \\theta}{\\partial y} + \\frac{u \\theta}{G} \\frac{dG}{ds} = \\lambda \\frac{\\partial \\theta}{\\partial y^2} + \\frac{v}{c_p (\\theta - \\theta_0)} \\left( \\frac{\\partial u}{\\partial y} \\right)\n\\end{equation}\n\n[u_f] [\\theta', \\theta]\n```\n\nThis LaTeX code represents the mathematical expressions visible on the whiteboard.",
+ "finish": "stop",
+ "seconds": 24.74,
+ "usage": {
+  "prompt_tokens": 2927,
+  "total_tokens": 3100,
+  "completion_tokens": 173,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3c2e50662bfc2d312e208aa1ca23d3edb589565a7a56dc457fc3850f4d58f561"
+ ],
+ "at": "2026-12-25T21:53:22+0000"
+}

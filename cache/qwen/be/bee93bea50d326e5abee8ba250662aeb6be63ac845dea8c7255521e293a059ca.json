@@ -1,0 +1,20 @@
+{
+ "text": "Here is the handwritten content from the image, transcribed into LaTeX:\n\n```latex\n\\begin{equation}\n\\gamma = \\frac{\\sqrt{u_0}}{\\nu_x}\n\\end{equation}\n\n\\begin{equation}\nL[\\alpha'][\\theta'\\frac{\\partial n}{\\partial x}] - \\left[ \\frac{1}{\\epsilon} \\sqrt{u_0} \\alpha' \\frac{\\partial n}{\\partial x} + f \\alpha' \\frac{\\partial}{\\partial x} \\theta' \\frac{\\sqrt{u_0}}{\\nu_x} \\right]\n\\end{equation}\n\n\\begin{equation}\n\\lambda \\approx \\left[ u_0 \\frac{\\partial}{\\partial x} \\left[ \\theta' \\frac{\\partial n}{\\partial x} \\right] \\right] - \\left[ f \\alpha' \\sqrt{u_0} \\frac{\\partial n}{\\partial x} + f \\theta' \\frac{\\partial}{\\partial x} \\frac{\\sqrt{u_0}}{\\nu_x} \\cdot \\frac{\\partial n}{\\partial x} \\right]\n\\end{equation}\n\n\\begin{equation}\n- f \\alpha' \\sqrt{u_0} \\frac{\\partial n}{\\nu_x} \\frac{\\partial}{\\partial x} + f \\alpha' \\frac{\\partial}{\\partial x} \\frac{\\partial g}{\\partial x} \\cdot \\frac{\\partial^3}{\\partial x^2} (\\theta')\n\\end{equation}\n\n\\begin{equation}\n= \\alpha' \\frac{u_0}{\\nu_x} \\theta'' + \\frac{\\nu_x^3}{\\epsilon (u_0 - \\nu_x)} \\frac{\\partial^3}{\\partial x^2} (\\theta')\n\\end{equation}\n```\n\nThis LaTeX code should render the mathematical expressions as they appear in the image.",
+ "finish": "stop",
+ "seconds": 43.62,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 851,
+  "completion_tokens": 427,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "24f36ed1c001d0aa5492daab056e4b65eab0646be2c4f8bb281e3ee4e1283416"
+ ],
+ "at": "2026-12-25T21:55:20+0000"
+}

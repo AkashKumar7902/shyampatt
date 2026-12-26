@@ -1,0 +1,98 @@
+{
+ "text": "Joint",
+ "finish": "stop",
+ "seconds": 0.61,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2017,
+  "completion_tokens": 2,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: compression member force direction on pin, towards or away from it\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "c2f6234bb38b6fc99d9fff3923512561afd2a9421e3281c4cfa517dd558a2462"
+ ],
+ "at": "2026-12-25T23:44:59+0000",
+ "first_tokens": [
+  {
+   "token": "Joint",
+   "logprob": -1.2866,
+   "top": [
+    [
+     "Joint",
+     -1.2866
+    ],
+    [
+     "T",
+     -1.4155
+    ],
+    [
+     "NOT",
+     -1.5005
+    ],
+    [
+     "C",
+     -3.1889
+    ],
+    [
+     "Not",
+     -3.6821
+    ],
+    [
+     "Compression",
+     -3.686
+    ],
+    [
+     "Ax",
+     -3.7915
+    ],
+    [
+     "compression",
+     -3.9721
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0003,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0003
+    ],
+    [
+     "\n",
+     -10.1674
+    ],
+    [
+     ".",
+     -10.2612
+    ],
+    [
+     " C",
+     -10.5893
+    ],
+    [
+     "\n\n",
+     -10.9643
+    ],
+    [
+     " ",
+     -11.0971
+    ],
+    [
+     " J",
+     -11.519
+    ],
+    [
+     "  \n",
+     -11.5346
+    ]
+   ]
+  }
+ ]
+}

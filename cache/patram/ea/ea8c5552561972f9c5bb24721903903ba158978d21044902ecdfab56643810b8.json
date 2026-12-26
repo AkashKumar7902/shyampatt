@@ -1,0 +1,478 @@
+{
+ "text": "RC circuit: The switch has been closed for a long time and opens at t = 0.",
+ "finish": "stop",
+ "seconds": 3.45,
+ "usage": {
+  "prompt_tokens": 2009,
+  "total_tokens": 2030,
+  "completion_tokens": 21,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Using these conditions, we obtain\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "725a99d73a73776005c610c5c2cfb923629a625c652602ce39596280b64ca4e5"
+ ],
+ "at": "2026-12-25T23:35:05+0000",
+ "first_tokens": [
+  {
+   "token": "RC",
+   "logprob": -0.9478,
+   "top": [
+    [
+     "RC",
+     -0.9478
+    ],
+    [
+     "NOT",
+     -0.9507
+    ],
+    [
+     "AND",
+     -2.1917
+    ],
+    [
+     "t",
+     -3.1848
+    ],
+    [
+     "The",
+     -4.0764
+    ],
+    [
+     "R",
+     -4.5471
+    ],
+    [
+     "v",
+     -5.1761
+    ],
+    [
+     "i",
+     -5.9065
+    ]
+   ]
+  },
+  {
+   "token": " circuit",
+   "logprob": -0.0,
+   "top": [
+    [
+     " circuit",
+     -0.0
+    ],
+    [
+     " circ",
+     -11.2195
+    ],
+    [
+     " Circuit",
+     -11.8602
+    ],
+    [
+     ":",
+     -12.7273
+    ],
+    [
+     " ",
+     -12.7742
+    ],
+    [
+     "ircuit",
+     -13.0008
+    ],
+    [
+     " cir",
+     -13.118
+    ],
+    [
+     " series",
+     -13.2039
+    ]
+   ]
+  },
+  {
+   "token": ":",
+   "logprob": -0.0002,
+   "top": [
+    [
+     ":",
+     -0.0002
+    ],
+    [
+     " :",
+     -9.6048
+    ],
+    [
+     "<|im_end|>",
+     -9.8626
+    ],
+    [
+     ".",
+     -11.6126
+    ],
+    [
+     ";",
+     -11.7688
+    ],
+    [
+     ":\n",
+     -12.3704
+    ],
+    [
+     ",",
+     -12.5188
+    ],
+    [
+     " ",
+     -13.136
+    ]
+   ]
+  },
+  {
+   "token": " The",
+   "logprob": -0.0006,
+   "top": [
+    [
+     " The",
+     -0.0006
+    ],
+    [
+     " ",
+     -7.7289
+    ],
+    [
+     "<|im_end|>",
+     -9.389
+    ],
+    [
+     " the",
+     -9.7875
+    ],
+    [
+     " T",
+     -11.7875
+    ],
+    [
+     " t",
+     -11.8734
+    ],
+    [
+     " This",
+     -12.889
+    ],
+    [
+     " *",
+     -12.8969
+    ]
+   ]
+  },
+  {
+   "token": " switch",
+   "logprob": -0.0,
+   "top": [
+    [
+     " switch",
+     -0.0
+    ],
+    [
+     " sw",
+     -11.3716
+    ],
+    [
+     " ",
+     -12.3091
+    ],
+    [
+     " switches",
+     -12.6138
+    ],
+    [
+     " circuit",
+     -12.7935
+    ],
+    [
+     "switch",
+     -12.8404
+    ],
+    [
+     " switching",
+     -12.9576
+    ],
+    [
+     " switched",
+     -13.2701
+    ]
+   ]
+  },
+  {
+   "token": " has",
+   "logprob": -0.0,
+   "top": [
+    [
+     " has",
+     -0.0
+    ],
+    [
+     " is",
+     -11.104
+    ],
+    [
+     " was",
+     -12.9165
+    ],
+    [
+     " ",
+     -13.229
+    ],
+    [
+     " had",
+     -13.3853
+    ],
+    [
+     " have",
+     -14.1275
+    ],
+    [
+     " h",
+     -14.1978
+    ],
+    [
+     " hasn",
+     -14.479
+    ]
+   ]
+  },
+  {
+   "token": " been",
+   "logprob": -0.0,
+   "top": [
+    [
+     " been",
+     -0.0
+    ],
+    [
+     " be",
+     -11.0667
+    ],
+    [
+     " being",
+     -11.4808
+    ],
+    [
+     " ",
+     -12.1214
+    ],
+    [
+     " has",
+     -12.9495
+    ],
+    [
+     " ben",
+     -13.012
+    ],
+    [
+     "been",
+     -13.0198
+    ],
+    [
+     " bee",
+     -13.0276
+    ]
+   ]
+  },
+  {
+   "token": " closed",
+   "logprob": -0.0,
+   "top": [
+    [
+     " closed",
+     -0.0
+    ],
+    [
+     " close",
+     -11.1348
+    ],
+    [
+     "closed",
+     -12.4942
+    ],
+    [
+     " c",
+     -12.8067
+    ],
+    [
+     " ",
+     -13.1504
+    ],
+    [
+     " cl",
+     -13.4082
+    ],
+    [
+     " opened",
+     -13.4317
+    ],
+    [
+     " closing",
+     -13.4629
+    ]
+   ]
+  },
+  {
+   "token": " for",
+   "logprob": -0.0,
+   "top": [
+    [
+     " for",
+     -0.0
+    ],
+    [
+     " ",
+     -11.897
+    ],
+    [
+     " long",
+     -12.0454
+    ],
+    [
+     " a",
+     -13.7017
+    ],
+    [
+     "for",
+     -13.9751
+    ],
+    [
+     " and",
+     -14.3267
+    ],
+    [
+     " fo",
+     -14.5689
+    ],
+    [
+     " forever",
+     -14.5845
+    ]
+   ]
+  },
+  {
+   "token": " a",
+   "logprob": -0.0,
+   "top": [
+    [
+     " a",
+     -0.0
+    ],
+    [
+     " long",
+     -10.5806
+    ],
+    [
+     " ",
+     -12.8931
+    ],
+    [
+     " an",
+     -14.0572
+    ],
+    [
+     " the",
+     -14.5493
+    ],
+    [
+     "a",
+     -14.7603
+    ],
+    [
+     "\n",
+     -14.9243
+    ],
+    [
+     " awhile",
+     -15.229
+    ]
+   ]
+  },
+  {
+   "token": " long",
+   "logprob": -0.0,
+   "top": [
+    [
+     " long",
+     -0.0
+    ],
+    [
+     " longer",
+     -12.9413
+    ],
+    [
+     " time",
+     -13.0585
+    ],
+    [
+     " while",
+     -13.2851
+    ],
+    [
+     " large",
+     -13.3007
+    ],
+    [
+     " ",
+     -13.3866
+    ],
+    [
+     " lot",
+     -13.6054
+    ],
+    [
+     " l",
+     -13.7695
+    ]
+   ]
+  },
+  {
+   "token": " time",
+   "logprob": -0.0,
+   "top": [
+    [
+     " time",
+     -0.0
+    ],
+    [
+     " ",
+     -13.2676
+    ],
+    [
+     " t",
+     -13.8457
+    ],
+    [
+     "time",
+     -14.2363
+    ],
+    [
+     " term",
+     -14.3535
+    ],
+    [
+     " and",
+     -14.4629
+    ],
+    [
+     "-time",
+     -14.7129
+    ],
+    [
+     "\n",
+     -14.791
+    ]
+   ]
+  }
+ ]
+}

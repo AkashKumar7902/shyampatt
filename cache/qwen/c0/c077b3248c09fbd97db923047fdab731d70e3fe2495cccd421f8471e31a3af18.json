@@ -1,0 +1,20 @@
+{
+ "text": "Solution\n\nAn ideal MOS capacitor (p-type semiconductor) is shown in the figure. The MOS capacitor is under strong inversion with \\( V_G = 2 \\text{ V} \\). The corresponding inversion charge density (\\( Q_{IN} \\)) is \\( 2.2 \\mu\\text{C/cm}^2 \\). Assume oxide capacitance per unit area as \\( C_{OX} = 1.7 \\mu\\text{F/cm}^2 \\). For \\( V_G = 4 \\text{ V} \\), the value of \\( Q_{IN} \\) is ______ \\(\\mu\\text{C/cm}^2\\) (rounded off to one decimal place).\n\n\\[ Q_{IN} = C_{OX} \\left( V_{GB} - V_{TH} \\right) \\]\n\\[ = C_{OX} \\left( V_G - V_{TH} \\right) \\]\n\\[ 2.2 \\mu\\text{C} = 1.7 \\mu\\text{F} \\left( 2 - V_{TH} \\right) \\]\n\\[ V_{TH} = 0.7 \\text{ V} \\]\n\\[ Q_{IN} = 1.7 \\mu\\text{F} \\left( 4 - 0.7 \\right) \\]\n\\[ Q_{IN} = 5.6 \\mu\\text{C/cm}^2 \\]\n\nMetal Oxide Semiconductor\n\\( V_G \\)\n\n",
+ "finish": "stop",
+ "seconds": 37.21,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1593,
+  "completion_tokens": 314,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e0509f0fa697c28d72eea8d4c3d8a617d456435527e2e6010879f74b0cbc015f"
+ ],
+ "at": "2026-12-26T03:03:00+0000"
+}

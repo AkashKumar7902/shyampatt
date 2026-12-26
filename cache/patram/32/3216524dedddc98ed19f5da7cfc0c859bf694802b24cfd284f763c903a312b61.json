@@ -1,0 +1,20 @@
+{
+ "text": "HTTP Protocol (3)\n\n- Codes returned with the <u>response</u><table><tr><th>Code</th><th>Meaning</th><th>Examples</th></tr><tr><td>1xx</td><td>Information</td><td>100 = server agrees to handle client's request</td></tr><tr><td>2xx</td><td>Success</td><td>200 = request succeeded; 204 = no content present</td></tr><tr><td>3xx</td><td>Redirection</td><td>301 = page moved; 304 = cached page still valid</td></tr><tr><td>4xx</td><td>Client error</td><td>403 = forbidden page; 404 = page not found</td></tr><tr><td>5xx</td><td>Server error</td><td>500 = internal server error; 503 = try again later</td></tr></table>\n\nYes! → <b>2xx</b><table><tr><th>Code</th><th>Meaning</th><th>Examples</th></tr><tr><td>1xx</td><td>Information</td><td>100 = server agrees to handle client's request</td></tr><tr><td>2xx</td><td>Success</td><td>200 = request succeeded; 204 = no content present</td></tr><tr><td>3xx</td><td>Redirection</td><td>301 = page moved; 304 = cached page still valid</td></tr><tr><td>4xx</td><td>Client error</td><td>403 = forbidden page; 404 = page not found</td></tr><tr><td>5xx</td><td>Server error</td><td>500 = internal server error; 503 = try again later</td></tr></table>\n\nCSE 461 University of Washington\n\n11",
+ "finish": "stop",
+ "seconds": 54.08,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1633,
+  "completion_tokens": 428,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "4d01f6fd668b0dcdd51997392c972c085c7bb42ac4d62cb161fadfb1163b7409"
+ ],
+ "at": "2026-12-25T20:20:35+0000"
+}

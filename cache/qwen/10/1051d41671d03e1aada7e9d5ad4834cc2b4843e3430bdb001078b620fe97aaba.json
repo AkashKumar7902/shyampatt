@@ -1,0 +1,20 @@
+{
+ "text": "Continuity Equation:\n\\[\n\\frac{\\partial n}{\\partial t} = \\frac{1}{q} \\nabla \\cdot J_n + \\frac{\\partial n}{\\partial t} |_{R-G} + \\frac{\\partial n}{\\partial t} |_{other processes}\n\\]\n\\[\n\\frac{\\partial p}{\\partial t} = -\\frac{1}{q} \\nabla \\cdot J_p + \\frac{\\partial p}{\\partial t} |_{R-G} + \\frac{\\partial p}{\\partial t} |_{other processes}\n\\]\n\nMinority Diffusion equation:\n\\[\n\\frac{\\partial \\Delta n_p}{\\partial t} = D_n \\frac{\\partial^2 \\Delta n_p}{\\partial x^2} - \\frac{\\Delta n_p}{\\tau_n} + g_{ph}\n\\]\n\\[\n\\frac{\\partial \\Delta p_n}{\\partial t} = D_p \\frac{\\partial^2 \\Delta p_n}{\\partial x^2} - \\frac{\\Delta p_n}{\\tau_p} + g_{ph}\n\\]\n\nPoisson's Equation:\n\\[\n\\nabla \\cdot E = \\frac{\\rho}{\\epsilon}\n\\]\nnot resistivity is charge density\n\\[\n\\rho = q_b (p - n + N_D^+ - N_A^-)\n\\]",
+ "finish": "stop",
+ "seconds": 127.46,
+ "usage": {
+  "prompt_tokens": 2719,
+  "total_tokens": 3018,
+  "completion_tokens": 299,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "394a7e463cf38def8755ba198138a29b8c3b6eb92d7c9fef7bbe078cd5d60073"
+ ],
+ "at": "2026-12-25T21:37:11+0000"
+}

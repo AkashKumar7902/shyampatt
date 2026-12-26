@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# Similarity Equation - II - L8(5/11)\n\nHence the similarity equation will read as\n\n\\[\n\\theta'' + \\Pr \\left[ \\left(\\frac{m+1}{2}\\right) f \\theta' - f' \\theta \\left(\\frac{x}{G} \\frac{dG}{dx}\\right) + 2 Ec_x (f'')^2 \\right] = 0 \\quad (5)\n\\]\n\nSimilarity solutions are possible only when\n\n- $(x/G)(dG/dx) = \\text{constant} (\\gamma, \\text{say})$ or\n  $G(x) = T_w(x) - T_\\infty = \\Delta T_{ref} x^\\gamma$\n\n- $Ec_x = \\left(\\frac{U_\\infty^2(x)}{2}\\right)/\\left(Cp(T_w(x) - T_\\infty)\\right) = \\text{constant}$ or\n  $Ec_x = \\left(\\frac{C^2}{2 Cp \\Delta T_{ref}}\\right) \\left(\\frac{x^{2m}}{x^\\gamma}\\right) = \\text{constant}$\n\n- Hence, $\\gamma = 2m$ when $Ec_x \\neq 0$ (or, when viscous dissipation is accounted)\n```",
+ "finish": "stop",
+ "seconds": 39.8,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1820,
+  "completion_tokens": 291,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0a2880ec9f781dd161b3c20029bf671806a133efa4652d9fc08c743f93d5cf5a"
+ ],
+ "at": "2026-12-25T21:57:10+0000"
+}

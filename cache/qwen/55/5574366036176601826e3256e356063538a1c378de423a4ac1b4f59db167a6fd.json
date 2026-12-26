@@ -1,0 +1,20 @@
+{
+ "text": "A thick steel plate containing 0.1 wt.% C is carburized at 950 °C. The plate's surface carbon concentration is maintained at 1.1 wt.% C. After 9 hours, the depth (in mm) below the surface at which the carbon concentration is 0.6 wt.% C will be: **0.42** (round off to 2 decimal places).\n\nGiven: Diffusivity of carbon in γ-Fe at 950 °C = 1.6 x 10^-11 m^2 s^-1\n\nError function table:\n\n| z | 0.35 | 0.40 | 0.45 | 0.50 | 0.55 | 0.60 |\n|---|------|------|------|------|------|------|\n| erf(z) | 0.3794 | 0.4284 | 0.4755 | 0.5205 | 0.5633 | 0.6039 |\n\n\\[\nc(x,t) = A + B \\cdot \\text{erf} \\left( \\frac{x}{2\\sqrt{Dt}} \\right)\n\\]\n\n\\[\n9 \\text{hours} \\Rightarrow 9 \\times 60 \\times 60 \\text{seconds}\n\\]\n\n\\[\nc(x,t) = c_0 - (c_0 - c_s) \\cdot \\text{erf} \\left( \\frac{x}{2\\sqrt{Dt}} \\right)\n\\]\n\n\\[\n0.6 = 0.1 - (0.1 - 1.1) \\cdot \\text{erf} \\left( \\frac{x}{2\\sqrt{Dt}} \\right)\n\\]\n\n\\[\n(0.6 - 0.1) = +1.0 \\cdot \\text{erf} \\left( \\frac{x}{2\\sqrt{Dt}} \\right)\n\\]\n\n\\[\n0.5 = \\text{erf} \\left( \\frac{x}{2\\sqrt{Dt}} \\right)\n\\]\n\n\\[\n\\frac{x}{2\\sqrt{Dt}} = 0.5\n\\]\n\n\\[\nx = \\sqrt{Dt}\n\\]\n\n\\[\n= \\sqrt{1.6 \\times 10^{-11} \\times 9 \\times 3600}\n\\]\n\n\\[\n= 7.2 \\times 10^{-5} \\text{m}\n\\]\n\n\\[\n\\Rightarrow 0.42 \\text{mm}\n\\]\n\nReference:\nPrinciples of Physical Metallurgy, Mod-01 Lecture-37, by Prof. R.N. Ghosh",
+ "finish": "stop",
+ "seconds": 51.76,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1873,
+  "completion_tokens": 594,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "77b3427b5a6b4ee9557a27d1666a5d80d7f8f22f4336ea93381240a93f8d0eb9"
+ ],
+ "at": "2026-12-26T02:55:15+0000"
+}

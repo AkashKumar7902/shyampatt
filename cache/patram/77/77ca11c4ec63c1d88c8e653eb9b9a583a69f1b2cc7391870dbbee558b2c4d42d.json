@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Phases between feasibility study and testing\"}",
+ "finish": "stop",
+ "seconds": 7.47,
+ "usage": {
+  "prompt_tokens": 2885,
+  "total_tokens": 2903,
+  "completion_tokens": 18,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: company ki software development methodology ka matlab kya hota hai\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "88dda69d5cead6a6eda6139a6142a606801061d5f4ef362034e283bac3b6934d"
+ ],
+ "at": "2026-12-25T23:37:18+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0597,
+   "top": [
+    [
+     "{\"",
+     -0.0597
+    ],
+    [
+     "```",
+     -3.1191
+    ],
+    [
+     "{\n",
+     -4.6054
+    ],
+    [
+     "false",
+     -6.8242
+    ],
+    [
+     "null",
+     -6.9492
+    ],
+    [
+     "true",
+     -8.2343
+    ],
+    [
+     "[\"",
+     -8.875
+    ],
+    [
+     "\"",
+     -8.9297
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0017,
+   "top": [
+    [
+     "shown",
+     -0.0017
+    ],
+    [
+     "Shown",
+     -6.9235
+    ],
+    [
+     "show",
+     -8.2907
+    ],
+    [
+     " shown",
+     -8.5173
+    ],
+    [
+     "sh",
+     -10.0876
+    ],
+    [
+     "seen",
+     -10.4314
+    ],
+    [
+     "answer",
+     -11.2517
+    ],
+    [
+     "shows",
+     -11.7517
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.5518
+    ],
+    [
+     " false",
+     -13.583
+    ],
+    [
+     "\":\"",
+     -14.9736
+    ],
+    [
+     ")\":",
+     -15.1299
+    ],
+    [
+     "\\\":",
+     -15.7158
+    ],
+    [
+     "':",
+     -15.9189
+    ],
+    [
+     "”:",
+     -16.3877
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.5757,
+   "top": [
+    [
+     " true",
+     -0.5757
+    ],
+    [
+     " false",
+     -0.8275
+    ],
+    [
+     " \"",
+     -8.3082
+    ],
+    [
+     " null",
+     -8.9332
+    ],
+    [
+     "true",
+     -10.3004
+    ],
+    [
+     "false",
+     -10.3394
+    ],
+    [
+     " True",
+     -11.9254
+    ],
+    [
+     " False",
+     -12.0035
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.001,
+   "top": [
+    [
+     ",",
+     -0.001
+    ],
+    [
+     "}",
+     -6.8909
+    ],
+    [
+     ",\"",
+     -12.0627
+    ],
+    [
+     "}\n",
+     -14.0627
+    ],
+    [
+     " \"",
+     -14.7424
+    ],
+    [
+     "<|im_end|>",
+     -14.883
+    ],
+    [
+     "}\n\n",
+     -15.1799
+    ],
+    [
+     ".",
+     -15.5549
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -13.5156
+    ],
+    [
+     " \"(",
+     -14.2266
+    ],
+    [
+     " line",
+     -14.2422
+    ],
+    [
+     " \"_",
+     -14.5625
+    ],
+    [
+     "<|im_end|>",
+     -14.8438
+    ],
+    [
+     " \"$",
+     -15.5
+    ],
+    [
+     " \".",
+     -15.5391
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.0356
+    ],
+    [
+     " line",
+     -13.6215
+    ],
+    [
+     "Line",
+     -13.8481
+    ],
+    [
+     "the",
+     -14.0278
+    ],
+    [
+     "lines",
+     -15.059
+    ],
+    [
+     "l",
+     -15.6215
+    ],
+    [
+     "page",
+     -15.6293
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.2524
+    ],
+    [
+     " null",
+     -14.8149
+    ],
+    [
+     ")\":",
+     -15.8384
+    ],
+    [
+     "**:",
+     -16.1274
+    ],
+    [
+     "”:",
+     -16.2837
+    ],
+    [
+     "\">",
+     -16.479
+    ],
+    [
+     " \":",
+     -16.5571
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.1769,
+   "top": [
+    [
+     " \"",
+     -0.1769
+    ],
+    [
+     " null",
+     -2.0944
+    ],
+    [
+     " \"-",
+     -3.2839
+    ],
+    [
+     " [\"",
+     -7.7409
+    ],
+    [
+     " \"(",
+     -8.9753
+    ],
+    [
+     " \"--",
+     -8.9753
+    ],
+    [
+     " \"\\\"",
+     -9.655
+    ],
+    [
+     " -",
+     -9.7487
+    ]
+   ]
+  },
+  {
+   "token": "Ph",
+   "logprob": -0.3078,
+   "top": [
+    [
+     "Ph",
+     -0.3078
+    ],
+    [
+     "Called",
+     -2.5207
+    ],
+    [
+     "Among",
+     -2.758
+    ],
+    [
+     "–",
+     -3.7924
+    ],
+    [
+     "ph",
+     -4.2174
+    ],
+    [
+     "called",
+     -4.2255
+    ],
+    [
+     "Testing",
+     -4.7111
+    ],
+    [
+     "Development",
+     -4.7619
+    ]
+   ]
+  },
+  {
+   "token": "ases",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "ases",
+     -0.0001
+    ],
+    [
+     "rases",
+     -10.5963
+    ],
+    [
+     "as",
+     -11.3463
+    ],
+    [
+     "ased",
+     -12.065
+    ],
+    [
+     "ASE",
+     -12.7056
+    ],
+    [
+     "ages",
+     -13.0025
+    ],
+    [
+     "eses",
+     -13.6353
+    ],
+    [
+     "s",
+     -14.0806
+    ]
+   ]
+  },
+  {
+   "token": " between",
+   "logprob": -0.0004,
+   "top": [
+    [
+     " between",
+     -0.0004
+    ],
+    [
+     " bet",
+     -8.6766
+    ],
+    [
+     " of",
+     -9.4188
+    ],
+    [
+     "between",
+     -11.0985
+    ],
+    [
+     " before",
+     -11.4032
+    ],
+    [
+     " Between",
+     -11.4344
+    ],
+    [
+     " (",
+     -11.4813
+    ],
+    [
+     " in",
+     -11.7157
+    ]
+   ]
+  }
+ ]
+}

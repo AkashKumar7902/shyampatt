@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{Group} \\\\\n\\(\\left(S, +\\right)\\) \\\\\nset \\\\\nbinary operation\n\n\\begin{enumerate}\n    \\item (Closure)\n    \\item (Associativity)\n    \\item (Existence of Identity Element)\n        \\(\\exists ! 0 \\in S\\) \\\\\n    \\item (Existence of Inverse Elements)\n        \\(\\forall a \\in S, \\exists b \\in S\\) \\\\\n\\end{enumerate}\n\n\\end{document}\n```\n\nThis LaTeX code captures the visible text and structure from the image provided.",
+ "finish": "stop",
+ "seconds": 12.97,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1413,
+  "completion_tokens": 150,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0d6f4602b9fac8fbf4c5cf1e27006835c7eaa0ccb6a5458fdd9f4f54de7be253"
+ ],
+ "at": "2026-12-26T02:10:27+0000"
+}

@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Software life cycle (or software process):\"}",
+ "finish": "stop",
+ "seconds": 12.31,
+ "usage": {
+  "prompt_tokens": 2885,
+  "total_tokens": 2904,
+  "completion_tokens": 19,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: company ki software development methodology ka matlab kya hota hai\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "301d0644db3042fd06450bb478a803a96447c535601aef10f9178a35e771e2ec"
+ ],
+ "at": "2026-12-25T23:28:10+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0678,
+   "top": [
+    [
+     "{\"",
+     -0.0678
+    ],
+    [
+     "```",
+     -2.9568
+    ],
+    [
+     "{\n",
+     -4.5173
+    ],
+    [
+     "false",
+     -7.4978
+    ],
+    [
+     "null",
+     -7.7204
+    ],
+    [
+     "true",
+     -8.1032
+    ],
+    [
+     "[\"",
+     -8.4939
+    ],
+    [
+     "\"",
+     -8.9392
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -6.9742
+    ],
+    [
+     "show",
+     -8.3336
+    ],
+    [
+     " shown",
+     -8.4821
+    ],
+    [
+     "sh",
+     -10.3883
+    ],
+    [
+     "seen",
+     -10.5602
+    ],
+    [
+     "answer",
+     -11.2867
+    ],
+    [
+     "shows",
+     -11.8102
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.8689
+    ],
+    [
+     " false",
+     -14.5955
+    ],
+    [
+     ")\":",
+     -14.9626
+    ],
+    [
+     "\":\"",
+     -14.9783
+    ],
+    [
+     "\\\":",
+     -15.7673
+    ],
+    [
+     "':",
+     -16.0486
+    ],
+    [
+     "”:",
+     -16.5486
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.257,
+   "top": [
+    [
+     " true",
+     -0.257
+    ],
+    [
+     " false",
+     -1.4865
+    ],
+    [
+     " \"",
+     -8.2116
+    ],
+    [
+     " null",
+     -9.5553
+    ],
+    [
+     "true",
+     -10.0631
+    ],
+    [
+     "false",
+     -10.9694
+    ],
+    [
+     " True",
+     -11.821
+    ],
+    [
+     " yes",
+     -12.6569
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0009,
+   "top": [
+    [
+     ",",
+     -0.0009
+    ],
+    [
+     "}",
+     -6.9752
+    ],
+    [
+     ",\"",
+     -12.0103
+    ],
+    [
+     "}\n",
+     -13.776
+    ],
+    [
+     " \"",
+     -14.7057
+    ],
+    [
+     "<|im_end|>",
+     -14.9635
+    ],
+    [
+     "}\n\n",
+     -15.0416
+    ],
+    [
+     ".",
+     -15.6353
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " line",
+     -14.0283
+    ],
+    [
+     " \"(",
+     -14.458
+    ],
+    [
+     " null",
+     -14.5908
+    ],
+    [
+     " \"_",
+     -14.6611
+    ],
+    [
+     "<|im_end|>",
+     -14.7002
+    ],
+    [
+     " ",
+     -15.6299
+    ],
+    [
+     " \".",
+     -15.6768
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.0815
+    ],
+    [
+     " line",
+     -13.6206
+    ],
+    [
+     "Line",
+     -13.8315
+    ],
+    [
+     "the",
+     -14.0737
+    ],
+    [
+     "lines",
+     -15.1206
+    ],
+    [
+     "text",
+     -15.6206
+    ],
+    [
+     "page",
+     -15.6284
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -13.9666
+    ],
+    [
+     ")\":",
+     -15.5525
+    ],
+    [
+     " null",
+     -15.7009
+    ],
+    [
+     "**:",
+     -16.2869
+    ],
+    [
+     "”:",
+     -16.4197
+    ],
+    [
+     " \":",
+     -16.4822
+    ],
+    [
+     "\">",
+     -16.5447
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.1007,
+   "top": [
+    [
+     " \"",
+     -0.1007
+    ],
+    [
+     " null",
+     -2.63
+    ],
+    [
+     " \"-",
+     -3.7999
+    ],
+    [
+     " [\"",
+     -7.6867
+    ],
+    [
+     " \"(",
+     -8.7257
+    ],
+    [
+     " \"\\\"",
+     -9.2999
+    ],
+    [
+     " -",
+     -9.4171
+    ],
+    [
+     " {\"",
+     -9.8781
+    ]
+   ]
+  },
+  {
+   "token": "Software",
+   "logprob": -0.1593,
+   "top": [
+    [
+     "Software",
+     -0.1593
+    ],
+    [
+     "Series",
+     -2.7648
+    ],
+    [
+     "–",
+     -3.2794
+    ],
+    [
+     "Requirements",
+     -4.4621
+    ],
+    [
+     "•",
+     -5.2433
+    ],
+    [
+     "series",
+     -5.5558
+    ],
+    [
+     "software",
+     -5.755
+    ],
+    [
+     "Fe",
+     -5.9933
+    ]
+   ]
+  },
+  {
+   "token": " life",
+   "logprob": -0.6996,
+   "top": [
+    [
+     " life",
+     -0.6996
+    ],
+    [
+     " Life",
+     -0.7196
+    ],
+    [
+     " cycle",
+     -4.5433
+    ],
+    [
+     " development",
+     -6.891
+    ],
+    [
+     " lifecycle",
+     -6.9105
+    ],
+    [
+     " Cycle",
+     -7.3402
+    ],
+    [
+     " Development",
+     -7.3675
+    ],
+    [
+     "Life",
+     -7.7152
+    ]
+   ]
+  },
+  {
+   "token": " cycle",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " cycle",
+     -0.0002
+    ],
+    [
+     " Cycle",
+     -8.9532
+    ],
+    [
+     " process",
+     -10.9063
+    ],
+    [
+     "cycle",
+     -11.0626
+    ],
+    [
+     " cycles",
+     -11.1876
+    ],
+    [
+     "-cycle",
+     -11.9454
+    ],
+    [
+     " circle",
+     -12.1485
+    ],
+    [
+     " cyc",
+     -13.1876
+    ]
+   ]
+  }
+ ]
+}

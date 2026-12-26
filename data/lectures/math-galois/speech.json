@@ -1,0 +1,392 @@
+[
+ {
+  "t0": 26.11,
+  "t1": 55.38,
+  "text": "Let us continue our study of polynomials over a field specially the zeros of the polynomial, their number, their multiplicities, etc etc this is last in the last half we have seen that if you take polynomial over a finite field Z mod p, special polynomial I showed you that it can split into linear factors completely and just from this identity we"
+ },
+ {
+  "t0": 55.38,
+  "t1": 82.64,
+  "text": "can also deduce nice formulas like Wilson formula, etc etc. Now I am going to take up the problem. So again we have K to be a base field and we have a polynomial F so this is this polynomial has the coefficients,"
+ },
+ {
+  "t0": 82.64,
+  "t1": 103.36,
+  "text": "so a 0 plus a 1 x, etc etc plus a n X power n, a n is non-zero, so if F is let us assume F is non-zero polynomial, F is 0 then we do not have to study anything, this n is called"
+ },
+ {
+  "t0": 103.36,
+  "t1": 130.78,
+  "text": "the leading coefficient of F and n is called the degree of F and we are always concern with zeros of the polynomial F somewhere may not be in K, may be in a bigger field and we have to find whether such a big field exist or not, all these questions are still hazy,"
+ },
+ {
+  "t0": 130.78,
+  "t1": 161.04,
+  "text": "we just began to study polynomials over a field, okay. So this F also you can think as a function, F is a function, think of it is a function from K to K, (now what is how do you) so if I have a t an element in K then this will you want again an element in K so that is F of t, remember F of t is an element in K"
+ },
+ {
+  "t0": 161.04,
+  "t1": 190.19,
+  "text": "again because t is in K, this F of t is nothing but a 0 plus a 1 t plus plus plus plus plus a n t power n. So such a function this is called a polynomial function defined by defined"
+ },
+ {
+  "t0": 190.19,
+  "t1": 215.92,
+  "text": "by the polynomial F actually strictly speaking I should not use the word their defined by a polynomial F you will say in a minute. Because two different polynomials can define the same function for example so for example"
+ },
+ {
+  "t0": 215.92,
+  "t1": 240.21,
+  "text": "let us take now K equal to Z mod p and F equal to X power p minus 1 minus 1 bar the earlier"
+ },
+ {
+  "t0": 240.21,
+  "t1": 265.28,
+  "text": "polynomial then what is that function defined by F on Z mod p Z mod p to Z mod p. So any element here will look like k bar, where (k is in between 0) and k is equal to 0 to p"
+ },
+ {
+  "t0": 265.28,
+  "t1": 292.86,
+  "text": "minus 1, so where does it go? It goes to F of k bar, but F of k bar is k bar power p minus 1 minus 1 bar but just above we saw that this is nothing but 0 for every k for every k bar. So that means this function the polynomial function defined by F is actually"
+ },
+ {
+  "t0": 292.86,
+  "t1": 310.77,
+  "text": "0 function constant function 0. So F defines the 0 function the constant function"
+ },
+ {
+  "t0": 310.77,
+  "t1": 338.67,
+  "text": "0. So if I take F equal to 0 polynomial, then what is the function on Z mod p? That any k bar goes to take the polynomial and evaluate this at k bar, but 0 is a polynomial and when you evaluate k bar there is no X there so therefore it goes to 0, so this is also the"
+ },
+ {
+  "t0": 338.67,
+  "t1": 352.57,
+  "text": "constant function 0. So this F and this F will define the same function but they are different polynomials, so you cannot recover a polynomial from a functioning general."
+ },
+ {
+  "t0": 352.57,
+  "t1": 374.58,
+  "text": "So let me note this so this example shows that in general, one cannot recover F from"
+ },
+ {
+  "t0": 374.58,
+  "t1": 403.08,
+  "text": "(the function) the polynomial function. So also it is harder to see which functions are polynomial functions, when I say polynomial functions they are functions defined by polynomials"
+ },
+ {
+  "t0": 403.08,
+  "t1": 426.33,
+  "text": "and these polynomials are not unique therefore the coefficients are not uniquely determined (and so I want) therefore it needs to study some more examples. So some more examples, this time we do not take so let us take the classical example,"
+ },
+ {
+  "t0": 426.33,
+  "t1": 453.97,
+  "text": "so now I will take the field to be real numbers and let us take the example R to R function, t going to Sin t, this is a Sin function or you can take Cos or another"
+ },
+ {
+  "t0": 453.97,
+  "t1": 471.56,
+  "text": "function is Cos t, t goes to Cos t or another function is t go to e power t, this is exponential function, these are trigonometric functions, none of these functions are polynomial functions"
+ },
+ {
+  "t0": 471.56,
+  "t1": 500.49,
+  "text": "none of these functions are polynomial functions, why? (none) Simply because we have seen above that given a polynomial it can have only finitely many"
+ },
+ {
+  "t0": 500.49,
+  "t1": 526.54,
+  "text": "zeros with the (same field) same base field we have checked that if you are given a polynomial with coefficients in a field K then these polynomial can have only finitely many zeros in K or in any other field bigger field also because this number is bounded by the degree of that polynomial unless it is a 0 function everybody will be 0 that is the only case"
+ },
+ {
+  "t0": 526.54,
+  "t1": 553.79,
+  "text": "but your polynomial is non-zero then it can have only finitely many zeros, but these functions you know what is the graph of Sin X? So if you try to draw a graph Sin 0 is 0 at pi by 2 it is so the graph will look like this, so every multiple of 2 pi it will keep"
+ },
+ {
+  "t0": 553.79,
+  "t1": 582.82,
+  "text": "hitting the X axis, right. So all these points are zeros of the Sin function and they are countably many in fact countably infinite. Similarly for Cos and for e power t, e power t there is no 0 actually so you still have to find a different argument for e power t"
+ },
+ {
+  "t0": 582.82,
+  "t1": 613.65,
+  "text": "that it cannot be polynomial function, I suggest that you think about it why does e power t is not a polynomial function. So let me just put this as an exercise that the exponential function is not defined by a polynomial function, okay. So you see we are trying to understand the polynomials by the zeros etc etc."
+ },
+ {
+  "t0": 613.65,
+  "t1": 638.11,
+  "text": "So I want to put therefore I want to prove a theorem which is very important theorem which one proves I do not know which subject you prove this but it should be proved in algebra or wherever. So this theorem actually it is called identity theorem"
+ },
+ {
+  "t0": 638.11,
+  "t1": 667.39,
+  "text": "for polynomials, so what does it say? It says that if I have two polynomials. So let F and G be two polynomials with coefficient in the field (X) K of degree less equal to n both"
+ },
+ {
+  "t0": 667.39,
+  "t1": 694.59,
+  "text": "are of degree less equal to n. Suppose if the values of F and G I will write into the words and then we will convert into notation, notation actually is always better but sometimes it is good to write in the words also. If"
+ },
+ {
+  "t0": 694.59,
+  "t1": 726.24,
+  "text": "the values of F and G are equal at n plus 1 distinct elements in K, then F must be equal"
+ },
+ {
+  "t0": 726.24,
+  "t1": 751.0,
+  "text": "to G and F must be equal to G, and F equal to G means what? That is by definition the corresponding coefficients are equal, so the corresponding coefficients of F and G are"
+ },
+ {
+  "t0": 751.0,
+  "t1": 776.47,
+  "text": "equal, what do I mean by corresponding coefficient? That means the coefficient of X power i here and coefficient of X power i, here if it is a i, that is also a i here, so that is what we need to prove. Now do you write in terms of the notation? If the values of F and G are equal at n plus 1 distinct, distinct is also very important"
+ },
+ {
+  "t0": 776.47,
+  "t1": 804.54,
+  "text": "point. So now I am going to write this into the notation, so if will variable to prove soon, if there exist a 1 to a n plus 1 in the field K distinct they are distinct no two of them are equal, so better to write also distinct see this is also called pair"
+ },
+ {
+  "t0": 804.54,
+  "t1": 832.03,
+  "text": "wise distinct that means if you take a i and a j they should not be equal if i not equal to j. If there exist n distinct points in K elements in K such that there values of F and G are"
+ },
+ {
+  "t0": 832.03,
+  "t1": 859.35,
+  "text": "equal, F of a i equal to G of a i for all i from 1 to n plus 1, then F equal to G. So"
+ },
+ {
+  "t0": 859.35,
+  "t1": 885.76,
+  "text": "if you want to test F and G are equal then you find n plus 1 distinct points so their values are equal, okay let us proof this. So remember in the early example I just want to show you this example see this polynomial and the 0 polynomial the polynomial functions"
+ },
+ {
+  "t0": 885.76,
+  "t1": 907.47,
+  "text": "are equal but here the degree is p minus 1 and they are all together only p minus 1 elements in the field Z by p cross, so therefore we cannot apply this theorem that is why F and that 0 polynomials are equal in that example, okay."
+ },
+ {
+  "t0": 907.47,
+  "t1": 935.78,
+  "text": "So let us proof this, proof so remember I want to proof F equal to G, okay. So how do we proof? Let us look at the difference, look at F minus G, F is a polynomial, G is a polynomial and we know we can add polynomial, subtract polynomial, multiply polynomials. So look"
+ },
+ {
+  "t0": 935.78,
+  "t1": 961.46,
+  "text": "at this, this is a new polynomial with coefficients in K X, what is the degree of F minus G? Degree of F minus G cannot be more than n, because F has degree less equal to n, G has degree less equal to n, may be when the top degree term might also get cancelled in any case"
+ },
+ {
+  "t0": 961.46,
+  "t1": 989.85,
+  "text": "the degree of the difference will be less equal to n because since both degree F less equal to n and degree G is also less equal to n, so degree is less equal to n. (And then) but I know that this there are a 1 to a n plus 1 distinct, this is given"
+ },
+ {
+  "t0": 989.85,
+  "t1": 1013.25,
+  "text": "distinct such that F of a i equal to G of a i this is given to us, but then F minus G at any a i this is equal to F of a i minus G of a i but this is 0 for all i from 1 to"
+ },
+ {
+  "t0": 1013.25,
+  "t1": 1038.06,
+  "text": "n plus 1 that means this a i is 0 of this F minus G and we have seen yesterday last lecture that if somebody is 0 of the polynomial then the linear factor should divide that polynomial F minus G. So then all this X minus a 1, X minus a 2,"
+ },
+ {
+  "t0": 1038.06,
+  "t1": 1068.4,
+  "text": "etc X minus a n plus 1 all of them they divide F minus G, but they are all different linear factors you see none of them are equal because the a i's are different. So therefore all these guys are different prime elements in the polynomial ring, they are prime elements in the polynomial ring and they are different and each one of them divide this polynomial"
+ },
+ {
+  "t0": 1068.4,
+  "t1": 1088.49,
+  "text": "therefore their product will also divide (so 6). So then the product X minus a 1, X minus a 2 all this is X minus a n plus 1 divide F"
+ },
+ {
+  "t0": 1088.49,
+  "t1": 1118.76,
+  "text": "minus G, but if this polynomial and divide where in K X, if this polynomial divide the polynomial F minus G then the degree of F minus G should be atleast this is a factor of F minus G so that should mean that n plus 1 which is the degree of this side should be less equal to degree of F minus G, but degree of F minus G is less equal to n by"
+ },
+ {
+  "t0": 1118.76,
+  "t1": 1145.7,
+  "text": "our assumption, so this cannot happen. So the only chance is this F minus G is 0 polynomial because if it is a non-zero polynomial then only we know, remember that theorem has the theorem we proved in the morning that has an assumption that if you have a non-zero polynomial then it can have maximum degree number of zeros in the base field K or (why)"
+ },
+ {
+  "t0": 1145.7,
+  "t1": 1171.25,
+  "text": "every in every extension also the polynomial cannot have more zeros than the degree of that polynomial if it is non-zero. So the only possibility is F minus G is a 0 polynomial, so this is if (F minus G is 0) F minus G is non-zero then only this inequality"
+ },
+ {
+  "t0": 1171.25,
+  "t1": 1200.47,
+  "text": "holds, okay. So that is the contradiction therefore only possibility F minus G is 0 that is F equal to G that is what we wanted to know. So it is very simple we are deducing this as a consequence from the what we proved it. Okay, let us continue. So another consequence, now suppose for a moment our field was infinite."
+ },
+ {
+  "t0": 1200.47,
+  "t1": 1216.15,
+  "text": "So if K is an infinite field that means K as a set is infinite, so for"
+ },
+ {
+  "t0": 1216.15,
+  "t1": 1232.61,
+  "text": "example K equal to Q or R or C, so this is I am writing this should be corollary to the"
+ },
+ {
+  "t0": 1232.61,
+  "t1": 1253.4,
+  "text": "earlier statement and F and G are two polynomials with coefficients in K and suppose F is not"
+ },
+ {
+  "t0": 1253.4,
+  "t1": 1282.25,
+  "text": "equal to G, then the functions I will use the same letter for denoting the function which is from K to K and G is also function from K to K, this is a going to F"
+ },
+ {
+  "t0": 1282.25,
+  "t1": 1312.64,
+  "text": "of a and this is a going to G of a are distinct polynomial functions. Because if they are equal functions that means they will agree at infinitely many points,"
+ },
+ {
+  "t0": 1312.64,
+  "t1": 1337.22,
+  "text": "they agree at every point in K their equal function means they agree at every point in K, but K has infinitely many points. So therefore they agree at more than definitely degree F and degree G are finite degree F and degree G both are bounded by some natural number, we know it. So by earlier theorem it will tell you F equal to G but that is not possible,"
+ },
+ {
+  "t0": 1337.22,
+  "t1": 1364.12,
+  "text": "so this is because K is infinite. So over a field over a infinite field a polynomial function you can identify that polynomial functions are polynomials, there is no ambiguity in that but over a finite field one cannot do this, okay. So now I (am) want to analyse. So next topic I will introduce now it will come on its own"
+ },
+ {
+  "t0": 1364.12,
+  "t1": 1383.88,
+  "text": "after few minutes. So suppose I have a polynomial suppose there is no prime polynomial in K"
+ },
+ {
+  "t0": 1383.88,
+  "t1": 1409.36,
+  "text": "X of degree bigger equal to 2, suppose this is a big assumption prime once again let me say the prime polynomial means it is a polynomial monic polynomial and it has no proper factor"
+ },
+ {
+  "t0": 1409.36,
+  "t1": 1436.57,
+  "text": "when I say proper factor means the only factor is either itself or it is a unit multiple of that prime that polynomial, so that is the constant multiple non-zero constant multiple of that polynomial, so these are called improper factors. So like for example in case of integers suppose I take 6, (2 is a factor) 2 is a proper factor"
+ },
+ {
+  "t0": 1436.57,
+  "t1": 1467.28,
+  "text": "because 6 is 2 times 3, whereas minus 2 has which are the factors 1, minus 1 I am talking in Z now (1 minus 1, 2 minus 1) 1 minus 1, 2 minus 2, but all these are called improper factors because they are either units or they are unit multiples of the given integer. So in general a prime polynomial over a field means it is a monic polynomial first and the"
+ },
+ {
+  "t0": 1467.28,
+  "t1": 1498.39,
+  "text": "only factors are unit multiples of the given polynomial they are called prime polynomials. Okay, so if it has no prime factor of degree bigger equal to 2, no prime factor. So that means what? What will that polynomial will look like? That means the polynomial F should look arbitrary polynomial, there is no prime polynomial of degree bigger equal to 2 in"
+ },
+ {
+  "t0": 1498.39,
+  "t1": 1521.0,
+  "text": "K X, so given any F in K X non-zero F, how can you write? We just wrote that it has some linear factors and it has a prime factor of degree bigger equal to 2, but there is no prime polynomial of degree bigger equal to 2 in K X at all."
+ },
+ {
+  "t0": 1521.0,
+  "t1": 1550.78,
+  "text": "So this F will look like the leading coefficient of F times product X minus c power alpha c, this product is varying over c in K actually such that F of c is 0 so they are finitely many at most degree F times and this alpha c’s are the non-zero natural numbers so"
+ },
+ {
+  "t0": 1550.78,
+  "t1": 1561.21,
+  "text": "this is how F will look like that means F has only linear factors. So that is F has"
+ },
+ {
+  "t0": 1561.21,
+  "t1": 1591.72,
+  "text": "only linear factors. In this case I will also write F splits into linear factors in K X this is what I will write. So what did we observed that if there is no"
+ },
+ {
+  "t0": 1591.72,
+  "t1": 1623.09,
+  "text": "prime polynomial in K X of degree bigger equal to 2, then every non-zero polynomial in K X actually splits into linear factors and then we can count the zeros and all zeros are in K range, so this is very very special property of the field. So let me say you first atleast one field that we will proof that that has this property and we will proof also"
+ },
+ {
+  "t0": 1623.09,
+  "t1": 1637.59,
+  "text": "that any given any field we can always enlarge to such a field, where the bigger field has this property that there are no prime polynomials of degree bigger equal to 2 in a bigger field."
+ },
+ {
+  "t0": 1637.59,
+  "t1": 1657.57,
+  "text": "So for that convenient to make a following definition so definition let K be a field"
+ },
+ {
+  "t0": 1657.57,
+  "t1": 1684.88,
+  "text": "then we will call then K is called algebraically closed if every non-constant"
+ },
+ {
+  "t0": 1684.88,
+  "t1": 1713.52,
+  "text": "polynomial F in K X has a zero in K such a field is called algebraically closed. So what does this notation means? Given F in K X, F non-constant means F is not in K, then there"
+ },
+ {
+  "t0": 1713.52,
+  "t1": 1734.95,
+  "text": "exist a in K such that F of a is 0, such as for every F we have this then we call that field to be algebraically closed and once we have this then we know that this X minus"
+ },
+ {
+  "t0": 1734.95,
+  "t1": 1762.39,
+  "text": "a is a factor of F times some other polynomial G, then this G is a new polynomial in K X, if G is constant we stop here, if G is not constant again I apply the same that means G will have a linear factor again, so that will come out of this and collect the powers together and so on."
+ },
+ {
+  "t0": 1762.39,
+  "t1": 1779.95,
+  "text": "So if K is algebraically closed I will just note it here, so K algebraically closed then"
+ },
+ {
+  "t0": 1779.95,
+  "t1": 1798.31,
+  "text": "every non-constant F every polynomial F with coefficients in K, F non-constant splits into"
+ },
+ {
+  "t0": 1798.31,
+  "t1": 1824.82,
+  "text": "linear factors in K X. So therefore our study if your field is algebraically closed our study is much easier. So I will just end this discussion by stating a theorem and which"
+ },
+ {
+  "t0": 1824.82,
+  "t1": 1845.51,
+  "text": "we will prove it. So first of all examples of such fields, so this is the theorem which has a big history and we will prove it sometime. So this theorem this is called Gauss D'Alembert,"
+ },
+ {
+  "t0": 1845.51,
+  "t1": 1868.48,
+  "text": "which says the field C of complex numbers is algebraically closed, this is very very"
+ },
+ {
+  "t0": 1868.48,
+  "t1": 1891.63,
+  "text": "important theorem, remember former days like Vieta and even later Galois, Abel and so on they did not know the proof of this, but they somehow where convinced in their minds including Lagrange that the C has this property that every polynomial with coefficients in C factors"
+ },
+ {
+  "t0": 1891.63,
+  "t1": 1916.76,
+  "text": "into linear factors in C X and this what was implicitly used in their discussion about polynomials, zeros and further study Galva groups etc, etc this was used and this we will proof it sometime in the coming future. So I would like to stop here and just remind"
+ },
+ {
+  "t0": 1916.76,
+  "t1": 1946.54,
+  "text": "you that what we have done is we have begun our study of polynomials over a field K and we want to study the zeros for example how many zeros the polynomial has we have seen that the number of zeros is always bounded by the degree, this is what we proved, also we have also mentioned that the polynomial functions polynomials we can also think about polynomial functions. But in this thinking if your field is not"
+ },
+ {
+  "t0": 1946.54,
+  "t1": 1977.26,
+  "text": "infinite you may still lose some information that two polynomials might give the same polynomial functions, but over infinite field two distinct polynomials will define distinct polynomial functions and so on. Now next time also I will give some little more remarks about this theorem of Gauss D'Alembert and then we will continue our study of polynomials in general"
+ },
+ {
+  "t0": 1977.26,
+  "t1": 1988.75,
+  "text": "and then we will also now soon start studying field extensions, okay so I stop here, thank you very much."
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "text": "Wave Equation in an absorbing media (Isotropic)\n\nAssumptions:\nρ = 0          No free charge\nσ = 0\nμ = μ₀         Non magnetic medium\n- Normally true for optical frequencies\n\nFrom Eq 11, Eq 14\n∇ × ∇ × E = -∇ × (μ₀ ∇ H)\n= -μ₀ ∂(∇ × H) / ∂t\n= -μ₀ ε ∂²E / ∂t²\nusing B & assuming E independent of time\n\n∇ (∇ · E) - ∇²E = -μ₀ ε ∂²E / ∂t²",
+ "finish": "stop",
+ "seconds": 26.9,
+ "usage": {
+  "prompt_tokens": 419,
+  "total_tokens": 557,
+  "completion_tokens": 138,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "e27125a98c839c164361310e25fc8eb3de3d78f7833aaab4399302a53ead2292"
+ ],
+ "at": "2026-12-25T21:33:40+0000"
+}

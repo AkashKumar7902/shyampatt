@@ -1,0 +1,20 @@
+{
+ "text": "At any point in the material\n\\[ q \\mu_n n E + q D_n \\frac{dn}{dx} = 0 \\]\n\nFor non-degenerate semiconductor\n\\[ n = N_c e^{\\left( \\frac{E_c - E_F}{kT} \\right)} \\]\n\n\\[ E = \\frac{1}{q} \\frac{dE_c}{dx} \\]\n\n\\[ q \\mu_n n \\cdot \\frac{1}{q} \\frac{dE_c}{dx} = - q D_n n \\frac{dE_c}{dx} \\]\n\n\\[ \\frac{\\mu_n}{D_n} = - \\frac{q}{kT} \\]\n\n\\[ \\mu_n = 1360 \\, \\text{cm}^2/\\text{V-s} \\]\n\\[ D_n = \\frac{\\mu_n}{\\left( \\frac{q}{kT} \\right)} = 1360 \\times 0.026 \\]\n\\[ = 35 \\, \\text{cm}^2/\\text{sec} \\]\n\nat RT; \\( \\frac{kT}{q} = 0.026 \\) V",
+ "finish": "stop",
+ "seconds": 24.32,
+ "usage": {
+  "prompt_tokens": 2719,
+  "total_tokens": 2976,
+  "completion_tokens": 257,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cbdc62a660455f6032e258f56c88f61163d6a79e1e2a77070998c95602f4a11d"
+ ],
+ "at": "2026-12-25T21:35:02+0000"
+}

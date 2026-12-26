@@ -1,0 +1,174 @@
+{
+ "text": "Ax\nAy",
+ "finish": "stop",
+ "seconds": 0.96,
+ "usage": {
+  "prompt_tokens": 2016,
+  "total_tokens": 2020,
+  "completion_tokens": 4,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: support reaction components at pinned left end of truss free body diagram\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "199976f1d43c2b15aea8ac09bf5e2a9d9a7ca0e6e6d2743fa6712df6cfa75b57"
+ ],
+ "at": "2026-12-25T23:24:25+0000",
+ "first_tokens": [
+  {
+   "token": "Ax",
+   "logprob": -0.693,
+   "top": [
+    [
+     "Ax",
+     -0.693
+    ],
+    [
+     "Ay",
+     -1.7402
+    ],
+    [
+     "A",
+     -1.9413
+    ],
+    [
+     "",
+     -2.3322
+    ],
+    [
+     "F",
+     -3.7673
+    ],
+    [
+     "AY",
+     -4.3581
+    ],
+    [
+     "AX",
+     -4.7702
+    ],
+    [
+     "Fx",
+     -5.1159
+    ]
+   ]
+  },
+  {
+   "token": "\n",
+   "logprob": -0.7843,
+   "top": [
+    [
+     "\n",
+     -0.7843
+    ],
+    [
+     "<|im_end|>",
+     -1.2865
+    ],
+    [
+     ",",
+     -2.3021
+    ],
+    [
+     " Ay",
+     -2.4447
+    ],
+    [
+     " A",
+     -3.1849
+    ],
+    [
+     "  \n",
+     -3.806
+    ],
+    [
+     " and",
+     -5.3939
+    ],
+    [
+     " ",
+     -6.1166
+    ]
+   ]
+  },
+  {
+   "token": "Ay",
+   "logprob": -0.0053,
+   "top": [
+    [
+     "Ay",
+     -0.0053
+    ],
+    [
+     "A",
+     -5.9975
+    ],
+    [
+     "AY",
+     -6.9096
+    ],
+    [
+     " Ay",
+     -7.3432
+    ],
+    [
+     "ay",
+     -8.4955
+    ],
+    [
+     "Ey",
+     -8.5658
+    ],
+    [
+     "F",
+     -8.6791
+    ],
+    [
+     "Sy",
+     -9.4526
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0065,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0065
+    ],
+    [
+     "\n",
+     -5.1106
+    ],
+    [
+     "\n\n",
+     -7.9075
+    ],
+    [
+     "  \n",
+     -11.5286
+    ],
+    [
+     " ",
+     -12.1536
+    ],
+    [
+     "  ",
+     -12.2395
+    ],
+    [
+     " (",
+     -12.3411
+    ],
+    [
+     "</",
+     -12.5755
+    ]
+   ]
+  }
+ ]
+}

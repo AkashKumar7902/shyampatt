@@ -1,0 +1,20 @@
+{
+ "text": "Binary Exponential Backoff (BEB)\n\n• Cleverly estimates the probability\n\t– 1st collision, wait 0 or 1 frame times\n\t– 2nd collision, wait from 0 to 3 times\n\t– 3rd collision, wait from 0 to 7 times ...\n• BEB doubles interval for each successive collision\n\t– Quickly gets large enough to work\n\t– Very efficient in practice\n\n<img alt=\"A man with glasses and a dark jacket speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a dark jacket over a light-colored shirt. He is looking slightly to the right of the camera and appears to be speaking. The background is a plain, light-colored wall.\n\nCSE 461 University of Washington\n\n18",
+ "finish": "stop",
+ "seconds": 27.89,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1368,
+  "completion_tokens": 163,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cda469ab75ae5a13dfb0cfcd13283b2bb8bca62c39f05b72c8fbe8b76ed5fba1"
+ ],
+ "at": "2026-12-25T20:14:07+0000"
+}

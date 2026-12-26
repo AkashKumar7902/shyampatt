@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.23,
+ "usage": {
+  "prompt_tokens": 2015,
+  "total_tokens": 2020,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: compression member force direction on pin, towards or away from it\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "d389c05cf23180236c0eefd8b3f30a23aa10bc7ba19ea54e3682b99c8a1bf071"
+ ],
+ "at": "2026-12-25T23:46:56+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.2975,
+   "top": [
+    [
+     "NOT",
+     -0.2975
+    ],
+    [
+     "Ax",
+     -2.3718
+    ],
+    [
+     "T",
+     -2.4831
+    ],
+    [
+     "Tr",
+     -4.1809
+    ],
+    [
+     "A",
+     -4.4108
+    ],
+    [
+     "Not",
+     -4.8747
+    ],
+    [
+     "=",
+     -5.3796
+    ],
+    [
+     "AX",
+     -6.194
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0,
+   "top": [
+    [
+     " ON",
+     -0.0
+    ],
+    [
+     " IN",
+     -11.6436
+    ],
+    [
+     " on",
+     -12.2764
+    ],
+    [
+     " OR",
+     -12.4092
+    ],
+    [
+     " AT",
+     -12.667
+    ],
+    [
+     " AN",
+     -12.9717
+    ],
+    [
+     " UP",
+     -13.378
+    ],
+    [
+     "<|im_end|>",
+     -13.6749
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.2676
+    ],
+    [
+     " This",
+     -11.8692
+    ],
+    [
+     " this",
+     -11.8692
+    ],
+    [
+     " THE",
+     -13.1426
+    ],
+    [
+     "This",
+     -13.6348
+    ],
+    [
+     "_this",
+     -14.2051
+    ],
+    [
+     " THESE",
+     -14.8848
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -10.2257
+    ],
+    [
+     " BO",
+     -10.671
+    ],
+    [
+     " Board",
+     -12.1085
+    ],
+    [
+     "_board",
+     -12.6241
+    ],
+    [
+     " board",
+     -12.8585
+    ],
+    [
+     "_BOARD",
+     -12.8741
+    ],
+    [
+     " BOOK",
+     -13.1788
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n\n",
+     -9.1265
+    ],
+    [
+     ".",
+     -10.7124
+    ],
+    [
+     "\n",
+     -11.7827
+    ],
+    [
+     " —",
+     -12.8296
+    ],
+    [
+     " (",
+     -13.1109
+    ],
+    [
+     "  \n",
+     -13.3843
+    ],
+    [
+     "</",
+     -13.9156
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.28,
+ "usage": {
+  "prompt_tokens": 2500,
+  "total_tokens": 2505,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: Prandtl number 1 ke liye flat plate ki similarity momentum aur energy equation kya hai\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "42fca82ccbb3a78fbdb50c8e8e72373626a837a8c1ecf055d1374df49b866dbb"
+ ],
+ "at": "2026-12-25T23:29:23+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0346,
+   "top": [
+    [
+     "NOT",
+     -0.0346
+    ],
+    [
+     "O",
+     -5.1781
+    ],
+    [
+     "NT",
+     -5.225
+    ],
+    [
+     "Not",
+     -5.3598
+    ],
+    [
+     "Pr",
+     -6.5805
+    ],
+    [
+     "not",
+     -6.7484
+    ],
+    [
+     "o",
+     -7.0336
+    ],
+    [
+     "G",
+     -7.1937
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.6099
+    ],
+    [
+     " OR",
+     -11.9068
+    ],
+    [
+     " on",
+     -12.1412
+    ],
+    [
+     " AT",
+     -12.5552
+    ],
+    [
+     " AN",
+     -12.8834
+    ],
+    [
+     " UP",
+     -13.274
+    ],
+    [
+     " ONE",
+     -13.2818
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.1817
+    ],
+    [
+     " This",
+     -11.7754
+    ],
+    [
+     " this",
+     -12.0254
+    ],
+    [
+     " THE",
+     -13.2051
+    ],
+    [
+     "This",
+     -13.4864
+    ],
+    [
+     "_this",
+     -14.0957
+    ],
+    [
+     " THESE",
+     -14.5879
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.9557
+    ],
+    [
+     " BO",
+     -11.0729
+    ],
+    [
+     " Board",
+     -12.2057
+    ],
+    [
+     "_BOARD",
+     -12.7526
+    ],
+    [
+     "_board",
+     -13.026
+    ],
+    [
+     " board",
+     -13.0729
+    ],
+    [
+     " BOOK",
+     -13.3542
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0001
+    ],
+    [
+     "\n\n",
+     -9.6053
+    ],
+    [
+     ".",
+     -11.3162
+    ],
+    [
+     "\n",
+     -12.2224
+    ],
+    [
+     " —",
+     -12.7459
+    ],
+    [
+     " (",
+     -13.7771
+    ],
+    [
+     "  \n",
+     -13.8943
+    ],
+    [
+     "</",
+     -14.4099
+    ]
+   ]
+  }
+ ]
+}

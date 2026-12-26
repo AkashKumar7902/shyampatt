@@ -1,0 +1,1023 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:09.429 --> 00:00:24.320
+In the last two lectures, we dealt with similarity
+method for the velocity boundary layer. In
+
+00:00:24.320 --> 00:00:33.680
+lecture 6, we developed the similarity equation
+and in lecture 7 we obtained solutions to
+
+00:00:33.680 --> 00:00:35.989
+the similarity equations.
+
+00:00:35.989 --> 00:00:47.100
+Today, we will deal with similarity method
+for the temperature boundary layer or the
+
+00:00:47.100 --> 00:00:54.630
+energy equation and like before we shall first
+establish the condition for existence of similarity
+
+00:00:54.630 --> 00:01:01.880
+solutions to the temperature boundary layer
+equation and then derive the boundary conditions.
+
+00:01:01.880 --> 00:01:08.700
+As you will recall, the boundary layer form
+of the energy equation has convective terms
+
+00:01:08.700 --> 00:01:15.710
+on the left hand side, the diffusion term
+in the transverse direction, the viscous dissipation
+
+00:01:15.710 --> 00:01:24.750
+term, the pressure work term and two heat
+generation terms - one due to chemical reactions;
+
+00:01:24.750 --> 00:01:31.850
+the other due to radiation. For our purposes,
+presently we shall ignore Q dot chem and Q
+
+00:01:31.850 --> 00:01:39.970
+dot rad. As we said earlier, u dp infinity
+by dx is important only in high speed gas
+
+00:01:39.970 --> 00:01:45.340
+flows of compressible or compressible gas
+flows. Therefore, the last three terms are
+
+00:01:45.340 --> 00:01:50.799
+neglected because we are largely dealing with
+uniform property in compressible flows.
+
+00:01:50.799 --> 00:01:58.070
+The boundary conditions to this equation would
+be at the wall - y equal to 0- T will equal
+
+00:01:58.070 --> 00:02:07.689
+T wall and that may or may not be a function
+of x; at y equal to infinity, T will be equal
+
+00:02:07.689 --> 00:02:13.000
+to T infinity and is assumed to be constant
+in the free stream. It does not vary with
+
+00:02:13.000 --> 00:02:14.000
+x.
+
+00:02:14.000 --> 00:02:22.650
+If you want to develop similarity equation,
+then first of all, we define T w x minus T
+
+00:02:22.650 --> 00:02:29.529
+infinity - that is the reference between wall
+and infinity states - as sum function G x.
+
+00:02:29.529 --> 00:02:36.450
+We define theta eta, where eta is the similarity
+variable introduced in the velocity boundary
+
+00:02:36.450 --> 00:02:42.150
+layer equation equal to T at any point in
+the boundary layer minus T infinity divided
+
+00:02:42.150 --> 00:02:45.989
+by T wall x minus T infinity.
+
+00:02:45.989 --> 00:02:55.639
+And eta as you will recall equals y into under
+root U infinity by nu x. If I make the substitutions
+
+00:02:55.639 --> 00:02:59.919
+of these two quantities in the differential
+equation, you will notice that I am going
+
+00:02:59.919 --> 00:03:08.349
+to replace T in these three terms by theta.
+
+00:03:08.349 --> 00:03:29.620
+You will notice that dT dx will equal d by
+dx of T infinity plus theta into T w minus
+
+00:03:29.620 --> 00:03:39.839
+T infinity. Since T infinity is constant,
+it does not contribute to derivative. Therefore,
+
+00:03:39.839 --> 00:03:54.590
+I would get T w minus T infinity d theta by
+dx plus theta into d by dx of T w, because
+
+00:03:54.590 --> 00:04:06.760
+T w is a function of x. dT dy; likewise, d
+by dy of T infinity plus theta into T w minus
+
+00:04:06.760 --> 00:04:20.250
+T infinity and that was simply reduced to
+T w minus T infinity d theta by dy. Likewise,
+
+00:04:20.250 --> 00:04:32.450
+d2T dy square will simply reduce to T w minus
+T infinity d2 theta by dy square.
+
+00:04:32.450 --> 00:04:39.740
+Therefore, upon substitution, you will see
+the equation would become dividing through
+
+00:04:39.740 --> 00:04:59.910
+by rho C p, I will get u dt by dx plus v dT
+by dy equal to alpha d2T dy square plus mu
+
+00:04:59.910 --> 00:05:08.949
+by rho C p du by dy square. If I substitute
+these three derivatives here, I will get T
+
+00:05:08.949 --> 00:05:25.650
+w minus T infinity into u d theta by dx plus
+v d theta by dy plus theta into u dT w by
+
+00:05:25.650 --> 00:05:42.900
+dx equal to alpha into T w minus T infinity
+into d2 theta by dy square plus nu by C p
+
+00:05:42.900 --> 00:05:47.210
+du by dy whole square. That is what I will
+get.
+
+00:05:47.210 --> 00:06:04.449
+Notice dT w by dx is nothing but dG by dx.
+T w minus T infinity is nothing but G. Therefore,
+
+00:06:04.449 --> 00:06:22.620
+if I divide through by G, I will get u d theta
+by dx plus v d theta by dy plus u theta by
+
+00:06:22.620 --> 00:06:38.030
+G dG by dx equal to alpha times d2 theta by
+dy square plus nu by Cp T w minus T infinity
+
+00:06:38.030 --> 00:06:42.319
+du by dy whole square.
+
+00:06:42.319 --> 00:06:50.499
+This is the last equation that you see here.
+We now wish to represent each term in terms
+
+00:06:50.499 --> 00:06:51.759
+of similarity variables.
+
+00:06:51.759 --> 00:06:56.749
+Recall that for the velocity boundary layer,
+the similarity variables are U infinity equal
+
+00:06:56.749 --> 00:07:03.449
+to C x raise to m, eta as we saw before is
+- y into square root of U infinity divided
+
+00:07:03.449 --> 00:07:16.599
+by nu x psi - is f eta into n x a function
+of x. n(x) itself is under root nu U infinity
+
+00:07:16.599 --> 00:07:23.180
+x. We define u over U infinity equal to f
+dash. Therefore, u will become equal to U
+
+00:07:23.180 --> 00:07:33.229
+infinity f dash. v which is equal to minus
+d psi by dx will become minus into f dash
+
+00:07:33.229 --> 00:07:43.270
+into n x into d eta by dx plus f into dn by
+dx - follows from this definition of psi.
+
+00:07:43.270 --> 00:07:54.240
+d theta by dx would be simply theta dash into
+d eta by dx, where theta dash is d theta by
+
+00:07:54.240 --> 00:08:01.419
+d eta. d theta by dy would be equal to theta
+dash d eta by dy and d eta by dy would be
+
+00:08:01.419 --> 00:08:09.610
+simply under root nu U infinity x. d2 theta
+by dy square would be d theta double prime
+
+00:08:09.610 --> 00:08:19.840
+U infinity nu x into du by dy whole square
+equal to f double prime square nu x.
+
+00:08:19.840 --> 00:08:29.729
+So, you will see that if I now substitute
+for u d theta by dx and so on and so forth
+
+00:08:29.729 --> 00:08:38.490
+in this equation, then I would get U infinity
+into f dash into d theta by dx which is d
+
+00:08:38.490 --> 00:09:04.790
+theta - this is theta dash - d eta by dx minus
+f dash n d eta by dx plus f dn by dx into
+
+00:09:04.790 --> 00:09:14.760
+d theta by dy which is theta dash into under
+root U infinity by nu x equal to alpha times
+
+00:09:14.760 --> 00:09:22.520
+-I must include - u theta - u is equal to
+U infinity f dash theta divided by G dG by
+
+00:09:22.520 --> 00:09:43.990
+dx equal to alpha times U infinity by nu x
+into theta double prime plus nu by Cp T wall
+
+00:09:43.990 --> 00:10:01.820
+minus T infinity into U infinity cube by nu
+x into f double prime whole square.
+
+00:10:01.820 --> 00:10:12.170
+It is very clear then. Now, notice that dn
+by dx, since n is equal to under root nu U
+
+00:10:12.170 --> 00:10:22.550
+infinity x, U infinity is equal cx raise to
+m and eta is equal to under root U infinity
+
+00:10:22.550 --> 00:10:30.560
+by nu x. I can show that eta is equal to n
+by nu x which is equal to under root U infinity
+
+00:10:30.560 --> 00:10:40.550
+under n divided by nu x which will be under
+root U infinity nu x.
+
+00:10:40.550 --> 00:10:57.810
+Remember, if I were to replace this n by n
+nu x U infinity by nu x, then you will see
+
+00:10:57.810 --> 00:11:16.000
+that I get U infinity f dash into theta dash
+d eta by dx minus f dash. n is equal to under
+
+00:11:16.000 --> 00:11:30.420
+root nu U infinity x d eta by dx plus f dn
+by dx into theta prime under root U infinity
+
+00:11:30.420 --> 00:11:38.860
+by nu x. Therefore, you will see this becomes
+U infinity f dash into theta dash d eta by
+
+00:11:38.860 --> 00:11:56.860
+dx minus f dash into theta dash U infinity
+d eta by dx plus f theta prime under root
+
+00:11:56.860 --> 00:12:05.360
+U infinity by nu x dn by dx.
+Therefore, you will see this term gets canceled
+
+00:12:05.360 --> 00:12:23.649
+with this term. I have now minus f theta dash
+- this is the left hand side- f theta dash
+
+00:12:23.649 --> 00:12:44.449
+under root U infinity by nu x dn by dx plus
+f dash U infinity theta by G dG by dx equal
+
+00:12:44.449 --> 00:12:58.000
+to alpha U infinity by nu x theta double prime
+plus nu by Cp T w minus T infinity U infinity
+
+00:12:58.000 --> 00:13:04.570
+cube by nu x into f double prime whole square.
+This would be the equation.
+
+00:13:04.570 --> 00:13:10.200
+That is what I have shown on this figure.
+You will see these two terms now get canceled.
+
+00:13:10.200 --> 00:13:16.569
+U infinity by nu x, as you can see is simply
+n over nu x, so, if I divide through now by
+
+00:13:16.569 --> 00:13:24.970
+U infinity by x in this equation, then you
+will get minus f theta prime into under root
+
+00:13:24.970 --> 00:13:33.560
+nu x by U infinity dn by dx plus f dash. The
+equation I have written here is quite correct.
+
+00:13:33.560 --> 00:13:39.009
+I hope you will check the algebra. n and n
+will get canceled and this term gets canceled
+
+00:13:39.009 --> 00:13:52.000
+with that one and minus theta dash n f dn
+by dx is equal to all this. f dash theta and
+
+00:13:52.000 --> 00:13:57.730
+this will become U infinity squared because
+I have divided through by this. So, this will
+
+00:13:57.730 --> 00:14:07.230
+go and this will go. I will get U infinity
+by a nu x is n over nu x, so that is why u
+
+00:14:07.230 --> 00:14:11.580
+get n here and divided by n and that is how
+this and this term gets canceled. You then
+
+00:14:11.580 --> 00:14:20.470
+have this term, f dash theta d divided by
+Gx and multiplying through by x, I get f dash
+
+00:14:20.470 --> 00:14:29.310
+theta x dG by dx minus f theta dash x over
+n dn by dx equal to - that is this term - theta
+
+00:14:29.310 --> 00:14:36.810
+double prime divided by Prandtl plus 2Ec x
+f double prime square where Eckert number
+
+00:14:36.810 --> 00:14:44.529
+Ec x is defined as U infinity square divided
+by 2 divided by Cp into T w minus T infinity.
+
+00:14:44.529 --> 00:14:50.870
+Now, to show this x over n dn by dx equal
+to m plus 1 by 2, that is a straight forward
+
+00:14:50.870 --> 00:14:58.100
+thing, in the sense that - remember n is equal
+to under root nu U infinity into x, but U
+
+00:14:58.100 --> 00:15:08.530
+infinity is equal to cx raise to m. Therefore,
+this becomes nothing but c times nu x raise
+
+00:15:08.530 --> 00:15:20.209
+to m plus 1 and that is equal to under root
+c nu x raise to m plus 1 by 2 -that is –n.
+
+00:15:20.209 --> 00:15:30.959
+dn by dx therefore, will be under root c nu
+into m plus 1 by 2 into x raise to m minus
+
+00:15:30.959 --> 00:15:43.760
+1 by 2. Therefore, x divided by n dn by dx
+will be equal to x divided by under root c
+
+00:15:43.760 --> 00:16:01.160
+nu x raised to m plus 1 by 2 into under root
+c nu into m plus 1 by 2 into x raised to m
+
+00:16:01.160 --> 00:16:09.980
+minus 1 by 2.
+So, you get this gets canceled with that;
+
+00:16:09.980 --> 00:16:16.129
+this is x raise to 1, so, this becomes x raise
+to minus 1 by 2. So, this this and this gets
+
+00:16:16.129 --> 00:16:22.020
+canceled and you simply get m plus 1 by 2
+
+00:16:22.020 --> 00:16:27.510
+That is what is shown here. This is the pressure
+gradient parameter m and therefore, our equation
+
+00:16:27.510 --> 00:16:37.360
+would become like this - I have transferred
+all terms on the right hand side and multiplied
+
+00:16:37.360 --> 00:16:44.399
+through by Prandtl number, then you will see
+our equation becomes theta double prime plus
+
+00:16:44.399 --> 00:16:54.550
+Prandtl into m plus 1 by 2 f theta dash minus
+f dash theta x by G dG by dx, which is the
+
+00:16:54.550 --> 00:17:02.140
+wall temperature variation of a function plus
+2 Ec x f double prime square equal to 0.
+
+00:17:02.140 --> 00:17:08.430
+As I said before, this equation will be a
+perfectly ordinary differential equation;
+
+00:17:08.430 --> 00:17:18.569
+if this quantity x divided by G dG by dx is
+a constant. Let us say, it is gamma. Then,
+
+00:17:18.569 --> 00:17:33.720
+the solution to G will be simply sum delta
+T ref x by G dG by dx equal to gamma gives
+
+00:17:33.720 --> 00:17:47.530
+me dG by G is equal to gamma times dx by x.
+The solution therefore, is G times some constant
+
+00:17:47.530 --> 00:17:54.310
+delta T ref into x raise to gamma.
+
+00:17:54.310 --> 00:18:01.440
+Unless the wall temperature variation is of
+this form, gamma is an arbitrary constant.
+
+00:18:01.440 --> 00:18:10.640
+Then, similarity solutions will be possible.
+Likewise, Ec x should also be a constant.
+
+00:18:10.640 --> 00:18:12.310
+But what is Ec x?
+
+00:18:12.310 --> 00:18:23.870
+Ec x is U infinity squared by 2 divided by
+C p into T w minus T infinity and this is
+
+00:18:23.870 --> 00:18:35.130
+equal to c squared x raise to 2m divided by
+2 times C p - and this is - delta T ref x
+
+00:18:35.130 --> 00:18:48.130
+raised to gamma. G is T w minus T f. Therefore,
+Ec x will be constant, if this is constant
+
+00:18:48.130 --> 00:19:03.240
+then this and this must cancel which means
+gamma must equal 2m, if Ec x is not equal
+
+00:19:03.240 --> 00:19:04.690
+to 0.
+
+00:19:04.690 --> 00:19:11.230
+Remember similarity solutions to the temperature
+boundary layer are possible when Ec is ignored
+
+00:19:11.230 --> 00:19:15.830
+- that is viscous dissipation is ignored.
+Then, gamma can take absolutely arbitrary
+
+00:19:15.830 --> 00:19:22.260
+values. But, when viscous dissipation is included,
+gamma can take only restrictive values - gamma
+
+00:19:22.260 --> 00:19:26.730
+equal to 2m.
+This is because there is a connection between
+
+00:19:26.730 --> 00:19:33.860
+the viscous dissipation term and the velocity
+solution. Such odd constraints are put in
+
+00:19:33.860 --> 00:19:40.820
+similarity method. So, these are conditions
+for existence of similarity solution: the
+
+00:19:40.820 --> 00:19:48.260
+wall temperature variation must follow this
+law, must be proportional to x raised to gamma
+
+00:19:48.260 --> 00:19:54.510
+and EC x if EC x is included, then gamma must
+equal 2m.
+
+00:19:54.510 --> 00:20:01.220
+So, then our final energy equation is of this
+type, theta double prime plus Prandtl m plus
+
+00:20:01.220 --> 00:20:06.720
+1 by 2 f theta dash minus gamma f dash theta.
+This represents the wall temperature variation,
+
+00:20:06.720 --> 00:20:10.760
+this is the viscous dissipation and this is
+the pressure gradient and this is the Prandtl
+
+00:20:10.760 --> 00:20:18.360
+number with a reminder that where Ec is equal
+to this and if Ec is not equal to 0 then gamma
+
+00:20:18.360 --> 00:20:23.070
+is equal to 2m, otherwise, gamma can take
+absolutely arbitrary values.
+
+00:20:23.070 --> 00:20:27.461
+What would be the boundary conditions? That
+is straight forward to see, if you recall
+
+00:20:27.461 --> 00:20:38.690
+the temperature. So, at the wall, eta equal
+to 0 - theta 0 will be 1 and at infinity state,
+
+00:20:38.690 --> 00:20:43.650
+the numerator will be 0, so, theta infinity
+will be 0. That is what you see here.
+
+00:20:43.650 --> 00:20:49.540
+The boundary conditions are this and what
+would the solutions look like, theta eta will
+
+00:20:49.540 --> 00:20:55.950
+be functions first of all m and B f, because
+f f dash and f double prime are functions
+
+00:20:55.950 --> 00:21:04.920
+of m and B f and in addition you have Prandtl
+number, the wall temperature variation parameter
+
+00:21:04.920 --> 00:21:09.510
+and the viscous dissipation parameter, Ec.
+This is what we expect.
+
+00:21:09.510 --> 00:21:14.620
+How do we solve this second order differential
+equation- like we did in the in the case of
+
+00:21:14.620 --> 00:21:17.690
+velocity boundary layer, where we had a third
+order equation.
+
+00:21:17.690 --> 00:21:24.310
+We split this up into 2 first order differential
+equations. The first equation is simply d
+
+00:21:24.310 --> 00:21:30.530
+theta by d eta equal to theta dash with theta
+0 equal to 1 which is known; wall temperature
+
+00:21:30.530 --> 00:21:38.990
+is known. Then, d theta dash by d eta equal
+to theta prime which is equal to minus Prandtl
+
+00:21:38.990 --> 00:21:46.540
+all this. But, we do not know the theta dash
+0.
+
+00:21:46.540 --> 00:21:51.021
+Like we did in the in the velocity boundary
+layer equations, first of all, we obtain for
+
+00:21:51.021 --> 00:22:02.490
+a given m and B f gives f f dash f double
+prime. We then guess theta prime 0 and solve
+
+00:22:02.490 --> 00:22:09.890
+these two equations by Runge-Kutta method
+from eta equal to 0 to eta equal to eta max.
+
+00:22:09.890 --> 00:22:14.930
+At each of iteration, we check the boundary
+condition at the outer edge whether theta
+
+00:22:14.930 --> 00:22:24.790
+eta max has tended to 0 or not, if not, we
+revise theta dash 0 and continue the solutions
+
+00:22:24.790 --> 00:22:25.790
+again.
+
+00:22:25.790 --> 00:22:28.570
+When the solution is obtained, we define as
+we did in case of velocity boundary layer,
+
+00:22:28.570 --> 00:22:30.800
+the thicknesses of the temperature boundary
+layer.
+
+00:22:30.800 --> 00:22:39.010
+The physical thickness, delta is - remember
+our solution will look like this - theta verses
+
+00:22:39.010 --> 00:22:45.010
+eta, at wall it will be 1 and we expect the
+solution to go something like this with this
+
+00:22:45.010 --> 00:22:55.740
+0 boundary condition at eta equal to some
+eta max. So, how do we choose the value of
+
+00:22:55.740 --> 00:22:57.930
+the thermal boundary layer thickness?
+
+00:22:57.930 --> 00:23:05.270
+As we choose velocity boundary layer thickness
+and say that when f dash eta tends to about
+
+00:23:05.270 --> 00:23:09.270
+0.99, we say that is velocity boundary layer
+thickness.
+
+00:23:09.270 --> 00:23:15.750
+Likewise, in temperature boundary layer, we
+say when theta tends to about 0.01 - that
+
+00:23:15.750 --> 00:23:25.050
+is somewhere here - then that would represent.
+But there is a notional thickness. There is
+
+00:23:25.050 --> 00:23:31.090
+no exactness. We can impart the exactness
+by defining another thickness called the enthalpy
+
+00:23:31.090 --> 00:23:38.370
+thickness. It is defined as 0 to infinity
+rho Cp u T minus T infinity, which is the
+
+00:23:38.370 --> 00:23:44.700
+actual enthalpy within the boundary layer
+when integrated to dy and this is the enthalpy
+
+00:23:44.700 --> 00:23:48.600
+that would be carried in the layer, if there
+was no boundary layer.
+
+00:23:48.600 --> 00:23:54.220
+So, for uniform property flow, rho Cp gets
+canceled with this; u over U infinity will
+
+00:23:54.220 --> 00:24:02.960
+be simply f dash and T minus T infinity over
+T wall minus T is our theta. Therefore, this
+
+00:24:02.960 --> 00:24:10.970
+relationship - if I change y to eta then delta
+2 star like delta 2 by x into Reynolds x to
+
+00:24:10.970 --> 00:24:19.900
+the 0.5 equal to 0 to eta max f dash theta
+d eta - this is the dimensionless form for
+
+00:24:19.900 --> 00:24:22.780
+a uniform property enthalpy thickness.
+
+00:24:22.780 --> 00:24:28.620
+Remember we obtained solutions by guessing
+the value of theta prime 0.How is it related
+
+00:24:28.620 --> 00:24:34.910
+to the heat transfer coefficient, h x? The
+local heat transfer coefficient will be q
+
+00:24:34.910 --> 00:24:51.780
+wall divided by T wall minus T infinity - remember
+at any x, if this is q wall - T w and T infinity
+
+00:24:51.780 --> 00:24:59.260
+– then, h x is simply q w divided by T wall
+minus T infinity. This is the definition,
+
+00:24:59.260 --> 00:25:05.890
+you will recall. That would equal, if this
+was the temperature profile - the gradient
+
+00:25:05.890 --> 00:25:16.300
+of temperature will be minus k dT by dy at
+y equal to 0 divided by T w minus T infinity.
+
+00:25:16.300 --> 00:25:25.150
+Since theta is equal to T minus T infinity
+over T w minus T infinity, I can straight
+
+00:25:25.150 --> 00:25:33.870
+away say, this is equal to minus k d theta
+by dy at y equal to 0; this is dT divided
+
+00:25:33.870 --> 00:25:44.840
+by T w minus T infinity. If I now change,
+eta is equal to y times U infinity by nu x.
+
+00:25:44.840 --> 00:25:53.380
+Then, you will see this can also be written
+as - minus k d theta by dy d eta into d eta
+
+00:25:53.380 --> 00:26:05.380
+by dy at y equal to 0. That is equal to 0
+minus k minus k theta dash 0 into under root
+
+00:26:05.380 --> 00:26:13.440
+U infinity by nu x.
+
+00:26:13.440 --> 00:26:32.080
+I can develop further as - h x into x by k
+equals the Nusselt number n u x. Then you
+
+00:26:32.080 --> 00:26:47.490
+will see this becomes equal to minus x by
+K into K theta prime 0 into U infinity by
+
+00:26:47.490 --> 00:26:54.820
+nu x and you will see K and K gets canceled
+and you will get this as - minus theta prime
+
+00:26:54.820 --> 00:27:05.640
+0 into under root U infinity x by nu. That
+is nothing but - minus theta prime 0 Re x
+
+00:27:05.640 --> 00:27:14.430
+to the half. Therefore, I can say that - Nu
+x Re x to the half minus half is equal to
+
+00:27:14.430 --> 00:27:24.070
+minus theta prime 0. Our R-K solution gives
+us the value of theta prime 0 which in turn
+
+00:27:24.070 --> 00:27:26.970
+give us the value of Nusselt number.
+
+00:27:26.970 --> 00:27:34.020
+That is what I have derived here; Nu x is
+equal to that. Sometimes, in boundary layer
+
+00:27:34.020 --> 00:27:47.430
+theory, we define, Stanton x Nu is Nusselt
+named after the scientist Nusselt. Similarly,
+
+00:27:47.430 --> 00:27:57.920
+St is Stanton named after a scientist Stanton
+and that is defined as - h x divided by rho
+
+00:27:57.920 --> 00:28:04.760
+Cp U infinity. Remember there is no length
+dimension in the definition of Stanton number
+
+00:28:04.760 --> 00:28:10.780
+and this is found sometimes quite useful in
+defining a dimensionless heat transfer coefficient.
+
+00:28:10.780 --> 00:28:17.970
+It is simply - Nusselt x divided by Reynolds
+x into Prandtl. This is simple algebra to
+
+00:28:17.970 --> 00:28:24.990
+show that if I divide this quantity by Reynolds
+x and Prandtl, you would get Stanton. Then,
+
+00:28:24.990 --> 00:28:31.300
+the solution is essentially Nusselt x or Stanton
+x equal to is a function of m B f Prandtl
+
+00:28:31.300 --> 00:28:39.070
+gamma Ec and with the remainder. If Ec is
+not equal to 0, gamma is equal to 2m. Knowing
+
+00:28:39.070 --> 00:28:44.370
+local value of h x, you can always calculate
+average value of heat transfer coefficient
+
+00:28:44.370 --> 00:28:46.440
+and average value of Nusselt number.
+
+00:28:46.440 --> 00:28:53.100
+So here is the first solution obtained to
+the thermal boundary layer equation taking
+
+00:28:53.100 --> 00:28:56.510
+the case of a flat plate.
+
+00:28:56.510 --> 00:29:10.360
+Flat plate means - m equal to 0; no suction
+blowing 
+
+00:29:10.360 --> 00:29:24.770
+means - B f is equal to 0; constant wall temperatures
+means gamma is equal to 0; no viscous dissipation
+
+00:29:24.770 --> 00:29:34.183
+- means Ec is equal to 0.
+We have a very simple equation. Our thermal
+
+00:29:34.183 --> 00:29:43.560
+equation will simply look like - theta double
+prime plus Prandtl into f theta dash divided
+
+00:29:43.560 --> 00:30:02.410
+by 2 equal to 0. The velocity equation would
+look like - f triple prime plus half f f double
+
+00:30:02.410 --> 00:30:13.690
+prime equal to 0. So, if I now say that Prandtl
+number is equal to 1, then, theta double prime
+
+00:30:13.690 --> 00:30:24.640
+will equal 1 by 2 f theta prime equal to 0.
+The boundary conditions here are - f 0 equal
+
+00:30:24.640 --> 00:30:37.490
+to f dash zero equal to 0 and f dash infinity
+equal to 1. Whereas, the boundary conditions
+
+00:30:37.490 --> 00:30:50.410
+here are - theta 0 equal to 1 and theta infinity
+equal to 0. You will see therefore, that there
+
+00:30:50.410 --> 00:30:57.840
+is a remarkable similarity between these two
+equations. If I were to say that theta eta
+
+00:30:57.840 --> 00:31:08.080
+equals 1 minus f times eta, then, I do not
+have to solve the temperature equation; simply
+
+00:31:08.080 --> 00:31:12.560
+the value of velocity boundary layer equation
+itself will show me that.
+
+00:31:12.560 --> 00:31:18.450
+So, you will see here the earlier solution,
+f for f dash - this is a velocity boundary
+
+00:31:18.450 --> 00:31:23.630
+layer equation for Prandtl equal to 1 and
+the boundary layer thickness for the velocity
+
+00:31:23.630 --> 00:31:35.540
+was about 5. Likewise, the temperature profile
+theta should be 1 minus f dash eta. So, theta
+
+00:31:35.540 --> 00:31:42.180
+is nothing but - 1 minus f dash eta. This
+is the f double prime 0 which is going. Here,
+
+00:31:42.180 --> 00:31:49.040
+it is the theta double prime theta double
+prime or theta prime at x equal to 0.
+
+00:31:49.040 --> 00:31:55.100
+This shows that perfect analogy between heat
+and momentum transfer exists for Prandtl equal
+
+00:31:55.100 --> 00:32:02.500
+to 1. Remember Prandtl is simply - nu by alpha.
+If this is equal to 1, the rate of diffusion
+
+00:32:02.500 --> 00:32:12.490
+of momentum and heat are equal. In such a
+case, there is a perfect analogy between heat
+
+00:32:12.490 --> 00:32:19.350
+and momentum transfer and all thicknesses
+would be equal. So, thermal boundary layer
+
+00:32:19.350 --> 00:32:25.970
+thickness delta star would equal a velocity
+boundary layer thickness delta star.
+
+00:32:25.970 --> 00:32:30.430
+Enthalpy thickness, delta 2 star would equal
+momentum thickness delta 2 star, minus theta
+
+00:32:30.430 --> 00:32:36.770
+prime 0 would simply equal f double prime
+0 as seen in the figure here with a negative
+
+00:32:36.770 --> 00:32:44.160
+sign as you see - this is theta dash 0 and
+this is f double prime 0. That is what you
+
+00:32:44.160 --> 00:32:50.320
+see here. This reference case is of great
+value to us because we can now go on comparing
+
+00:32:50.320 --> 00:32:57.920
+the effects of m, B f, gamma and Ec and Prandtl
+number on solutions.
+
+00:32:57.920 --> 00:33:05.730
+Here are the solutions generated by Runge-Kutta
+computer program. What I am now done is allowed
+
+00:33:05.730 --> 00:33:12.610
+for the variation of Prandtl number by keeping
+m B f gamma Ec all equal to 0. So, we have
+
+00:33:12.610 --> 00:33:19.190
+case of flow reflat plate at constant wall
+temperature; no suction and blowing and viscous
+
+00:33:19.190 --> 00:33:26.100
+dissipation is ignored; then you see value
+of minus theta prime 0 - for I have computed
+
+00:33:26.100 --> 00:33:32.550
+from 0.7 to 25 as the Prandtl number. So,
+you will see at Prandtl number 1, this is
+
+00:33:32.550 --> 00:33:37.890
+the well-known velocity solution where perfect
+analogy between momentum and heat transfer
+
+00:33:37.890 --> 00:33:45.230
+exists, 0.33, 4.92. But, when the Prandtl
+number is reduced to 0.7 which is for the
+
+00:33:45.230 --> 00:33:52.290
+gas, you get theta prime 0 is lowered to 0.291,
+the thermal boundary layer thickness increases
+
+00:33:52.290 --> 00:33:59.110
+and so does the enthalpy thickness increase.
+On the other hand, at 5 which is small as
+
+00:33:59.110 --> 00:34:11.080
+water, you get higher heat transfer 0.572,
+2.73 and 0.231 still higher 0.721. These are
+
+00:34:11.080 --> 00:34:16.899
+the really the organic liquid range in which
+this still increases; so, you have minus theta
+
+00:34:16.899 --> 00:34:23.919
+p.rime 0 increases with Prandtl number. So,
+minus theta prime 0 is Nu x Re x to the half
+
+00:34:23.919 --> 00:34:30.029
+Now, if I were to correlate these values - theta
+prime 0 as a function of Prandtl number, I
+
+00:34:30.029 --> 00:34:35.769
+would see that it will become almost 0.33
+into Prandtl raised to one third. Therefore,
+
+00:34:35.769 --> 00:34:41.320
+you can develop from the numerical solutions
+or the similarity solution an expression for
+
+00:34:41.320 --> 00:34:49.440
+Nusselt number as Nu x is equal to 0.332 Reynolds
+x to the half Prandtl.
+
+00:34:49.440 --> 00:34:55.899
+This result looks remarkably like an experimental
+correlation and indeed this result has been
+
+00:34:55.899 --> 00:35:01.789
+found to be an excellent agreement with the
+experimental data. One point to note, however
+
+00:35:01.789 --> 00:35:08.500
+is that - delta star, the thermal boundary
+layer thickness increases with decrease in
+
+00:35:08.500 --> 00:35:15.011
+Prandtl number. Another way of saying - thermal
+boundary layer thickness decreases with increase
+
+00:35:15.011 --> 00:35:20.280
+in Prandtl number and therefore, as we move
+towards oils and other things where the Prandtl
+
+00:35:20.280 --> 00:35:27.750
+number is very large, you would see that the
+thermal boundary layer thickness would be
+
+00:35:27.750 --> 00:35:33.339
+much smaller than the velocity boundary layer
+thickness.
+
+00:35:33.339 --> 00:35:42.089
+In other words, as we move towards oils - which
+is Prandtl number very much greater than 1,
+
+00:35:42.089 --> 00:35:49.920
+then, you will get situation like - this will
+be the velocity boundary layer and the temperature
+
+00:35:49.920 --> 00:36:00.309
+boundary layer would just develop like that.
+On the other hand, for liquid metals when
+
+00:36:00.309 --> 00:36:08.160
+Prandtl number is very much less than 1, then,
+you will get - this would be temperature boundary
+
+00:36:08.160 --> 00:36:18.869
+layer and the velocity boundary layer will
+be this. So, here delta is much smaller than
+
+00:36:18.869 --> 00:36:27.609
+delta whereas, here delta would be much greater
+than delta. This important deduction we will
+
+00:36:27.609 --> 00:36:36.190
+make use of it in several further developments
+of both the similarity method as well as the
+
+00:36:36.190 --> 00:36:40.440
+integral method that we will be discussing
+much later.
+
+00:36:40.440 --> 00:36:50.299
+With this, I have given you a simple sample
+solution for a very special case of m equal
+
+00:36:50.299 --> 00:36:57.230
+to 0, B f equal to 0, gamma equal to 0, Ec
+equal to 0. In the next lecture, I will explore
+
+00:36:57.230 --> 00:37:13.430
+the influences precisely of these parameters
+on heat transfer rate.
+

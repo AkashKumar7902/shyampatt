@@ -1,0 +1,20 @@
+{
+ "text": "$$F_s = - \\iiint_V \\nabla p \\, dV$$\n\n$$\\iiint_V (\\vec{x} \\, g - \\nabla p) \\, dV = 0$$\n\n$$\\vec{x} \\, g - \\nabla p = 0$$\n\n$$\\nabla p = \\vec{x} \\, g$$\n\n$$\\frac{\\partial p}{\\partial x} = 0 \\quad , \\quad \\frac{\\partial p}{\\partial y} = 0 \\quad , \\quad \\frac{\\partial p}{\\partial z} = x \\, g \\quad = - g$$\n\nz\ny\nx\ng",
+ "finish": "stop",
+ "seconds": 36.46,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2170,
+  "completion_tokens": 150,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "45f870eba66488168d6062cccdaf1e6020605f949974c528e64507582f9f4eb3"
+ ],
+ "at": "2026-12-26T02:39:29+0000"
+}

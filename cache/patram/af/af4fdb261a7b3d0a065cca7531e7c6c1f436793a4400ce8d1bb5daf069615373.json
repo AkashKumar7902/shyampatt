@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"For every regular exp. R there is a unique lang L(R) corresponding to it converse is not true.\"}",
+ "finish": "stop",
+ "seconds": 13.46,
+ "usage": {
+  "prompt_tokens": 2031,
+  "total_tokens": 2064,
+  "completion_tokens": 33,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: do regular expressions equivalent hai ya nahi kaise check kare\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "060d80610dbd9f8af16f014fe2fabef18abea9cc2ffad6069791dfdc7b9f32a0"
+ ],
+ "at": "2026-12-26T02:54:05+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.117,
+   "top": [
+    [
+     "{\"",
+     -0.117
+    ],
+    [
+     "```",
+     -2.3338
+    ],
+    [
+     "{\n",
+     -4.6619
+    ],
+    [
+     "false",
+     -6.6853
+    ],
+    [
+     "null",
+     -6.8025
+    ],
+    [
+     "true",
+     -8.4744
+    ],
+    [
+     "{",
+     -8.9588
+    ],
+    [
+     "[\"",
+     -9.0369
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0018,
+   "top": [
+    [
+     "shown",
+     -0.0018
+    ],
+    [
+     "Shown",
+     -6.7958
+    ],
+    [
+     "show",
+     -8.4325
+    ],
+    [
+     " shown",
+     -8.6278
+    ],
+    [
+     "answer",
+     -10.2918
+    ],
+    [
+     "seen",
+     -10.3465
+    ],
+    [
+     "sh",
+     -10.409
+    ],
+    [
+     "shows",
+     -11.3622
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     " false",
+     -13.4338
+    ],
+    [
+     ":",
+     -14.0042
+    ],
+    [
+     "\":\"",
+     -14.7932
+    ],
+    [
+     ")\":",
+     -15.2385
+    ],
+    [
+     "\\\":",
+     -15.5745
+    ],
+    [
+     "':",
+     -15.926
+    ],
+    [
+     "”:",
+     -16.5198
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.4671,
+   "top": [
+    [
+     " true",
+     -0.4671
+    ],
+    [
+     " false",
+     -0.9873
+    ],
+    [
+     " \"",
+     -7.8457
+    ],
+    [
+     " null",
+     -9.4004
+    ],
+    [
+     "true",
+     -10.0332
+    ],
+    [
+     "false",
+     -10.2832
+    ],
+    [
+     " True",
+     -12.08
+    ],
+    [
+     " False",
+     -12.3613
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0007,
+   "top": [
+    [
+     ",",
+     -0.0007
+    ],
+    [
+     "}",
+     -7.3416
+    ],
+    [
+     ",\"",
+     -12.2323
+    ],
+    [
+     " \"",
+     -14.2869
+    ],
+    [
+     "}\n",
+     -14.4744
+    ],
+    [
+     "<|im_end|>",
+     -14.6932
+    ],
+    [
+     " (\"",
+     -15.2948
+    ],
+    [
+     "}\n\n",
+     -15.4901
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.6826
+    ],
+    [
+     " null",
+     -14.9404
+    ],
+    [
+     " line",
+     -15.0576
+    ],
+    [
+     "<|im_end|>",
+     -15.1357
+    ],
+    [
+     " \"_",
+     -15.2061
+    ],
+    [
+     " \"$",
+     -15.8545
+    ],
+    [
+     " \".",
+     -15.9795
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "Line",
+     -13.4885
+    ],
+    [
+     "label",
+     -13.5745
+    ],
+    [
+     " line",
+     -13.801
+    ],
+    [
+     "the",
+     -14.1057
+    ],
+    [
+     "note",
+     -14.4729
+    ],
+    [
+     "lines",
+     -14.6682
+    ],
+    [
+     "page",
+     -15.1057
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.1162
+    ],
+    [
+     ")\":",
+     -15.9521
+    ],
+    [
+     " \":",
+     -16.2647
+    ],
+    [
+     "”:",
+     -16.3584
+    ],
+    [
+     "':",
+     -16.6709
+    ],
+    [
+     "**:",
+     -16.7647
+    ],
+    [
+     "_",
+     -16.8428
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0689,
+   "top": [
+    [
+     " \"",
+     -0.0689
+    ],
+    [
+     " \"-",
+     -2.9576
+    ],
+    [
+     " null",
+     -4.4146
+    ],
+    [
+     " \"(",
+     -6.9244
+    ],
+    [
+     " [\"",
+     -7.4752
+    ],
+    [
+     " -",
+     -8.8228
+    ],
+    [
+     " \"\"",
+     -9.5338
+    ],
+    [
+     " \"[",
+     -9.5494
+    ]
+   ]
+  },
+  {
+   "token": "For",
+   "logprob": -0.9233,
+   "top": [
+    [
+     "For",
+     -0.9233
+    ],
+    [
+     "there",
+     -1.5981
+    ],
+    [
+     "L",
+     -1.7915
+    ],
+    [
+     "for",
+     -2.8943
+    ],
+    [
+     "There",
+     -3.209
+    ],
+    [
+     "Cor",
+     -3.8803
+    ],
+    [
+     "every",
+     -4.6587
+    ],
+    [
+     "Note",
+     -4.853
+    ]
+   ]
+  },
+  {
+   "token": " every",
+   "logprob": -0.0155,
+   "top": [
+    [
+     " every",
+     -0.0155
+    ],
+    [
+     " any",
+     -5.0291
+    ],
+    [
+     " each",
+     -6.6073
+    ],
+    [
+     " e",
+     -6.7362
+    ],
+    [
+     " a",
+     -7.0057
+    ],
+    [
+     " Every",
+     -7.4666
+    ],
+    [
+     "every",
+     -7.5682
+    ],
+    [
+     " ev",
+     -7.7635
+    ]
+   ]
+  },
+  {
+   "token": " regular",
+   "logprob": -0.0123,
+   "top": [
+    [
+     " regular",
+     -0.0123
+    ],
+    [
+     " reg",
+     -4.8854
+    ],
+    [
+     " regex",
+     -6.8424
+    ],
+    [
+     " regul",
+     -7.108
+    ],
+    [
+     " Regular",
+     -7.733
+    ],
+    [
+     " r",
+     -8.1393
+    ],
+    [
+     " language",
+     -8.2252
+    ],
+    [
+     " re",
+     -8.3502
+    ]
+   ]
+  }
+ ]
+}

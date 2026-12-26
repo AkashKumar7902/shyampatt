@@ -1,0 +1,20 @@
+{
+ "text": "Routing with BGP (2)\n\n• Different parties like ISPs are called AS (Autonomous Systems)\n• Border routers of ASes announce BGP routes to each other\n• Route announcements contain an IP prefix, path vector, next hop\n\t– Path vector is list of ASes on the way to the prefix; list is to find loops\n• Route announcements move in the opposite direction to traffic\n\n<img alt=\"A man with glasses and a purple shirt speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a purple collared shirt. He is looking directly at the camera and appears to be speaking. The background is a plain, light-colored wall.\n\nCSE 461 University of Washington\n\n11",
+ "finish": "stop",
+ "seconds": 24.28,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1352,
+  "completion_tokens": 147,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6ddd78fe11337d36c509c3752082d0c6b4612c248fd3313d58d76339fd92782a"
+ ],
+ "at": "2026-12-25T20:17:28+0000"
+}

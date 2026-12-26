@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\n<img alt=\"Diagram of a two-state system P and N. P is the upper state, N is the lower state. A vertical double-headed arrow connects them. A horizontal double-headed arrow connects them. Below the horizontal arrow, there are two green arrows: one pointing from P to N labeled n_P(E)v_P(E) and one pointing from N to P labeled n_N(E)v_N(E).\"/>\n\nThermal equilibrium is reached when these two rates of <math>\\dot{c}</math> transfer, from <math>P \\rightarrow N</math> & <math>N \\rightarrow P</math> are equal.\n\nif <math>n(E)</math> is population density of filled states and <math>v(E)</math> is \" \" empty states (like)\n\n<math display=\"block\">\\underline{n(E)} = g(E)f(E)</math>\n\n<math display=\"block\">v(E) = g(E)[1 - f(E)]</math>\n\n<math display=\"block\">n_N(E)v_P(E) = n_P(E)v_N(E) \\text{ in thermal equilibrium.}</math>\n\nRemember <math>\\infty</math>\n\n<math display=\"block\">\\underline{n} = \\int_{\\epsilon_c}^{\\infty} \\frac{g(E)f(E)}{n(E)} dE</math>\n\nso <math>n(E)dE \\rightarrow \\# \\text{ of } c^-</math> per unit volume in <math>[\\epsilon, \\epsilon + dE]</math>\n\n5/14",
+ "finish": "stop",
+ "seconds": 37.28,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1323,
+  "completion_tokens": 325,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "58080abde3d43c5cb71bbb3d6412636219df70861d02e14662ca919e13f0cfef"
+ ],
+ "at": "2026-12-25T20:27:54+0000"
+}

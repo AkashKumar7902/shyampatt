@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n25 = I_B \\times 7k + 0 + I_C \\times 30\n\nI_C = (1+R) I_B = (1+99) \\times I_B\n\n25 = 100 I_B \\times 7k + 100 I_B \\times 30\n\n= I_B (7000 + 3000) \\Rightarrow I_B = \\frac{25}{10000} = 2.5mA\n\nnow check the assumption. If I_C = 100 I_B = 250mA\n\nour assumption was the voltage across the zener diode is less than zener voltage (given as 5V in question)\n\nvoltage across the zener diode\n\n= V_{CE} + I_C \\times 10 = 0 + 250 \\times 10^{-3} \\times 10 = 2.5V\n\n2.5 < 5V \\rightarrow the voltage across the zener diode is\n```",
+ "finish": "stop",
+ "seconds": 33.31,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1511,
+  "completion_tokens": 232,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "00520c27cf101ac50a81b3f2afbf2b1617d19b98157c16214b1d1748b29cf67a"
+ ],
+ "at": "2026-12-26T03:25:33+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "```json\n{\n  \"shown\": true,\n  \"line\": \"Need to identify all costs --- these could be:\\n- Development costs\\n- Set-up\\n- Operational costs\"\n}\n```",
+ "finish": "stop",
+ "seconds": 11.53,
+ "usage": {
+  "prompt_tokens": 2169,
+  "total_tokens": 2210,
+  "completion_tokens": 41,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: cost benefit analysis ke steps aur set-up cost samet cost ke types\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "c158a00c43f4981780b6d4d971cd9f92683bfd9361210535ecbac32856e41c83"
+ ],
+ "at": "2026-12-25T23:08:43+0000"
+}

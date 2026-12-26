@@ -1,0 +1,20 @@
+{
+ "text": "File Edit View Insert Actions Tools Help\n\n100%\n\nB I\n\n<img alt=\"Hand-drawn diagram of a MOSFET in n-channel and p-channel modes. The n-channel mode shows a positive gate voltage (+Vg) and a negative source voltage (-Vs). The p-channel mode shows a negative gate voltage (-Vg) and a positive source voltage (+Vs). Both modes show a channel length L and a channel thickness h. The n-channel mode is labeled 'Inversion (depletion mode)' and the p-channel mode is labeled 'Accumulation (enhancement mode)'.\"/>\n\nNIMOSFET - n-channel\nPMOSFET - p-channel\n\nInversion\n(depletion mode)\nAccumulation\n(enhancement mode)\n\n<math display=\"block\">I_D = Q_n(y) W v(y)</math>\n\n↓\n\ncharge per unit area\n\n<math display=\"block\">v(y) = -\\mu_n E(y)</math>\n\n<math display=\"block\">= +\\mu_n \\frac{2V_{cg}}{2y}</math>\n\n<math display=\"block\">I_D = Q_n(y) W \\mu_n \\frac{2V_{cg}}{2y}</math>\n\nChannel length <math>h = L</math>\n\nTop-view\n\n<img alt=\"Top-view diagram of a MOSFET. It shows a drain (D) on the left, a channel (W) in the middle, and a source (S) on the right. The channel width is labeled W and the channel length is labeled L. Arrows indicate the direction of current flow from D to S.\"/>\n\n5 / 20\n\n5",
+ "finish": "stop",
+ "seconds": 114.76,
+ "usage": {
+  "prompt_tokens": 2820,
+  "total_tokens": 3165,
+  "completion_tokens": 345,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "888233193c6c1bd088374a4c1eb032cbea43fc89c1dc497b10146d561bd88262"
+ ],
+ "at": "2026-12-25T20:48:33+0000"
+}

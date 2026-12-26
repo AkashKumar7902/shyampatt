@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.04,
+ "usage": {
+  "prompt_tokens": 2040,
+  "total_tokens": 2045,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: CFL में PF होते हुए भी SPF की जरूरत क्यों पड़ी\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "88bb8256580046cf8971591071b6a29028b9af406963b6a492a6a616ce0c9644"
+ ],
+ "at": "2026-12-25T23:37:09+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0785,
+   "top": [
+    [
+     "NOT",
+     -0.0785
+    ],
+    [
+     "Rel",
+     -4.5555
+    ],
+    [
+     "rel",
+     -4.9613
+    ],
+    [
+     "Re",
+     -5.142
+    ],
+    [
+     "C",
+     -5.2172
+    ],
+    [
+     "(",
+     -5.6957
+    ],
+    [
+     "Not",
+     -5.8969
+    ],
+    [
+     "PF",
+     -6.1039
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.6241
+    ],
+    [
+     " OR",
+     -11.7022
+    ],
+    [
+     " on",
+     -12.2335
+    ],
+    [
+     " AT",
+     -12.7881
+    ],
+    [
+     " AN",
+     -12.9444
+    ],
+    [
+     " ONE",
+     -13.4756
+    ],
+    [
+     " UP",
+     -13.4913
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.211
+    ],
+    [
+     " This",
+     -12.0391
+    ],
+    [
+     " this",
+     -12.0469
+    ],
+    [
+     " THE",
+     -13.2188
+    ],
+    [
+     "This",
+     -13.8516
+    ],
+    [
+     "_this",
+     -14.2188
+    ],
+    [
+     " NOT",
+     -14.7735
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.6612
+    ],
+    [
+     " BO",
+     -11.5441
+    ],
+    [
+     " Board",
+     -12.0284
+    ],
+    [
+     "_BOARD",
+     -12.4581
+    ],
+    [
+     "_board",
+     -12.7784
+    ],
+    [
+     " board",
+     -13.0831
+    ],
+    [
+     " CH",
+     -13.5909
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n\n",
+     -8.7621
+    ],
+    [
+     ".",
+     -11.7855
+    ],
+    [
+     "\n",
+     -12.1293
+    ],
+    [
+     " —",
+     -13.2386
+    ],
+    [
+     " (",
+     -13.7777
+    ],
+    [
+     "  \n",
+     -13.7933
+    ],
+    [
+     "</",
+     -14.1293
+    ]
+   ]
+  }
+ ]
+}

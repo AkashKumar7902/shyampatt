@@ -1,0 +1,20 @@
+{
+ "text": "endwig I1 I2 . I3. I12.\nBeg X1 I1+X2 I2+X3 I11+X12\nX1+I1  I1+X2+I2  I2+X3+J3  I11+X12+In\n2     2         2          2\nI1 + I2 +  + I11 + I12 / (X1+X2+...+X12)\n2\nI12 = X1+X2+...+X12 - (D1+D2+...+D12)\nI12 / 2 : ∑X - ∑D\n2       2\nAvgInv = I1 + I2 + ... + In",
+ "finish": "stop",
+ "seconds": 17.2,
+ "usage": {
+  "prompt_tokens": 402,
+  "total_tokens": 576,
+  "completion_tokens": 174,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a6d3da2103ae9af992385967d073e5b0ebdab55ca222befb1197ddb6a20abdb5"
+ ],
+ "at": "2026-12-25T19:43:08+0000"
+}

@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 7.98,
+ "usage": {
+  "prompt_tokens": 2018,
+  "total_tokens": 2023,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: triangular truss with central vertical member, downward loads at apex and bottom middle\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "02e5db226a3883b27074e56db3b4a4bc13db0a2a08aff03492fecc71e354656b"
+ ],
+ "at": "2026-12-25T23:22:04+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.0162,
+   "top": [
+    [
+     "NOT",
+     -0.0162
+    ],
+    [
+     "=",
+     -4.7205
+    ],
+    [
+     "",
+     -6.5837
+    ],
+    [
+     "[",
+     -7.529
+    ],
+    [
+     "Not",
+     -7.7126
+    ],
+    [
+     "<img",
+     -8.4197
+    ],
+    [
+     "The",
+     -8.5369
+    ],
+    [
+     "EQUAL",
+     -8.5915
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " IN",
+     -11.7667
+    ],
+    [
+     " OR",
+     -12.0713
+    ],
+    [
+     " on",
+     -12.3917
+    ],
+    [
+     " AT",
+     -12.4542
+    ],
+    [
+     " AN",
+     -12.626
+    ],
+    [
+     "_ON",
+     -13.1963
+    ],
+    [
+     " UP",
+     -13.2198
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.3614
+    ],
+    [
+     " This",
+     -11.877
+    ],
+    [
+     " this",
+     -11.9629
+    ],
+    [
+     " THE",
+     -12.9786
+    ],
+    [
+     "This",
+     -13.627
+    ],
+    [
+     "_this",
+     -14.127
+    ],
+    [
+     " THESE",
+     -14.5176
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.879
+    ],
+    [
+     " BO",
+     -10.8009
+    ],
+    [
+     "_BOARD",
+     -12.5978
+    ],
+    [
+     " Board",
+     -12.7071
+    ],
+    [
+     "_board",
+     -12.8087
+    ],
+    [
+     " BOOK",
+     -13.1915
+    ],
+    [
+     " board",
+     -13.2462
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0002,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0002
+    ],
+    [
+     "\n\n",
+     -9.2533
+    ],
+    [
+     ".",
+     -10.6205
+    ],
+    [
+     "\n",
+     -11.4408
+    ],
+    [
+     " —",
+     -12.2689
+    ],
+    [
+     " (",
+     -13.1518
+    ],
+    [
+     "  \n",
+     -13.4018
+    ],
+    [
+     " -",
+     -13.4096
+    ]
+   ]
+  }
+ ]
+}

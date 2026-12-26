@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nI.I.T. KGP\n\n<img alt=\"Block diagram of a communication system showing an encoder, a summing junction, and a decoder.\"/>\n\nThe diagram illustrates a communication system. An <b>Input</b> vector <math>\\vec{x}</math> enters an <b>Encoder</b> block, which produces a vector <math>\\vec{c}(\\vec{x})</math>. This vector is then fed into a <b>Summing Junction</b> (represented by a circle with a <math>\\Sigma</math> symbol). An arrow labeled <b>Noise</b>, <math>\\vec{v}</math>, points into the summing junction. The output of the summing junction is a vector <math>\\vec{y}</math>, which is then fed into a <b>Decoder</b> block. The decoder produces a vector <math>\\vec{x}'(\\vec{c})</math>, which is the output of the system.\n\n<math>\\pi(\\vec{v})</math>:\npdf of the\nnoise.\n\nModified form of expected distortion\n\n<math display=\"block\">D_1 = \\frac{1}{2} \\int_{-\\infty}^{\\infty} d\\vec{x} f_{\\vec{x}}(\\vec{x}) \\int_{-\\infty}^{\\infty} d\\vec{v} \\pi(\\vec{v}) \\left\\| \\vec{x} - \\vec{x}'(\\vec{c}(\\vec{x}) + \\vec{v}) \\right\\|^2</math>",
+ "finish": "stop",
+ "seconds": 37.8,
+ "usage": {
+  "prompt_tokens": 998,
+  "total_tokens": 1334,
+  "completion_tokens": 336,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "159190a0ed9c5dac84f396ca2f7c600465b223189101d66eebe340e72cc408cc"
+ ],
+ "at": "2026-12-25T20:10:33+0000"
+}

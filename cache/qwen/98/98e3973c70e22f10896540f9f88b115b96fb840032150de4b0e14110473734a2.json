@@ -1,0 +1,20 @@
+{
+ "text": "I-V Characteristics of an ideal p-n junction\n\nΔnp (-xp) = np0 (e^qVd/kT - 1)\nΔpn (xn) = pn0 (e^qVd/kT - 1)\n\nn-region, minority carrier diffusion steady state\n\nx' = x - xn\nd²Δpn(x') / dx'^2 = Δpn(x') / Dp zp\nΔpn(x') = A1 e^(x'/Lp) + A2 e^(-x'/Lp)\nzp: Minority carrier lifetime\nDp: Minority carrier diffusion constant\n\nConstants: evaluate for given B.C.\nLp = √(Dp² / ρM)",
+ "finish": "stop",
+ "seconds": 43.93,
+ "usage": {
+  "prompt_tokens": 2719,
+  "total_tokens": 2868,
+  "completion_tokens": 149,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6e5a9dc714a14ac1fec92604a872c376617ddcdc281e4e82a3811fa7a0c36f1e"
+ ],
+ "at": "2026-12-25T21:37:13+0000"
+}

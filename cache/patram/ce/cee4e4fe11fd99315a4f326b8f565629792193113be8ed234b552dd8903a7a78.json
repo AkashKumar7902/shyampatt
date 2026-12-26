@@ -1,0 +1,212 @@
+{
+ "text": "NOT ON THIS BOARD",
+ "finish": "stop",
+ "seconds": 1.22,
+ "usage": {
+  "prompt_tokens": 2060,
+  "total_tokens": 2065,
+  "completion_tokens": 5,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: फील्ड एक्सटेंशन की डिग्री क्या होती है और कैसे निकालते हैं\nCopy the one line, formula or label from this board that shows it, exactly as written. If this board does not show it, reply only: NOT ON THIS BOARD",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "f37783043e9151e9aa12c1ce202817fd13b172a5d1dbf3c0e5eb998bcdad1d85"
+ ],
+ "at": "2026-12-25T23:49:59+0000",
+ "first_tokens": [
+  {
+   "token": "NOT",
+   "logprob": -0.2633,
+   "top": [
+    [
+     "NOT",
+     -0.2633
+    ],
+    [
+     "F",
+     -1.6719
+    ],
+    [
+     "A",
+     -4.9567
+    ],
+    [
+     "2",
+     -5.1754
+    ],
+    [
+     "",
+     -5.4469
+    ],
+    [
+     "θ",
+     -6.0914
+    ],
+    [
+     "Not",
+     -6.4664
+    ],
+    [
+     "The",
+     -6.6578
+    ]
+   ]
+  },
+  {
+   "token": " ON",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " ON",
+     -0.0001
+    ],
+    [
+     " OR",
+     -11.442
+    ],
+    [
+     " IN",
+     -11.442
+    ],
+    [
+     " on",
+     -11.9498
+    ],
+    [
+     " AN",
+     -12.4185
+    ],
+    [
+     " AT",
+     -12.4967
+    ],
+    [
+     " ONE",
+     -12.7935
+    ],
+    [
+     " UP",
+     -13.1373
+    ]
+   ]
+  },
+  {
+   "token": " THIS",
+   "logprob": -0.0,
+   "top": [
+    [
+     " THIS",
+     -0.0
+    ],
+    [
+     "THIS",
+     -11.3594
+    ],
+    [
+     " This",
+     -11.7969
+    ],
+    [
+     " this",
+     -12.0782
+    ],
+    [
+     " THE",
+     -13.3516
+    ],
+    [
+     "This",
+     -13.6875
+    ],
+    [
+     "_this",
+     -14.2266
+    ],
+    [
+     " NOT",
+     -14.6172
+    ]
+   ]
+  },
+  {
+   "token": " BOARD",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " BOARD",
+     -0.0001
+    ],
+    [
+     "BOARD",
+     -9.9249
+    ],
+    [
+     " BO",
+     -11.3155
+    ],
+    [
+     " Board",
+     -12.1983
+    ],
+    [
+     "_board",
+     -12.714
+    ],
+    [
+     "_BOARD",
+     -12.7374
+    ],
+    [
+     " board",
+     -13.0577
+    ],
+    [
+     " BOOK",
+     -13.5265
+    ]
+   ]
+  },
+  {
+   "token": "<|im_end|>",
+   "logprob": -0.0001,
+   "top": [
+    [
+     "<|im_end|>",
+     -0.0001
+    ],
+    [
+     "\n\n",
+     -9.1451
+    ],
+    [
+     ".",
+     -11.9264
+    ],
+    [
+     "\n",
+     -11.9498
+    ],
+    [
+     " —",
+     -12.9498
+    ],
+    [
+     " (",
+     -13.4107
+    ],
+    [
+     "  \n",
+     -13.6686
+    ],
+    [
+     " -",
+     -14.2076
+    ]
+   ]
+  }
+ ]
+}

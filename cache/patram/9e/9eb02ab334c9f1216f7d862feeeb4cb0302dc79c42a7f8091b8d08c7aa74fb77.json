@@ -1,0 +1,20 @@
+{
+ "text": "# Shooting Method - L8($\\frac{7}{11}$)\n\nThe 2nd order equation is split into two 1st order ODEs\n\n$$\n\\frac{d\\theta}{d\\eta} = \\theta' \\quad \\text{with} \\quad \\theta(0) = 1 \\quad (\\text{known}) \\tag{7}\n$$\n\n$$\n\\frac{d\\theta'}{d\\eta} = \\theta'' = -Pr \\left[ \\left( \\frac{m+1}{2} \\right) f \\theta' - \\gamma f \\theta + 2 Ec (f')^2 \\right]\n$$\n\n$$\n\\text{with} \\quad \\theta'(0) \\quad (\\text{unknown}) \\tag{8}\n$$\n\n- Solution of Velocity Boundary Layer gives $f, f', f''$\n- Then, $\\theta'(0)$ is guessed and the two equations are solved by R-K method from $\\eta = 0$ to $\\eta = \\eta_{max}$.\n- At each iteration, BC $\\theta(\\eta_{max}) \\to 0$ is checked.\n- If NOT satisfied, $\\theta'(0)$ is revised",
+ "finish": "stop",
+ "seconds": 47.1,
+ "usage": {
+  "prompt_tokens": 2481,
+  "total_tokens": 2739,
+  "completion_tokens": 258,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "cef40f3b20d58326fc1d89df86a2c222107693015593cfb1006ed888902051db"
+ ],
+ "at": "2026-12-25T20:41:36+0000"
+}

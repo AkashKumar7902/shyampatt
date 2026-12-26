@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Crop yield considerably improved\"}",
+ "finish": "stop",
+ "seconds": 7.71,
+ "usage": {
+  "prompt_tokens": 2512,
+  "total_tokens": 2527,
+  "completion_tokens": 15,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: adarsha watershed case study me crop yield aur groundwater par kya impact hua\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "6acdd5e3b8cbf1e363698e8f88880fb590bd8ec948736cef2bf95f7ede32c6cb"
+ ],
+ "at": "2026-12-26T03:03:08+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0451,
+   "top": [
+    [
+     "{\"",
+     -0.0451
+    ],
+    [
+     "```",
+     -3.3303
+    ],
+    [
+     "{\n",
+     -4.9826
+    ],
+    [
+     "true",
+     -8.2014
+    ],
+    [
+     "false",
+     -8.342
+    ],
+    [
+     "null",
+     -8.8029
+    ],
+    [
+     "[\"",
+     -8.9435
+    ],
+    [
+     "{",
+     -9.5685
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0018,
+   "top": [
+    [
+     "shown",
+     -0.0018
+    ],
+    [
+     "Shown",
+     -6.7498
+    ],
+    [
+     "show",
+     -8.4178
+    ],
+    [
+     " shown",
+     -8.4881
+    ],
+    [
+     "sh",
+     -10.7693
+    ],
+    [
+     "seen",
+     -10.91
+    ],
+    [
+     "answer",
+     -11.4334
+    ],
+    [
+     "shows",
+     -11.7068
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.1616
+    ],
+    [
+     ")\":",
+     -15.2631
+    ],
+    [
+     "\":\"",
+     -15.3803
+    ],
+    [
+     "\\\":",
+     -15.7553
+    ],
+    [
+     " false",
+     -15.8256
+    ],
+    [
+     "':",
+     -16.0209
+    ],
+    [
+     "”:",
+     -16.5209
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0931,
+   "top": [
+    [
+     " true",
+     -0.0931
+    ],
+    [
+     " false",
+     -2.4232
+    ],
+    [
+     " \"",
+     -8.805
+    ],
+    [
+     "true",
+     -10.2894
+    ],
+    [
+     " null",
+     -10.4144
+    ],
+    [
+     "false",
+     -12.0316
+    ],
+    [
+     " True",
+     -12.2269
+    ],
+    [
+     " yes",
+     -13.1488
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0004,
+   "top": [
+    [
+     ",",
+     -0.0004
+    ],
+    [
+     "}",
+     -7.826
+    ],
+    [
+     ",\"",
+     -12.2986
+    ],
+    [
+     "}\n",
+     -14.3611
+    ],
+    [
+     " \"",
+     -14.908
+    ],
+    [
+     "<|im_end|>",
+     -15.4392
+    ],
+    [
+     ".",
+     -15.7596
+    ],
+    [
+     " (\"",
+     -15.7674
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.1914
+    ],
+    [
+     " null",
+     -14.3242
+    ],
+    [
+     " \"_",
+     -14.3867
+    ],
+    [
+     " line",
+     -14.8711
+    ],
+    [
+     "<|im_end|>",
+     -14.8945
+    ],
+    [
+     " \".",
+     -15.3086
+    ],
+    [
+     " \"$",
+     -15.4102
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.3728
+    ],
+    [
+     " line",
+     -13.5759
+    ],
+    [
+     "Line",
+     -13.8728
+    ],
+    [
+     "the",
+     -14.8884
+    ],
+    [
+     "lines",
+     -15.2322
+    ],
+    [
+     "page",
+     -15.4119
+    ],
+    [
+     "text",
+     -15.74
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.4102
+    ],
+    [
+     ")\":",
+     -15.9023
+    ],
+    [
+     "”:",
+     -16.2695
+    ],
+    [
+     " null",
+     -16.707
+    ],
+    [
+     "\">",
+     -16.832
+    ],
+    [
+     "**:",
+     -16.8789
+    ],
+    [
+     "':",
+     -16.9102
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0158,
+   "top": [
+    [
+     " \"",
+     -0.0158
+    ],
+    [
+     " null",
+     -4.2336
+    ],
+    [
+     " [\"",
+     -6.8898
+    ],
+    [
+     " \"\"",
+     -10.7336
+    ],
+    [
+     " {\"",
+     -10.882
+    ],
+    [
+     " \"(",
+     -11.0383
+    ],
+    [
+     " \"\\\"",
+     -11.343
+    ],
+    [
+     " \"-",
+     -11.4133
+    ]
+   ]
+  },
+  {
+   "token": "Crop",
+   "logprob": -0.0673,
+   "top": [
+    [
+     "Crop",
+     -0.0673
+    ],
+    [
+     "Consider",
+     -2.8742
+    ],
+    [
+     "Cons",
+     -6.2548
+    ],
+    [
+     "Water",
+     -7.7079
+    ],
+    [
+     "Cro",
+     -7.7157
+    ],
+    [
+     "Case",
+     -7.8095
+    ],
+    [
+     "Ground",
+     -7.8407
+    ],
+    [
+     "consider",
+     -7.8602
+    ]
+   ]
+  },
+  {
+   "token": " yield",
+   "logprob": -0.0,
+   "top": [
+    [
+     " yield",
+     -0.0
+    ],
+    [
+     " y",
+     -11.0762
+    ],
+    [
+     " ",
+     -11.9434
+    ],
+    [
+     "yield",
+     -12.4746
+    ],
+    [
+     " yields",
+     -13.0293
+    ],
+    [
+     " ye",
+     -13.7637
+    ],
+    [
+     " Yield",
+     -13.7637
+    ],
+    [
+     " Y",
+     -14.3653
+    ]
+   ]
+  },
+  {
+   "token": " considerably",
+   "logprob": -0.0004,
+   "top": [
+    [
+     " considerably",
+     -0.0004
+    ],
+    [
+     " considerable",
+     -8.9965
+    ],
+    [
+     " consider",
+     -9.2856
+    ],
+    [
+     " consid",
+     -9.9731
+    ],
+    [
+     " decidedly",
+     -10.4106
+    ],
+    [
+     " notably",
+     -10.9028
+    ],
+    [
+     " noticeably",
+     -11.0043
+    ],
+    [
+     " considered",
+     -11.27
+    ]
+   ]
+  }
+ ]
+}

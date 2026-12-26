@@ -1,0 +1,20 @@
+{
+ "text": "Defn: R is said to be a regular expression (in short RE) if R has one of the following forms.\nLanguage L(R) Common\n∅ {} \nε {ε}\na {a}\nR1UR2 L(R1)UL(R2)\nR1*R2 L(R1)*L(R2)\nR1* (L(R1))*\n",
+ "finish": "stop",
+ "seconds": 12.85,
+ "usage": {
+  "prompt_tokens": 1224,
+  "total_tokens": 1300,
+  "completion_tokens": 76,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "374950a4fb4ef4958921b4c7b23708c97f752965358470bbd9a31419cd30db6d"
+ ],
+ "at": "2026-12-26T02:15:32+0000"
+}

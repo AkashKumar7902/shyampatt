@@ -1,0 +1,20 @@
+{
+ "text": "Q.35\n\nIn the circuit shown, assume that the BJT in the circuit has very high $\\beta$ and $V_{BE} = 0.7$ V, and the Zener diode has $V_Z = 4.7$ V. The current $I$ through the LED is \\_\\_\\_\\_\\_\\_ mA (rounded off to two decimal places).\n\n$I_E = (H\\beta) I_B$\n\n$I_C = \\beta I_B$\n\n$\\beta \\approx \\beta + 1$\n\n$I_C \\approx I_E$\n\n$I_C = 4$ mA\n\n$I = I_C = 4$ mA\n\n$I = 4$ mA\n\n$V_{CC} = 12$ V\n\n$R_1$\n$2.2$ k$\\Omega$\n\n$V_Z = V_3 = 4.7$ V\n\n$V_{BE} = 0.7$ V\n\n$V_E$\n\n$I_E$\n\n$R_E$\n$1$ k$\\Omega$\n\nLED\n\n$V_{BE} = V_3 - V_E$\n\n$V_E = V_3 - V_{BE}$\n$= 4.7 - 0.7$\n\n$V_E = 4$ V\n\n$I_E = \\frac{V_E}{R_E} = \\frac{4}{1\\text{ k}\\Omega}$\n\n$I_E = 4$ mA",
+ "finish": "stop",
+ "seconds": 90.25,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2316,
+  "completion_tokens": 296,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b3408c3dbd2f3e4dc0d7edee13c846ef89e0b6387c8c0421040a59bcf44e0349"
+ ],
+ "at": "2026-12-26T01:38:12+0000"
+}

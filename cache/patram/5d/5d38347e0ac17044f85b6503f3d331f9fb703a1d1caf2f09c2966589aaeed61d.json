@@ -1,0 +1,20 @@
+{
+ "text": "# Video Solution\n\nvery th of\ncylinder\n= 3 m\n\n$P_w = 1000 \\text{ kg/m}^3$\n$y_1 = \\frac{P_{oil}}{P_w}$\n$P_{oil} = 0.8 \\times 1000 = 800 \\text{ kg/m}^3$\n\nWater\n$2 \\text{ m}$\n$1 \\text{ m}$\n$1 \\text{ m}$\nOil of sp gr 0.8\n\n$N_d \\text{ Hoz. force} = f_H$\n$= f_{H_L} - f_{H_2}$\n$= P_w \\cdot g \\cdot h_L \\cdot A_{v_L} - P_{oil} \\cdot g \\cdot h_2 \\cdot A_{v_2}$\n$= 1000 \\times 9.81 \\times (1 + \\frac{2}{2}) \\cdot (2 \\times 3)$\n$- 800 \\times 9.81 \\times (\\frac{1}{2}) \\cdot (1 \\times 3)$\n$f_H = 105.948 \\text{ kN} \\rightarrow$\n\n$f_r = f_{v_1} + f_{v_2} - S \\cdot W$\n$= P_w \\times g \\times v_1 + P_{oil} \\times g \\times v_2 - 25 \\text{ kN}$\n$= 1000 \\times 9.81 \\times (\\frac{\\pi (1)^2}{2} \\times 3) + 800 \\times (9.81) \\times (\\frac{\\pi \\times 1^2}{4} \\times 3) - 25 \\text{ kN}$\n$f_r = 39.719 \\text{ kN} \\uparrow$\n\n$f_r / f_H = \\frac{39.719}{105.948} = 0.374$",
+ "finish": "stop",
+ "seconds": 77.87,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2446,
+  "completion_tokens": 426,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15088dfabdbf8bc3d78fac1c12f81dd64fcaebe28bde99ccb050a680e73235f9"
+ ],
+ "at": "2026-12-26T02:34:01+0000"
+}

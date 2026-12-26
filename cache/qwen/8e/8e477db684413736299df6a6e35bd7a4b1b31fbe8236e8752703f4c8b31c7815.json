@@ -1,0 +1,20 @@
+{
+ "text": "MPLS (Multi-Protocol Label Switching, §5.6.5)\n- A virtual-circuit like technology widely used by ISPs\n  - ISP sets up circuits inside their backbone ahead of time\n  - ISP adds MPLS label to IP packet at ingress, undoes at egress\n\nHeaders\nPPP MPLS IP TCP User data CRC\n\nBits\n20 Label 3 QoS 1 S 8 TTL\n\nCSE 461 University of Washington\n14",
+ "finish": "stop",
+ "seconds": 14.73,
+ "usage": {
+  "prompt_tokens": 708,
+  "total_tokens": 810,
+  "completion_tokens": 102,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "209983c2ce50851181391e07141d8fbca97a3dd3ab137d6c7228ac2d807587a1"
+ ],
+ "at": "2026-12-25T21:27:25+0000"
+}

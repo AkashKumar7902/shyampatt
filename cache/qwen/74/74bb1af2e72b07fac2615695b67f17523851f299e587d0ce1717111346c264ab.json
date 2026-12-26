@@ -1,0 +1,20 @@
+{
+ "text": "Stress transformation:\n\n\\[\n\\begin{bmatrix}\n\\sigma_s \\\\\n\\sigma_t \\\\\n\\sigma_{st}\n\\end{bmatrix} = \n\\begin{bmatrix}\nC^2 & S^2 & 2CS \\\\\nS^2 & C^2 & -2CS \\\\\n-CS & CS & (C^2 - S^2)\n\\end{bmatrix}\n\\begin{bmatrix}\n\\sigma_{xx} \\\\\n\\sigma_{yy} \\\\\n\\sigma_{xy}\n\\end{bmatrix}\n\\]\n\nC = cos θ & S = sin θ\n\n[σs]\n[σt]\n[σst]\n\nθ",
+ "finish": "stop",
+ "seconds": 14.14,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1418,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15a4d36bd18c461172e2d8f3327fa93c2588a10ef65f5b1cff1b231cdb88bfc8"
+ ],
+ "at": "2026-12-26T03:01:50+0000"
+}

@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the image in LaTeX:\n\n```latex\n\\[\n\\gamma = \\frac{\\sqrt{u_x}}{2x}\n\\]\n\n\\[\n\\left[ u_0 f' \\right] \\left[ \\theta' \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f' \\cdot \\sqrt{u_0 u_{0x}} \\cdot \\frac{\\partial \\eta}{\\partial x} + f \\frac{\\partial \\eta}{\\partial x} \\right] \\theta' \\sqrt{\\frac{u_0}{u_{0x}}} \n\\]\n\n\\[\n= \\left[ u_0 f' \\right] \\left[ \\theta' \\frac{\\partial \\eta}{\\partial x} \\right] - \\left[ f \\frac{\\partial \\eta}{\\partial x} \\right] \\sqrt{\\frac{u_0}{u_{0x}}} \\cdot \\frac{\\partial \\eta}{\\partial x} + f' \\sqrt{\\frac{u_0}{u_{0x}}} \\cdot \\frac{\\partial \\eta}{\\partial x}\n\\]\n\n\\[\n- f \\theta' \\cdot \\sqrt{\\frac{u_0}{u_{0x}}} \\frac{\\partial n}{\\partial x} + \\frac{f' u_0 \\theta}{a} \\frac{\\partial G}{\\partial x}\n\\]\n\n\\[\n= \\alpha \\frac{u_{0x}}{u_0}\n\\]\n```\n\nThis LaTeX code should render the mathematical expressions seen in the image.",
+ "finish": "stop",
+ "seconds": 35.14,
+ "usage": {
+  "prompt_tokens": 1529,
+  "total_tokens": 1869,
+  "completion_tokens": 340,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "080675439ac86052cbe0228f25ce1500a4a6ed6bf788ca6077ac0dd04cd73faa"
+ ],
+ "at": "2026-12-25T21:55:08+0000"
+}

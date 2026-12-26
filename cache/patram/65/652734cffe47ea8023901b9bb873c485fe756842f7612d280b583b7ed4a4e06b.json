@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Integrated pest control\"}",
+ "finish": "stop",
+ "seconds": 10.58,
+ "usage": {
+  "prompt_tokens": 2508,
+  "total_tokens": 2522,
+  "completion_tokens": 14,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: how to plan integrated farming system for my own watershed area, steps\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "0740f7f8617505763ec4cbd88619296ac218a9d675dc59d458d3f6384734bfba"
+ ],
+ "at": "2026-12-26T02:54:21+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0407,
+   "top": [
+    [
+     "{\"",
+     -0.0407
+    ],
+    [
+     "```",
+     -3.5793
+    ],
+    [
+     "{\n",
+     -4.5949
+    ],
+    [
+     "true",
+     -7.7082
+    ],
+    [
+     "false",
+     -8.2903
+    ],
+    [
+     "null",
+     -8.5403
+    ],
+    [
+     "[\"",
+     -8.634
+    ],
+    [
+     "\"",
+     -8.9387
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0015,
+   "top": [
+    [
+     "shown",
+     -0.0015
+    ],
+    [
+     "Shown",
+     -7.0718
+    ],
+    [
+     " shown",
+     -8.4155
+    ],
+    [
+     "show",
+     -8.5171
+    ],
+    [
+     "sh",
+     -10.5093
+    ],
+    [
+     "seen",
+     -10.728
+    ],
+    [
+     "answer",
+     -11.3218
+    ],
+    [
+     "shows",
+     -11.8608
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -13.9189
+    ],
+    [
+     "\":\"",
+     -14.7861
+    ],
+    [
+     ")\":",
+     -15.1611
+    ],
+    [
+     " false",
+     -15.6221
+    ],
+    [
+     "\\\":",
+     -15.6455
+    ],
+    [
+     "':",
+     -16.0518
+    ],
+    [
+     " true",
+     -16.1768
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0828,
+   "top": [
+    [
+     " true",
+     -0.0828
+    ],
+    [
+     " false",
+     -2.5369
+    ],
+    [
+     " \"",
+     -8.5251
+    ],
+    [
+     "true",
+     -10.0134
+    ],
+    [
+     " null",
+     -10.2791
+    ],
+    [
+     " True",
+     -11.9822
+    ],
+    [
+     "false",
+     -12.0994
+    ],
+    [
+     " yes",
+     -12.7869
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0011,
+   "top": [
+    [
+     ",",
+     -0.0011
+    ],
+    [
+     "}",
+     -6.8102
+    ],
+    [
+     ",\"",
+     -11.986
+    ],
+    [
+     "}\n",
+     -14.2047
+    ],
+    [
+     " \"",
+     -14.6735
+    ],
+    [
+     "<|im_end|>",
+     -14.9079
+    ],
+    [
+     "}\n\n",
+     -15.1344
+    ],
+    [
+     ".",
+     -15.5094
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " null",
+     -12.7139
+    ],
+    [
+     " \"(",
+     -13.8701
+    ],
+    [
+     " \"_",
+     -14.2295
+    ],
+    [
+     "<|im_end|>",
+     -14.5654
+    ],
+    [
+     " line",
+     -14.7529
+    ],
+    [
+     " \"$",
+     -15.3076
+    ],
+    [
+     " \".",
+     -15.3467
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.1193
+    ],
+    [
+     " line",
+     -13.4708
+    ],
+    [
+     "Line",
+     -13.6193
+    ],
+    [
+     "the",
+     -14.1505
+    ],
+    [
+     "lines",
+     -14.9552
+    ],
+    [
+     "page",
+     -15.4943
+    ],
+    [
+     "row",
+     -15.6115
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -14.2295
+    ],
+    [
+     " null",
+     -14.3857
+    ],
+    [
+     ")\":",
+     -15.6045
+    ],
+    [
+     "”:",
+     -16.0967
+    ],
+    [
+     "**:",
+     -16.292
+    ],
+    [
+     "null",
+     -16.5498
+    ],
+    [
+     " \":",
+     -16.5654
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0485,
+   "top": [
+    [
+     " \"",
+     -0.0485
+    ],
+    [
+     " null",
+     -3.0693
+    ],
+    [
+     " [\"",
+     -7.3408
+    ],
+    [
+     " \"\"",
+     -10.5088
+    ],
+    [
+     " \"(",
+     -10.6416
+    ],
+    [
+     " {\"",
+     -10.8135
+    ],
+    [
+     "null",
+     -10.8994
+    ],
+    [
+     " \"-",
+     -11.1494
+    ]
+   ]
+  },
+  {
+   "token": "Integrated",
+   "logprob": -1.042,
+   "top": [
+    [
+     "Integrated",
+     -1.042
+    ],
+    [
+     "Crop",
+     -1.7339
+    ],
+    [
+     "C",
+     -1.8388
+    ],
+    [
+     "V",
+     -2.9009
+    ],
+    [
+     "Capacity",
+     -3.084
+    ],
+    [
+     "Use",
+     -3.0915
+    ],
+    [
+     "Inter",
+     -3.2773
+    ],
+    [
+     "Case",
+     -3.6689
+    ]
+   ]
+  },
+  {
+   "token": " pest",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " pest",
+     -0.0002
+    ],
+    [
+     "pest",
+     -9.8459
+    ],
+    [
+     " pesticide",
+     -10.299
+    ],
+    [
+     " crop",
+     -10.8537
+    ],
+    [
+     " Pest",
+     -10.924
+    ],
+    [
+     " pests",
+     -11.4552
+    ],
+    [
+     " insect",
+     -12.2599
+    ],
+    [
+     " ",
+     -12.4552
+    ]
+   ]
+  },
+  {
+   "token": " control",
+   "logprob": -0.0,
+   "top": [
+    [
+     " control",
+     -0.0
+    ],
+    [
+     "control",
+     -12.0308
+    ],
+    [
+     " Control",
+     -13.4917
+    ],
+    [
+     " ",
+     -13.9761
+    ],
+    [
+     "-control",
+     -15.0933
+    ],
+    [
+     ",",
+     -15.6401
+    ],
+    [
+     " controls",
+     -15.8433
+    ],
+    [
+     " management",
+     -16.1401
+    ]
+   ]
+  }
+ ]
+}

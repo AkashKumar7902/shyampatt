@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nL.I.T. KGP\n\nIn matrix-vector form, equation (3) and (4) may be rewritten as\n\n<math display=\"block\">\\vec{w} = \\frac{1}{\\lambda} (\\vec{d} - \\vec{F}_\\lambda) \\dots\\dots\\dots (5)</math>\n\nand\n\n<math display=\"block\">\\vec{F}_\\lambda = \\vec{G} \\vec{w} \\dots\\dots\\dots (6)</math>\n\nEliminating <math>\\vec{F}_\\lambda</math> between (5) and (6),\n\n<math display=\"block\">\\left( \\vec{G} + \\lambda \\vec{I} \\right) \\vec{w} = \\vec{d} \\dots\\dots\\dots (7)</math>\n\nwhere <math>\\vec{I}</math> is the N-by-N identity matrix.\n<math>\\vec{G}</math> : Green's Function.",
+ "finish": "stop",
+ "seconds": 26.8,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 977,
+  "completion_tokens": 209,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "39318ae40ce9d10f89224d65422f4f8c05cd1aa1c7c6cc078ac0ef47ff066431"
+ ],
+ "at": "2026-12-25T20:09:19+0000"
+}

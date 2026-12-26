@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n# Similarity Equation - I - L8(4/11)\n\n\\[\nf' \\theta' \\frac{\\partial \\eta}{\\partial x} - \\frac{\\theta'}{n} \\left[ f' n \\frac{\\partial \\eta}{\\partial x} + f \\frac{d n}{dx} \\right] + \\frac{f' \\theta}{G} \\frac{d G}{dx}\n\\]\n\n\\[\n= \\frac{\\theta''}{Pr x} + \\frac{U_{\\infty}^2}{Cp (T_w - T_{\\infty})} \\frac{(f')^2}{x}\n\\]\n\nor, upon simplification and multiplication by \\( x \\)\n\n\\[\nf' \\theta \\left( \\frac{x}{G} \\frac{d G}{dx} \\right) - f \\theta' \\left( \\frac{x}{n} \\frac{dn}{dx} \\right) = \\frac{\\theta''}{Pr} + 2 Ec_x (f')^2\n\\]\n\nwhere Eckert Number \\( Ec_x = \\frac{(U_{\\infty}^2 / 2)}{(Cp (T_w - T_{\\infty}))} \\).\n\nIt can be shown that \\( \\left( \\frac{x}{n} \\right) \\left( \\frac{dn}{dx} \\right) = \\frac{(m + 1)}{2} \\).\n```",
+ "finish": "stop",
+ "seconds": 28.4,
+ "usage": {
+  "prompt_tokens": 424,
+  "total_tokens": 740,
+  "completion_tokens": 316,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "60b33b2109b44c23f828ba804fda8df8b0eaa3d5d1233f08e63ef6e01d2d2554"
+ ],
+ "at": "2026-12-25T21:55:58+0000"
+}

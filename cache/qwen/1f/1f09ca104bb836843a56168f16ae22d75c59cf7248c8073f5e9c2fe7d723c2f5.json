@@ -1,0 +1,20 @@
+{
+ "text": "The text in the image is:\n\n```\nx(n)         n = 1,2,.........\nx(0) ∈ H1\nw(n+1) = w(n) + x(n)\nw(0) = σ\n\nw(1) = x(0)\nw(2) = w(0)x(1) + x(0)\nw(n+1) = x(0)x(0) + x(2) + ....... + x(n)\n\nC1 and C2 are linearly separable\n```",
+ "finish": "stop",
+ "seconds": 8.76,
+ "usage": {
+  "prompt_tokens": 637,
+  "total_tokens": 751,
+  "completion_tokens": 114,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "70b5cc75c99a394ffbe1f6a50a766f560d3df12747bceff9382f9f714764743c"
+ ],
+ "at": "2026-12-25T21:24:18+0000"
+}

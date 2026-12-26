@@ -1,0 +1,20 @@
+{
+ "text": "A Simple Modulation\n\n• Let a high voltage (+V) represent a 1, and low voltage (-V) represent a 0\n\t– This is called NRZ (Non-Return to Zero)\n\n<img alt=\"Diagram of NRZ modulation showing a sequence of bits and their corresponding voltage levels.\"/>\n\nThe diagram illustrates NRZ (Non-Return to Zero) modulation. It shows a sequence of 16 bits: 0 0 1 0 1 1 1 1 0 1 0 0 0 0 1 0. Below the bits, there are 16 vertical lines representing voltage levels. The first three lines are at the -V level, indicated by a blue underline. The remaining 13 lines are at the +V level. The labels +V and -V are placed above and below the first three lines, respectively.\n\n<table><tr><th>Bits</th><th>0</th><th>0</th><th>1</th><th>0</th><th>1</th><th>1</th><th>1</th><th>1</th><th>0</th><th>1</th><th>0</th><th>0</th><th>0</th><th>0</th><th>1</th><th>0</th></tr><tr><td>NRZ</td><td>-V</td><td>-V</td><td>-V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td><td>+V</td></tr></table>\n\nCSE 461 University of Washington\n\n3",
+ "finish": "stop",
+ "seconds": 45.09,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1613,
+  "completion_tokens": 408,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "a4bbd21189b7337e405360d3c91cea41d69eca41b8cc3105fa99d12ccecc6f0f"
+ ],
+ "at": "2026-12-25T20:12:30+0000"
+}

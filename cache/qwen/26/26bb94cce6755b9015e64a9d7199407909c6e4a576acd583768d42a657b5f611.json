@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\nRC circuit: The switch has been closed for a long time and opens at t = 0.\n\n\\[\n\\begin{aligned}\n& \\text{t }=0^{-}: \\text{capacitor is an open circuit} \\Rightarrow i(0^{-}) = 6 \\text{ V}/(5 \\text{k} + 1 \\text{k}) = 1 \\text{ mA}. \\\\\n& v_{c}(0^{-}) = i(0^{-}) R_{1} = 5 \\text{ V} \\Rightarrow v_{c}(0^{+}) = 5 \\text{ V} \\\\\n& \\Rightarrow i(0^{+}) = 5 \\text{ V}/(5 \\text{k} + 5 \\text{k}) = 0.5 \\text{ mA}.\n\\end{aligned}\n\\]\n\nLet \\( i(t) = A \\exp(-t/\\tau) + B \\) for \\( t > 0 \\), with \\( \\tau = 10 \\text{k} \\times 5 \\mu \\text{F} = 50 \\text{ ms} \\).\n\nUsing \\( i(0^{+}) \\) and \\( i(\\infty) = 0 \\text{ A} \\), we get\n\n\\[\ni(t) = 0.5 \\exp(-t/\\tau) \\text{ mA}.\n\\]\n\n(SEQUEL file: ee101_rc2.sqproj)\n\n\\[\n\\begin{array}{c}\n\\text{i (mA)} \\\\\n\\begin{tikzpicture}\n    \\begin{axis}[\n        width=8cm,\n        height=4cm,\n        xlabel={time (sec)},\n        ylabel={i (mA)},\n        xmin=0, xmax=0.5,\n        ymin=0, ymax=1,\n        xtick={0,0.5},\n        ytick={0,1},\n        grid=major,\n        ]\n        \\addplot[mark=none] coordinates {\n            (0,1)\n            (0.5,0)\n        };\n    \\end{axis}\n\\end{tikzpicture}\n\\\\\n\\text{i}_{c} (\\text{mA})\n\\begin{tikzpicture}\n    \\begin{axis}[\n        width=8cm,\n        height=4cm,\n        xlabel={time (sec)},\n        ylabel={i_{c} (mA)},\n        xmin=0, xmax=0.5,\n        ymin=-0.5, ymax=0.5,\n        xtick={0,0.5},\n        ytick={-0.5,0,0.5},\n        grid=major,\n        ]\n        \\addplot[mark=none] coordinates {\n            (0,0)\n            (0.5,0)\n        };\n    \\end{axis}\n\\end{tikzpicture}\n\\\\\nv_{c} (\\text{V})\n\\begin{tikzpicture}\n    \\begin{axis}[\n        width=8cm,\n        height=4cm,\n        xlabel={time (sec)},\n        ylabel={v_{c} (V)},\n        xmin=0, xmax=0.5,\n        ymin=0, ymax=5,\n        xtick={0,0.5},\n        ytick={0,5},\n        grid=major,\n        ]\n        \\addplot[mark=none] coordinates {\n            (0,5)\n            (0.5,0)\n        };\n    \\end{axis}\n\\end{tikzpicture}\n\\end{array}\n\\]\n```",
+ "finish": "stop",
+ "seconds": 80.23,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 2019,
+  "completion_tokens": 756,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "c348ba3406db11f399c7319dec9897e05670cff437e917256757e3141a8821cf"
+ ],
+ "at": "2026-12-25T22:18:54+0000"
+}

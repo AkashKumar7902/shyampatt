@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in LaTeX:\n\n```latex\n\\documentclass{article}\n\\usepackage{amsmath}\n\n\\begin{document}\n\n\\textbf{Continued:}\n\\[ Ix = 0 \\]\n\\[ \\Rightarrow x = 0 \\]\n\\[ \\Rightarrow \\text{ref}(A) = I_n \\]\n\n\\textbf{For } A \\in \\mathbb{R}^{n \\times n}, \\text{ ref}(A) = I_n\n\\begin{itemize}\n    \\item $Ax = 0$ has a unique solution given by $x = 0$\n    \\item $A$ is invertible.\n\\end{itemize}\n\n\\[ M(AM) = M \\]\n\\[ \\Rightarrow M^{-1}M(AM) = M^{-1}M \\]\n\\[ \\Rightarrow AM = I_n \\]\n\n$M$ is the inverse of $A$\n\n\\textbf{Exercise: Show that the inv of a square matrix is unique}\n\nSuppose $\\exists A: AA = A\\bar{A} = I_n$\n\nConsider $Ax = 0$\n\\[ \\Rightarrow AAx = AO = 0 \\]\n\n\\end{document}\n```\n\nThis LaTeX code captures the mathematical expressions and text visible on the board. The exercise at the bottom is left as an exercise for the reader to complete.",
+ "finish": "stop",
+ "seconds": 21.02,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1550,
+  "completion_tokens": 287,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b44938427c921a866a65614a1aeaf625af575b4bb5b739548aab5ea78c34e562"
+ ],
+ "at": "2026-12-26T02:08:37+0000"
+}

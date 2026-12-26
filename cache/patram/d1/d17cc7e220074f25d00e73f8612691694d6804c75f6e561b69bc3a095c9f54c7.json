@@ -1,0 +1,20 @@
+{
+ "text": "© CET\nI.I.T. KGP\n\n<math display=\"block\">\\vec{G}_0 = \\begin{bmatrix} G(\\vec{F}, \\vec{F}) & G(\\vec{F}, \\vec{E}) & \\dots & G(\\vec{F}, \\vec{E}_m) \\\\ G(\\vec{E}, \\vec{F}) & G(\\vec{E}, \\vec{E}) & \\dots & G(\\vec{E}, \\vec{E}_m) \\\\ \\vdots & & & \\\\ G(\\vec{E}_m, \\vec{F}) & G(\\vec{E}_m, \\vec{E}) & \\dots & G(\\vec{E}_m, \\vec{E}_m) \\end{bmatrix}</math>\n\nThe minimization yields\n\n<math display=\"block\">\\left( \\vec{G}^T \\vec{G} + \\lambda \\vec{G}_0 \\right) \\vec{w} = \\vec{G}^T \\vec{d}</math>\n\nAs <math>\\lambda \\rightarrow 0</math>,\n\n<img alt=\"A hand holding a black pen, pointing towards the equation (G^T G + lambda G_0) w = G^T d.\"/>",
+ "finish": "stop",
+ "seconds": 34.92,
+ "usage": {
+  "prompt_tokens": 768,
+  "total_tokens": 1043,
+  "completion_tokens": 275,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "384ff4721a159a71d1fa9594ea7e14b35db21cd799aac6d58beb246623616d3c"
+ ],
+ "at": "2026-12-25T20:09:27+0000"
+}

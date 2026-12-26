@@ -1,0 +1,20 @@
+{
+ "text": "GATE-2025/Mechanical Engineering(ME)/Q65 (2 Marks)/PERT and CPM/Industrial Engineering\n\nQ65. A project involves eight activities with the precedence relationship and duration as shown in the table below. The slack for the activity D is \\_\\_\\_ hours (answer in integer).\n\n| Activity | Immediate Predecessor | Duration (hours) |\n|----------|-----------------------|------------------|\n| A        | -                     | 4                |\n| B        | A                     | 8                |\n| C        | A                     | 5                |\n| D        | B                     | 2                |\n| E        | B                     | 7                |\n| F        | C                     | 6                |\n| G        | D                     | 3                |\n| H        | E,F,G                 | 9                |\n\n\\[\n\\begin{aligned}\n& E_1 = 0 \\\\\n& L_1 = 0 \\\\\n& E_2 = 4 \\\\\n& L_2 = 4 \\\\\n& E_3 = 12 \\\\\n& L_3 = 12 \\\\\n& E_4 = 9 \\\\\n& L_4 = 13 \\\\\n& E_5 = 14 \\\\\n& L_5 = 16 \\\\\n& E_6 = 19 \\\\\n& L_6 = 19 \\\\\n& E_7 = 28 \\\\\n& L_7 = 28 \\\\\n\\end{aligned}\n\\]\n\n\\[\n\\text{(1-2-3-6-7)} \\Rightarrow 8.8 \\text{ hours}\n\\]\n\nNPTEL Reference: Lec 52-PERT and CPM: Production and Operation Management (Prof. Rajat Agrawal) IIT Roorkee\n\nhttps://youtu.be/Tm2HhqMu5Jg?si=Va-bKs5ROMlpeUh3",
+ "finish": "stop",
+ "seconds": 35.68,
+ "usage": {
+  "prompt_tokens": 1279,
+  "total_tokens": 1683,
+  "completion_tokens": 404,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f9a3cf3d952111908cb225cc1e6800be8d66b9610b0f8a19019e1eecefb61792"
+ ],
+ "at": "2026-12-26T03:33:39+0000"
+}

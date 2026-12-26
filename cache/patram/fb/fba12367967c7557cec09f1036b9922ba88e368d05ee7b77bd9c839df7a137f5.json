@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n5\nSuch that $\\frac{F(a_i) = G(a_i)}{F(a_i) = G(a_i)}$\nfor all $i = 1, \\dots, n+1$, then $F = G$.\n\nProof Look at $F - G \\in K[X]$\n$\\deg(F - G) \\leq n$, since $\\deg F \\leq n$\n$\\deg G \\leq n$\n$a_1, \\dots, a_{n+1} \\in K$ distinct\n$(F - G)(a_i) = F(a_i) - G(a_i) = 0$\n$\\forall i = 1, \\dots, n+1$\n```",
+ "finish": "stop",
+ "seconds": 29.52,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2114,
+  "completion_tokens": 150,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "3f379f24907205f1b0b13bf0c24207573daa17e59f8b8c6d72e7e71e20c6529f"
+ ],
+ "at": "2026-12-25T20:54:43+0000"
+}

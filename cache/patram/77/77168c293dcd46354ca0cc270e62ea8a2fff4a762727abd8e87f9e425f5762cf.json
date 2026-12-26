@@ -1,0 +1,20 @@
+{
+ "text": "<u>Vertex Cover</u>\n\nI: Graph <math>G</math>, + re integer <math>k</math>.\n\nQ: Does <math>G</math> have a vertex cover of size <math>k</math>?\n\n• <math>VC \\in NP</math>.\n\nsubset of\n<math>k</math> vertices.\n\n<img alt=\"A hand-drawn diagram illustrating the NP problem for vertex cover. It shows a graph G with a vertex v. A circle with a checkmark is placed over v, and an arrow points from it to the text 'subset of k vertices'. Another arrow points from the text 'subset of k vertices' to a circle with a checkmark, which is labeled 'G, k'. A third arrow points from the text 'subset of k vertices' to a circle with a checkmark, which is labeled 'G, k'.\"/> <pre>\ngraph TD\n    v((v)) -- \"subset of k vertices\" --> sub[\"subset of k vertices\"]\n    sub -- \"subset of k vertices\" --> Gk1((G, k))\n    sub -- \"subset of k vertices\" --> Gk2((G, k))\n  </pre>",
+ "finish": "stop",
+ "seconds": 23.87,
+ "usage": {
+  "prompt_tokens": 426,
+  "total_tokens": 673,
+  "completion_tokens": 247,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "15fcf618f28c6f102942c2b45d4b4a665a754a7eaf4a8da441cbcd9583a9e296"
+ ],
+ "at": "2026-12-25T20:05:53+0000"
+}

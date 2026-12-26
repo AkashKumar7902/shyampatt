@@ -1,0 +1,20 @@
+{
+ "text": "MPLS (Multi-Protocol Label Switching, §5.6.5)\n\n• A virtual-circuit like technology widely used by ISPs\n\t– ISP sets up circuits inside their backbone ahead of time\n\t– ISP adds <u>MPLS</u> label to IP packet at ingress, undoes at egress\n\n<img alt=\"Diagram of an MPLS header and its bit layout.\"/>\n\nThe diagram illustrates the structure of an MPLS header and its corresponding bit layout. The header is divided into several fields: PPP, MPLS, IP, TCP, User data, and CRC. The MPLS field is highlighted with a pink background. A bracket labeled 'Headers' spans the PPP, MPLS, IP, TCP, User data, and CRC fields. Below the header, a 'Bits' diagram shows the bit layout of the MPLS field. The MPLS field is divided into three parts: 'Label' (20 bits), 'QoS' (3 bits), and 'S' (1 bit). The 'Label' part is circled in blue. The 'QoS' and 'S' parts are also circled in blue. The 'TTL' field is shown to the right of the MPLS field, with 8 bits indicated.\n\n<table><tr><th>Field</th><th>Bits</th></tr><tr><td>PPP</td><td></td></tr><tr><td>MPLS</td><td>20</td></tr><tr><td>IP</td><td></td></tr><tr><td>TCP</td><td></td></tr><tr><td>User data</td><td></td></tr><tr><td>CRC</td><td></td></tr><tr><td>Label</td><td>20</td></tr><tr><td>QoS</td><td>3</td></tr><tr><td>S</td><td>1</td></tr><tr><td>TTL</td><td>8</td></tr></table>\n\nCSE 461 University of Washington\n\n14",
+ "finish": "stop",
+ "seconds": 74.69,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1646,
+  "completion_tokens": 441,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "209983c2ce50851181391e07141d8fbca97a3dd3ab137d6c7228ac2d807587a1"
+ ],
+ "at": "2026-12-25T20:15:48+0000"
+}

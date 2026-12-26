@@ -1,0 +1,20 @@
+{
+ "text": "$$U(2) = \\frac{2}{2-1} ; \\quad y[n] \\xrightarrow{2} Y(2) = 2x + 1 + z^{-1}$$\n\n$$= \\frac{(2x+1+z^{-1})(z-1)}{(z)} = \\frac{(2x^2+2+1)(z-1)}{z^2}$$\n\n$$= \\frac{2x^3+2x^2+x-2x^2-x-1}{z^2} = \\frac{2x^3-1}{z^2}$$\n\n$$= 2x-1-z^{-2}$$\n\n$$h[n] = 2\\delta[n+1] - \\delta[n] - \\delta[n-2]$$\n\n$$y[n] - s[n] = (2\\delta[n+1] + \\delta[n] + \\delta[n-1]) - (2\\delta[n] + \\delta[n+1]) + \\delta[n-2]$$\n\n$$y[n] = 2\\delta[n+1] - \\delta[n] - \\delta[n-2]$$\n\nSolution\n\n$$a[n] =$$\n\n$$h[n] =$$\n\n$$y[n] =$$\n\n$$y[n] =$$",
+ "finish": "stop",
+ "seconds": 51.02,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2303,
+  "completion_tokens": 283,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "f2c49557119e7ae460f67eeb449681cf5248ec28cb07c818727d3d1e0ff18700"
+ ],
+ "at": "2026-12-26T01:10:32+0000"
+}

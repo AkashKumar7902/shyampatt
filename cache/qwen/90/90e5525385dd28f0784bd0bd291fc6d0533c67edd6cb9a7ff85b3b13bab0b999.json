@@ -1,0 +1,20 @@
+{
+ "text": "Here is the content from the board written in LaTeX:\n\n```latex\n\\begin{tabular}{|c|}\n\\hline\n$\\{013\\}$ \\\\\n$\\{01, 13\\}$ \\\\\n$\\{011, 13\\}$ \\\\\n$\\{\\epsilon, 1, 0, 01, 10, 101,$ \\\\\n$00, 001, 010, 0101,$ \\\\\n$100, 1001, 1010, 10101\\}$ \\\\\n\\hline\n\\end{tabular}\n\n\\begin{tabular}{|c|}\n\\hline\nLang \\\\\n$\\{\\omega \\mid \\omega$ has a single $1$ \\\\\n$0^* 1 0^*$ \\\\\n$0^* + 0^*$ \\\\\n\\hline\n\\end{tabular}\n```\n\nThis LaTeX code should produce a table that matches the content visible on the board.",
+ "finish": "stop",
+ "seconds": 22.86,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1482,
+  "completion_tokens": 219,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "86d0a0e40726a7437f09cd83c2461c8f00503ce36ad72a0293aa5c7c9114d661"
+ ],
+ "at": "2026-12-26T02:17:10+0000"
+}

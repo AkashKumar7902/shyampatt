@@ -1,0 +1,20 @@
+{
+ "text": "The image contains handwritten notes and diagrams related to graph theory, specifically focusing on negative cycles in graphs. Here's the content transcribed into Markdown with LaTeX for the formulas:\n\n```markdown\nTheorem (1 & 2) imply:\nG has a negative cycle\niff\n∃ (u,v) ∈ E\nδ(u) + w(u,v) < δ(v).\n\nIntuitively, we want,\nsomething like\nδ(u) + w(u,v) ≥ δ(v)\n∀ (u,v) ∈ E.\nAND\n∃ (u,v) ∈ E\nδ(u) + w(u,v) = δ(v).\n\nδ(v) = Min\n{δ(u) + w(u,v)}\n```\n\nThe handwritten text includes:\n- Theorems (1 & 2) implying that a graph G has a negative cycle if there exists an edge (u,v) such that the sum of the degree of u and the weight of the edge (u,v) is less than the degree of v.\n- Intuitively, the goal is to have something like δ(u) + w(u,v) ≥ δ(v) for all edges (u,v) in E, and there should exist at least one edge (u,v) where δ(u) + w(u,v) = δ(v).\n- δ(v) is defined as the minimum of {δ(u) + w(u,v)} over all edges (u,v) in E.\n\nThe diagram shows a graph with vertices u and v connected by an edge, and another diagram showing a path from vertex u to vertex v with the condition δ(u') + w(u',v) = δ(v).",
+ "finish": "stop",
+ "seconds": 40.05,
+ "usage": {
+  "prompt_tokens": 1263,
+  "total_tokens": 1599,
+  "completion_tokens": 336,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "served": "Qwen/Qwen2.5-VL-7B-Instruct@cc594898137f; vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "0c39791c63e90a2f5173674333e6cc834e4e665e676ddec83e6286412afde155"
+ ],
+ "at": "2026-12-26T02:04:11+0000"
+}

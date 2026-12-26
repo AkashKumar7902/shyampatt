@@ -1,0 +1,20 @@
+{
+ "text": "```markdown\n$$\n\\begin{aligned}\n&= Y(\\omega) \\tilde{V}(\\omega) \\\\\n&\\quad \\downarrow \\\\\n&\\quad i\\omega \\\\\n&\\quad \\frac{(\\omega^2 + R i\\omega)}{L} \\\\\n&\\quad \\frac{i\\omega}{L(\\omega^2 + i\\delta\\omega - \\omega_0^2)} \\\\\n&\\quad \\text{poles at } \\omega = -\\frac{i\\delta}{2} \\pm \\sqrt{\\frac{1}{2} + \\frac{1}{LC}} \\\\\n&\\quad \\omega_0 = \\frac{1}{\\sqrt{LC}} \\\\\n&\\quad \\gamma = \\frac{R}{L}\n\\end{aligned}\n$$\n\nNPTEL\n```",
+ "finish": "stop",
+ "seconds": 21.01,
+ "usage": {
+  "prompt_tokens": 1964,
+  "total_tokens": 2139,
+  "completion_tokens": 175,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Parse this document to Markdown.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "8e5dfea5479db2fcd876640e9e004ac1f5d7c95249e625d0010dc2d4bee7e8da"
+ ],
+ "at": "2026-12-25T21:05:19+0000"
+}

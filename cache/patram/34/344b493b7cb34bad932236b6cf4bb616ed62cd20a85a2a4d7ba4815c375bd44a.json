@@ -1,0 +1,20 @@
+{
+ "text": "# Output Parameters - II - L8(9/11)\n\nLocal H T Coef, Nusselt and Stanton Numbers\n\n$$h_x = \\frac{q_w}{T_w - T_\\infty} = -\\frac{k \\left( \\partial T / \\partial y \\right)_{y=0}}{T_w - T_\\infty} = -k \\sqrt{\\frac{U_\\infty}{\\nu x}} \\delta'(0) \\quad (11)$$\n\n$$Nu_x = \\frac{h_x x}{k} = -Re_x^{0.5} \\delta'(0) \\quad (12)$$\n\n$$St_x = \\frac{h_x}{\\rho C_p U_\\infty} = \\frac{Nu_x}{Re_x Pr} \\quad (13)$$\n\n$$Nu_x, St_x = F(m, B_r, Pr, \\gamma, Ec) \\text{ If } Ec \\neq 0, \\gamma = 2m$$\n\n$$\\overline{Nu} = \\frac{\\overline{h} x}{k} = \\left( \\frac{2}{m+1} \\right) Nu_x \\quad \\overline{h} = \\frac{1}{L} \\int_0^L h_x dx \\quad (14)$$",
+ "finish": "stop",
+ "seconds": 38.63,
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1093,
+  "completion_tokens": 286,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Only what is written or shown on the board, slide or paper, as Markdown. Write formulas in LaTeX. Leave out the lecturer, logos and watermarks. Where writing is hidden or cannot be read, write [unclear].",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "40e68882c4aafe24227c05e797f9cab624aa0fe561735b0c916fe67dfc585838"
+ ],
+ "at": "2026-12-25T20:47:33+0000"
+}

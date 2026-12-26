@@ -1,0 +1,20 @@
+{
+ "text": "TCP Uses ACK Clocking\n\n• TCP uses a sliding window because of the value of ACK clocking\n• Sliding window controls how many segments are inside the network\n\t– Called the <u>congestion window</u>, or <u>cwnd</u>\n\t– Rate is roughly <math>cwnd/RTT</math>\n• TCP only sends small bursts of segments to let the network keep the traffic smooth\n\n<img alt=\"A man with glasses and a striped shirt speaking.\"/>A photograph of a man with short brown hair and glasses, wearing a dark grey striped shirt. He is looking directly at the camera and appears to be speaking. The background is a plain, light-colored wall with a white door visible on the left.\n\nCSE 461 University of Washington\n\n9",
+ "finish": "stop",
+ "seconds": 29.14,
+ "usage": {
+  "prompt_tokens": 1205,
+  "total_tokens": 1367,
+  "completion_tokens": 162,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Extract all text from this page.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "6dca6d60a869547ec13bd0b3d5160c09947de8d7764f0a8c32b96c57e2f80e7e"
+ ],
+ "at": "2026-12-25T20:19:25+0000"
+}

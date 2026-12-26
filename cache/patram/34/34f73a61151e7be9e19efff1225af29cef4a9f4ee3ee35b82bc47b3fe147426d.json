@@ -1,0 +1,20 @@
+{
+ "text": "$$I_1 = \\frac{2.5}{22} \\cdot \\sin wt = 0.114 \\sin wt$$\n\n$$e_2 = M \\frac{dI_1}{dt} = \\frac{7.3}{2} = M \\left[ 0.114 \\cos wt \\cdot w \\right]_{\\max}$$\n\n$$\\frac{7.3}{2} = M \\cdot 0.114 \\times (2 \\times 3.14 \\times 100 \\times 10^3) \\cos wt$$\n\n$$M = 50.95 \\text{ \\mu H}$$",
+ "finish": "stop",
+ "seconds": 27.08,
+ "usage": {
+  "prompt_tokens": 2020,
+  "total_tokens": 2159,
+  "completion_tokens": 139,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "Write down everything written on the board, slide or paper, line by line, as Markdown: the words, the formulas in LaTeX, and the labels inside drawings. Do not describe people, pictures or the scene. Do not write anything that is not clearly visible; write [unclear] in its place.",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 2048,
+ "image_sha256": [
+  "b844b9315d99ed319ab31d1bbe1385c18c197455335036f7f7da705820f5bc7b"
+ ],
+ "at": "2026-12-26T00:42:32+0000"
+}

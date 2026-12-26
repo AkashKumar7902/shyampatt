@@ -1,0 +1,478 @@
+{
+ "text": "{\"shown\": true, \"line\": \"Should provide a justification for starting the project\"}",
+ "finish": "stop",
+ "seconds": 6.9,
+ "usage": {
+  "prompt_tokens": 2890,
+  "total_tokens": 2909,
+  "completion_tokens": 19,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": null
+ },
+ "prompt": "A student is looking for this in a lecture: feasibility study project start karne ko justify karne me kaise help karti hai\nDoes this board itself show it, and not only a related topic? Reply with JSON only: {\"shown\": true or false, \"line\": \"the line, formula or label on the board that shows it, copied exactly, or null\"}",
+ "model": "bharatgenai/Patram1.5-7B",
+ "served": "militresearch/Patram1.5-7B@f2a0fab6b61f (weight files sha256-checked against the official release); vllm 0.30.0 | torch 2.13.0+cu130 | transformers 5.27.1; float16; Tesla T4, 15360 MiB + Tesla T4, 15360 MiB",
+ "max_tokens": 160,
+ "image_sha256": [
+  "b29a612e22f561b379bbecc2debea219aeb6b90c34f7c603503a29b24f5de2b9"
+ ],
+ "at": "2026-12-25T23:43:42+0000",
+ "first_tokens": [
+  {
+   "token": "{\"",
+   "logprob": -0.0435,
+   "top": [
+    [
+     "{\"",
+     -0.0435
+    ],
+    [
+     "```",
+     -3.2667
+    ],
+    [
+     "{\n",
+     -5.585
+    ],
+    [
+     "true",
+     -8.546
+    ],
+    [
+     "[\"",
+     -9.171
+    ],
+    [
+     "{",
+     -10.0069
+    ],
+    [
+     "The",
+     -10.4991
+    ],
+    [
+     "\"",
+     -10.5304
+    ]
+   ]
+  },
+  {
+   "token": "shown",
+   "logprob": -0.0016,
+   "top": [
+    [
+     "shown",
+     -0.0016
+    ],
+    [
+     "Shown",
+     -6.9098
+    ],
+    [
+     " shown",
+     -8.4488
+    ],
+    [
+     "show",
+     -8.527
+    ],
+    [
+     "seen",
+     -10.4332
+    ],
+    [
+     "sh",
+     -10.7535
+    ],
+    [
+     "answer",
+     -11.4879
+    ],
+    [
+     "shows",
+     -11.8395
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     ":",
+     -14.7096
+    ],
+    [
+     ")\":",
+     -15.4127
+    ],
+    [
+     "\\\":",
+     -15.7877
+    ],
+    [
+     "\":\"",
+     -16.0455
+    ],
+    [
+     "':",
+     -16.1862
+    ],
+    [
+     "”:",
+     -16.6862
+    ],
+    [
+     " true",
+     -16.7643
+    ]
+   ]
+  },
+  {
+   "token": " true",
+   "logprob": -0.0076,
+   "top": [
+    [
+     " true",
+     -0.0076
+    ],
+    [
+     " false",
+     -4.8953
+    ],
+    [
+     " \"",
+     -9.407
+    ],
+    [
+     "true",
+     -10.6649
+    ],
+    [
+     " null",
+     -12.5633
+    ],
+    [
+     " True",
+     -13.0789
+    ],
+    [
+     "false",
+     -14.493
+    ],
+    [
+     " [\"",
+     -14.657
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "logprob": -0.0002,
+   "top": [
+    [
+     ",",
+     -0.0002
+    ],
+    [
+     "}",
+     -8.3801
+    ],
+    [
+     ",\"",
+     -12.5676
+    ],
+    [
+     "}\n",
+     -14.9036
+    ],
+    [
+     " \"",
+     -15.1145
+    ],
+    [
+     "<|im_end|>",
+     -16.0676
+    ],
+    [
+     ".",
+     -16.2083
+    ],
+    [
+     " (\"",
+     -16.427
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0,
+   "top": [
+    [
+     " \"",
+     -0.0
+    ],
+    [
+     " \"(",
+     -14.9675
+    ],
+    [
+     " line",
+     -14.9753
+    ],
+    [
+     "<|im_end|>",
+     -15.5144
+    ],
+    [
+     " \"_",
+     -15.6316
+    ],
+    [
+     " null",
+     -15.8425
+    ],
+    [
+     "=\"",
+     -16.1472
+    ],
+    [
+     " \"$",
+     -16.3035
+    ]
+   ]
+  },
+  {
+   "token": "line",
+   "logprob": -0.0,
+   "top": [
+    [
+     "line",
+     -0.0
+    ],
+    [
+     "label",
+     -13.4074
+    ],
+    [
+     " line",
+     -13.7824
+    ],
+    [
+     "Line",
+     -14.3292
+    ],
+    [
+     "the",
+     -14.8761
+    ],
+    [
+     "lines",
+     -15.5011
+    ],
+    [
+     "page",
+     -15.7902
+    ],
+    [
+     "text",
+     -16.048
+    ]
+   ]
+  },
+  {
+   "token": "\":",
+   "logprob": -0.0,
+   "top": [
+    [
+     "\":",
+     -0.0
+    ],
+    [
+     "\":\"",
+     -15.063
+    ],
+    [
+     ")\":",
+     -16.2661
+    ],
+    [
+     "”:",
+     -16.7271
+    ],
+    [
+     "**:",
+     -16.8208
+    ],
+    [
+     "\">",
+     -17.0083
+    ],
+    [
+     "':",
+     -17.2739
+    ],
+    [
+     " \":",
+     -17.4458
+    ]
+   ]
+  },
+  {
+   "token": " \"",
+   "logprob": -0.0026,
+   "top": [
+    [
+     " \"",
+     -0.0026
+    ],
+    [
+     " null",
+     -6.0592
+    ],
+    [
+     " [\"",
+     -8.9889
+    ],
+    [
+     " \"-",
+     -10.7545
+    ],
+    [
+     " \"\\\"",
+     -10.9889
+    ],
+    [
+     " ",
+     -11.2076
+    ],
+    [
+     " \"\"",
+     -11.3795
+    ],
+    [
+     " {\"",
+     -11.8795
+    ]
+   ]
+  },
+  {
+   "token": "Should",
+   "logprob": -0.2044,
+   "top": [
+    [
+     "Should",
+     -0.2044
+    ],
+    [
+     "Fe",
+     -1.7522
+    ],
+    [
+     "should",
+     -5.4993
+    ],
+    [
+     "•",
+     -5.7923
+    ],
+    [
+     "The",
+     -7.0735
+    ],
+    [
+     "Sh",
+     -7.9212
+    ],
+    [
+     " Should",
+     -8.3431
+    ],
+    [
+     "feas",
+     -8.8782
+    ]
+   ]
+  },
+  {
+   "token": " provide",
+   "logprob": -0.0001,
+   "top": [
+    [
+     " provide",
+     -0.0001
+    ],
+    [
+     " be",
+     -11.1148
+    ],
+    [
+     " give",
+     -11.2398
+    ],
+    [
+     " provides",
+     -11.3336
+    ],
+    [
+     "provide",
+     -11.4273
+    ],
+    [
+     " show",
+     -11.443
+    ],
+    [
+     " Provide",
+     -12.0055
+    ],
+    [
+     " prove",
+     -12.3414
+    ]
+   ]
+  },
+  {
+   "token": " a",
+   "logprob": -0.0002,
+   "top": [
+    [
+     " a",
+     -0.0002
+    ],
+    [
+     " justification",
+     -8.7175
+    ],
+    [
+     " an",
+     -12.7018
+    ],
+    [
+     "a",
+     -13.1393
+    ],
+    [
+     " ",
+     -13.3893
+    ],
+    [
+     " the",
+     -13.9753
+    ],
+    [
+     " just",
+     -14.7331
+    ],
+    [
+     " A",
+     -14.9987
+    ]
+   ]
+  }
+ ]
+}
