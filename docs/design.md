@@ -44,16 +44,15 @@ No other colour. Links are ink with an underline. Follow `prefers-color-scheme`;
 ## Screens
 
 Hash routes, so any static host works: `#/` (search), `#/m/<moment id>`, `#/l/<lec>`,
-`#/gate`, `#/evidence`, `#/add`.
+`#/gate`, `#/add`.
 
 ### 1. Search (home)
 
-Top bar, one line: wordmark `श्यामपट्ट Shyampatt` on the left; `Lectures · GATE answers · Evidence · Add your own
+Top bar, one line: wordmark `श्यामपट्ट Shyampatt` on the left; `Lectures · GATE answers · Add your own
 · हिं/EN` on the right. Nothing else.
 
-One sentence: **Search what was written on the board, not only what was said.**
-Under it in mono, from `corpus.json` (never hard-coded): `12 NPTEL lectures · 9 h 41 min · 713
-boards read by Patram 1.5`.
+One sentence: **Search what was written on the board**. Under it in mono, from `corpus.json` (never
+hard-coded), the number of lectures and their length.
 
 The search field is a single ruled line, like a line in a notebook, with no box and no button.
 Placeholder text cycles through real examples from the collection, one of them in Hindi and one a
@@ -89,23 +88,16 @@ aloud*. An entry:
 - The reading excerpt renders Markdown and LaTeX; matched words get a marker swipe (a yellow
   background that draws left to right once, 200 ms).
 - Dotted leader, then lecture and time in mono, right-aligned; the whole entry is one link.
-- "read by Patram 1.5" comes from the moment's `reader` field. Tesseract or captions are named as
-  such. Never write a reader name that is not in the data.
 - *Said aloud* entries are italic, in ink-2, start with an opening quotation mark, and have no frame.
 - Arrow keys move through entries, Enter opens.
 
-**Three kinds of answer, never to be mistaken for one another.**
+**What a result says, and what it does not.** The screen shows the thing that was asked for and nothing
+about how it was found: no model names, no "checked" or "not checked", no notes on the method. Numbers
+and limits belong in the README and the write-up.
 
-1. *Checked: the line is on this board.* The second look ran and a board passed. Bold ink heading; the
-   copied line is the entry's title, all of it under marker; the model that copied it is named.
-2. *Not found in these lectures.* Only when the second look ran and no board passed. Red pencil, and what
-   was looked at is listed. Not found is a finished answer, drawn with the same care as a result.
-3. *Search matches, not checked.* Any other question on the static site. Secondary ink, and one sentence
-   saying that nothing has checked these. No match at all is said in the same ink, never in red.
-
-Under 1 and 2 the plain matches stay available in a closed disclosure with the third heading. The first
-screen lists all the test questions, the wrong answers first, with the counts taken from the data. A test
-question says whether its answer was right; a wrong one says so in red pencil and links to the right place.
+- A question with an answer worked out ahead shows the board with its copied line under marker.
+- One with no board passing says *Not found in these lectures*, then *Closest boards*.
+- Anything else shows the matches: *On the board*, *Said aloud*.
 
 **A copied line that is mathematics** is set by KaTeX (`web/mathline.js` finds it among the words). What KaTeX
 refuses is shown as it was copied.
@@ -122,11 +114,11 @@ strip of six boards from its own lecture, in time order, with this board in its 
 **Spelling by sound.** A word the collection does not hold is matched by its consonants across the two
 scripts (`samikaran`, `समीकरण`; `capacitor`, `कैपेसिटर`): `sounds()` in `web/search.js`.
 
-**Whose lectures.** NPTEL, lecturer and institute stand on every result and lecture; licence and video
-link on each lecture's page and in the list; the footer has them for all, and says there is no affiliation.
+**Whose lectures.** Lecturer and institute stand on every result and lecture; the footer names NPTEL, the
+institutes and the licence once.
 
 **States to draw:** empty (wall at rest), typing with word matches only, server results merged in,
-checked, not found, no match, server unreachable (word search still works; one line in ink-2 says cross-language
+answer found, not found, no match, server unreachable (word search still works; one line in ink-2 says cross-language
 search is off), loading (the leaders pulse, no spinner).
 
 ### 2. Moment `#/m/<id>`
@@ -134,42 +126,29 @@ search is off), loading (the leaders pulse, no spinner).
 The lecture's strip across the top with this cell lit; previous and next board.
 Two columns on a wide screen, stacked on a phone:
 
-- Left, *The board*: the frame at full column width. Caption in mono: `at 31:42 · on screen
-  30:10–33:05`. A text button **Play from here**; only then is the YouTube player created
-  (`start=` the time). Until then no request goes to YouTube.
-- Right, *As read by Patram 1.5*: the reading rendered. `[unclear]` is drawn with a red wavy
-  underline. A small toggle shows the model's exact output as plain text. Under it, in ink-2
-  italic, *Said while this was on the board*: the caption passages for that time range.
-- At the foot: *Ask about this board*, one line. The answer comes from Patram reading the frame
-  again with the question. States: answering, answered (with the time it took), not found
-  (Patram's own words), reader asleep (the GPU is off; say that waking takes a few minutes and
-  that results above never needed it), failed.
+- Left, *The board*: the frame at full column width, then **play from here** (a triangle and the time),
+  a link to YouTube and share. Only on play is the YouTube player created; until then no request goes
+  to YouTube.
+- Right, *Text*: the reading rendered, with a button that copies it. `[unclear]` is drawn with a red
+  wavy underline. Under it, *Said aloud*: the caption passages for that time range.
+- At the foot, only when a server is attached: *Ask about this board*.
 
 ### 3. Lecture `#/l/<lec>`: the board notes
 
-Everything written in one lecture as one long page: a mono time gutter on the left, each board
-state a section, its frame as a small figure that opens on tap. Header: title, professor,
-institute, licence line, and one honest comparison from the data: `418 MB of video → 46 KB of
-notes`. Buttons: *Download notes (.md)*, *Print*. A print stylesheet that drops the chrome.
+Everything written in one lecture as one long page: a mono time gutter on the left, each board state a
+section, its frame as a small figure that opens on tap. Header: title, professor, institute. Buttons:
+*Notes* (download), *Print*, YouTube. A print stylesheet drops the chrome.
 
-### 4. Evidence `#/evidence`
+### 4. Add your own `#/add`
 
-Tables drawn from `web/data/evidence.json` (written by `eval/run.py`; one tally source for every
-number on the site and in the write-up). Every rate is shown as N of M with its range. The worst
-number is given the same weight as the best. Each table names the command that prints it.
+Only when a server is attached. Drop a picture of a board, a slide or a page; its text joins the search
+for this visit.
 
-### 5. Add your own `#/add`
+### 5. GATE answers `#/gate`
 
-Drop a picture of a board, a slide or a page. The reading appears as on the moment screen, and
-can be searched with the rest for this visit. Shows the reader's state honestly (awake, waking,
-asleep), from `/api/health`.
-
-### 6. GATE answers `#/gate`
-
-The final answer two models read from a tutor's handwriting, beside the official one. Branch, year and one of
-three results: *matches*, *differs*, *two readers disagree: look yourself*. No yellow and no red here: a
-difference may be the reading, the tutor or the key, and the row says so. The questions are not written out
-(the papers are all rights reserved); the page links to the official ones.
+The tutor's final answer beside the official one, with a close-up of where it was written. Branch, year and
+one of three results, each with its sign: *Match* (tick), *Differ* (cross), *Review* (a person). The
+questions are not written out (the papers are all rights reserved); the page links to the official ones.
 
 ## Words on the screen
 

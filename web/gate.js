@@ -1,15 +1,16 @@
-// GATE answers: the final answer two models read from a tutor's handwriting, beside the official one.
+// GATE answers: the final answer read from a tutor's handwriting, beside the official one.
 //
 // data/gate.json is written by scripts/export_web.py with the rule in eval/score_gate.py. The page never
 // shows the text of a question (the papers are all rights reserved) and never says who is wrong when a
-// reading and the official answer differ: it may be the reading, the tutor or the key.
+// reading and the official answer differ.
 
 import { h, clock, setTitle, youtubeAt } from "./ui.js";
 import { t } from "./strings.js";
+import { icon } from "./icons.js";
 
 const PAPERS = "https://gate2027.iitm.ac.in/download";
 const STATES = ["match", "differ", "review"];
-const SIGN = { match: "=", differ: "≠", review: "?" };
+const SIGN = { match: "check", differ: "cross", review: "person" };
 const SHOWN = 20;
 // The names the exam uses for its papers.
 const BRANCH = {
@@ -37,13 +38,6 @@ function draw(main, data, params) {
   if (!data) { page.append(h("p", { class: "quiet-note" }, t("gateNone"))); return; }
 
   const all = data.questions, count = (list, state) => list.filter((q) => q.state === state).length;
-  const both = ["frame", "two"].includes(data.rule);
-  page.append(h("p", { class: "intro" }, t(both ? "gateIntro" : "gateIntroOther")),
-    h("p", { class: "intro" }, t("gatePapers"), " ", h("a", { href: PAPERS, rel: "noreferrer" }, t("gatePapersLink"))),
-    h("p", { class: "mono stats" }, t("gateCounts", all.length, count(all, "match"), count(all, "differ"), count(all, "review"))));
-  if (!data.splits.includes("dev")) page.append(h("p", { class: "by" }, t("gateHeldOut")));
-  page.append(h("p", { class: "by" }, t("gateCropped")));
-  if (data.splits.includes("dev")) page.append(h("p", { class: "by" }, t(data.splits.length === 1 ? "gateDev" : "gateSomeDev", count(all.filter((q) => q.split === "dev"), "match"), all.filter((q) => q.split === "dev").length)));
 
   const known = (value, list) => (list.includes(value) ? value : "");
   const branches = [...new Set(all.map((q) => q.branch))].sort(), years = [...new Set(all.map((q) => String(q.year)))].sort().reverse();
@@ -59,7 +53,8 @@ function draw(main, data, params) {
   const states = h("fieldset", { class: "states" }, h("legend", { class: "visually-hidden" }, t("gateState")));
   const status = h("p", { class: "visually-hidden", role: "status" });
   const list = h("ol", { class: "entries gate-list" }), more = h("p");
-  page.append(h("div", { class: "choices" }, choice("branch", branches, (b) => (BRANCH[b] ? `${b} · ${BRANCH[b]}` : b)), choice("year", years, (y) => y)), states, status, list, more);
+  page.append(h("div", { class: "choices" }, choice("branch", branches, (b) => (BRANCH[b] ? `${b} · ${BRANCH[b]}` : b)), choice("year", years, (y) => y)), states, status, list, more,
+    h("p", { class: "papers" }, h("a", { href: PAPERS, rel: "noreferrer" }, icon("external"), " ", t("gatePapersLink"))));
 
   function again() {
     const q = new URLSearchParams(Object.entries(now).filter(([, v]) => v)).toString();
@@ -73,10 +68,10 @@ function draw(main, data, params) {
     const focused = document.activeElement?.name === "gate-state" ? document.activeElement.value : null;
     states.replaceChildren(states.firstChild, ...["", ...STATES].map((s) => h("label", null,
       h("input", { type: "radio", name: "gate-state", value: s, checked: s === now.state, onchange: () => { now.state = s; again(); } }),
-      h("span", null, s ? t(`gate_${s}`) : t("gateAll"), " ", h("span", { class: "mono" }, s ? count(here, s) : here.length)))));
+      h("span", null, s ? [icon(SIGN[s]), " "] : null, s ? t(`gate_${s}`) : t("gateAll"), " ", h("span", { class: "mono" }, s ? count(here, s) : here.length)))));
     if (focused !== null) states.querySelector(`input[value="${focused}"]`)?.focus();
     const rows = here.filter((q) => !now.state || q.state === now.state);
-    list.replaceChildren(...rows.slice(0, limit).map((q) => row(q, data)));
+    list.replaceChildren(...rows.slice(0, limit).map(row));
     const left = rows.length - limit;
     more.replaceChildren(...(left > 0 ? [h("button", { type: "button", class: "text", onclick: () => {
       const at = limit;
@@ -90,18 +85,16 @@ function draw(main, data, params) {
   fill();
 }
 
-function row(q, data) {
+function row(q) {
   const video = youtubeAt({ youtube_id: q.id }, q.t), name = `${q.section} ${q.year} · Q${q.number}`;
-  const said = (model) => [h("dt", null, t("gateRead", data.readers[model])), h("dd", null, q[model] === null ? h("span", { class: "by" }, t("gateNothing")) : q[model])];
   return h("li", { class: `entry gate-row ${q.state}` },
     h("a", { class: "gate-frame", href: video, rel: "noreferrer", "aria-label": t("gateOpen", name, clock(q.t)) },
       q.size ? h("img", { src: `gate/${q.id}.webp`, alt: "", width: q.size[0], height: q.size[1], loading: "lazy", decoding: "async" })
-        : h("span", { class: "by" }, t("gateNoPicture"))),
+        : h("span", { class: "no-picture", title: t("gateNoPicture") }, icon("noImage"))),
     h("div", null,
       h("h2", null, h("span", { class: "mono" }, name), " ", h("span", { class: "topic" }, q.topic)),
-      h("p", { class: "verdict" }, h("span", { class: "mono", "aria-hidden": "true" }, SIGN[q.state]), " ", t(q.state === "review" && !["frame", "two"].includes(data.rule) ? "gateReviewOther" : `gate_${q.state}`)),
-      q.state === "differ" ? h("p", { class: "by" }, t("gateDifferHow")) : null,
-      h("dl", null, said("patram"), said("qwen"), h("dt", null, t("gateOfficial")), h("dd", null, official(q.official))),
-      q.front ? h("p", { class: "by" }, t("gateFront")) : null,
-      h("p", { class: "by" }, h("a", { href: video, rel: "noreferrer" }, t("gateWatch", clock(q.t))))));
+      h("p", { class: "verdict" }, icon(SIGN[q.state]), " ", t(`gate_${q.state}`)),
+      h("dl", null, q.state === "review" ? null : [h("dt", null, t("gateTutor")), h("dd", null, q.patram)],
+        h("dt", null, t("gateOfficial")), h("dd", null, official(q.official), q.front ? h("span", { class: "by" }, ` · ${t("gateFront")}`) : null)),
+      h("p", { class: "by" }, h("a", { href: video, rel: "noreferrer", "aria-label": t("gateOpen", name, clock(q.t)) }, icon("play"), " ", clock(q.t)))));
 }

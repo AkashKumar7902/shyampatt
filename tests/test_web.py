@@ -1,5 +1,6 @@
 """The static site: its word search, and the promises about what its data files may hold."""
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -82,3 +83,11 @@ def test_every_lecture_is_attributed():
 def test_no_placeholder_figures():
     assert not list(DATA.glob("*example*"))
     assert "fixture" not in (DATA / "moments.json").read_text(encoding="utf-8")
+
+
+def test_screens_do_not_talk_about_themselves():
+    """No model names and no account of how an answer was made or tested, in any string a visitor sees."""
+    words = (ROOT / "web" / "strings.js").read_text(encoding="utf-8")
+    shown = "\n".join(line for line in words.split("const tables")[0].splitlines() if not line.lstrip().startswith("//"))
+    inside = re.findall(r"(?i)patram|qwen|claude|tesseract|whisper|model|not checked|checked:|unchecked|evaluation|held.out|hackathon|जाँच|मॉडल", shown)
+    assert not inside, inside

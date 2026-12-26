@@ -20,7 +20,7 @@ Deadline: Monday 28 December 2026, 11:59 pm IST. "Save as Draft" first; submit o
 
 Teachers say "so this becomes equal to that" while writing the formula, so searching captions cannot find it. Shyampatt searches what was written on the board. A student asks in English, Hindi or Hinglish and gets the minute of the lecture where the answer was written, or "not found".
 
-Patram 1.5 reads every board, slide and handwritten sheet of 12 NPTEL lectures (7 h 13 min). A search over those readings and the captions proposes five boards, and a second open model must copy the line that answers the question before anything is shown.
+Patram 1.5 reads every board, slide and handwritten sheet of 12 NPTEL lectures (7 h 13 min). A search over those readings and the captions proposes five boards, and a second open model must copy the line that answers the question, or the answer is "not found". This second look needs a GPU: on the website it has been run for the 334 test questions, and a new question gets search matches.
 
 Measured on six lectures held back until the method was frozen: the right board came first for 134 of 204 questions with Patram, against 117 of 204 with Tesseract. The lead is likely but not proven. On 316 GATE solution videos scored against the official key, accepting an answer only when two models read the same number gave 214 right, 20 wrong and 82 sent to a person. That is 8.5 % wrong among the accepted, which misses our own 5 % limit.
 

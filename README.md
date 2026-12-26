@@ -5,8 +5,8 @@ A student types a question in English, Hindi or Hinglish. Shyampatt gives the mi
 ![A question, the board that answers it, and the line on that board](docs/shots/formula-desktop-en.png)
 *A held-out test question. The highlighted line was copied from the board in the picture; the link opens the lecture at that minute.*
 
-![A question the lectures do not answer, and the five boards that were looked at](docs/shots/notfound-desktop-en.png)
-*A question these lectures do not answer. It says so and shows which boards it looked at.*
+![A question the lectures do not answer, and the closest boards](docs/shots/notfound-desktop-en.png)
+*A question these lectures do not answer. It says so and lists the closest boards.*
 
 **Patram 1.5 does the reading.** It reads every board, slide and sheet of paper in 12 NPTEL lectures (7 hours 13 minutes). A search over its readings and the captions proposes five boards. A second open model (Qwen2.5-VL-7B) then looks at those five with the question beside them and must copy the line that answers it. If it cannot, the answer is "not found".
 
@@ -55,7 +55,7 @@ Patram is ahead by 8.3 points, with a 95 % range of -0.5 to +17.7: likely better
 
 ## What it cannot do
 
-- **A question you type on the site is searched, not checked.** The check needs a GPU, so on the site it exists only for the 334 test questions; other results are marked "not checked". The notebook checks any question.
+- **A question you type on the site gets search matches only.** The second look needs a GPU, so on the site it has been run only for the 334 test questions. The notebook runs it on any question.
 - It misses often: 73 of the 204 answerable questions got "not found" and 19 got a wrong board.
 - The test questions were written by a closed model (Claude) and by code, not by students. No person outside the project has checked them or tried the site.
 - Six held-out lectures are few, so the ranges are wide. All lectures are in English.

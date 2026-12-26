@@ -2,7 +2,7 @@
 
 import { h, joinNames } from "./ui.js";
 import { t, lang, setLang } from "./strings.js";
-import { store, loadCorpus } from "./data.js";
+import { store, loadCorpus, API } from "./data.js";
 import { home } from "./home.js";
 
 const main = document.getElementById("main");
@@ -23,7 +23,7 @@ function topBar(current) {
   const link = (name, word) => h("a", { href: `#/${name}`, "aria-current": current === name ? "page" : null }, t(word));
   document.getElementById("top").replaceChildren(
     h("a", { class: "wordmark", href: "#/" }, h("span", { lang: "hi" }, "श्यामपट्ट"), " Shyampatt"),
-    h("nav", { "aria-label": t("nav") }, link("l", "lectures"), link("gate", "gate"), link("evidence", "evidence"), link("add", "add")),
+    h("nav", { "aria-label": t("nav") }, link("l", "lectures"), link("gate", "gate"), API ? link("add", "add") : null),
     h("button", { type: "button", class: "text lang", lang: lang === "en" ? "hi" : "en", "aria-label": t("otherLangName"), onclick: () => {
       setLang(lang === "en" ? "hi" : "en");
       show();
@@ -37,10 +37,9 @@ function topBar(current) {
 function footer() {
   const real = (store.corpus?.lectures || []).filter((l) => !l.lec_id.startsWith("fx-"));
   const each = (key) => [...new Set(real.map((l) => l[key]).filter(Boolean))];
+  const names = () => joinNames([...new Set(real.map((l) => l.institute.replace(/ \(.*$/, "")))]);
   document.getElementById("foot").replaceChildren(...(real.length ? [
-    h("p", null, t("credits", joinNames([...new Set(real.map((l) => l.institute.replace(/ \(.*$/, "")))])), " ", each("licence").length ? t("licenceNptel", joinNames(each("licence"))) + ". " : "",
-      h("a", { href: "#/l" }, t("creditsEach")))] : []),
-    h("p", null, t("notAffiliated")));
+    h("p", null, [t("credits", names()), joinNames(each("licence"))].filter(Boolean).join(" · "), " · ", h("a", { href: "#/l" }, t("creditsEach")))] : []));
 }
 
 async function show() {
@@ -53,9 +52,9 @@ async function show() {
   footer();
 
   let result;
-  if (name === "evidence" || name === "gate") {
-    if (name === "gate") { const page = await (await import("./gate.js")).gatePage(); result = (el) => page(el, params); }
-    else result = (await import("./evidence.js")).evidence;
+  if (name === "gate") {
+    const page = await (await import("./gate.js")).gatePage();
+    result = (el) => page(el, params);
     if (!store.corpus) loadCorpus().then(footer, () => {}); // the footer names the lecturers' institutes here too
   } else {
     if (!store.corpus) {
@@ -75,7 +74,7 @@ async function show() {
     if (name === "") result = (el) => home(el, params);
     else if (name === "m") { const s = await import("./moment.js"); result = (el) => s.moment(el, arg, Number(params.get("t"))); }
     else if (name === "l") { const s = await import("./lecture.js"); result = (el) => (arg ? s.lecture(el, arg) : s.lectures(el)); }
-    else if (name === "add") result = (await import("./add.js")).add;
+    else if (name === "add" && API) result = (await import("./add.js")).add;
   }
   if (mine !== visit) return;
   const done = result ? result(main) : false;

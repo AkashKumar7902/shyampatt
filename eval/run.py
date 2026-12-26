@@ -1,7 +1,7 @@
 """Every number in the write-up, from committed files, in one command.
 
     python eval/run.py                              # replay the caches: no GPU, no network
-    python eval/run.py --json eval/results/latest.json --web web/data/evidence.json
+    python eval/run.py --json eval/results/latest.json
     python eval/run.py --live                       # read every keyframe again through PATRAM_URL
     python eval/run.py --split dev|heldout|all      # default: dev until frozen.FROZEN, then heldout
 
@@ -814,7 +814,6 @@ def main() -> None:
     ap.add_argument("--live", action="store_true", help="read again through PATRAM_URL (into a separate cache)")
     ap.add_argument("--split", choices=["dev", "heldout", "all"])
     ap.add_argument("--json", type=Path)
-    ap.add_argument("--web", type=Path)
     a = ap.parse_args()
     split = a.split or ("heldout" if frozen.FROZEN else "dev")
     if split != "dev" and not frozen.FROZEN:
@@ -850,11 +849,10 @@ def main() -> None:
     e6()
     e8(split)
     out = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "commit": commit, "split": split, "live": a.live, "tables": TABLES}
-    for p in (a.json, a.web):
-        if p:
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
-            print(f"\nwrote {p}")
+    if a.json:
+        a.json.parent.mkdir(parents=True, exist_ok=True)
+        a.json.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+        print(f"\nwrote {a.json}")
 
 
 if __name__ == "__main__":

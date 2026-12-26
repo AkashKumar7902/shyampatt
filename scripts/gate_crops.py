@@ -5,6 +5,8 @@ answer. This is for display: both models read the whole frame, and the scores do
 A small closed model (Claude Haiku) finds the boxes once; they are saved to scripts/gate_crops.json.
 All crops were then looked over; these were set to null by hand because they showed a face or much of
 the question: 23RvMf0Mb1w, cyJoJs7d94k, d_-mfECaY8w, RwJN09EbNDw, 83orcxGlVPI.
+Where a picture missed the answer, the box was asked for again from a larger model (claude-sonnet-5-6), naming
+the value to look for; pictures that still showed no answer were set to null.
 
     set -a; . ~/.config/patram-hack/anthropic.env; set +a
     .venv/bin/python scripts/gate_crops.py

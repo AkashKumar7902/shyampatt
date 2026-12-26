@@ -1,6 +1,7 @@
 // Small helpers shared by every screen.
 
 import { t } from "./strings.js";
+import { icon } from "./icons.js";
 
 // Builds a DOM element. Text always goes in as text nodes, never as HTML: the readings are model
 // output, so nothing on this site is ever assigned to innerHTML.
@@ -29,15 +30,15 @@ export const line = (term, place, extra = "") => h("span", { class: `line ${extr
   h("span", { class: "words" }, term), h("span", { class: "cite" }, h("span", { class: "place" }, place)));
 
 // Whose lecture it is. The catalogue explains one institute in brackets; the lecture's page has it whole.
-export const credit = (l) => joinNames([l.lec_id.startsWith("fx-") ? "" : "NPTEL", l.professor, (l.institute || "").replace(/ \(.*$/, "")].filter(Boolean));
+export const credit = (l) => joinNames([l.professor, (l.institute || "").replace(/ \(.*$/, "")].filter(Boolean));
 
 export const youtubeAt = (l, seconds) => `https://www.youtube.com/watch?v=${encodeURIComponent(l.youtube_id)}&t=${Math.floor(seconds)}s`;
 
 // A message a student can send to a friend: which lecture, which minute, and the video at that second.
 export const shareLink = (l, seconds) => l.own || !l.youtube_id ? null : h("a", {
-  class: "share", target: "_blank", rel: "noopener noreferrer", "aria-label": `${t("shareLabel")}: ${l.title}, ${clock(seconds)}`,
+  class: "share", target: "_blank", rel: "noopener noreferrer", title: t("share"), "aria-label": `${t("share")}: ${l.title}, ${clock(seconds)}`,
   href: `https://wa.me/?text=${encodeURIComponent(`${l.title} (NPTEL, ${l.course}), ${clock(seconds)}\n${youtubeAt(l, seconds)}`)}`,
-}, t("share"));
+}, icon("share"));
 
 const two = (n) => String(n).padStart(2, "0");
 
@@ -52,14 +53,6 @@ export function bytes(n) {
   if (n >= 1e9) return `${(n / 1e9).toFixed(1)} GB`;
   if (n >= 1e6) return `${Math.round(n / 1e6)} MB`;
   return `${Math.max(1, Math.round(n / 1e3))} KB`;
-}
-
-// Names for the reader values the pipeline writes. An unknown value is shown exactly as it is, so a
-// new or a placeholder reader can never be mistaken for one of these.
-const READERS = { "patram-1.5": "Patram 1.5", tesseract: "Tesseract", captions: () => t("captions") };
-export function readerName(reader) {
-  const known = READERS[reader];
-  return typeof known === "function" ? known() : known || reader;
 }
 
 export function joinNames(names) {

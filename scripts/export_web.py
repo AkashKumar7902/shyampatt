@@ -183,8 +183,8 @@ def crop_to(im, box):
     """The box (0 to 1000 of each side) with room around it, never smaller than a readable strip."""
     W, H = im.size
     x0, y0, x1, y1 = (v / 1000 for v in box)
-    w = min(max((x1 - x0) * W * 1.3, 0.42 * W), W)
-    h = min(max((y1 - y0) * H * 1.4, 0.22 * H), H)
+    w = min(max((x1 - x0) * W * 1.25, 0.32 * W), W)
+    h = min(max((y1 - y0) * H * 1.5, 0.2 * H), H)
     left = min(max((x0 + x1) / 2 * W - w / 2, 0), W - w)
     top = min(max((y0 + y1) / 2 * H - h / 2, 0), H - h)
     return im.crop((int(left), int(top), int(left + w), int(top + h)))

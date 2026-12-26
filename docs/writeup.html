@@ -28,7 +28,7 @@ code{font-family:"IBM Plex Mono",monospace;font-size:8.4pt}.small{font-size:8.3p
 <li><b>Search proposes five boards</b>, by words (BM25) and meaning (multilingual-e5-small) over Patram’s readings and the captions.</li>
 <li><b>A second look decides.</b> No search score could separate “it is there” from “it is only close”. So Qwen2.5-VL-7B sees the five boards with the question and must copy the line that answers it. If none passes the cut-off, the answer is “not found”.</li>
 </ol>
-<div class="two"><div><img src="shots/writeup-found.png" alt=""><p>Found: the line, the board and the minute.</p></div><div><img src="shots/writeup-notfound.png" alt=""><p>Not found, with the five boards that were looked at.</p></div></div>
+<div class="two"><div><img src="shots/writeup-found.png" alt=""><p>Found: the line, the board and the minute.</p></div><div><img src="shots/writeup-notfound.png" alt=""><p>Not found, with the closest boards.</p></div></div>
 
 <h2>Results</h2>
 <p>Six lectures and 316 videos were held back. Settings were frozen and predictions written down before any of them was read, and each set was scored once.</p>
@@ -62,7 +62,7 @@ code{font-family:"IBM Plex Mono",monospace;font-size:8.4pt}.small{font-size:8.3p
 <li><b>Choosing the answer is harder than reading it.</b> We looked at the 20 wrong ones afterwards. In 13, both models took another number for the answer: a given value, an earlier step, or a clip of a different lecture. In 4 the tutor’s own answer is outside the official range, 1 is the right answer in another unit, and in 2 a question mark was read as a digit.</li>
 <li><b>It misses often.</b> 73 of the 204 answerable questions got “not found”, and 19 got a wrong board.</li>
 <li><b>Two predictions about search were wrong.</b> We expected no gain over Tesseract after the second look (there was a likely one), and more than 10 % false finds (there were 5.4 %).</li>
-<li><b>What the tests cannot show.</b> A closed model (Claude) and code wrote the lecture questions, and no person has checked the keys. Six lectures give wide ranges. On the website the second look exists only for the 334 test questions; a new question gets plain search, marked “not checked”. The notebook checks any question.</li>
+<li><b>What the tests cannot show.</b> A closed model (Claude) and code wrote the lecture questions, and no person has checked the keys. Six lectures give wide ranges. On the website the second look has been run only for the 334 test questions; a new question gets plain search matches. The notebook runs it on any question.</li>
 </ul>
 
 <h2>Next steps</h2>

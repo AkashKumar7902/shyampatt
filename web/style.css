@@ -395,3 +395,26 @@ blockquote { padding-left: 14px; border-left: 1px solid var(--ink-2); }
   .state .reading { grid-column: 2; grid-row: 1; }
   .state figure { grid-column: 3; grid-row: 1; }
 }
+
+/* Icons sit on the text line, in the text's own colour. */
+.icon { width: 1.1em; height: 1.1em; vertical-align: -.18em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.icon .solid { fill: currentColor; stroke-width: 1; }
+.ask.search { display: flex; align-items: center; gap: 12px; }
+.ask.search > .icon { width: 24px; height: 24px; color: var(--ink-2); }
+.ask.search .query { min-width: 0; flex: 1; }
+.share { display: inline-block; padding: 6px 10px 6px 0; }
+.share .icon { width: 18px; height: 18px; }
+.icon-only { display: inline-block; padding: 4px 6px; vertical-align: middle; }
+.answer { margin-top: 26px; }
+.state-of h2 .icon { width: 20px; height: 20px; }
+.way { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+.steps .next .way { flex-direction: row-reverse; }
+.gate-row .verdict .icon { width: 20px; height: 20px; }
+.match .verdict .icon { color: var(--ink); }
+.differ .verdict { color: var(--red); }
+.gate-frame { max-width: 400px; }
+.no-picture { display: flex; align-items: center; justify-content: center; min-height: 90px; background: var(--rule); color: var(--ink-2); }
+.no-picture .icon { width: 30px; height: 30px; }
+.papers { margin-top: 28px; }
+/* The picture is a close-up, so its sides fade out instead of cutting words off. */
+.gate-frame img { -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent); }

@@ -1,10 +1,11 @@
-// Records the demo film from the real site: screenshots with a burned-in caption, joined by ffmpeg.
+// Records the demo film from the real site, the slides and a real notebook run: screenshots with a
+// burned-in caption, joined by ffmpeg.
 //
 //   (cd web && python3 -m http.server 8137 --bind 127.0.0.1 &)
 //   PW=/path/to/node_modules/playwright-core CHROME=/path/to/chrome-headless-shell node scripts/film.mjs
 //
-// Every search must show the heading named for it, or the recording stops: the film cannot claim
-// a result the site does not give. Writes build/film/shyampatt.mp4.
+// Every search must show what its caption says, or the recording stops: the film cannot claim a result
+// the site does not give. Writes build/film/shyampatt.mp4.
 import { mkdirSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
@@ -45,7 +46,7 @@ async function frame(seconds) {
   total += seconds;
 }
 const open = async (hash) => { await page.goto('about:blank'); await page.goto(BASE + hash, { waitUntil: 'networkidle' }); await nap(500); };
-const heading = async (text) => page.getByRole('heading', { name: text }).first().waitFor({ timeout: 15000 });
+const shows = async (selector) => page.locator(selector).first().waitFor({ timeout: 15000 });
 const scrollY = async (y) => { await page.evaluate((v) => window.scrollTo(0, v), y); await nap(250); };
 const toElement = async (selector, pad = 70) => {
   await page.locator(selector).first().evaluate((el, p) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - p), pad);
@@ -71,51 +72,49 @@ await open('#/');
 caption = 'Shyampatt: search what the teacher wrote on the board.';
 await frame(4);
 
-// 2-3. A question, then the board it was found on
-caption = 'Ask a question. It finds the handwritten line that answers it.';
+// A question, then the board it was found on
+caption = 'Ask a question. It shows the handwritten line that answers it.';
 let used = await ask('when are two elements of a group called conjugate');
-await heading('Checked: the line is on this board');
+await shows('.entries.answer .copied');
 await frame(9 - used);
 await page.locator('main a[href^="#/m/phys-group-theory"]').first().click();
 await nap(900);
-caption = 'The board itself, and what Patram 1.5 read from the handwriting.';
+await page.mouse.move(2, 2);  // or the strip under the pointer pops a preview over the board
+await nap(300);
+caption = 'Patram 1.5 reads every board. Here is this one, its text and its minute.';
 await frame(7);
 
-// 4. Hinglish
+// Hinglish, Hindi
 await open('#/');
-caption = 'A Hinglish question, an English lecture. It returns the formula.';
+caption = 'Ask in Hinglish about an English lecture, and get the formula.';
 used = await ask('specific fuel consumption ka formula aur unit kya hai');
-await heading('Checked: the line is on this board');
+await shows('.entries.answer .copied');
 await frame(9 - used);
-
-// 5. Hindi
-caption = 'A Hindi question finds the lines on an English slide.';
+caption = 'Or ask in Hindi.';
 used = await ask('पहली और दूसरी हरित क्रांति में क्या अंतर है');
-await heading('Checked: the line is on this board');
+await shows('.entries.answer .copied');
 await toElement('#q', 24);
-await frame(9 - used);
+await frame(8 - used);
 
-// 6. Not found
-caption = 'These lectures do not answer this. It says so, and shows the boards it checked.';
+// Not found
+caption = 'These lectures do not answer this one, and it says so.';
 used = await ask('why use twin spool instead of single spool in turbojet engine');
-await heading('Not found in these lectures');
-await frame(Math.max(3, 8 - used));
-await toElement('main h2 >> text=Not found', 20);
-await frame(3.5);
+await shows('.state-of.not-found');
+await frame(Math.max(4, 9 - used));
 
-// 7. A question nobody checked
-caption = 'Those were test questions, checked in advance. A new one is only searched.';
+// What a typed question gets on the site
+caption = 'On the website these answers were worked out ahead. A new question gets search matches.';
 await ask('negative cycle');
-await heading('Search matches, not checked');
-await frame(5.5);
+await shows('section.written');
+await frame(6);
 
-// 8-11. GATE
+// GATE
 await open('#/gate');
-caption = 'A harder test: tutors solve GATE questions by hand. The official key is the judge.';
+caption = 'A harder test: tutors solve GATE questions by hand, and GATE publishes the answers.';
 await frame(8);
 for (const [hash, text] of [
-  ['#/gate?branch=MA&year=2025&state=match', 'Patram and a second model read the same number. It matches the key.'],
-  ['#/gate?branch=CE&year=2022&state=differ', 'Both read the same number, but the key differs. This counts as wrong.'],
+  ['#/gate?branch=MA&year=2025&state=match', 'Two readers see the same number, and it matches the official one.'],
+  ['#/gate?branch=CE&year=2022&state=differ', 'Both read the same number, but the official one differs. We count this as wrong.'],
   ['#/gate?branch=AE&year=2022&state=review', 'The two readings disagree. No answer is given; a person looks.'],
 ]) {
   await open(hash); await page.reload({ waitUntil: 'networkidle' }); await toElement('.gate-row', 16);
@@ -123,12 +122,20 @@ for (const [hash, text] of [
   await frame(8);
 }
 
-// 12. The held-back totals
-await open('#/evidence'); await toElement('#table-E8', 8);
+// The results, from the slides
+const slide = async (n) => {
+  await page.goto('about:blank');
+  await page.goto('file://' + ROOT + 'docs/deck.html', { waitUntil: 'networkidle' });
+  await page.addStyleTag({ content: 'html{zoom:.75}' });
+  await nap(400);
+  await page.locator('section').nth(n - 1).evaluate((el) => el.scrollIntoView());
+  await nap(300);
+};
+await slide(5);
 caption = '316 held-back videos: 214 right, 20 wrong, 82 left to a person.';
 await frame(8);
 
-// 13. The target we missed, in the write-up's own words
+// The target we missed, in the write-up's own words
 await page.goto('file://' + ROOT + 'docs/writeup.html');
 await page.addStyleTag({ content: 'html{background:#fff}body{zoom:1.45;margin:0 auto;padding:0 6mm}' });
 await nap(500);
@@ -136,31 +143,16 @@ await page.getByRole('heading', { name: 'Failures' }).evaluate((el) => window.sc
 caption = 'We missed our own target: 8.5% of accepted answers are wrong. The limit was 5%.';
 await frame(10);
 
-// 14-16. Finding the board
-await open('#/evidence');
-await page.getByText('Tesseract boards + captions: right board first after the second look', { exact: true }).first()
-  .evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 120));
-await nap(250);
-caption = 'Finding the board, 204 questions: right board first for 134 with Patram, 117 with Tesseract.';
+await slide(4);
+caption = 'Finding the board: right board first for 134 of 204 questions with Patram, 117 of 204 with ordinary OCR.';
 await frame(8);
-await toElement('#table-E0b', 40);
 caption = 'A lead of 8.3 points. The range is −0.5 to +17.7: likely better, not proven.';
 await frame(7);
-await open('#/');
-await page.getByText('All 334 test questions, right and wrong').click();
-await toElement('details.advance', 150);
-caption = 'It misses often: 112 of 204 got the right board, 19 a wrong one.';
-await frame(7);
-
-// 17. Handwriting
-await open('#/evidence');
-const paper = page.locator('#table-H-heldout-paper');
 caption = 'Handwriting on paper: Patram 1.5 read 514 of 593 symbols. Ordinary OCR read 99.';
-for (const [row, seconds] of [['Tesseract: symbols recall', 3.5], ['Patram 1.5 (strict prompt): symbols recall', 4.5]]) {
-  await paper.getByText(row).first().evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 300));
-  await nap(250);
-  await frame(seconds);
-}
+await frame(7);
+await slide(6);
+caption = 'It misses often: of 204 questions the lectures answer, 73 got “not found”, 19 a wrong board.';
+await frame(8);
 
 // 18. A judge's own pages: the lines the real Kaggle run printed, unchanged
 const log = JSON.parse(readFileSync(ROOT + 'build/kaggle/try/out/shyampatt-try.log', 'utf8')).map((e) => e.data).join('');

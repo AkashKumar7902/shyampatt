@@ -1,6 +1,7 @@
 // Search: the ruled line, the index under it, and the wall.
 
-import { h, line, clock, readerName, setTitle, credit, shareLink } from "./ui.js";
+import { h, line, clock, setTitle, credit, shareLink } from "./ui.js";
+import { icon } from "./icons.js";
 import { t } from "./strings.js";
 import { store, api, API, lectureCode, frameUrl, stateOf, headline, formulasOn } from "./data.js";
 import { boardKey, fold, tokens, sameQuestion } from "./search.js";
@@ -16,8 +17,7 @@ export function statsLine() {
   const s = store.corpus.stats;
   const minutes = Math.round(s.duration_s / 60);
   const nptel = !store.corpus.lectures.some((l) => l.lec_id.startsWith("fx-"));
-  return [t(nptel ? "lectureCount" : "lectureCountPlain", s.lectures), t("hours", Math.floor(minutes / 60), minutes % 60),
-    ...Object.entries(s.boards_by_reader).map(([reader, n]) => t("boardsRead", n, readerName(reader)))].join(" · ");
+  return [t(nptel ? "lectureCount" : "lectureCountPlain", s.lectures), t("hours", Math.floor(minutes / 60), minutes % 60)].join(" · ");
 }
 
 // Example queries are chosen by a person (data/examples.json, carried in corpus.json). Without that
@@ -45,20 +45,19 @@ export function home(main, params) {
     type: "search", id: "q", class: "query", name: "q", autocomplete: "off", autocapitalize: "off", spellcheck: "false",
     enterkeyhint: "search", "aria-label": t("searchLabel"), "aria-describedby": "note",
   });
-  const form = h("form", { class: "ask", role: "search" }, input);
+  const form = h("form", { class: "ask search", role: "search" }, icon("search"), input);
   const only = h("input", { type: "checkbox", id: "formulas" });
   const filter = h("p", { class: "filter" }, h("label", null, only, " ", t("formulasOnly")));
   const tries = h("p", { class: "tries" });
   const note = h("p", { class: "note", id: "note" });
   const status = h("p", { class: "visually-hidden", role: "status" });
   const index = h("div", { class: "index" });
-  const lit = h("p", { class: "mono lit-count" });
   const wall = createWall(store.corpus.lectures);
   const root = h("div", { class: "home" },
     h("h1", { class: "thesis" }, t("thesis")),
     h("p", { class: "mono stats" }, statsLine()),
-    form, filter, tries, advance(), note, status, index,
-    h("section", { class: "wall-part", "aria-label": t("wall") }, lit, wall.el));
+    form, filter, tries, note, status, index,
+    h("section", { class: "wall-part", "aria-label": t("wall") }, wall.el));
   main.replaceChildren(root);
 
   // ---- examples and placeholder
@@ -138,7 +137,7 @@ export function home(main, params) {
     const q = input.value.trim();
     root.classList.toggle("asked", !!q);
     if (!q) {
-      index.replaceChildren(); note.textContent = ""; status.textContent = ""; lit.textContent = "";
+      index.replaceChildren(); note.textContent = ""; status.textContent = "";
       rows.clear();
       wall.light(null);
       return;
@@ -158,8 +157,6 @@ export function home(main, params) {
     const keys = found.checked ? new Set(found.checked.results.map((r) => boardKey(r.lec, r.kf))) : new Set(found.boards.filter((g) => !store.lectures.get(g.moment.lec).own)
       .flatMap((g) => [...(g.kfs || g.moment.kfs || [g.moment.kf])].map((kf) => boardKey(g.moment.lec, kf))));
     wall.light(keys);
-    const inLectures = new Set([...keys].map((k) => k.slice(0, k.lastIndexOf(":")))).size;
-    lit.textContent = keys.size ? t("lit", keys.size, inLectures) : "";
     if (later) requestAnimationFrame(() => setTimeout(() => { if (mine === pass && root.isConnected) list(found); }));
     else list(found);
   }
@@ -173,20 +170,20 @@ export function home(main, params) {
     // Rebuilding the list drops focus, so an entry that had it gets it back.
     const focused = document.activeElement?.closest?.(".entry > a");
     const parts = [], used = new Set();
-    // Three answers that must never be taken for one another: a line that was checked, a question that
-    // was looked into and not found, and a plain search nobody has checked.
+    // A question already answered shows the board with its line, or says it is not there. Anything else
+    // is the list of matches.
     const c = found.checked;
-    if (!c && !waiting) parts.push(state("unchecked", t("unchecked"), found.boards.length || found.spoken.length ? t(API ? "uncheckedServer" : "uncheckedHow") : t(found.hidden ? "noFormulas" : "uncheckedNone")));
+    if (!c && !waiting && !found.boards.length && !found.spoken.length) parts.push(found.denied ? notFound() : h("p", { class: "quiet-note" }, t(found.hidden ? "noFormulas" : "noMatch")));
     const entries = (list, limit) => list.slice(0, limit).map((g) => { used.add(g.key); return entry(g); });
     if (found.boards.length) {
       const limit = expanded ? 100 : SHOWN;
-      parts.push(group("written", found.boards.length, entries(found.boards, limit)));
+      parts.push(group("written", "board", found.boards.length, entries(found.boards, limit)));
       const left = Math.min(100, found.boards.length) - limit;
       if (left > 0) parts.push(h("button", { type: "button", class: "text", onclick: () => { expanded = true; draw(); focusEntry(SHOWN); } }, t("more", left)));
     } else if (waiting && !c) {
       parts.push(pending());
     }
-    if (found.spoken.length) parts.push(group("said", found.spoken.length, entries(found.spoken, SPOKEN)));
+    if (found.spoken.length) parts.push(group("said", "speech", found.spoken.length, entries(found.spoken, SPOKEN)));
     if (!found.boards.length && !waiting && found.near.length) {
       const d = h("details", { class: "near" },
         h("summary", null, t("closest")), h("ol", { class: "entries" }, entries(found.near, 5)));
@@ -194,17 +191,15 @@ export function home(main, params) {
       parts.push(d);
     }
     if (c) {
-      const matches = parts.length ? h("details", { class: "matches" }, h("summary", null, t("unchecked")), parts.splice(0)) : null;
-      if (matches) matches.open = matchesOpen;
+      const others = parts.length ? h("details", { class: "matches" }, h("summary", null, t("otherBoards")), parts.splice(0)) : null;
+      if (others) others.open = matchesOpen;
       if (c.status === "found") {
-        parts.push(state("found", t(!c.right ? "checkedWrong" : c.results.some((r) => r.line) ? "checkedFound" : "checkedNoLine"), t(c.right && c.results.some((r) => r.line) ? "checkedHow" : "checkedYes", store.checker), c.question), ...judged(c),
-          h("ol", { class: "entries" }, c.results.map((r) => checkedEntry(r, c))));
+        parts.push(h("ol", { class: "entries answer" }, c.results.map((r) => checkedEntry(r, c))));
       } else {
-        parts.push(state("not-found", t("notFound"), t("lookedAt", store.checker, c.looked.length), c.question), ...judged(c),
-          h("section", { class: "looked" }, h("h2", null, t("looked"), " ", h("span", { class: "mono" }, c.looked.length)),
-            h("ol", { class: "entries" }, c.looked.map((r) => checkedEntry(r, c)))));
+        parts.push(notFound(),
+          h("section", { class: "looked" }, h("h2", null, t("closest")), h("ol", { class: "entries" }, c.looked.map((r) => checkedEntry(r, c)))));
       }
-      if (matches) parts.push(matches);
+      if (others) parts.push(others);
     }
     index.replaceChildren(...parts);
     if (focused?.isConnected) focused.focus();
@@ -212,27 +207,13 @@ export function home(main, params) {
     for (const key of [...rows.keys()]) if (!used.has(key)) rows.delete(key);
     typeset(index);
     // Announced only when typing has paused; a count on every key would be noise.
-    if (c) status.textContent = index.querySelector(".state-of h2").textContent;
-    else if (!waiting) status.textContent = `${t("unchecked")}. ${found.boards.length ? t("resultCount", found.boards.length, found.spoken.length) : index.querySelector(".state-of p").textContent}`;
+    if (c) status.textContent = c.status === "found" ? t("results", c.results.length) : t("notFound");
+    else if (!waiting) status.textContent = found.boards.length || found.spoken.length ? t("resultCount", found.boards.length, found.spoken.length) : t("noMatch");
   }
 
-  // The field cuts a long question short on a phone, so a checked answer repeats the one it belongs to.
-  const state = (kind, title, how, question) => h("div", { class: `state-of ${kind}` },
-    question ? h("p", { class: "question" }, question) : null, h("h2", null, title), h("p", null, how));
+  const notFound = () => h("div", { class: "state-of not-found" }, h("h2", null, icon("search"), " ", t("notFound")));
 
-  // These are test questions, so it is known whether the answer was right, and the page says so.
-  function judged(c) { return verdict(c).filter(Boolean); }
-  function verdict(c) {
-    const without = (c.without || []).map((l) => store.lectures.get(l)).filter(Boolean).map((l) => `${l.course} ${lectureCode(l)}`).join(", ");
-    const note = without ? h("p", { class: "judged" }, t("without", without)) : null;
-    if (c.right) return [h("p", { class: "judged" }, t(c.status === "found" ? "rightFound" : "rightNone")), note];
-    if (!c.answer) return [h("p", { class: "judged wrong" }, t("wrongNone")), note];
-    const l = store.lectures.get(c.answer.lec), place = `${lectureCode(l)} ${clock(c.answer.t)}`;
-    const id = `#/m/${encodeURIComponent(boardKey(c.answer.lec, c.answer.kf))}?t=${Math.floor(c.answer.t)}`;
-    return [h("p", { class: "judged wrong" }, t("wrong"), " ", h("a", { href: id }, t("answerAt", place)), ` (${l.course})`), note];
-  }
-
-  // A board the second look was given: with the line it copied, or, when it found none, as what was looked at.
+  // A board from the answers worked out ahead: with its line, or, when there is none, as one of the closest.
   function checkedEntry(r, c) {
     const id = `${c.question}|${r.lec}:${r.kf}`;
     if (looks.has(id)) return looks.get(id);
@@ -241,14 +222,14 @@ export function home(main, params) {
     const formula = first?.kind === "formula" && first.md.length <= 160 ? first.md : "";
     const name = r.line ? h("span", { class: "term copied" }, copiedLine(r.line)) : h("span", { class: "term" }, formula ? flow(formula) : headline(r.lec, r.kf) || t("board"));
     const el = entryOf(lecture, r.t, `#/m/${encodeURIComponent(boardKey(r.lec, r.kf))}?t=${Math.floor(r.t)}`, name, at,
-      [h("span", { class: "by" }, credit(lecture)), r.line ? h("span", { class: "by" }, t("copiedBy", store.checker)) : c.status === "found" ? h("span", { class: "by" }, t("noLine", store.checker)) : null], r.line ? "copied-line" : c.status === "found" ? "" : "looked");
+      [h("span", { class: "by" }, credit(lecture))], r.line ? "copied-line" : c.status === "found" ? "" : "looked");
     // The board's name comes from the readings; an entry drawn before they arrived is drawn again.
     if (store.indexed) looks.set(id, el);
     return el;
   }
 
-  const group = (name, count, items) => h("section", { class: name },
-    h("h2", null, t(name), " ", h("span", { class: "mono" }, count)), h("ol", { class: "entries" }, items));
+  const group = (name, sign, count, items) => h("section", { class: name },
+    h("h2", null, icon(sign), " ", t(name), " ", h("span", { class: "mono" }, count)), h("ol", { class: "entries" }, items));
 
   // The shape of three entries with nothing in them yet: only the leaders move.
   const pending = () => h("ol", { class: "entries pending", "aria-hidden": "true" }, [38, 52, 30].map((w) =>
@@ -279,7 +260,7 @@ export function home(main, params) {
     mark(term, g.hits);
     mark(excerpt, g.hits);
     return entryOf(lecture, m.t0, `#/m/${encodeURIComponent(m.id)}`, term, state,
-      [excerpt, by(lecture, t("readBy", readerName(m.reader))), lecture.own ? null : h("span", { class: "by" }, credit(lecture))]);
+      [excerpt, lecture.own ? null : by(lecture, credit(lecture))]);
   }
 
   function entryOf(lecture, seconds, href, term, state, rest, kind = "") {
@@ -297,7 +278,7 @@ export function home(main, params) {
     mark(term, g.hits);
     return h("li", { class: "entry spoken" }, h("a", { href: `#/m/${encodeURIComponent(m.id)}` },
       line(term, cite(store.lectures.get(m.lec), m.t0)),
-      by(store.lectures.get(m.lec), t("from", readerName(m.reader))), h("span", { class: "by" }, credit(store.lectures.get(m.lec)))),
+      by(store.lectures.get(m.lec), credit(store.lectures.get(m.lec)))),
       h("p", { class: "after" }, shareLink(store.lectures.get(m.lec), m.t0)));
   }
 
@@ -348,21 +329,6 @@ function resultStrip(lecture, state, match) {
     return h("i", { class: i === mine ? "lit" : null, style: { "background-image": `url("${lecture.strip}")`, "background-size": `${columns * 100}% ${rows * 100}%`,
       "background-position": `${columns > 1 ? (x / (columns - 1)) * 100 : 0}% ${rows > 1 ? (y / (rows - 1)) * 100 : 0}%` } });
   }));
-}
-
-// Every test question, grouped by how it went, the wrong ones first. The counts are counted here.
-function advance() {
-  if (!store.tests.length) return null;
-  const pick = (answerable, right, status) => store.tests.filter((q) => q.answerable === answerable && q.right === right && q.status === status);
-  const wrongBoard = pick(true, false, "found"), missed = pick(true, false, "not_found"), loud = pick(false, false, "found");
-  const right = pick(true, true, "found"), quiet = pick(false, true, "not_found");
-  const group = (name, list) => (list.length ? h("details", null, h("summary", null, t(name), " ", h("span", { class: "mono" }, list.length)),
-    h("ul", null, list.map((q) => h("li", { lang: q.lang === "hi" ? "hi" : null }, h("a", { href: queryHash(q.question) }, q.question))))) : null);
-  return h("details", { class: "advance" }, h("summary", null, t("advance", store.tests.length)),
-    h("p", null, t("scoreYes", right.length + wrongBoard.length + missed.length, right.length, wrongBoard.length, missed.length)),
-    h("p", null, t("scoreNo", quiet.length + loud.length, quiet.length, loud.length)),
-    h("p", { class: "by" }, t("advanceHow"), store.keyChecked === 0 ? ` ${t("keyUnchecked")}` : ""),
-    group("groupWrong", wrongBoard), group("groupMissed", missed), group("groupLoud", loud), group("groupRight", right), group("groupQuiet", quiet));
 }
 
 function formulaFirst(g) {

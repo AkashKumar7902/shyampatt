@@ -2,7 +2,7 @@
 
 import { h, setTitle } from "./ui.js";
 import { t } from "./strings.js";
-import { api, API, addPicture, headline } from "./data.js";
+import { api, addPicture, headline } from "./data.js";
 import { readingPart, waitingLine } from "./moment.js";
 import { typeset } from "./math.js";
 
@@ -14,13 +14,12 @@ export function add(main) {
   const drop = h("label", { class: "drop", for: "picture" }, h("span", { class: "choose" }, t("choose")), h("span", { class: "or-drop" }, ` ${t("orDrop")}`));
   const out = h("div", { class: "result", "aria-live": "polite" });
   main.replaceChildren(h("article", { class: "add" }, h("h1", null, t("add")), h("p", { class: "intro" }, t("addIntro")), state, input, drop,
-    API ? h("p", { class: "by" }, t("addPrivacy")) : null, out));
+    h("p", { class: "by" }, t("addPrivacy")), out));
 
   const setHealth = (name) => {
     state.textContent = t("health")[name];
     state.className = name === "down" ? "health failed" : "health";
-    // With no reader there is nobody to send a picture to, so the control says so by being off.
-    const off = name === "none" || name === "down";
+    const off = name === "down";
     input.disabled = off;
     drop.classList.toggle("off", off);
   };
@@ -31,7 +30,8 @@ export function add(main) {
     setHealth(name);
     if (name !== "awake") poll = setTimeout(check, 15000);
   }
-  if (API) { setHealth("checking"); check(); } else setHealth("none");
+  setHealth("checking");
+  check();
 
   async function take(file) {
     if (!file || busy || input.disabled) return;
@@ -50,8 +50,7 @@ export function add(main) {
       const part = readingPart([m]);
       const words = headline(m.lec, m.kf);
       if (got.cut_off) part.append(h("p", { class: "failed" }, t("cutOff")));
-      part.append(h("p", { class: "mono" }, Number.isFinite(got.seconds) ? t("readIn", got.seconds.toFixed(1)) : ""),
-        h("p", { class: "quiet-note" }, t("searchable"), " ", h("a", { href: words ? `#/?q=${encodeURIComponent(words)}` : "#/" }, t("searchIt"))));
+      part.append(h("p", { class: "quiet-note" }, t("searchable"), " ", h("a", { href: words ? `#/?q=${encodeURIComponent(words)}` : "#/" }, t("searchIt"))));
       right.replaceChildren(part);
       typeset(right);
     } catch (e) {

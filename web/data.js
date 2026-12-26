@@ -11,8 +11,6 @@ export const store = {
   notes: new Map(),      // "lec:kf" -> the same moments, each under one keyframe only (its fullest)
   spoken: new Map(),     // lec id -> spoken moments in time order
   checked: new Map(),    // question -> what the second look answered, for the few looked at in advance
-  tests: [],             // the same as a list
-  checker: "",           // the model that did the looking
   index: new WordIndex(),
   ready: null,           // resolves when the moments are searchable
   indexed: false,
@@ -50,13 +48,10 @@ function settle(lecture) {
 export async function loadCorpus() {
   const moments = json("data/moments.json");
   moments.catch(() => {});  // reported through store.ready, not as an unhandled error
-  // Without this file nothing is ever shown as checked; the search itself does not need it.
+  // Answers worked out ahead for some questions; the search itself does not need the file.
   const checked = json("data/checked.json").catch(() => ({ questions: [] }));
   store.corpus = await json("data/corpus.json");
-  const { questions, checker, key_checked_by_a_person } = await checked;
-  store.checker = checker || "";
-  store.keyChecked = key_checked_by_a_person;
-  store.tests = questions;
+  const { questions } = await checked;
   for (const q of questions) store.checked.set(sameQuestion(q.question), q);
   store.corpus.lectures.forEach((l, i) => {
     settle(l);

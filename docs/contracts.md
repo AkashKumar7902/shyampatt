@@ -65,8 +65,8 @@ A **moment** (one line of `index/moments.jsonl`):
  "md": "…Markdown with LaTeX as the reader wrote it…", "plain": "…lower-cased search text…"}
 ```
 
-`reader` is carried all the way to the screen. The interface names the reader of every piece of
-text it shows; nothing read by Tesseract or taken from captions is ever labelled as Patram.
+`reader` is carried with every piece of text, so nothing read by Tesseract or taken from captions is ever
+counted as Patram's. The interface does not print it.
 
 ## Search API (served by `shyampatt/server.py`)
 
@@ -109,8 +109,8 @@ queries must be among these questions.
 A board is a result when `p > cut`; best `p` first. `right` judges the first board. `answer` stands only on an
 answerable question that went wrong. The counts on the page are counted in the browser, and
 `tests/test_web.py` holds them against `eval/results/heldout.json`.
-**Only a question in this file may be shown as "checked" or "not found".** Everything else on the static
-site is "search matches, not checked", also when a server answered `not_found` from its score.
+**Only a question in this file gets a copied line under marker.** Everything else on the static site is a
+list of search matches.
 
 In `corpus.json`, `licence` is what the NPTEL site states ("CC BY-NC-SA") and `youtube_licence` is the
 video's own licence field; either is empty when the catalog does not record it.
