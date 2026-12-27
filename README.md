@@ -10,7 +10,9 @@ A student types a question in English, Hindi or Hinglish. Shyampatt gives the mi
 
 **Patram 1.5 does the reading.** It reads every board, slide and sheet of paper in 12 NPTEL lectures (7 hours 13 minutes). A search over its readings and the captions proposes five boards. A second open model (Qwen2.5-VL-7B) then looks at those five with the question beside them and must copy the line that answers it. If it cannot, the answer is "not found".
 
-**Watch it:** [the 2½ minute demo](docs/shyampatt-demo.mp4) · [slides](docs/deck.pdf) · [two-page write-up](docs/writeup.pdf)
+**Try it:** [akashkumar7902.github.io/shyampatt](https://akashkumar7902.github.io/shyampatt/)
+
+**Watch it:** [the 2½ minute demo](https://youtu.be/nTDtl0tjV3o) · [slides](docs/deck.pdf) · [two-page write-up](docs/writeup.pdf)
 
 ## Run it
 
@@ -22,7 +24,7 @@ pip install numpy==2.4.6 matplotlib==3.11.2 requests==2.34.2 pillow==13.0.0
 python eval/run.py
 ```
 
-Open the site: `python -m http.server 8000 --directory web`, then http://localhost:8000.
+The site is at https://akashkumar7902.github.io/shyampatt/. To serve it yourself: `python -m http.server 8000 --directory web`, then http://localhost:8000.
 
 **Your own pages:** open [`kaggle/try_your_own.ipynb`](kaggle/try_your_own.ipynb) on Kaggle (free GPU T4 x2, internet on), give it photos or a PDF and your questions, and run all. It uses the same reading, search and check that were scored.
 

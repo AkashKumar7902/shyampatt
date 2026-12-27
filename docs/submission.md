@@ -8,13 +8,13 @@ Deadline: Monday 28 December 2026, 11:59 pm IST. "Save as Draft" first; submit o
 | Theme | yes | Track 2: Read, then retrieve (Hugging Face model) |
 | Description | yes | the text below |
 | Snapshots | no | `docs/shots/formula-desktop-en.png`, `notfound-desktop-en.png`, `hindi-desktop-hi.png`, `gate-desktop-en.png` |
-| Video URL | yes | link to `build/film/shyampatt.mp4` once uploaded |
+| Video URL | yes | https://youtu.be/nTDtl0tjV3o (unlisted; the same film is `docs/shyampatt-demo.mp4`) |
 | Presentation | yes | `docs/deck.pdf` |
-| Demo Link | yes | the public address of `web/` (not deployed yet) |
+| Demo Link | yes | https://akashkumar7902.github.io/shyampatt/ (the `gh-pages` branch of the public repository holds a copy of `web/`) |
 | Repository URL | no | https://github.com/AkashKumar7902/shyampatt (public copy, without history) |
 | Source Code | no | `build/shyampatt-source.zip` (`python scripts/pack_source.py`) |
 | Instructions to Run | no | the text below |
-| Additional File | no | zip of `docs/writeup.pdf` (the two-page write-up) |
+| Additional File | no | `docs/writeup.pdf` (the two-page write-up) |
 
 ## Description
 

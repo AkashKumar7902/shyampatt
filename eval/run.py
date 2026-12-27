@@ -828,9 +828,9 @@ def main() -> None:
     scored = [x for x in lecs if split != "heldout" or splits.of(x) == "heldout"]
     stale = [f"{x}/{k['file']}" for x in lecs for k in readers.readable(x)
              if readers.stored_hashes().get(x, {}).get(Path(k["file"]).name) != readers.image_sha(x, k)]
-    commit = git("rev-parse", "--short", "HEAD") or "uncommitted"
+    commit = git("rev-parse", "--short", "HEAD") or "not a git checkout"
     print(f"Shyampatt evaluation   split: {split}   "
-          f"commit: {commit}{' + local changes' if commit != 'uncommitted' and git('status', '--porcelain', '-uno') else ''}")
+          f"commit: {commit}{' + local changes' if commit != 'not a git checkout' and git('status', '--porcelain', '-uno') else ''}")
     print(f"scored lectures: {', '.join(scored) or 'none ready'}")
     if stale:
         print(f"WARNING: {len(stale)} keyframes are not in cache/frame_sha256.json as they are now; run scripts/frame_hashes.py")

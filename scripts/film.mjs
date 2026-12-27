@@ -169,7 +169,7 @@ await frame(7);
 
 // 19. Where it is
 await open('#/');
-caption = 'Shyampatt. Code, data and every number: github.com/AkashKumar7902/shyampatt';
+caption = 'Try it: akashkumar7902.github.io/shyampatt · Code: github.com/AkashKumar7902/shyampatt';
 await frame(6);
 
 await browser.close();
